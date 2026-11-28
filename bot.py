@@ -68,6 +68,12 @@ LAUNCHPAD_ABI = [
     {"name": "snipeTaxBps", "type": "function", "stateMutability": "view",
      "inputs": [{"name": "token", "type": "address"}, {"name": "trader", "type": "address"}],
      "outputs": [{"name": "", "type": "uint256"}]},
+    {"name": "curves", "type": "function", "stateMutability": "view",
+     "inputs": [{"name": "token", "type": "address"}],
+     "outputs": [{"name": "creator", "type": "address"}, {"name": "virtualEth", "type": "uint256"},
+                 {"name": "virtualToken", "type": "uint256"}, {"name": "realEth", "type": "uint256"},
+                 {"name": "realToken", "type": "uint256"}, {"name": "graduated", "type": "bool"},
+                 {"name": "feeBps", "type": "uint16"}]},
     {"name": "TokenCreated", "type": "event", "anonymous": False,
      "inputs": [{"name": "token", "type": "address", "indexed": True},
                 {"name": "creator", "type": "address", "indexed": True},
@@ -178,6 +184,18 @@ def main():
         if spent + BUY_ETH > TOTAL_BUDGET_ETH:
             log(f"Anggaran habis ({spent:.2f}/{TOTAL_BUDGET_ETH} ETH) — berhenti beli")
             return
+        # pastikan token ini benar-benar dikenal launchpad: API kadang
+        # menampilkan token yang bukan tile launchpad (alamat tidak berakhir
+        # 3333, tidak ada event TokenCreated) — beli token seperti itu
+        # pasti revert UnknownToken (terbukti di GPEPE 23:22:24)
+        try:
+            _cv = lp.functions.curves(w3.to_checksum_address(t["address"])).call()
+            if _cv[0] == "0x0000000000000000000000000000000000000000":
+                log(f"SKIP {t.get('name')} ({t.get('symbol')}) {t['address'][:12]}... (tidak dikenal launchpad)")
+                bought.add(addr)
+                return
+        except Exception:
+            pass
         elapsed = max(0, int(time.time()) - int(t["created_at"]))
         if t.get("creator_fee_bps") is None:
             try:

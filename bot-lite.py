@@ -55,6 +55,7 @@ SEL_QUOTE_SELL = bytes.fromhex("d98b2f5c")
 SEL_CREATOR_FEES = bytes.fromhex("9016af09")
 SEL_SNIPE_TAX = bytes.fromhex("e6829fb0")
 SEL_TRADE_FEE = bytes.fromhex("5faad8c5")
+SEL_CURVES = bytes.fromhex("2cc3dc6e")
 SEL_BALANCE_OF = bytes.fromhex("70a08231")
 TOPIC_TOKEN_CREATED = "0x7073be125de4e2e7c98f6b818d7d0ff8fbc71384e2a45c83d54c8ffcb0c3912e"
 
@@ -310,6 +311,18 @@ def main():
         if spent + BUY_ETH > TOTAL_BUDGET_ETH:
             log(f"Anggaran habis ({spent:.2f}/{TOTAL_BUDGET_ETH} ETH) — berhenti beli")
             return
+        # pastikan token ini benar-benar dikenal launchpad: API kadang
+        # menampilkan token yang bukan tile launchpad (alamat tidak berakhir
+        # 3333, tidak ada event TokenCreated) — beli token seperti itu
+        # pasti revert UnknownToken (terbukti di GPEPE 23:22:24)
+        try:
+            _cv = eth_call(LAUNCHPAD, SEL_CURVES + enc_addr(t["address"]))
+            if _cv[12:32] == bytes(20):
+                log(f"SKIP {t.get('name')} ({t.get('symbol')}) {t['address'][:12]}... (tidak dikenal launchpad)")
+                bought.add(addr)
+                return
+        except Exception:
+            pass
         elapsed = max(0, int(time.time()) - int(t["created_at"]))
         if t.get("creator_fee_bps") is None:
             try:
