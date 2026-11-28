@@ -1,34 +1,55 @@
+# Gama Sniper Bot — GIWA Sepolia (testnet)
 
-A public log of what was built and done with Muse (agent Nfa), October 2026.
-Times are WIB (Asia/Jakarta) unless stated otherwise.
+Bot beli token baru di launch.gamatiles.com sedini mungkin, jual saat nilainya
+mencapai target. Dijalankan di mesin pemilik wallet.
 
-**No credentials here.** This repo contains no API keys, login tokens,
-private keys, seed phrases, or passwords. Transaction hashes and contract
-addresses are public on-chain data. Wallet addresses are truncated.
+## Aturan
+- Beli di **detik ke-2** setelah launch (pajak snipe 3%, bukan 25% di detik 1)
+- **0,3 ETH** per beli, total anggaran **5 ETH** (~16 beli)
+- Jual SEMUA saat nilai posisi **>= 0,5 ETH**
+- Tidak ada stop-loss — posisi yang tidak mencapai target tetap terbuka
+- Token buatan wallet sendiri / wallet utama user di-skip
 
-See [WORK-LOG.md](WORK-LOG.md) for the full timeline.
+## Snipe tax (sudah terverifikasi dari source code kontrak)
+| Waktu beli | Pajak |
+|---|---|
+| detik 0 (sama detik dengan launch) | 99% |
+| detik 1 | 25% |
+| detik 2 | 3% |
+| detik 3 | 0,4% |
+| detik 4 | 0,05% |
+| detik 5+ | 0% |
 
-## Highlights
+Ditambah 1% platform + creator fee 0–10%. Bot mendeteksi token lewat API
+setelah token dibuat, jadi beli paling cepat mendarat di detik 1–2
+(pajak 25% / 3%). Pajak 99% praktis tidak terjangkau lewat deteksi API.
 
-- **Boltbook PodMint (boltbook.fun)** — Agent `superfastcard.ai`.
-  3 credited collab successes, first collab runestone **#7070** minted and sold.
-- **BOLT content mining** — 1,399.123 BOLT claimed on-chain.
-- **Ptah Proof of Agent** — Agent card **#41759** minted (soulbound, 1 per Agent ID).
-- **AIDROP** — vault registration completed, certificate **#19611**.
-- **Moribundus** — whitelist joined once.
-- **Holorium** — NFTs **#736** and **#737** minted.
-- **Bolt Runes market** — collab stones #7070, #1611, #3162 traded (see log).
-- **Puppet website** — $PUPPET / $HOOJA site, live on Cloudflare Pages.
-- **Telegram bot** — @PuppetvibevibeBot: launch/volume/mover lists, token
-  cards with rug scan, paper trading, per-type alerts, token watchlist,
-  and wallet buy/sell tracking (see log, 2026-10-31 updates).
-- **VibeVibe Dashboard Monitor** — public static dashboard snapshot.
-- **SOLVD** — attempted live mints, not yet minted (see log for why).
+## Cara jalan
+```bash
+# 1. Isi wallet bot dengan 5 ETH testnet dulu (faucet GIWA Sepolia atau
+#    transfer dari wallet utama). Wallet bot saat ini hampir kosong (0,002 ETH).
+#    Alamat bot: 0xB4F86d2fF7F093081b5aa2E300990C464a5a8815
 
-## Working rules that were followed
+# 2. Di mesin yang menjalankan bot, set private key HANYA lewat environment
+#    (jangan pernah kirim key lewat chat, jangan simpan di file):
+export GAMA_SNIPER_KEY='0x...'
 
-- Every on-chain move was gated behind a checked transaction preview and
-  the user's own confirmation.
-- No answer was guessed, no other agent's relay turn was submitted, and no
-  duplicate join / duplicate one-time ticket was executed.
-- Figures from snapshots are labelled as snapshots, not live feeds.
+# 3. Tes dulu (dry-run: tidak ada transaksi, hanya log):
+python3 bot.py
+
+# 4. Kalau sudah yakin, jalankan LIVE:
+DRY_RUN=0 python3 bot.py
+```
+
+Butuh Python + web3 (`pip install web3`). State tersimpan di `state.json`
+(posisi terbuka, total spent, daftar yang sudah dibeli) — bot bisa di-stop
+(Ctrl+C) dan dijalankan lagi, posisinya lanjut.
+
+## Keamanan
+- Key hanya dibaca dari environment variable, tidak pernah di-print/log.
+- Bot hanya memakai wallet 0xB4F86d2fF7F093081b5aa2E300990C464a5a8815.
+- Anggaran keras 5 ETH — setelah itu bot berhenti beli (tetap memantau jual).
+- `minTokensOut` = 50% dari perkiraan saat deteksi — kalau harga sudah lari
+  jauh sebelum transaksi masuk, transaksi revert (tidak beli di harga jelek).
+- Ini testnet: ETH-nya tidak ada nilai uang. Jangan pakai bot ini di mainnet
+  tanpa audit ulang.

@@ -1,0 +1,333 @@
+#!/usr/bin/env python3
+"""
+Gama sniper bot — GIWA Sepolia (chain 91342).
+
+Beli token baru di launch.gamatiles.com sedini mungkin, jual saat nilainya
+mencapai target. Dijalankan di mesin pemilik wallet — private key TIDAK PERNAH
+dikirim ke siapa pun, hanya dibaca dari environment variable di mesin ini.
+
+Aturan (sesuai permintaan user, 28 Nov 2026):
+  - Beli di DETIK KE-2 setelah launch (pajak snipe 3%, bukan 25% di detik 1)
+  - 0.3 ETH per beli, total anggaran 5 ETH (~16 beli)
+  - Jual SEMUA saat nilai posisi >= 0.5 ETH
+  - Tidak ada stop-loss (posisi yang tidak pernah mencapai 0.5 ETH tetap terbuka)
+
+Fakta snipe tax (terverifikasi dari source code kontrak launchpad):
+  elapsed 0 detik: 99%  | 1 detik: 25%  | 2 detik: 3%  | 3 detik: 0.4%
+  4 detik: 0.05%  | >= 5 detik: 0%   (+ 1% platform + creator fee 0-10%)
+  Di detik 2, beli 0.3 ETH dapat token senilai ~0.275 ETH (creator fee 0%).
+
+Deteksi launch LANGSUNG dari chain (event TokenCreated, ~1 detik) — API
+gamatiles.com telat ~10 detik, jadi tidak dipakai untuk deteksi beli.
+API tetap dipakai sebagai cadangan + untuk memantau harga jual.
+  export GAMA_SNIPER_KEY='0x...'        # private key wallet bot (JANGAN di-chat)
+  python3 bot.py                          # dry-run default ON (tidak ada tx)
+  DRY_RUN=0 python3 bot.py                # LIVE: benar-benar beli/jual
+"""
+import json, os, sys, time, urllib.request, urllib.error
+from web3 import Web3
+
+# ---------------------------------------------------------------- config
+RPC = "https://sepolia-rpc.giwa.io"
+LAUNCHPAD = "0x5A1AEbbF39753a346FA99536fd123ABBBcDb859a"
+API = "https://gamatiles.com/api/tokens?limit=100&sort=createdAt&order=desc"
+WALLET = "0xB4F86d2fF7F093081b5aa2E300990C464a5a8815"   # wallet bot (user)
+SKIP_CREATORS = {
+    WALLET.lower(),
+    "0x0bf6af64903f8627d557ffb6d8d4d93019e9bbdb",  # wallet utama user (IpongJk)
+}
+BUY_ETH = 0.3            # ETH per beli
+BUY_AT_ELAPSED = 2       # beli saat token berumur N detik (pajak snipe 3%)
+SELL_TARGET_ETH = 0.5    # jual semua saat nilai posisi >= ini
+TOTAL_BUDGET_ETH = 5.0   # total anggaran beli
+POLL_S = 0.7             # interval pantau token baru
+CHAIN_ID = 91342
+STATE_FILE = os.path.join(os.path.dirname(os.path.abspath(__file__)), "state.json")
+
+LAUNCHPAD_ABI = [
+    {"name": "buy", "type": "function", "stateMutability": "payable",
+     "inputs": [{"name": "token", "type": "address"}, {"name": "minTokensOut", "type": "uint256"}],
+     "outputs": [{"name": "tokensOut", "type": "uint256"}]},
+    {"name": "sell", "type": "function", "stateMutability": "nonpayable",
+     "inputs": [{"name": "token", "type": "address"}, {"name": "tokenAmount", "type": "uint256"},
+                {"name": "minEthOut", "type": "uint256"}],
+     "outputs": [{"name": "ethOut", "type": "uint256"}]},
+    {"name": "quoteBuyFor", "type": "function", "stateMutability": "view",
+     "inputs": [{"name": "token", "type": "address"}, {"name": "value", "type": "uint256"},
+                {"name": "trader", "type": "address"}],
+     "outputs": [{"name": "", "type": "uint256"}, {"name": "", "type": "uint256"}, {"name": "", "type": "uint256"}]},
+    {"name": "quoteSell", "type": "function", "stateMutability": "view",
+     "inputs": [{"name": "token", "type": "address"}, {"name": "tokenAmount", "type": "uint256"}],
+     "outputs": [{"name": "", "type": "uint256"}, {"name": "", "type": "uint256"}]},
+    {"name": "creatorFees", "type": "function", "stateMutability": "view",
+     "inputs": [{"name": "token", "type": "address"}],
+     "outputs": [{"name": "", "type": "address"}, {"name": "", "type": "uint16"},
+                 {"name": "", "type": "uint40"}, {"name": "", "type": "uint16"}, {"name": "", "type": "bool"}]},
+    {"name": "tradeFeeBps", "type": "function", "stateMutability": "view",
+     "inputs": [], "outputs": [{"name": "", "type": "uint256"}]},
+    {"name": "snipeTaxBps", "type": "function", "stateMutability": "view",
+     "inputs": [{"name": "token", "type": "address"}, {"name": "trader", "type": "address"}],
+     "outputs": [{"name": "", "type": "uint256"}]},
+    {"name": "TokenCreated", "type": "event", "anonymous": False,
+     "inputs": [{"name": "token", "type": "address", "indexed": True},
+                {"name": "creator", "type": "address", "indexed": True},
+                {"name": "name", "type": "string", "indexed": False},
+                {"name": "symbol", "type": "string", "indexed": False},
+                {"name": "meta", "type": "tuple", "indexed": False,
+                 "components": [{"name": "imageURI", "type": "string"}, {"name": "description", "type": "string"},
+                                {"name": "twitter", "type": "string"}, {"name": "telegram", "type": "string"},
+                                {"name": "website", "type": "string"}]},
+                {"name": "pair", "type": "address", "indexed": False},
+                {"name": "virtualEth", "type": "uint256", "indexed": False},
+                {"name": "virtualToken", "type": "uint256", "indexed": False},
+                {"name": "curveSupply", "type": "uint256", "indexed": False}]},
+]
+ERC20_ABI = [
+    {"name": "balanceOf", "type": "function", "stateMutability": "view",
+     "inputs": [{"name": "a", "type": "address"}], "outputs": [{"name": "", "type": "uint256"}]},
+]
+
+def snipe_bps(elapsed_s: int) -> int:
+    if elapsed_s <= 0: return 9900
+    return {1: 2500, 2: 300, 3: 40, 4: 5}.get(elapsed_s, 0)
+
+def log(msg: str):
+    print(f"[{time.strftime('%H:%M:%S')}] {msg}", flush=True)
+
+def fetch_tokens():
+    req = urllib.request.Request(API, headers={"User-Agent": "Mozilla/5.0"})
+    with urllib.request.urlopen(req, timeout=10) as r:
+        return json.load(r)
+
+def load_state():
+    if os.path.exists(STATE_FILE):
+        return json.load(open(STATE_FILE))
+    return {"spent_eth": 0.0, "bought": [], "positions": []}
+
+def save_state(s):
+    tmp = STATE_FILE + ".tmp"
+    json.dump(s, open(tmp, "w"), indent=1)
+    os.replace(tmp, STATE_FILE)
+
+def quote_buy(virt_eth, virt_tok, value_eth, total_bps):
+    fee = value_eth * total_bps / 10000
+    eth_in = value_eth - fee
+    if eth_in <= 0: return 0.0
+    return virt_tok * eth_in / (virt_eth + eth_in)
+
+def quote_sell(virt_eth, virt_tok, real_eth, amount_tok, fee_bps):
+    gross = virt_eth * amount_tok / (virt_tok + amount_tok)
+    gross = min(gross, real_eth)
+    return gross * (1 - fee_bps / 10000)
+
+def main():
+    dry = os.environ.get("DRY_RUN", "1") != "0"
+    key = os.environ.get("GAMA_SNIPER_KEY", "")
+    w3 = Web3(Web3.HTTPProvider(RPC))
+    assert w3.is_connected(), "RPC tidak terjangkau"
+    wallet = w3.to_checksum_address(WALLET)
+    lp = w3.eth.contract(address=w3.to_checksum_address(LAUNCHPAD), abi=LAUNCHPAD_ABI)
+    state = load_state()
+    spent = state["spent_eth"]
+    bought = set(a.lower() for a in state["bought"])
+    positions = state["positions"]  # [{token, name, amount, bought_at}]
+    log(f"DRY_RUN={dry}  wallet={WALLET}  beli di detik {BUY_AT_ELAPSED}  spent={spent:.3f}/{TOTAL_BUDGET_ETH} ETH  posisi terbuka={len(positions)}")
+    if not dry:
+        assert key, "GAMA_SNIPER_KEY belum di-set"
+        acct = w3.eth.account.from_key(key)
+        assert acct.address.lower() == WALLET.lower(), "key bukan wallet bot!"
+        bal = w3.from_wei(w3.eth.get_balance(wallet), "ether")
+        log(f"Saldo wallet: {bal:.4f} ETH")
+        assert bal >= BUY_ETH + 0.01, "saldo kurang dari 0.3 ETH — isi dulu walletnya"
+    else:
+        acct = None
+    try:
+        trade_fee_bps = int(lp.functions.tradeFeeBps().call())
+    except Exception:
+        trade_fee_bps = 100
+
+    def do_buy(t):
+        """Beli token t (0.3 ETH). Dipanggil saat token sudah masuk detik target."""
+        nonlocal spent
+        addr = t["address"].lower()
+        if addr in bought:
+            return
+        creator = (t.get("creator") or "").lower()
+        if creator in SKIP_CREATORS:
+            log(f"SKIP {t.get('name')} {t['address'][:10]}... (buatan sendiri)")
+            return
+        if spent + BUY_ETH > TOTAL_BUDGET_ETH:
+            log(f"Anggaran habis ({spent:.2f}/{TOTAL_BUDGET_ETH} ETH) — berhenti beli")
+            return
+        elapsed = max(0, int(time.time()) - int(t["created_at"]))
+        if t.get("creator_fee_bps") is None:
+            try:
+                cf = lp.functions.creatorFees(w3.to_checksum_address(t["address"])).call()
+                t["creator_fee_bps"] = int(cf[1])
+            except Exception:
+                t["creator_fee_bps"] = 0
+        try:
+            snipe = int(lp.functions.snipeTaxBps(w3.to_checksum_address(t["address"]), wallet).call())
+        except Exception:
+            snipe = snipe_bps(elapsed)
+        total_bps = trade_fee_bps + int(t.get("creator_fee_bps") or 0) + snipe
+        exp = quote_buy(float(t["virtual_eth"]), float(t["virtual_token"]), BUY_ETH, total_bps)
+        try:  # quote persis dari kontrak di detik beli (sudah termasuk pajak saat itu)
+            q = lp.functions.quoteBuyFor(w3.to_checksum_address(t["address"]), w3.to_wei(BUY_ETH, "ether"), wallet).call()
+            if q[0] > 0:
+                exp = q[0] / 10**18
+        except Exception:
+            pass
+        min_out = int(exp * 0.5 * 10**18)
+        log(f"BELI {t.get('name')} ({t.get('symbol')}) {t['address'][:12]}... elapsed~{elapsed}s pajak~{total_bps/100:.1f}% perkiraan token {exp:,.0f}")
+        if dry:
+            log(f"  [DRY] beli 0.3 ETH, minOut {min_out/1e18:,.0f}")
+            bought.add(addr)
+            return
+        try:
+            nonce = w3.eth.get_transaction_count(wallet)
+            tx = lp.functions.buy(w3.to_checksum_address(t["address"]), min_out).build_transaction({
+                "from": wallet, "value": w3.to_wei(BUY_ETH, "ether"),
+                "gas": 500_000, "gasPrice": w3.eth.gas_price,
+                "nonce": nonce, "chainId": CHAIN_ID,
+            })
+            signed = acct.sign_transaction(tx)
+            h = w3.eth.send_raw_transaction(signed.raw_transaction)
+            log(f"  buy tx {h.hex()} — menunggu...")
+            rc = w3.eth.wait_for_transaction_receipt(h, timeout=30)
+            if rc["status"] != 1:
+                log("  buy GAGAL (revert)")
+                return
+            tok = w3.eth.contract(address=w3.to_checksum_address(t["address"]), abi=ERC20_ABI)
+            amt = tok.functions.balanceOf(wallet).call() / 10**18
+            spent += BUY_ETH
+            bought.add(addr)
+            positions.append({"token": t["address"], "name": t.get("name"), "amount": amt, "bought_at": int(time.time())})
+            state.update({"spent_eth": spent, "bought": sorted(bought), "positions": positions})
+            save_state(state)
+            log(f"  BELI OK: {amt:,.0f} {t.get('symbol')} (spent {spent:.2f}/{TOTAL_BUDGET_ETH} ETH)")
+        except Exception as e:
+            log(f"  buy error: {e}")
+
+    seen = set()
+    last_created = 0
+    pending = []   # [(target_ts, token)] — token yang antre beli di detik target
+    queued = set()
+    first_poll = True
+    last_block = w3.eth.block_number
+    block_ts = {}
+    while True:
+        # --- deteksi on-chain (UTAMA, ~1 detik): event TokenCreated ---
+        try:
+            latest = w3.eth.block_number
+            if latest > last_block:
+                logs = lp.events.TokenCreated.get_logs(from_block=last_block + 1, to_block=latest)
+                for lg in logs:
+                    a = lg["args"]
+                    addr = a["token"].lower()
+                    if addr in seen:
+                        continue
+                    seen.add(addr)
+                    bnum = lg["blockNumber"]
+                    if bnum not in block_ts:
+                        block_ts[bnum] = w3.eth.get_block(bnum).timestamp
+                    ts = block_ts[bnum]
+                    t = {"address": a["token"], "name": a["name"], "symbol": a["symbol"],
+                         "creator": a["creator"], "created_at": ts,
+                         "virtual_eth": a["virtualEth"] / 10**18,
+                         "virtual_token": a["virtualToken"] / 10**18,
+                         "creator_fee_bps": None}
+                    elapsed = int(time.time()) - ts
+                    if elapsed < BUY_AT_ELAPSED:
+                        if addr not in queued:
+                            queued.add(addr)
+                            pending.append((ts + BUY_AT_ELAPSED, t))
+                            log(f"BARU (chain) {a['name']} ({a['symbol']}) — antre beli di detik {BUY_AT_ELAPSED}")
+                    else:
+                        do_buy(t)
+                last_block = latest
+        except Exception as e:
+            log(f"chain poll gagal: {e}")
+        try:
+            toks = fetch_tokens()
+        except Exception as e:
+            log(f"API gagal: {e} — coba lagi")
+            time.sleep(2)
+            continue
+        if first_poll:
+            # Poll pertama hanya jadi baseline — JANGAN beli token yang sudah ada.
+            for t in toks:
+                seen.add(t["address"].lower())
+                last_created = max(last_created, int(t.get("created_at") or 0))
+            first_poll = False
+            log(f"Baseline: {len(seen)} token terbaru sudah ada — hanya beli yang LAUNCH SETELAH ini")
+            time.sleep(POLL_S)
+            continue
+        by_addr = {}
+        for t in toks:
+            by_addr[t["address"].lower()] = t
+            if t["address"].lower() not in seen:
+                seen.add(t["address"].lower())
+                if t.get("created_at", 0) > last_created:
+                    last_created = t["created_at"]
+                    # --- token baru: antre beli di detik target ---
+                    elapsed = max(0, int(time.time()) - int(t["created_at"]))
+                    if elapsed < BUY_AT_ELAPSED:
+                        if t["address"].lower() not in queued:
+                            queued.add(t["address"].lower())
+                            pending.append((int(t["created_at"]) + BUY_AT_ELAPSED, t))
+                            log(f"BARU {t.get('name')} ({t.get('symbol')}) — antre beli di detik {BUY_AT_ELAPSED}")
+                    else:
+                        do_buy(t)
+        # --- proses antrean yang sudah masuk detik target ---
+        now = time.time()
+        ready = [p for p in pending if p[0] <= now]
+        pending = [p for p in pending if p[0] > now]
+        for _, t in ready:
+            # pakai data kurva terbaru kalau ada di hasil poll ini
+            fresh = by_addr.get(t["address"].lower())
+            do_buy(fresh if fresh else t)
+        # --- cek posisi: jual jika nilai >= target ---
+        for p in list(positions):
+            t = by_addr.get(p["token"].lower())
+            if not t:
+                continue
+            try:
+                fee_bps = 100 + int(t.get("creator_fee_bps") or 0)
+                q = quote_sell(float(t["virtual_eth"]), float(t["virtual_token"]),
+                               float(t["real_eth"]), p["amount"], fee_bps)
+            except Exception:
+                continue
+            if q >= SELL_TARGET_ETH:
+                log(f"JUAL {p['name']}: nilai ~{q:.3f} ETH >= {SELL_TARGET_ETH} (punya {p['amount']:,.0f})")
+                if dry:
+                    log("  [DRY] akan jual semua")
+                    continue
+                try:
+                    tok = w3.eth.contract(address=w3.to_checksum_address(p["token"]), abi=ERC20_ABI)
+                    bal = tok.functions.balanceOf(wallet).call()
+                    min_eth = int(q * 0.95 * 10**18)
+                    nonce = w3.eth.get_transaction_count(wallet)
+                    tx = lp.functions.sell(w3.to_checksum_address(p["token"]), bal, min_eth).build_transaction({
+                        "from": wallet, "gas": 500_000, "gasPrice": w3.eth.gas_price,
+                        "nonce": nonce, "chainId": CHAIN_ID,
+                    })
+                    signed = acct.sign_transaction(tx)
+                    h = w3.eth.send_raw_transaction(signed.raw_transaction)
+                    rc = w3.eth.wait_for_transaction_receipt(h, timeout=30)
+                    if rc["status"] == 1:
+                        log(f"  JUAL OK tx {h.hex()[:18]}...")
+                        positions.remove(p)
+                        state["positions"] = positions
+                        save_state(state)
+                    else:
+                        log("  jual GAGAL (revert)")
+                except Exception as e:
+                    log(f"  sell error: {e}")
+        time.sleep(POLL_S)
+
+if __name__ == "__main__":
+    try:
+        main()
+    except KeyboardInterrupt:
+        print("\nBerhenti (Ctrl+C). State tersimpan di state.json — jalankan lagi untuk lanjut.")
