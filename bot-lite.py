@@ -7,7 +7,7 @@ SAMA dengan bot.py, tapi TANPA web3: hanya butuh Python standar + `ecdsa`
 Aturan (sama seperti bot.py):
   - Beli di DETIK KE-2 setelah launch (pajak snipe 3%)
   - 0.2 ETH per beli, total anggaran 15 ETH (~75 beli)
-  - Jual SEMUA saat nilai posisi >= 0.5 ETH
+  - Jual SEMUA saat nilai posisi >= 0.4 ETH
   - Tidak ada stop-loss; token buatan sendiri di-skip
 
 Deteksi launch LANGSUNG dari chain (event TokenCreated, ~1 detik).
@@ -41,7 +41,7 @@ SKIP_CREATORS = {
 }
 BUY_ETH = 0.2            # ETH per beli
 BUY_AT_ELAPSED = 2       # beli saat token berumur N detik (pajak snipe 3%)
-SELL_TARGET_ETH = 0.5    # jual semua saat nilai posisi >= ini
+SELL_TARGET_ETH = 0.4    # jual semua saat nilai posisi >= ini
 TOTAL_BUDGET_ETH = 15.0  # total anggaran beli
 POLL_S = 0.7             # interval pantau token baru
 CHAIN_ID = 91342
@@ -393,7 +393,16 @@ def main():
     pending = []
     queued = set()
     first_poll = True
-    last_block = rpc_int(rpc("eth_blockNumber", []))
+    last_block = None
+    for _try in range(10):
+        try:
+            last_block = rpc_int(rpc("eth_blockNumber", []))
+            break
+        except Exception as e:
+            log(f"  RPC blok awal gagal ({e}) — coba lagi...")
+            time.sleep(2)
+    if last_block is None:
+        raise RuntimeError("RPC tidak bisa dijangkau saat start")
     block_ts = {}
     while True:
         # --- deteksi on-chain (UTAMA, ~1 detik): event TokenCreated ---

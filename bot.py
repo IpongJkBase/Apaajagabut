@@ -9,8 +9,8 @@ dikirim ke siapa pun, hanya dibaca dari environment variable di mesin ini.
 Aturan (sesuai permintaan user, 28 Nov 2026):
   - Beli di DETIK KE-2 setelah launch (pajak snipe 3%, bukan 25% di detik 1)
   - 0.2 ETH per beli, total anggaran 15 ETH (~75 beli)
-  - Jual SEMUA saat nilai posisi >= 0.5 ETH
-  - Tidak ada stop-loss (posisi yang tidak pernah mencapai 0.5 ETH tetap terbuka)
+  - Jual SEMUA saat nilai posisi >= 0.4 ETH
+  - Tidak ada stop-loss (posisi yang tidak pernah mencapai 0.4 ETH tetap terbuka)
 
 Fakta snipe tax (terverifikasi dari source code kontrak launchpad):
   elapsed 0 detik: 99%  | 1 detik: 25%  | 2 detik: 3%  | 3 detik: 0.4%
@@ -38,7 +38,7 @@ SKIP_CREATORS = {
 }
 BUY_ETH = 0.2            # ETH per beli
 BUY_AT_ELAPSED = 2       # beli saat token berumur N detik (pajak snipe 3%)
-SELL_TARGET_ETH = 0.5    # jual semua saat nilai posisi >= ini
+SELL_TARGET_ETH = 0.4    # jual semua saat nilai posisi >= ini
 TOTAL_BUDGET_ETH = 15.0  # total anggaran beli
 POLL_S = 0.7             # interval pantau token baru
 CHAIN_ID = 91342
@@ -264,7 +264,16 @@ def main():
     pending = []   # [(target_ts, token)] — token yang antre beli di detik target
     queued = set()
     first_poll = True
-    last_block = w3.eth.block_number
+    last_block = None
+    for _try in range(10):
+        try:
+            last_block = w3.eth.block_number
+            break
+        except Exception as e:
+            log(f"  RPC blok awal gagal ({e}) — coba lagi...")
+            time.sleep(2)
+    if last_block is None:
+        raise RuntimeError("RPC tidak bisa dijangkau saat start")
     block_ts = {}
     while True:
         # --- deteksi on-chain (UTAMA, ~1 detik): event TokenCreated ---

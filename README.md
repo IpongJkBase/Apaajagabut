@@ -6,7 +6,7 @@ mencapai target. Dijalankan di mesin pemilik wallet.
 ## Aturan
 - Beli di **detik ke-2** setelah launch (pajak snipe 3%, bukan 25% di detik 1)
 - **0,2 ETH** per beli, total anggaran **15 ETH** (~75 beli)
-- Jual SEMUA saat nilai posisi **>= 0,5 ETH**
+- Jual SEMUA saat nilai posisi **>= 0,4 ETH**
 - Tidak ada stop-loss — posisi yang tidak mencapai target tetap terbuka
 - Token buatan wallet sendiri / wallet utama user di-skip
 
