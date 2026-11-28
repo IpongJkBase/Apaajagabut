@@ -1,0 +1,1617 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="color-scheme" content="light dark" />
+<link rel="icon" href="data:," />
+<title>AURA+ Multisend</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;800&family=IBM+Plex+Mono:wght@400;600&display=swap" rel="stylesheet" />
+<script src="https://cdn.jsdelivr.net/npm/ethers@6.13.2/dist/ethers.umd.min.js"></script>
+<style>
+:root{
+  color-scheme: light dark;
+  --bg:#f4f4f1; --surface:#ffffff; --surface2:#ececea; --ink:#131311; --muted:#5c5c55;
+  --line:#d9d9d2; --gold:#ffd400; --gold-ink:#6b5600; --gold-soft:#fff3b0;
+  --ok:#0d7a3f; --ok-bg:#e2f4e8; --warn:#9a6200; --warn-bg:#fdf0d3; --err:#b3261e; --err-bg:#fbe7e5;
+  --btn:#131311; --btn-ink:#ffd400;
+}
+@media (prefers-color-scheme: dark){
+  :root{
+    --bg:#0c0c0d; --surface:#161617; --surface2:#1f1f20; --ink:#f2f1ea; --muted:#a3a29a;
+    --line:#2c2c2e; --gold:#ffd400; --gold-ink:#ffd400; --gold-soft:#2b2703;
+    --ok:#4ade80; --ok-bg:#0d2b1a; --warn:#fbbf24; --warn-bg:#2e2303; --err:#f87171; --err-bg:#331210;
+    --btn:#ffd400; --btn-ink:#131311;
+  }
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;font-size:16px;line-height:1.5;padding-bottom:104px}
+h1,h2,h3{font-family:"Archivo",-apple-system,sans-serif;line-height:1.15;margin:0}
+.mono{font-family:"IBM Plex Mono",ui-monospace,SFMono-Regular,Menlo,monospace}
+.wrap{max-width:680px;margin:0 auto;padding:16px 16px 8px}
+a{color:var(--gold-ink);font-weight:600}
+button,[role="button"],select,summary,input:not([type="checkbox"],[type="radio"]){min-height:44px}
+button{font:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+
+/* summary */
+.summary{background:var(--ink);color:var(--bg);border-radius:18px;padding:20px 18px;margin-top:4px}
+@media (prefers-color-scheme: dark){.summary{background:var(--surface);border:1px solid var(--line);color:var(--ink)}}
+.summary .big{font-family:"Archivo",sans-serif;font-size:34px;font-weight:800;letter-spacing:-.5px;line-height:1.05}
+.summary .big span{color:var(--gold)}
+.summary p{margin:6px 0 0;color:inherit;opacity:.75;font-size:14px}
+.statgrid{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:16px}
+.stat{background:var(--surface);color:var(--ink);border:1px solid var(--line);border-radius:12px;padding:12px 14px}
+.stat .addr{color:var(--ink)}
+.stat b{display:block;font-family:"Archivo",sans-serif;font-size:20px;line-height:1.2}
+.stat small{color:var(--muted);font-size:12.5px}
+.stat.wide{grid-column:1/-1}
+.addr{font-size:12px;word-break:break-all}
+
+/* steps */
+.steps{display:flex;gap:8px;margin:18px 0 4px}
+.step{flex:1;text-align:center;font-size:12.5px;font-weight:700;color:var(--muted);padding-top:10px;position:relative}
+.step::before{content:"";position:absolute;top:0;left:0;right:0;height:5px;border-radius:99px;background:var(--line)}
+.step.on{color:var(--ink)}
+.step.on::before{background:var(--gold)}
+.step.done{color:var(--ok)}
+.step.done::before{background:var(--ok)}
+
+.card{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:18px;margin-top:14px}
+.card h2{font-size:19px;font-weight:800;display:flex;align-items:center;gap:10px}
+.num{flex:none;width:28px;height:28px;border-radius:9px;background:var(--gold);color:#131311;display:inline-flex;align-items:center;justify-content:center;font-size:15px;font-weight:800}
+.card p{margin:8px 0;color:var(--muted);font-size:14.5px}
+.card p strong{color:var(--ink)}
+
+.btn{display:flex;align-items:center;justify-content:center;gap:8px;width:100%;border:0;border-radius:14px;padding:14px 16px;font-weight:800;font-size:16.5px;background:var(--btn);color:var(--btn-ink);margin-top:12px;text-decoration:none}
+.btn:active{transform:scale(.99)}
+.btn[disabled]{opacity:.38;pointer-events:none}
+.btn.ghost{background:var(--surface2);color:var(--ink);border:1px solid var(--line);font-weight:700;font-size:15px;padding:12px 14px}
+.btn.small{width:auto;display:inline-flex;padding:10px 14px;font-size:14px;margin-top:8px;min-height:44px}
+.btnrow{display:flex;gap:10px;flex-wrap:wrap}
+.btnrow .btn{flex:1;min-width:140px}
+
+.pill{display:inline-flex;align-items:center;gap:6px;border-radius:99px;padding:5px 11px;font-size:12.5px;font-weight:700;background:var(--surface2);color:var(--muted)}
+.pill.ok{background:var(--ok-bg);color:var(--ok)}
+.pill.warn{background:var(--warn-bg);color:var(--warn)}
+.pill.err{background:var(--err-bg);color:var(--err)}
+.pillrow{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}
+
+.kv{display:flex;justify-content:space-between;gap:14px;padding:9px 0;border-bottom:1px dashed var(--line);font-size:14.5px}
+.kv:last-child{border-bottom:0}
+.kv span{color:var(--muted)}
+.kv b{text-align:right}
+.kv b.mono{font-size:12.5px;word-break:break-all;text-align:right}
+
+.note{border-radius:12px;padding:12px 14px;font-size:14px;margin-top:12px}
+.note.warn{background:var(--warn-bg);color:var(--warn)}
+.note.err{background:var(--err-bg);color:var(--err)}
+.note.ok{background:var(--ok-bg);color:var(--ok)}
+.note.plain{background:var(--surface2);color:var(--ink)}
+.note p{margin:0;color:inherit}
+.note p+p{margin-top:6px}
+
+progress{width:100%;height:14px;appearance:none;-webkit-appearance:none;margin-top:10px}
+progress::-webkit-progress-bar{background:var(--surface2);border-radius:99px}
+progress::-webkit-progress-value{background:var(--gold);border-radius:99px}
+progress::-moz-progress-bar{background:var(--gold);border-radius:99px}
+.batches{display:grid;grid-template-columns:repeat(5,1fr);gap:8px;margin-top:12px}
+.batch{border:1px solid var(--line);border-radius:10px;padding:9px 4px;text-align:center;font-size:12px;font-weight:700;color:var(--muted);background:var(--surface)}
+.batch small{display:block;font-weight:400;font-size:11px}
+.batch.sending{border-color:var(--gold);color:var(--ink);background:var(--gold-soft)}
+.batch.done{border-color:var(--ok);color:var(--ok);background:var(--ok-bg)}
+.batch.failed{border-color:var(--err);color:var(--err);background:var(--err-bg)}
+
+.log{background:#101010;color:#e8e8e2;border-radius:12px;padding:12px 14px;font-family:"IBM Plex Mono",ui-monospace,monospace;font-size:12px;line-height:1.65;max-height:240px;overflow:auto;margin-top:12px;white-space:pre-wrap;word-break:break-all}
+@media (prefers-color-scheme: light){.log{background:#1c1c1a}}
+.log:empty{display:none}
+.log .t{color:#ffd400}
+
+.search{width:100%;border:1px solid var(--line);border-radius:12px;padding:12px 14px;font:inherit;background:var(--surface);color:var(--ink);margin-top:12px}
+.rlist{margin-top:8px}
+.rrow{display:flex;gap:10px;align-items:baseline;padding:8px 2px;border-bottom:1px solid var(--line);font-size:12.5px}
+.rrow:last-child{border-bottom:0}
+.rrow .rk{flex:none;width:38px;color:var(--muted);font-weight:700}
+.rrow .ra{word-break:break-all}
+.rrow .rm{margin-left:auto;flex:none;font-weight:600}
+
+ol.howto{margin:10px 0 0;padding-left:22px;color:var(--muted);font-size:14.5px}
+ol.howto li{margin:7px 0}
+ol.howto strong{color:var(--ink)}
+.setupgrid{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:12px}
+@media (max-width:520px){.setupgrid{grid-template-columns:1fr}}
+.setupbox{border:1px solid var(--line);border-radius:12px;padding:13px 14px;background:var(--surface2)}
+.setupbox b{display:block;font-size:15px}
+.setupbox p{margin:4px 0 0;font-size:13.5px}
+.setupbox .btn{margin-top:10px}
+
+.stickybar{position:fixed;left:0;right:0;bottom:0;background:var(--surface);border-top:1px solid var(--line);padding:10px 16px calc(10px + env(safe-area-inset-bottom));z-index:20}
+.stickybar .inner{max-width:680px;margin:0 auto}
+.stickybar .btn{margin-top:0;min-height:56px;font-size:17px;border-radius:14px}
+.stickybar small{display:block;text-align:center;color:var(--muted);font-size:12px;margin-top:6px}
+.footer{color:var(--muted);font-size:12.5px;text-align:center;padding:18px 8px 4px}
+.hidden{display:none!important}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <!-- Ringkasan -->
+  <section class="summary" aria-label="Ringkasan distribusi">
+    <div class="big">9.990.000 <span>AURA+</span></div>
+    <p>Untuk 999 trader teratas Gama (berdasarkan PnL). Alamatmu sendiri sudah dikeluarkan dari daftar.</p>
+    <div class="statgrid">
+      <div class="stat"><b>999</b><small>penerima</small></div>
+      <div class="stat"><b>10.000</b><small>AURA+ per alamat</small></div>
+      <div class="stat"><b>11× tap</b><small>1 approve + 10 batch kirim</small></div>
+      <div class="stat"><b>GIWA Sepolia</b><small>testnet · chain 91342</small></div>
+      <div class="stat wide"><small>Token AURA+ (Aura+)</small><div class="addr mono">0x3918011a9a13691f1d9353f2fa8a75d0d54f3333</div></div>
+    </div>
+  </section>
+
+  <!-- Setup Mises + Rabby -->
+  <section class="card" id="card-setup">
+    <h2>Pakai Mises Browser + Rabby Wallet</h2>
+    <p><strong>Jangan</strong> buka halaman ini dari browser di dalam aplikasi wallet (MetaMask / Binance / Trust Wallet). Cara yang dipakai di sini: <strong>Mises Browser</strong> sebagai browser-nya, <strong>Rabby Wallet</strong> sebagai ekstensi wallet-nya — sama seperti Chrome + ekstensi di komputer.</p>
+    <div class="pillrow">
+      <span class="pill" id="pill-browser">Browser: —</span>
+      <span class="pill" id="pill-rabby">Rabby: —</span>
+    </div>
+    <div class="setupgrid">
+      <div class="setupbox">
+        <b>1 · Mises Browser</b>
+        <p>Install dari Play Store, lalu buka halaman ini <strong>di Mises</strong> — bukan di Chrome dan bukan di browser bawaan aplikasi wallet.</p>
+        <a class="btn ghost small" href="https://play.google.com/store/apps/details?id=site.mises.browser" target="_blank" rel="noopener">Install Mises Browser ↗</a>
+      </div>
+      <div class="setupbox">
+        <b>2 · Ekstensi Rabby Wallet</b>
+        <p>Di dalam Mises: menu <strong>Extensions</strong> → tambah <strong>Rabby Wallet</strong> dari Chrome Web Store, lalu import wallet <strong>0x0bf6…BBdB</strong> di Rabby dan pastikan Rabby aktif untuk situs ini.</p>
+        <a class="btn ghost small" href="https://rabby.io/" target="_blank" rel="noopener">Situs Rabby Wallet ↗</a>
+      </div>
+    </div>
+    <div class="note warn"><p><strong>Kalau tombol Hubungkan tidak merespons:</strong> buka ikon ekstensi Rabby di Mises, pastikan wallet sudah di-unlock dan situs ini diizinkan (Connected / Connect), lalu muat ulang halaman ini di Mises.</p></div>
+  </section>
+
+  <div class="steps" aria-hidden="true">
+    <div class="step" id="st1">1 · Rabby</div>
+    <div class="step" id="st2">2 · Approve</div>
+    <div class="step" id="st3">3 · Kirim</div>
+  </div>
+
+  <!-- Langkah 1 -->
+  <section class="card" id="card-wallet">
+    <h2><span class="num">1</span> Hubungkan Rabby Wallet</h2>
+    <p>Buka halaman ini di <strong>Mises Browser</strong> dengan ekstensi <strong>Rabby Wallet</strong> aktif. Wallet pengirim harus <strong>0x0bf6…BBdB</strong> (wallet IpongJk pemilik AURA+). Halaman ini <strong>tidak pernah</strong> meminta private key atau seed phrase — semua tanda tangan terjadi di popup Rabby.</p>
+    <div class="pillrow">
+      <span class="pill" id="pill-wallet">Rabby: belum terhubung</span>
+      <span class="pill" id="pill-net">Jaringan: —</span>
+    </div>
+    <div id="wallet-info" class="hidden">
+      <div class="kv"><span>Alamat terhubung</span><b class="mono" id="wi-addr">—</b></div>
+      <div class="kv"><span>Saldo AURA+</span><b id="wi-bal">—</b></div>
+      <div class="kv"><span>Saldo ETH (gas)</span><b id="wi-eth">—</b></div>
+      <div class="kv"><span>Allowance Multicall3</span><b id="wi-allow">—</b></div>
+    </div>
+    <div class="note warn hidden" id="wrong-wallet"><p><strong>Ini bukan wallet pengirim.</strong> Pengiriman hanya bisa jalan dari 0x0bf6…BBdB. Ganti akun di <strong>Rabby Wallet</strong> (ikon ekstensi Rabby di Mises Browser), lalu tap Hubungkan Rabby lagi.</p></div>
+    <div class="note err hidden" id="no-wallet">
+      <p><strong>Rabby Wallet tidak terdeteksi di browser ini.</strong> Halaman ini harus dibuka di <strong>Mises Browser</strong> dengan ekstensi Rabby — bukan di browser dalam aplikasi wallet:</p>
+      <p>1. Install <strong>Mises Browser</strong> dari Play Store.<br/>2. Di Mises, buka menu <strong>Extensions</strong> dan install <strong>Rabby Wallet</strong> dari Chrome Web Store.<br/>3. Buka Rabby, unlock, dan import wallet <strong>0x0bf6…BBdB</strong>.<br/>4. Buka alamat halaman ini <strong>di Mises Browser</strong>, izinkan Rabby terhubung ke situs ini, lalu tap Hubungkan Rabby.</p>
+    </div>
+    <button class="btn" id="btn-connect" type="button">Hubungkan Rabby Wallet</button>
+    <button class="btn ghost hidden" id="btn-switchnet" type="button">Pindah ke Jaringan GIWA Sepolia</button>
+    <button class="btn ghost hidden" id="btn-refresh" type="button">↻ Muat Ulang Saldo</button>
+  </section>
+
+  <!-- Langkah 2 -->
+  <section class="card" id="card-approve">
+    <h2><span class="num">2</span> Approve sekali</h2>
+    <p>Pengiriman massal memakai <strong>Multicall3</strong> supaya 999 transfer cukup 10 transaksi. Untuk itu, Multicall3 perlu izin menarik total <strong>9.990.000 AURA+</strong> dari wallet kamu — satu kali approve saja.</p>
+    <div class="kv"><span>Izin saat ini</span><b id="ap-allow">—</b></div>
+    <div class="kv"><span>Dibutuhkan</span><b>9.990.000 AURA+</b></div>
+    <div class="note ok hidden" id="approve-done"><p>Approve sudah cukup — lanjut ke langkah 3.</p></div>
+    <button class="btn" id="btn-approve" type="button" disabled>Approve 9.990.000 AURA+</button>
+  </section>
+
+  <!-- Langkah 3 -->
+  <section class="card" id="card-send">
+    <h2><span class="num">3</span> Kirim 10 batch</h2>
+    <p>Tiap batch berisi 100 alamat (batch terakhir 99). Setiap batch disimulasikan dulu — kalau simulasi gagal, batch itu <strong>tidak</strong> dikirim. Jangan tutup halaman selama pengiriman; kalau terputus, hubungkan lagi dan tap Kirim — batch yang sudah terkirim terdeteksi dari progres di halaman ini selama halaman tidak dimuat ulang.</p>
+    <progress id="prog" value="0" max="999" aria-label="Progres pengiriman"></progress>
+    <p style="margin-top:6px"><strong id="prog-text">0 / 999 alamat terkirim</strong></p>
+    <div class="batches" id="batches" aria-label="Status batch"></div>
+    <button class="btn" id="btn-send" type="button" disabled>Kirim Semua Batch</button>
+    <button class="btn ghost hidden" id="btn-verify" type="button">Cek Ulang Saldo Penerima</button>
+    <div class="note ok hidden" id="send-done"><p><strong>Selesai.</strong> Semua batch terkonfirmasi di jaringan. Gunakan tombol cek ulang di atas untuk membandingkan saldo penerima dengan saldo sebelum pengiriman (khusus sesi ini).</p></div>
+    <div class="log" id="log" aria-live="polite"></div>
+  </section>
+
+  <!-- Saldo pengirim (baca tanpa wallet) -->
+  <section class="card">
+    <h2>Saldo pengirim saat ini</h2>
+    <p> Dibaca langsung dari jaringan, tanpa perlu menghubungkan wallet.</p>
+    <div class="kv"><span>Wallet</span><b class="mono">0x0bf6AF64…9BBdB</b></div>
+    <div class="kv"><span>Saldo AURA+</span><b id="ro-bal">Memuat…</b></div>
+    <div class="kv"><span>Dibutuhkan</span><b>9.990.000 AURA+</b></div>
+    <div class="kv"><span>Status</span><b id="ro-status">—</b></div>
+    <div class="btnrow">
+      <button class="btn ghost" id="btn-ro-refresh" type="button">↻ Cek Lagi</button>
+      <a class="btn ghost" href="https://launch.gamatiles.com/tile/0x3918011a9a13691f1d9353f2fa8a75d0d54f3333" target="_blank" rel="noopener">Lihat Tile AURA+ ↗</a>
+    </div>
+  </section>
+
+  <!-- Daftar penerima -->
+  <section class="card">
+    <h2>Daftar 999 penerima</h2>
+    <p>Top 1000 trader Gama berdasarkan PnL, alamat pengirim dikeluarkan. Masing-masing menerima 10.000 AURA+.</p>
+    <input class="search" id="search" type="search" inputmode="search" placeholder="Cari alamat… (0x…)" aria-label="Cari alamat penerima" />
+    <div class="rlist" id="rlist"></div>
+    <button class="btn ghost" id="btn-more" type="button">Tampilkan Lebih Banyak</button>
+    <div class="btnrow">
+      <button class="btn ghost" id="btn-copy" type="button">Salin Semua Alamat</button>
+      <button class="btn ghost" id="btn-dl" type="button">Unduh Daftar (JSON)</button>
+    </div>
+    <p id="copy-msg" class="hidden" style="color:var(--ok);font-weight:700"></p>
+  </section>
+
+  <!-- Cara pakai -->
+  <section class="card">
+    <h2>Cara pakai di HP — Mises + Rabby</h2>
+    <ol class="howto">
+      <li>Install <strong>Mises Browser</strong> dari Play Store. Jangan pakai browser di dalam aplikasi wallet.</li>
+      <li>Di Mises Browser, install ekstensi <strong>Rabby Wallet</strong> (menu Extensions → Chrome Web Store), lalu import wallet <strong>0x0bf6…BBdB</strong> di Rabby.</li>
+      <li>Buka halaman ini <strong>di Mises Browser</strong>. Tap <strong>Hubungkan Rabby Wallet</strong> dan setujui koneksi di popup Rabby.</li>
+      <li>Kalau jaringan salah, tap tombol pindah jaringan — Rabby akan menawarkan tambah / pindah ke GIWA Sepolia (chain 91342) otomatis.</li>
+      <li>Tap <strong>Approve</strong>, konfirmasi di popup Rabby. Tunggu sampai terkonfirmasi.</li>
+      <li>Tap <strong>Kirim Semua Batch</strong>. Konfirmasi 10 transaksi di popup Rabby, satu per satu. Progres jalan sendiri di antara konfirmasi.</li>
+      <li>Biarkan halaman tetap terbuka di Mises sampai semua batch hijau. Selesai — tidak ada langkah lain.</li>
+    </ol>
+    <div class="note plain"><p><strong>Keamanan:</strong> halaman ini hanya meminta tanda tangan lewat popup <strong>Rabby Wallet</strong> di Mises Browser. Siapa pun yang meminta private key / seed phrase dengan mengatasnamakan tool ini — jangan diberikan. AURA+ berada di testnet GIWA Sepolia, jadi gas-nya ETH testnet dan hampir nol.</p></div>
+  </section>
+
+  <p class="footer">Distribusi disiapkan 28 Nov 2026 · 999 penerima × 10.000 AURA+ · Pengirim dikecualikan atas permintaan pemilik wallet.</p>
+</div>
+
+<div class="stickybar"><div class="inner">
+  <button class="btn" id="btn-main" type="button">Hubungkan Rabby Wallet</button>
+  <small id="main-hint">Langkah 1 dari 3</small>
+</div></div>
+
+<script>
+"use strict";
+/* ===== Konstanta (sama dengan script Python yang sudah lolos dry-run) ===== */
+var RPC = "https://sepolia-rpc.giwa.io";
+var CHAIN_ID = 91342, CHAIN_HEX = "0x164ce";
+var TOKEN = "0x3918011a9a13691f1d9353f2fa8a75d0d54f3333";
+var SENDER = "0x0bf6AF64903f8627d557ffB6d8d4d93019E9BBdB";
+var MULTICALL3 = "0xcA11bde05977b3631167028862bE2a173976CA11";
+var PER_ADDR = 10000, CHUNK = 100;
+var ERC20_ABI = [
+  "function balanceOf(address) view returns (uint256)",
+  "function allowance(address,address) view returns (uint256)",
+  "function approve(address,uint256) returns (bool)",
+  "function transferFrom(address,address,uint256) returns (bool)",
+  "function decimals() view returns (uint8)"
+];
+var MC_ABI = ["function aggregate3(tuple(address target,bool allowFailure,bytes callData)[] calls) payable returns (tuple(bool success,bytes returnData)[])"];
+var RECIPIENTS = ["0x1b9ab52a05291fc4cde094f07526ef4f3e0c2d44",
+"0xdd4bb9e01b80b71addba6bf4b15c6673fdb23d71",
+"0xfc67a3797c03b55af2f10a5707ef4afc3e8373f6",
+"0x51bbbc211194ddac9bbf3f83e855338835b07cfe",
+"0xca703c406db638a8d27678071365f90b00180368",
+"0x6d900d733333688881462693dfa2b602f90ff72b",
+"0x97b99ff519dc6acedce32bbc28a22afe27fbdd05",
+"0x282f56797e5a00a485e277be8af81f93990e8eba",
+"0x5b735b4f8a18f8f460039235025d70f00e696269",
+"0xa92895b849164ac28dbf18c48f844a852a82b918",
+"0x09adcc57149ca9653f68abf7754cb3d8efe03787",
+"0x621a233bc5b2c0df428e7d2f86120895d0cfc895",
+"0xb8d61b1fe18209fe522d6c0daf0900bfd7f20f15",
+"0x277d976de6c9db3f0db3ad2fb9ecaf3581df84ff",
+"0xaec9a5610f593326bb0fd5726200d06621ca1aad",
+"0xc92df8bc1620f898ae4c06ba406c1ec80fe5e98b",
+"0x902b0b7a445bf9911d10b559c4c0d777541bbcda",
+"0xbca99552566ad60df749877cf381e5359a4c6827",
+"0x91981d448c78b278ca00bd9bdf3da9207367cc4a",
+"0xeafb3cd5c117777ec852ce681966379b9fbee3bd",
+"0x587f1560ae36208709a03ad261a095abf267b027",
+"0xa5f523af0d26a3bfed3955fd6648a092c53982fb",
+"0xbeef54577f15f5ad20d055872f52440cb859529e",
+"0x8bbc6d0cab43d1bb032df0b9be679ab301842733",
+"0xb1f97b2d7785d44a6a14c7ab15010bb02f26796c",
+"0xb7169b0272d68bc8914a5f8d52716537cb110105",
+"0x8890c04a5f7fabc6bc4579d3cd08a1fcbcb8ec25",
+"0x41bee80ad61f74499aa855c0583fa7a337e788d1",
+"0x2263a881fcd69dfa7bc67bb78b8642f862aace7e",
+"0x0a5dc990a39620dd0f17df2569c8ebcf66b7f3a3",
+"0x795389054a650f82a96c7d555432c8cfa6a7ce82",
+"0xbb996b581956e7adf06268f4176e22d417d12362",
+"0x44fa05f0b93600a07c500c72cccf268e1e2f96e1",
+"0xeab743d584e4cef8e774b066329253339dd04e92",
+"0x2ac113d6890cf550fd9c5bd75d0810c939a31d53",
+"0xeac1db32a3ea3be954bfd70424ad307cec424ad6",
+"0x6e89540ead06bc3236260454cfd0f4e28143d357",
+"0x6ac2897d6c48df5fa042d437fa55f469a8720a1f",
+"0x768430c65fae8da1ea541d05ec1aa94ba8917bde",
+"0x95280fba4aa75a8bdf738158badb08638583c9d3",
+"0xdc286dff73efb23f7cb4333d5b748538b047faeb",
+"0x5b3bf019c75962a54317734c8a85a4a74b74fd8a",
+"0x81301eee97179b6abf61f69e9c2a22eeedf14640",
+"0xce7b6cca3d66f504c4df04e3ccfb51a70e4e6673",
+"0x9d20b4f73c4fdebc749a00f29c30c362b24d4468",
+"0x4f2ddb411927d68f262617699f0ab48b13730c24",
+"0xca929dd0982bed0dca52e5dd0569beadc74eadd2",
+"0x191c366116c339da6a81f9a2be86b44d6713c327",
+"0xdf6df3b663e102cc3211de4cd308520ef540a33e",
+"0x18b27f5c283c1006775bea9cc0c914399864d349",
+"0xa08865e73b23dd37f00af278df481aa3b689aeff",
+"0xa56de161f311a6bbfa131d648524cc1d584fdb4f",
+"0xa5d7d52c639a287d1a4b8e00a6b0ee7d2535e801",
+"0x98d3f128dfdd33a5a8dd66ee066f508d0d07bd1f",
+"0x1fcf713d299037bb20c56d1f43e740b6b7ff6667",
+"0xb4b234406254d797d4c99ee48530fd84d6d1319a",
+"0x259c509e7684758ca9f6bc3638cd186540e8f357",
+"0xbc0f85275613facb31773b5d8b44c803cdeca06e",
+"0xc42260657b2e157362cd9138155a10178bfaba23",
+"0x8b8c7ba589659d3b33ebca00b28ec6a8cc93fe9b",
+"0x39587d13614d15e73ca705796907361db1e33392",
+"0xd9958d3953f80ab2404fcab27e54324fcaa7a52e",
+"0xf8f5af3c759ef3ebed83fbe971b2a233f51e517c",
+"0xc524c05db3adbc1d8fd92aed97166759f8b7f8e3",
+"0x8fe50f97033ee34c3dfe99c77a22face07971b98",
+"0xf2a5303e6f73105848a3cdab4b06748e5c38cc4d",
+"0x744f2936d802c0095875768c1b3f75741b22676f",
+"0xc477aee0836e7d6cc031a032bf4041e40e3b05bd",
+"0xd6f2d312a626ee57013496d6b34d0900568aa092",
+"0x7d4106bb31f54f5bed43db7249d9573b19b81c32",
+"0xe19234f4c340c4b7beb4b3e5841618fcb9921fd0",
+"0x8661197a5255d70af95cd7e72b4e837f36faca08",
+"0x2dcc142c15399deb11b529ffbbf2e070da0501c0",
+"0x01715dc75bfc54600801b3724bbca51a73b14c19",
+"0x13dcf233246eac1be4b858e99d89d06ab9e79fe7",
+"0x850c20c9d00d07819bfde8ac5a8279ee180c6160",
+"0x6246b02e4db936fa01d0f9bae00f9642fdbbb861",
+"0x104adf97f1b6d34186a57c0aff207e6a218d3b26",
+"0x858471354993737eaf2d2c3df4f06e6dca54270d",
+"0x4402aa9f0a754101b9e58a5608a31b85d7ad5275",
+"0x78549cae1ea4f99e08a8d1832bcd2ce06fe26b93",
+"0x93d8a4155e7f9d5fd64d9ec93c969b3837f810ed",
+"0x02e13abf9e7ce871c0dc8541d5573cfe27d51bb8",
+"0xf6ebff694195fed785cd7da8cbde173a6229385f",
+"0x61de3bafb84ee7640c1645aacfe80c105384b79f",
+"0x5a5ffb3ed8695daed88015904a488bbb059488e8",
+"0xf40f8ad8abc76373a6e75937e05828515dbcd440",
+"0xfa3be3bebfb42fadfa39753c83d3aa045f299650",
+"0x5481708e5f722c9030c452976cf2e8f34533e497",
+"0x1fdcc98925d68f7672cc5b19afa1360aca54e5f1",
+"0x50f59f966d1354f887858ea8c6c4a438548609c3",
+"0xabee1b0ec0fc342d7162caa8a137dbe51289045d",
+"0x97483983da164aa0a8af72aa42cdb15097042571",
+"0x58eb2e465e5917202164de8d08d88c8f689cccc6",
+"0x1f689f45063051aee5a848fb1b4016136af14cde",
+"0xb218cf732155003877092d595ef520b59fa64de4",
+"0x38b8c45f2f90fcf26eeebcee0ed15307e2c94246",
+"0x4764577c45acf13b8e094e62a7d2fb9279bcb816",
+"0xd3d2ef65761227db83d0ab4fda01bedfad02c066",
+"0xd39dba10e22e0721f724346b33ebe212d2f0b31d",
+"0xb6e3cc0df0989739dfc5e283b9ec5aecac80c186",
+"0x16b5fc686b9989ba933d13c7018e1f3c1b7e0510",
+"0x77c2df4fa32303c1e21afd90fa5b094e52fb15ff",
+"0x00b464e77b225dc13972972263ae00d1959d4904",
+"0x7453040daf41ba013eb292d61a9b5839675d7e01",
+"0x580f20197b6e8bdf306bf2cc085aae1f309c5dff",
+"0x2e0fd2aa9a151acce8c0686baea6cb1a0fece2d5",
+"0x161fa9e17b3c914135e56f110146d25f3a90aab7",
+"0x1112b8c161119d4f866e4c21bacf0eeb3a1c91d9",
+"0xb892bbd40043ab7435cb07b058ee3df07359aa04",
+"0x8438c1bf667c6076ba538c3f0108a637860c9ac0",
+"0xc549ddfca22d8b90605e64fd8d1653993699c7ae",
+"0x85551a893e2aa4ac44dbe38adafa916a6f5f48ec",
+"0x3195c3f94154364e897711e501e104f40d8e23fb",
+"0xb5431a71f9d783a923d060f93ceec910c2cac733",
+"0x0ad32c032d184537422c03d0b61fa63d6cc3fec8",
+"0xae32841ba13b1880dc7bbfe75e6a29f1ab08ea87",
+"0x20aeceee0aee62c6d7001e98f12825cac5256408",
+"0x31100ed34d1b701fc6f6d0bb08ca419f378cf54f",
+"0x44d88503aa93d8972e6276bce99a8dead983678b",
+"0x05d89702ad4b1c8b816e658ec40b148342c614d4",
+"0x39fc5f065f0970bb3838882ba48c7c8ce03d3083",
+"0xe87794c73f8e19773b645f6902d8138b051b2042",
+"0x8eb8c01ecd44d7819710cd92e576695014f79f2a",
+"0x6f8cc98e272cc4be4aa3ffa8c5c986ace1f1b35d",
+"0xec791567fede6feed862b788e207c52df3b7c96c",
+"0xaf53878bfc9c00e37202dd47090fd36d353d7745",
+"0xd38ace2fe09acb4bce75d8791ad96a114fa5a8c6",
+"0x01f53ba8f135d45f00022f771d69f76c3b1e59aa",
+"0xf25af5572b696c979fe5ab8f5837f2d79c7adb73",
+"0x833e7f08673bf9910fc48676aa8b50fe16d21258",
+"0x555b9d8c489a8194f369a75e45cfe3de20ac486d",
+"0x97bb9940167ff5c63be844b9fc37b211b913bd0e",
+"0xf529edcd724c79a590ce346baf40e9fa223527b0",
+"0xb41279d425591d6ee54fa635312e50d0513d64c6",
+"0xe410f69abdb3e4eba562944031ef94487ceb9fd5",
+"0x599201864d919c85f02ee533d1b00dc9e847dd1e",
+"0x51d2117c454af0b8c808ca14c7578f896fd372fc",
+"0x0eadac0db4f05790ac24777735179204cfc9e238",
+"0x00003badae9304577e3fefccf009d72165fb7777",
+"0xe16b5c27d43a3a8d0ef70e3ee69919fc8c486bc2",
+"0x09d19b33a57bbc7d288c57e338a7861c7f1ee9f2",
+"0x86010b858966a44a70e5d0b8a0a20af31385e315",
+"0xd750af704872303b365becff56ae570f7434c68a",
+"0x412d2c12af9c66496a82ab7786174415480ab88b",
+"0x9c3a6cb770f86294ec3c694ec7dad1056544ff07",
+"0x218d54ddee5882d4b1b5051dabdaabb37cb6889f",
+"0x1622cc01ac7ae0307c87f47bed1f75b42126daab",
+"0x9570c34e680f0badeee450979e358f9adbfbc3d0",
+"0xd4cf6cb27522fbb719177f6bd90f0cf9d89899cd",
+"0x0df717edba43a9e3bfe6e6f69f2d2137040fe1b4",
+"0x810f3195b215440ec77d18751a519384dcf5681b",
+"0xaee029ea33f2a6b942d171c8f750be276b4feef7",
+"0x7d9eeb6883b3f649bf17beb4bb108c578a65bcca",
+"0x1e4e0d17c7815bf7302def9a1d743f9534311e46",
+"0x00e39304c139ebc5b03576da1359eb2ecff07e75",
+"0x71d2beb6f3575b0cbf435e2fd4e13070a62b5100",
+"0x41afabeba7d10bfe105b9ae31efe7913337a8674",
+"0xb780c4c3c83696ac8e5c9fd974a7a111184d4eab",
+"0xe58ff9a8243093a9a90e59eda922a52924709b75",
+"0x56ed2b67ad5cd42c057f0f2906ac74daeb06fb79",
+"0xc5b36c16f561ace9bdcf54ce813e535e30fbf29e",
+"0x0fc04157a237e80857b4e660c11e1b2e14b82780",
+"0x7f7c5218c941253a6b1baf6a1c4eea2e50ae9e2f",
+"0xf53d04d869e9108f882dbb1e0858624521989221",
+"0xc7c46e52cb67bd0dea5c9fd80237e3414afcbab7",
+"0x2d13cfa83c6d35b630086df235f49f109135bb34",
+"0xd454dd6e2dca8bdde20785d2ce9d55acb1ad262d",
+"0xead5c652ded69a49f47d4603518cb5a230bcc617",
+"0xa6a845f6246e87f678bf43cdbb25f4d76cc68f2b",
+"0x15ea11169842b933984d491089707372c735dfab",
+"0x7e26a2affa213932caaaf873885b94a3defc2204",
+"0x76251fce8826cd0ccbb8427ff069747ade194e46",
+"0x363a048775c3a8395404d3235feae9d7ce957045",
+"0x284c2761a29d3b73c8dce3c3fbc5f7c16db6a5e0",
+"0x36dbf8791335a487c675d6eb7926cdbb9668fd43",
+"0x5a780948531578e39528904b56c3af5095437a0a",
+"0x593d310b1ed27619f92e9c87e1cfa38554234298",
+"0x9c7d5dff1cb12c8cdc3e6519f9899d352ad5ca3a",
+"0x6a58a8243001dbeaaf01f8504f1685d74f73e8da",
+"0x99e626fe0c59d007b4f12442f796f3dac5f3e4fa",
+"0xebf273fc55ca1a8f74b55179c61c14bf40a6cdea",
+"0xb64bec4f413d8d2f47a926ac4dbfb92b7734361c",
+"0x943053b5698babdf48fc52fe837d6207a7ecd736",
+"0xfc0d34cfd69d8cf5939d99c92667202e813ba339",
+"0xfb276d47e21600603d411b0a8362711a0d392f5a",
+"0x58c7d985f8de051c9f7e02e5340de9cc069b46fc",
+"0x9f7a19ff6ffa050136ab132ae8fe139f727e08ff",
+"0x914231787bc6ca619dfa1b8b995501e7013fa506",
+"0xe8764b5d6b9a0ba86bb04eb1f14c177e959fa55c",
+"0xc15a496f56f8720f04caf842973843484552b4c7",
+"0x9cbc5542875f2957d88204c7df7aab5dab0f6ac2",
+"0x638f8ad572f237ef1e9c07afefa8e49779fe56b3",
+"0xa2e27853aec60bc8d68fc8a390ac8b433e99baad",
+"0x9e3d96c88ab9d44dfdd4b7335344e922f01cdc0e",
+"0x0d863d2f91c28c9edcf3214cbc0f5c3e652b09c1",
+"0xfca2646ce9e5a30756b687e1df5f86d8fb5bbef9",
+"0x98a68ee2ce340845ca974bf329cab55e21cba4a6",
+"0xba1ac283544b93c982d2ecb2d64620ba2442ff6e",
+"0x231bed8b7546e05b75278d04373f3cb3b4d1c86e",
+"0x1407ba540dbb5957e3760c67a63791cd22f1f181",
+"0x50ea34393ea03e2900d457c9417108c4dd780a97",
+"0x0279d29f2714eb9f3af9c940cb1e3fc05dbe6ea6",
+"0xa6e24846de72f954349ee228e855e9198dcd228a",
+"0x8a8a55183c16c02fc525ed8949b6a3894c1d3894",
+"0x016c3098a36b795a7a785f166394e0cc236fa092",
+"0x5705ffed8a2db1742e48a018c3fd717f33f24505",
+"0xd04d02cc410c89e5703d88769c5f9edc76e012e3",
+"0x24e05a7ebbbedacb70110d26ebc10027778a3ea0",
+"0x3d28bab585a1b6e2b582ab3507a0da07a009f8d6",
+"0x943ee46accc002ada22c410d7cd276d7021a41c6",
+"0x428853d36eeb002958eb15167efbd08153abe741",
+"0xa6ade05c7776ffcbc37349f848744aff879fc7ce",
+"0x9dde10df7db7cd429e976b88d082fe0188ca6f34",
+"0xa4074152b90f48ec9b45460942f53ebacb3ae0d1",
+"0x6641700a45682494d355a89ab0637b66023b336e",
+"0x1c48c42ce51116dd1e991dbcd5f053cba7bce107",
+"0x43bc8ca9abfef3d9d3a8b89575e79cc158acab79",
+"0x400b6f18c9aa9a5f8ed91507eb33cacae928004b",
+"0x3faa84adf3c4ea0fd1d213616f80fcac8d2d8e8c",
+"0x7b9908bfd5114a8b17c2f2e42691716cdfb726dc",
+"0x76d421cc43e77dbef0fdb0a40b2fd3f4de7806d8",
+"0x52c16df1fd84a36accafad78d161365e5b243b3e",
+"0xc67aaea876548806fd072804cf676fb5668cfbaa",
+"0x9c90f0484965f5f3b9be3b684d834f3f36f150cf",
+"0x333357d2fb23989d8e2c239df73ae2177888a33f",
+"0x53914bda3129b21f9b0708f1e7ee675df22261fe",
+"0xa1836ebced20685cc57ba6bf8b570d32a53d9f3b",
+"0xa9c4ac3f99aff43c8f531e85da0ee955b09bea1d",
+"0xad099bd6ac803a3ae21721f9088d9f0a7ab22ad1",
+"0xc81ee5d6a4e08b633252bbec33c7d6f9d260d467",
+"0xc960ee6177e17a86c510edfedcac0cfec2a1d058",
+"0x8a1f6b48fedc397df6fa4dcb75c33255f26ebc09",
+"0xc241dfeba6f88723dbfeef5b6c632541e718a866",
+"0xb1d0aad4fa767f2531529541bc6133ce5bb69bc0",
+"0x7cf3d9286518de80a4b44f1cbb0c32ef6d4c5860",
+"0x2d791d04b8a9d9dfcb930a3904228e316ed29134",
+"0x03f1a715650814e31eeea113b3145981071dbfbc",
+"0x7d2cbb954a0c6494e1ec58afe9b77d535a792758",
+"0x1e19e5bb311b027c20837dc6451225188ba23f4d",
+"0x0f575d40e5f6de84f22d3cc26134a1bea0183e60",
+"0x6edecee441b539f99008ca0d1adf9a3d49223c3d",
+"0xbd6239c56a7127cd583b10ed460c4e73bc91b866",
+"0xd85cf2726cfde5295d7f83cd445b0d43072a35f4",
+"0x30843a947564a1a4c3dd4dd7880c7deeda1b285c",
+"0x12c4f9dc29a8c956bfac940cc7e405349a7f9ab2",
+"0x31470c94e5dadd159e930e0b41f5b3a96beaa85f",
+"0x248b2496a433985716e2b88e93baa3535f94567d",
+"0x435a3c3ec1f977d9d2975d82f680581790c43933",
+"0xaebb6baa5616af85eef0d8d1994de73b7196da42",
+"0xa2e01260033427b7d0af0275a3230b15dc5c8d1a",
+"0x232325e05a9d7d87c2c6ef8a44bfab70e8b1b3fd",
+"0x12fe5910d3afead865d29fcdcd1354428de3463b",
+"0x0b81aae3824b5f839a0081af1485fff675ab2069",
+"0x8f40500c3f16049ae5aa349a23722193f74449df",
+"0x7b6284e170a2daaacee39329c73d7da3078b3611",
+"0x9b131fe963d7e91688fd8cd57c6e883c839357d0",
+"0x00f6f632672b250d4ae9015e4fcacf97ff748888",
+"0x665b39006b2ab40f672abd806f08668370ecc569",
+"0xb69f2e416abc0d80b86a315a86c8321695b9364c",
+"0xecf055afdc9d2233fea7448a70de259b879c8a09",
+"0x11dc4845a844a7e4f3d54f9a6254a512d2907256",
+"0x1279c68640f95608a9eb53ca8ba046a0337353cb",
+"0xac0ac34bc00fc1ca8fb96e4f8bc7cf3a13a3e507",
+"0x083afd386bcf95d4343fe0c510936cd366169ff3",
+"0x23bec18fceabb621f266644b1e3f8bcf0b3a59b5",
+"0xc559f319e1fab894ee7324752eea403d9c64f0f0",
+"0x05a1bf4ac5d596767b25d5bef20ca6f81641c0a5",
+"0x7e3b2be4b8c791939acae2c6ef178725b5d36890",
+"0x312a4c1ede32aa2759336be0a6db7ec5de47761a",
+"0xe388699678ad2f5de67bcf8512053653e0f79b7f",
+"0xecee25f70e09f6656cdecb5c67a35eddd578d370",
+"0x4edb3b82063fe97bc90914c096492e118b353e46",
+"0x516fe6650d8badc912291de43c9766b079f3a534",
+"0x1ae47dae2d7da3956b1c77e578bb46a12f49c6d8",
+"0xa164320bf09bb3b098bc333c5cba18111ff286d2",
+"0xa955e545068ca679309337f4baf236bd19bc344c",
+"0xebc1ef1f6b5d182648278a9ac3eed21a5cc4a757",
+"0x8a8921eef5a32dcbdb1aa9add26a75b234a04f85",
+"0x26ea3fc31307045aa047105191afd245e456becb",
+"0xa9cc81bed41cf61cfc488674fe59b5779dbbe34f",
+"0x5a86db0adcf19eccfa46f0d09fb8aaf53cd8e181",
+"0x7f36655d9c9f21cc3ba587a2626ca0be46b1ffdb",
+"0xaadcf4a1054c1e87634a8b85cb7d3d75f12ba7a6",
+"0xf7375d95ac1da059ab556422c32cef2b29b43281",
+"0xe2b61e556c4d0c32e58e105c4b663f601caa10bd",
+"0x775b32ff66c59ad05e62bc87f4cd1fc02daa358f",
+"0x91128e4d81e18e51f4d74b568f322360ffce263d",
+"0x44e8746a83b803d7b4e690cfcc737b087e1cf9b3",
+"0x6c1737d51922ad0c90d7a87d44d884bbe606828e",
+"0xcd9c2c5607b5745aea63ad9a4e28f4d8cbb9eb8f",
+"0xf71d34648e120527e979e95334e281316e78892d",
+"0x0bf3b1391d7ead9d663810c93796c9efb87da2fe",
+"0x227ff5de75f44133f099e0fcab80e9204481b896",
+"0xe25358cd7c8e3b93a17e8725aa408d8b664377f7",
+"0x509fcd03b468a63bb61b28fc7239aab8854ebb9a",
+"0x2cbc3639d0c33453e71879a22d2114e816c5401c",
+"0xe48a1ac00696f2434186be9b3916d14ca0b2e5c5",
+"0x2edc1de4ac8ec66ba9a8e27e944bb752ec0babba",
+"0xa820a7c19375e3047efb0f15ce13e248412c311b",
+"0x91ec68cba01c20c2474d6fb70b3ae2a4e4044cb0",
+"0xb53b450f4255f178311addc4f35f5b784ea0b3d1",
+"0x9c594e30f96881d1f419851a68172ccef6fe6a5b",
+"0x694891a72afcc3ad3a3649eeab5c400d643d57d5",
+"0xf67ee4c69bb448e8c9d6a8699c63e8ca8b6b04a3",
+"0x626ef4888d3971464839c3cfc2d79341880b8553",
+"0x5144beba74e678c46d4311b10fd9d581ffbc3432",
+"0x807e50a390ff5ad5c9b1f052190a8de1d0d914b3",
+"0x1abd804eeb38b052ad9aafb43a3ad31641bb8ba1",
+"0x5c5c2a7bb09b11ad8112cd7a6ae78661a77ad761",
+"0x1d68bf89d90403afa24984c6421d58da98d3c9c2",
+"0x4eb1b79fac2db19b727e33239240ddf2fcbc109f",
+"0xe24fad795605f1f19bd2335b95a23e8f1faf91d0",
+"0xdc789e456fc290b1e747b0dc1bc3053114e7cf53",
+"0xfbc9be51fdac073e62e9802b60fec01b43652e32",
+"0x7dffb47a981aeda26568058cb87dee4ca3d9f62f",
+"0x111467eaef303ce6abec3856eebc9c6879f19456",
+"0xf0a52dad81a0d5902c1381bacd563e55f671856e",
+"0x098a093f940776037a1f6a55f490ea379853e56b",
+"0xdc0b92df9f087f470df662834a4c4b9f3ad03cc3",
+"0xfa2f2762d781c51cd32602e8b9cf2977bfa6dbd1",
+"0xe3d7b5069ad8ee9fa750c2dc765d94791cb13550",
+"0x443407957f9858a19c7d06275ca191ca828d347c",
+"0xd28e65953aea45289483251597d26507e5f0278c",
+"0x4677634b87d2e6d96560eac218fad460c67a5f14",
+"0x6eb451dd7a612474b40ed9cac403794f692097bd",
+"0x22c20bc8a791d22426aa0fda45b18f11413667cf",
+"0xe55096c19b92d3573cec5e596a08ef8a4a1b89c9",
+"0xb8c9a407833ef26250350a4e25477e56bd3285b5",
+"0xb03653f2bb5bd617bd83a2505917ea2c61b0dedc",
+"0xe2c131152ec57bf625f786db15883b39da99acee",
+"0x1805077c296f00e5fb38c27ca0b12f8fbd1bf6b6",
+"0x65f04e5cf981c36646592b4b2bd8f68cccfc6b5e",
+"0x4ce84c0d68d8c71584c14df9dbc1dc5eb0f5c97e",
+"0xf554c665dbd6e8e8edcb30422d2eb38594eb207d",
+"0x016ecca485fa6d8320e57d8f25f46e31f04bbcb0",
+"0x452d5bb290b625b2b48ecc5a5e22a6fa285c11c1",
+"0xe6837df3d7e9aa5fa31845a95de00b50638fbed1",
+"0xdf122ea3e58031292aa9a18c6114540d947eacaf",
+"0x814fac2b674b4cbec54154a7657d4b6cba09b8fc",
+"0x55d686401d78f1570e9e13efc94deec11d0c3340",
+"0xe9628b828e57adf6aa96fe3094d56539687c9b5d",
+"0x733e9227262deb114a1009d97747e2d0b0612182",
+"0x5e0b02c29ea9ae8c1386506617e8c46d4e0caad1",
+"0xbd100091ff31c141121489c002c8d2e9f56aa57a",
+"0x26b5cad9232f7bac74667a9aba4aff3137d538b0",
+"0x79e7cdbb4d29ef17a01f4f364cf39e6055dd7bc8",
+"0x28068e56c49617e2f45c0e6f20094b3cb71fe146",
+"0xab3a55c90daff90aa9defd848b096edead9787df",
+"0x290a2113cac287fd474aaafcde8b80b1ccc5e4a4",
+"0xf72d4a76e47c9b81da6f4c677dcd921ced60a66a",
+"0xae9044fbd596109d944f8de9e539a5a44ab94915",
+"0xea1ce092f4ca4fd4e118bfacc1df83b5bd58968f",
+"0x2e53ce3a536366d6a3d197ebe1330a495f55cbd6",
+"0x5fbd76f99d7ffc7ca57e0840334071cc279211ce",
+"0xd6b9cbba32d978e2214d18f3636e354700addc5c",
+"0x54c41e3d64edbec53de9010fdd44c467a393eed4",
+"0xc0a5b11ef982cd9502c17ea8d2c8188d8cb31af5",
+"0x08c92cab531e23eeec0dd67388c5aea0df2c6787",
+"0x0cab07dcd8c2c0d9b30cd7c4457f498442659bf9",
+"0xba05e17e9018fcb67196848e6b6917f14b5922e5",
+"0xae2a86410d39f3924fd634c958ef3e9ed89668bc",
+"0xfa23041733efd451c9b84a682f6afe70cf9e8ede",
+"0xd4e84cd66966267f6d9e4ddfa4eb667ab45d1ff9",
+"0x43a30a29374f00d738ab4aa2a1a4d86508384276",
+"0xc5c43fe87eeb0f6caf8b4286d7373c6cd4612763",
+"0x94441430fb3219298b02c177c6c3043620b61117",
+"0xc346e9b172b9755784d3583df4086834f860ae1d",
+"0x7aab4d71cd908c0c9baacfc2ce6edbcd9477c086",
+"0xed95b0f06a8b914d2ea3fe39c9c52e92806c8bd3",
+"0x12148bcdf1b297464d4e6696cc20aebac1243ad0",
+"0x55e72d3e2904fdc0846f1589d97f24be01a69b89",
+"0x11031b3ff807056c3a000f4cea890ce7cbd54b11",
+"0x8981b6ffb5b53c3864ea76af703fa4164c9e646d",
+"0xbc72bf961469652b29b33ee0bdd00437ece684f4",
+"0x5a9876fa7ea0b8bc227f09785b9bda7730337b1c",
+"0x3501a68e122939093b0eba9146492d39a1f85c17",
+"0xa434ac564fc7257742ea1c1003782febcf3d747e",
+"0xb7b957cd321cd1e717fc66cc31e5dd2be5f3749f",
+"0x638d762bfb6905fbeda5fada30f57e9c25bd44e8",
+"0xf98be9455e80985ac5408a7f736e9c39e7e84c83",
+"0xc5587246048133f9db15f2cc301faf64e997e2ac",
+"0x505dd2327efa8049e6598e567f49ea8bc880baac",
+"0x6239bebe3f418a1b852c7fa38c940a72b0a5d167",
+"0x112864601784469c8f52d13e1cc0df2d137b2986",
+"0x2497c75cc17c772035c86c1f3298793eabfd517a",
+"0xc361dff6dd33f611e6834ce71433441daca25357",
+"0x94fe4deaf0c3b0bf3fc8aeddcb2123c9e7492a41",
+"0x09e608c4a6067052e7d011d8dcc5ce3717bc51e2",
+"0x854a5ae87f8a57a3a539331a31a9281c2319ef06",
+"0x95f4aed3989e10aaa6b09a55537daebcf0f73991",
+"0x218defe7e181c8a89d5ad237ecf300170fbe8e29",
+"0x9428982aaf68ec6e8577e097d4ac97f957b931b8",
+"0x6cf4e6bd49bf55f8bda8ecf9fb62e8453d653c1c",
+"0x500bb89d3aa2bdd856bdad732688f2dbb30ef9f5",
+"0x940dd06f10e702ec1b00f95c8bb96dd7d00c1692",
+"0x21dcb71416c78a1c9a6dc6e9d5086e1c8060fb51",
+"0x9ea69971f1479533cb96ab4bb185ee772ccb75e0",
+"0x49e7bbfa6b7043f130f4ef396cc49b6d70b50376",
+"0xefcc7f95f1c510da3b8072834f7e712be2f890b8",
+"0xcf9659dd9a4414e2ed3d898810a0b86a05e1476d",
+"0x77da0daf10f7da8897ae11ce51ca16898cf681eb",
+"0x8d738b7071b2ca31bf4af9e4d2bf139a5ab5807f",
+"0x90b920a62d18fe2b43b603f5c8fbbc724664379f",
+"0xd155726d42cff29ace4072878005a93d4651e124",
+"0x1269aeeacd9f52ed4a133c9fd7e9b4cddfa02e9f",
+"0xa19598a342920504c4c93699f2fa9d5ae080fc8b",
+"0x46d789e463db9eedb78580fd393e4cc920d98e2e",
+"0x041c2e7b733dda1cacb003488d2a81a63bff224b",
+"0xc3b91f45c57594d8804aa5c60f1169f67e0f2b7d",
+"0x09387bc75a3acf329314b102c3a9c73d27d7f40b",
+"0xb836ad06f61d30344022d66dafc210da927b6074",
+"0x97ceb1160293736ebc2680f6dd2f650a4c0413ec",
+"0x240e0e252d62bd3738bbef60b1286e5f61405da8",
+"0xc322dc0326db2d771cb24bf23d0a89a65fb4e221",
+"0x6ca335ff3855b6594600dc587135fdcf36181c7f",
+"0x4cc2e54d155cee9982f4708ce9160c985be091f2",
+"0x6ffd0e0edaf1f16ce323a0a02ff8486cf360c50e",
+"0xb6783fb3ee8dcb7a2c158c0cbd2fd10d837bbfcb",
+"0x4da20bfd1b77531b1ecdd56af5e24b5cb70e551a",
+"0x5b68ff12be7fd90284ebe2702050879d4d50061a",
+"0x96c0b5a986531c0d0a4a8d3ad58e833b14b502bf",
+"0x8ad4efefc28253837f7e504b0a61f864989ba90d",
+"0xfdd6dbd9a122b5486fe4fc184224a0a4435d8118",
+"0xe66c46579c472090b58be44c58bb9a2e2946dd08",
+"0xbcf6173c880502e314cb5f149bbe9e98c93c6fb6",
+"0x69198e725d3d8e6db734975d6d51efe21bcf89a1",
+"0xd1825d0f48a9b75bc0cd63f2f56dccfdd966f602",
+"0x41bfb433d0abab0b7de9760dec4d7aae1979b1f3",
+"0xdccc5245749a49a517a8657f94205ee9891ebf69",
+"0x05eeb73ecb26bb02ad85daf43e9b3d45e1f928d4",
+"0xfd07d3be3fbdeeeb6fb8ab3a09f80cee714b2a0c",
+"0x975fc10096690926b9d469dfc37cb3c611eda55d",
+"0x178b767d0d97709fecaa13f9f3b5970b1f4659c7",
+"0xa6f4c9fa28ff144b1a7b331c919150d6f65ed2fd",
+"0x2b008c16e043d9631095a7708f18c4bc978ba08d",
+"0xe7b2689a6871e83d8de1e7dc5de2c3c21e6182b5",
+"0x52871176f9446ee854716dc64ef618befe79d8ab",
+"0x1a5ca37d36aa7f991cb2af8d9feb6b9f786f3da1",
+"0xa0b48be398d8474c93faa431d22938d91601fb57",
+"0x895040fe4f248c13650a97faf49db94709636e4d",
+"0x4d9ed06dfc7e2d778b0597ceee7b7d789063d21e",
+"0x27d8442094893912b87d6bfdcc4849632c744830",
+"0x32b40cb50df8ab73ecc6750660bc24d1d1967393",
+"0x21569105bea90d24a42ab5c75fcac6f1e0dc3b77",
+"0x1f958cd030c8c4db4281bd0fd9d93ab9c4c1a8d7",
+"0x1f04dfeca470c5025b95db3716432fbcb3bfbcaf",
+"0xd6082bacaefb80d2d57b5c2d13b8c5c04bc8ba60",
+"0x2c05856bb97cb42512230b1670e25f64046df240",
+"0x1f81382f9a52a96fd4ed3761f36c6d859f3385c2",
+"0xc65796e811366965ef10c75d8c41330b2d029a8e",
+"0x7466b1f4808e04357db6c420a8abab41e38cd33f",
+"0x90496088d23baf865e7a35daf909ad3031ce7b0f",
+"0xae5b727227f2399f0f71c9a3b569b74f17ce49c1",
+"0x3e580cd6f76baaa12313addfee0741e345ad6c5a",
+"0x39cd4b7397ae37ecd5bbadca0e26d0c3617a70f8",
+"0x73e712721f4b76f40260d0d7ba53c461e587aebc",
+"0x903a79ff1fe0183092dd2b9655ca7f617e5c0f49",
+"0x841d91d614c0534872d41502b3100a83c5b94abc",
+"0x1b4e19e801b6ca49186b656a67a73cfd22980601",
+"0x669b6f065cd5c992fdbcc9e5deb888436424acb5",
+"0xeec6de4b68b82661b4a09ccd025ca8211b0662b0",
+"0x0a8dc1854ff04073e8fd7162509d6c7e57637522",
+"0xb7ee3ec90520b34099e9b015640a97180c339772",
+"0xcde66b9aff1c191f2a49ed15164140af8e2f16cb",
+"0xe474b3ce1e9d388482afc27c95074cc37aa4febd",
+"0x5f338b08e3db40c73616bf9acc8d7149974a965a",
+"0x2fc9e1f9042732f2e1a33b161d9c7689e6140ded",
+"0x0f0214e8b1a5dc465de560e51fd3c46162982ec6",
+"0x8581a7c1e79e0550339889de0bcb70996596ce02",
+"0xd6c18c1e3ece85125bdd36584738cb68498ff308",
+"0x4038ed6dabdd8d83011eef0605ec4fb4ab170fe9",
+"0x216f1e11fc2418ff39dbe841ef598b2aa9efc010",
+"0xc0f236f610b529770c8b68966cdb1de5e18120e4",
+"0xc474a2b968087ce047b02fe67bac6d6b8327d834",
+"0xb6b355a3047a3f60ac85db46d19b02b04fe02909",
+"0x9f30b86f2b00969536ec132f7889dc71a865bbd2",
+"0xdaf0b40fafc8cebcfe9eb7b312f4054e2b1a3bbc",
+"0x80fe4c4dff5fcc272944569d275a1991e976d2a7",
+"0x017c762b9b1aa4dc6a0640fff7b429690dae1614",
+"0x60920eeb7858596fb98daa4859798bd69d1963ac",
+"0x0cf02ae374af8c2c6f95a7a4b330bd7b06f7fd50",
+"0xf0ae3facb3d375004c7dfb6e7f5ad8f58a208b24",
+"0x51fefc2139cc2bbe863375544ed68b3a33d7d97c",
+"0x6774f1ac83523920a149f5e46dedccae682b402d",
+"0x96cec7da0ad1d868eb2eb6b2b81df31066e5437b",
+"0x11078242cb54c05e1ee4fd7a89a27726126afe4a",
+"0x454d2847f66c2280e16410473fd0ca773ff8b075",
+"0x66b16ec5b280f484f07ebd9559ffaea11c814d3c",
+"0x8a5846f16cdfa7464382e042ed03e89a1d691b43",
+"0xd7ffc3ec05a2fa2e1f2c65d0e6aa1ca209b147c4",
+"0x971cf114048c8b0be0390a141c35475dbac9f0eb",
+"0xd90c30d7c973d0ebaf12d1bde19d140fc93e2a2b",
+"0x223228e5dea62256ec37baf796cdb546efd8bd2a",
+"0xacef0c487fed8686f433ac1436cb38449af1505a",
+"0x93381e46ff63f5d595abfb53dceb9cb511bf0ed9",
+"0x770aa6c153c4f7330b78ec208bab95a62c68ba43",
+"0x5cf7f7f36c2f46db91c20ae75c2d4b625b953389",
+"0xdb1c2f7afcafb575e837c44d9d59cb2576243ee5",
+"0xd9296b5e966750b7f83a0ee6d2ecd77b26020ec8",
+"0x3c21eb080551d58de1f658b3b470852c4749ffde",
+"0xbb8515c953fe2384be46debb00552de234142b93",
+"0x87dff4389eb0c91581bdec2e8c264a59c5ea49cb",
+"0x8e19128851e031ae09575b6a22c85fafe66de2e0",
+"0x14e259d3435bd7c7868c26f91cb7de8b37d739d3",
+"0xe5def0f7356cf1de28b2feb4420e0297cf09e672",
+"0x9a55bced703da5bdc8f2e4616777b547ce9523cf",
+"0x1a30fa20f60e6e606de1aadce5a796cfa03ed04c",
+"0xbb4afe95460c497db07f773097a6c282d19d2b36",
+"0x9641f5bc43a1bcc20fd14a970af7c0851f327b0d",
+"0x4579791433811efe26133dc0bd2d818e672da3e2",
+"0xaf6a1e3c75196a165f869765cdf9101b4d648e08",
+"0xc59043582ad00b053917c1cbf2a11ba35f82bd32",
+"0x19d8e9ce007044001293ddf9393cf9a19bbd94dc",
+"0x9a40a1ee20dc229b25de113e8d5114373a868daf",
+"0x58cff98ff27e6a0d223574bd216e2e89b484fa31",
+"0x5e458c148df77ef34a7b259c6777bf35f08dba06",
+"0xe96b17c8822ef2c5183ca50978bac78cff880100",
+"0x8542322384ee6057bbd27e20e68bd8f1b3c932dc",
+"0x123df73d7c66440d65315d3141649994b8694d8e",
+"0xb824d0da23ca1903943692fd8661455150ab24b4",
+"0x591ad514e545703d3928656e1ae8d54ab8c23233",
+"0xba1e277ff08e4f016d64263c88fc12e51c83ded8",
+"0x8e8db7b48e9eedb214bbbedd63df9288af31d3a2",
+"0x25108c50316c4bfa7987825a4450d8404725a99f",
+"0x9dd786efe0810820a566d324e3d0f23c6c2aaff8",
+"0x80f664cd80b5e5177bb820020b8001f991052a90",
+"0xb12a37cfcf2dc4037969dfdaaa4a14a5807b6800",
+"0x9b0e826baa5e93c7eb3057098ea968785551c38f",
+"0xc3f9bc057e9a6137b92a94ca342e1e98612542ab",
+"0x581612326e51923d7d240947adbfa093ca8410ec",
+"0x2ba9b08cf688bec58b810922cbf9487eb2e4f010",
+"0x950875c41c14819d4fb7e7d4738f8b269cc399b1",
+"0x4ade7c8bcaaf2cfd5b9ab3c98b68c8eeb2df60b3",
+"0x241c106cb41b0e38978ea8cbf5708043268b6580",
+"0x74ea54e054ae77e488a19ca2cc4ee5b29c9ea8fb",
+"0x11263ba58e24d2255323d3a90f34315fdc0546fc",
+"0xfebf6e6177cddb844b886ae90e88a61377c4d356",
+"0xeddff9804c6943f8f4b501b29701c4c378678fa6",
+"0xa245d80b4d97fa71e8a8b69633f748c414102b17",
+"0xc52d1fba6659a76d1a62e9761067d16460146a85",
+"0x65e1f27be3d0d95a9165061b725e1e26b7884707",
+"0x252c8ec444a5b5017c6ad5a4234d0701b01b05b2",
+"0x30b4969021fb15ea24ad0f91cbc112bf4aff0212",
+"0x44441d2c0ed2d9e0daa3889f2d3b8ba7f06e131e",
+"0x11aa26a1bcdebffe5e3a5c6300463de0e574bd2d",
+"0x6992ac88144a912f6aff3ea55d841914357f8da9",
+"0x1bf57f37d151bc24c0f87c98cd4ca3ba1ceed5e3",
+"0x0f7d0e42c4065b69487413a10a3ef437d35bb817",
+"0x2f42b3f0ed6ddb97061bb886ae88e6b43f2ffd77",
+"0x766e5c0c958154ac698f6703095d77c9b3a68a99",
+"0x15abbab3975d8a31bb810ca1d0a9ae0eb7641700",
+"0x76f136a77655d558d9253d00edf5c658dd032387",
+"0x13b8fc4d93cee61f20e401a84b3cb36f96ff0166",
+"0xf25b5fed1c7b4bcb6e6ae64b1ae70628de8a1040",
+"0xb5fb3accbc9a90be4187cd76d458a813670dbbf7",
+"0x8a08a1a7453cf80e6efadd1d1bad6525aeaea90d",
+"0x3b212294aac4e12fc228cdea632eaa79da274265",
+"0x7441735bfa9376f58f366403e0e02dbd80592312",
+"0x83c4b07a435eaf38f767095900c1da8f5a3bd4a7",
+"0xb7cd36fa87797d6885d47f06b1af2dc83b53da79",
+"0xc1b8e92fe57d9ae04490409122dd15dd1bf22113",
+"0x0e4e2c5ae8e98e4864fe7a85a286d062d481c563",
+"0x933cd103017aa9891c061e4e4e46e25a4a145a24",
+"0x3c5256da669b02e9acf6082dd200aed394384d7d",
+"0xf1e900f9a0ac24e3a044994d5268fed45b050495",
+"0x00fb7d036827cee52063fdb1ad91ce27996a4f50",
+"0x007ee3ee88c7c2830f9fc457a6c21fb324d1f8d9",
+"0xbb8abb715305da894f644368f23173433fad079e",
+"0x20e189ae951275ef8e5383f082b91419a16cacba",
+"0x72898d5c94917756d0b0fbb05a3faf02f6551922",
+"0x05b784158fe619c6e9f21f9f28774860892949fd",
+"0xe3ca03b5148257e3af0ce4ee1499100bafe46f88",
+"0x5453e76aa234e5a0fce2d9a592a2acf1e765d0cf",
+"0x2c286f19ea14a8519e97badd3382af2be0195b9f",
+"0xc9fb19c43f6ca351c116892407e2d3b9932200e1",
+"0xee62e48b881eee19043a4e8bef270e332ddb52e2",
+"0x09c6791d65341aca21cea3a84940c9fae0016dec",
+"0xae13db772255d4e28a2259d110a5ed0fbae40ac4",
+"0xa510e42334af5b2312ce2eed9a0b80a5452a16c7",
+"0xde023de6d04dfa9660b7bdc954fee77a670cba63",
+"0x425ecdd454deee853b4863a644aaf1a414a82cc5",
+"0x508d128c2be10815671c8a7e28759f8ae1203b52",
+"0x79fb2102c22ff7b0c0e2ade308e594dd762e26ac",
+"0x4d3cc6344fe8f440a8e542eedbb9916110b45fe2",
+"0x6c85ee1321ca444c04caf44e40336ab7a9b90afb",
+"0x13dde0a60c970535e1837d8875563ce0aa9fb8d0",
+"0x1fe5096cc8108e47ea9f192c63e04c4b09f04b37",
+"0x784cb1e8d503e1eb23a6c2d2e34a466bc10db313",
+"0x43dbc4f47c22208310c2336537c5a0fb350f1080",
+"0xcdc90a31b73cf62f1c3a6af0888dfc069abf354d",
+"0x51e1bfced431150321cb2c50b165652b8faadbf8",
+"0x59e7ad432225e7cfc55f799ecec8e30ee199353a",
+"0x145c7d8a25a6ccd199aaee7020df8469c41fc51d",
+"0x6eaf2c33c4b40d9ee2805a9789d974f8503d48fe",
+"0x01e95e03b0656f515f87a541b8dc3a43aab0a3fb",
+"0x2f77eaed592c3decb2d7b88895907089d70a0f12",
+"0x3c74e50394ad62d9fd4a6d08b731bc1cb7825cb4",
+"0x1fc204bd2d35deb1bcd9ab79ab682b31e4f9df7f",
+"0xf3127ff1108e3072ff86d9d264dbd8eb1b535abb",
+"0xd2cd321cd68f17863475d0297ed6d9defe6b1c05",
+"0xc25786d1189e416bf342fff666aa52ca89aa7095",
+"0x2d683ef0caa19de9eee9aa2ae7d6150c01d78e97",
+"0x79dfced235efdd596ef60c861ce47de154f9ee9c",
+"0xaa5f3c76f21c8d79800b32e3b8a907b0130f1a43",
+"0x5cf570567ed08bfbcf85451404e35dfd9c10787c",
+"0xf99e77ccfe8f440174fff6f172370d1984c86545",
+"0x489bf0fec9acce9b2aac7bcff503631e7e01070f",
+"0x0ddaf184c51c9eed4dd3604f9e74cb01324492fd",
+"0xbbde89314a9d6b9f876e797004a17439e1f47ea6",
+"0x6fd551e4282887919c94e2ecb8d0ec28f7b4f4a6",
+"0x2cb42ea495979426c9baed1ddac15c62715b8e75",
+"0x6edbe76b28dc9a7eb93e6a620a7019b4dc97637e",
+"0x7bfe2480972037f6093269a7afc09ac704e570a1",
+"0xd340cd2ff79fd2e64248c0fd14c3589311adae17",
+"0x1a77f52f24ed1d13ad6e4f88185fe01e009f7324",
+"0x99dee9ea0ec750d99f1d588844876cb3dcacb0e0",
+"0xd29c51b6ad9c159a0272cfc3bac9be32de533cc4",
+"0x97ba7f5497ffdec8984a72760ad3784d1428629e",
+"0x553fb735c396351c6d5f6204e455d6a1fc0ad5c4",
+"0x6760cffad1fa60e4c617bab76a23eca67a4a12e3",
+"0x017303bfb0f98797da29892b88595a3220391789",
+"0x488d655b3ee91629e3ef2e175a53dee21bf76bfa",
+"0x9e1587fdc86b9f6841d27af45e165a5e68eaafe0",
+"0xf6cd8da52881ebf58931f6f4d258f240e21364e6",
+"0x32d443d098402a4e32ee80b44481503f8a0abee4",
+"0x7b82ae988e687f1f4a7d89777db06a1f1e080177",
+"0x14f446c5250ea8f0b95a1a46330e1c14a5b6977f",
+"0x73277ccedfc08061fd5b2387a2d091dc59961abe",
+"0xf1578cf3bdd875352e137295dbde06163c537986",
+"0xb20f126c766fc5991ad5c8a5791968474e3ea708",
+"0x6da6f46ba8fc1798233203b435001af7d513d3f0",
+"0x0a2e238aa7b7474d144186290a94080f9152745f",
+"0xc459c9c288da943cc6a4436a1f28ccf5540b3ec0",
+"0x60da8fa5e3c6da1079c3184e8cfc060df9cac5eb",
+"0xfe859bfa2fb6f6f3c49fa35e1ed0846ae9c03090",
+"0x1e21b03f5a92db4c4a5f25fa78268204b093e8f6",
+"0x75a964392bbcc529900a8b3267d174f26c77a660",
+"0x6af221d829af2b32e918fcf0b63044bfeb964e13",
+"0x52733beb402bbee97d6072013d63564c80ee8861",
+"0xbc51c0524d09efbffea0c312121ff9d7a78fdf79",
+"0xc707d8ddc71a5118a492c1896ac7ff45cf3255b5",
+"0xc74c235ad04669c6da3daade2170ad835f8d8efe",
+"0x3f23e2e80a80dfd3e0353fa90629d6c9c0c35b31",
+"0xb4873fee232cdaf88518c9ec24b4c4ea10ec6c4d",
+"0xfea95167fe616ef940fa42df2a3d45690e155d8b",
+"0xfc844a52187c10204c4909889ff58870d395c845",
+"0x51e2d61bb29bd800042f664b7f3619e4e279ae9d",
+"0xdc59095c0419ffed383ca41e211ebc59b6f55b7c",
+"0x8e724f9508d28671fd4604badac91992f8472076",
+"0xa11b0e4ceeb52dffba35a3477d53381930e5fc19",
+"0x0774d49ad4af578e7652abad0bb7b62e7c2acb31",
+"0xce0167c2bb38e4321b427633123c2c8612a31d90",
+"0xdb6515b033aafec972b4cbd728e13ff9cefa5907",
+"0xcc53cbc3cb3fa2cc4e540b1118fc62ed99204af5",
+"0x7e1fbad5e7e5391a31f1f6a4f4ba334c884aa53a",
+"0x0ea85aac7c2471342c29af4a7ca6095667634ea6",
+"0x2b9d0cc4a60f429057756a2a57581e13d00fd2bf",
+"0xa51937ebbc8ea6baefd9192adda81285a091c2b3",
+"0x86946c768c4c000b0f200c96aefc297e7fccfb1e",
+"0x3ddab44da04a131dcdbfd322724bbb3acb5c8fab",
+"0x02f8ab6fb144438da7ac494eab8c11e320f24e10",
+"0xf0f36d039a91aa9fcd28d479ec7ce658725e40fa",
+"0x013d037d24139498a3c758815205a96a5c1d9ca2",
+"0x04cedfc24d94b58228641b90a09043e8f05c5d9b",
+"0xba34012da978221e9c436eea7cce88a8d397d12a",
+"0x023c6ec2b47dbc438816392481268a815f542df9",
+"0xbb256f163c01698a82062f0c249a7e96bfc38b99",
+"0xbbcfa4baf06f713ef033eee076e44cc3ef1bef4f",
+"0x616e33350e3160b0459b1abac14f6d8842bd37b4",
+"0x7d124164d2f004f3bce5147f261be39ecc04b604",
+"0xd551a2fab970a73a251ed021ae0d01cbced2bed9",
+"0x7c93ec7012fcff36172c543385587ff0cc81f819",
+"0x9dba5a4f1bbd649a3b16c3a052b3015a64e149ad",
+"0x691e56ecced5bb914ec6c1888d4789faea553f44",
+"0x126c8862a09a921a272f15f4d90037826406f9bf",
+"0xf65774beea6281cfb3284345905a04f9ce10144c",
+"0x6660e56c8f26ab26d19d24f5ccf0e5b867f71666",
+"0xdd7dfaa3b45971389bfa728e7c5dab65d7e7529f",
+"0x6d99c19027048362532bbfb1a147a992bfb22a89",
+"0xb84b9aa433b7d992e1c6191dd21982d3e9d994a4",
+"0xa61880909647bd4cd9a38a2f29fff52ca424bc18",
+"0xe9070c440d669b3ab364347e971979b5dc293771",
+"0x96b87a13cc84f92a9efc9e4e5225a0ebb38aa838",
+"0x93d0878f3115bc8c56af2f750e230ec4df30d40e",
+"0x30c06756fd1d5bfaf280ca52deb1d4d94e819987",
+"0x1c0be433fb0dc31a62b81dfc28880d902c833759",
+"0x2efaa09b6d7c61eeec5951f5e9180d9592bdb9a6",
+"0x641b3d25eda16c8354e367b28ad7d85c59103f13",
+"0x4ce9444ab98962ae1cea3cfd00460bea3d67a17b",
+"0x24a0bd972ea54e4d5c73a377102e8817325e081d",
+"0x33f67718604c27f16726f7049f018fcac0f799aa",
+"0xb4d946579cb64a655e8a67afeba8e610018bb747",
+"0x5adbce7a50fdee2e91465b7c16533edbb3474230",
+"0x490119cf87e0feab9990d1b0a99269eeafff5913",
+"0x3c6f59172d3e62b7f98fafeb264db8f56d188435",
+"0x1aa2e33f03eef607b9a1148b7575fae55e9670f3",
+"0xff299ae7029f3add6d769f1774f7bc7a59ef8b15",
+"0x31518a5b2727e78d61989209f4df7ac835475bb8",
+"0xd192fc3b1ed2ef0a9c06cbc281d64ef7a3837316",
+"0x0a8fe8d2ef39ae2d1ec2b078828ac6837cd86ea5",
+"0xe4b2a6979de5d81680bb6df5f5a1445c51f93789",
+"0x28994a540c371247e3388985a5ea77e8e713437f",
+"0xd72ae6ef6ae41aebd61e54c0500a80db68c8d677",
+"0x1ab7cadec8be74b28182de143203058fcb1eacfa",
+"0x893ca153890ad48c8bbaa8accc2eef9d2b179b35",
+"0x67e2903c89b1d6ed620031e546dd071070c226a0",
+"0xfe6f71104ca4e5ec705d75443c7777615f9950d8",
+"0x162ddefb99e76ccb65d8607ae40360be2c8e98a5",
+"0x79c3a89d920f5506b28b82cc6febd03df7524f02",
+"0x64f04b5291b203e9a48f398294f5d2569a638ba2",
+"0xb0a53aebb42e3d29cb31573d09745e717c07d2d1",
+"0xa19c9548a3cf2b284171d444040efcd900277e80",
+"0xff939859a1e38a6db3e32ddf85253d4375b1cf86",
+"0x4492c0fed90d2649d7a07cdbb4e928486241cc83",
+"0x8b852caab7f1b3442887b784d2bbde9310d81db2",
+"0xc0fdc163cb3e351f79d74dbe8e315ee6ace3d777",
+"0x2908be3c35d055f59d8ebf2c9678f1a2f2c795d8",
+"0xd1ba94fed038e671beec0cca8db2c3dfa7c951f5",
+"0x31fb2560797704980afd75376c06ace296aad5c8",
+"0x59940dd59a28961099daab70d2758ccbd5eb6be1",
+"0xdd6d57890d946ce3d710db26eef392a3adc05cc6",
+"0x382b396291264b3a5cb0c6838086f6ef30dcd60b",
+"0xe6cecb48fb70cae9d85e19952658e02a1fa8dc72",
+"0xb6ba45d62abf1f1dfd1990bec1e5758322ce9dc0",
+"0xdf5215ba3657e672cf52bafd877bd6b0063ce7c1",
+"0xa1aa2c9efa5ebc31a0869277c5e735db3d060806",
+"0xbac862c3e70fcb05da5e5e2b0d423ef32a5dea56",
+"0x2289f0a1c27d7a4cd9273339023366bd461ca484",
+"0xe3943388925f951f2ba49cf54f133b6fa4adfe30",
+"0xecfdef15d7f93468a527182d5004c92be8999eb3",
+"0x43c4147618e0e24ba98c2ebdf79defe3fa3f000c",
+"0x4f8faa4bfae830518c1614bc24852ab1f422e5ab",
+"0x545fb364f717b7183df4574e1086050ae89a612a",
+"0x0667ee6e703c04d6f25341a16219dc019b21e3f6",
+"0xe9f98b3d85c5929a18150eb5622deef6a8c260bc",
+"0xf17b0c87863f8c07984aa6bc426bcfd351ca9234",
+"0x58fb50879aadda085c45910e0ed2f987c35f5c9c",
+"0x168568ac77b2aea36e66b56246e57c95f1d07012",
+"0x9e2950139861772d0b8ad7bc26b09a1e0862d6fe",
+"0xed315396014564b78c32f4155c50bfaf8b553224",
+"0x1d644011589f6f024266d8b23903318d1018ca41",
+"0x53ebf54cfe74e16662ac7c911815fcce2388c654",
+"0x8eb77a94484c850d13a4ce52fbd9607f3e44d0fd",
+"0xbf8bc0d70eabbf3e9a18aef205125353fcdcfaba",
+"0xe5986b8fb67d729f638eeba8fc7cc961a78adb7b",
+"0x11108c51fcf813f3eace2af6343ba057e6612357",
+"0x15cce6b669b98674b10d432a7a7ebf0f9a50c20f",
+"0x08158baea9049b373cc0400f266cb578ef60996f",
+"0x1b8da8a95f9d88c12c1181c2b3f956e79b1d2344",
+"0x1361eb46617f8b96fc70fd06f375c51165125ddf",
+"0x307f47c20d93f5e774cae9190f273d234e7040e2",
+"0x3d93d0c8ac477053fd82b92734e9d960afd20e71",
+"0xae02f08f1451aa5e44aafedb9d675a7ad384127b",
+"0xd95345bfa3328ad36efab4bb8ad95c4fdb815e33",
+"0xc09e933004b8115a84d2cee4327a95c8f61e1800",
+"0xe9f535ec71b0057a63b95a18faf326c7d98c65c8",
+"0xfa7253d12c924dddf5c5254c67d1bbc5925785f8",
+"0x54958bc5f1a9a288138935ba2ddfd7f378ed0019",
+"0x258f44a6818ef5978965e72daa228dc3f6369763",
+"0x2bcdde6ed989a379cc44ecdf10cd2743765f03a5",
+"0x4cf6820d5548a128b41651e656efcacd610bf153",
+"0xc4cc4362befc11d4e337b3d7937fed16c10aba02",
+"0xaa650b98359929743a22501183bec39cebd65afd",
+"0x59ececcc8c190f489486c2f275e685a622c08979",
+"0x4fcc4a9454f9c0412dec7fa823c600f006f6101f",
+"0xea33e1502ecb095cd56920e69515b271019b5bfc",
+"0x6ec2813fa67a9dd83771f2507a463880de314cc4",
+"0x8fe6b7643337404aeb4b3ecaeb47fe3d463bcb77",
+"0x62db42281200ef36f773de4f6285e4b7a3f41b7d",
+"0x3be2ead565b73f578dc8bac609edb0db283e8e42",
+"0x09cddedc8e16d098b10b1fb2cab34c58fb74d641",
+"0x12d3926f76fdfea3a4935f87be5bc5db724088ab",
+"0x2aa2de0fc432226abe8ab21220deba2bb8589f11",
+"0x92404c655a54d421d8ee5f93b8032317ad5f2164",
+"0x636a531e390581307276d64c630e0005bd1ba09f",
+"0x467a01a920e74ef8298df9ff3c40e57ddc688f5d",
+"0x47ad897fe29b94a54f95d0d8dc1035b8e600851a",
+"0x980efc2446c1ab81803fd2d16777b6a93076f1f5",
+"0x8f131fff202755efce489f9af2661644d0984100",
+"0x9f5a7e4dc3c1dbf867a41bab4f94177ff70a5dca",
+"0x00000653ff15762cf2765bf06f938ebd5f8216cd",
+"0xf9d469a0d026c1e0cb1eb7f385720368880fe8d4",
+"0x3dbd750e631e85b5bc4790891ae4e87ce79599bf",
+"0xbde4aa4dd5d3d54c6189bac2433bc11698e500ea",
+"0x6291ae0e0f3a7673f990ab4b36a257d40d28d482",
+"0x7eac1a35b9d0c4fea90b85c15df2c2e0cd2d2eaa",
+"0xa4cfc7b78c4425c0b12a844186401df007c8b1ce",
+"0x2e1e23c7dc9ba7f34c72b817d7b0a95ff2f30e68",
+"0xdec92b56da873640081fe02a998065e0b1c2f614",
+"0x444ff3fd1f0cdae791c2ef5990cfe5f5e3229052",
+"0x42dcc2fe86dd3671dc7fe5b2d4da7e8194be9839",
+"0x6084f5d06f8f5f87862cc7dcf4b3165fefceba4e",
+"0xb4ee271cf39dabebfe20223106cbbb7d96a46e4b",
+"0x4a6a150d36e3e7822b61790cb0da7525abc24908",
+"0x0803d172cee3afb41c8a0be1dce63062d926d885",
+"0x37e0a92c4dc0c7d6075d7d8fb1f9e27a92c50b53",
+"0x25d1cbaeb284512ead8ea65f2039199212d0fb64",
+"0xec1020c8601637add3c5ad6b927a30da79e53666",
+"0xb48fccded535524298916fd09e2a3debab008bde",
+"0xd18f8a59ee3d40d92e778553b3da514053192bd2",
+"0x2f33cc548e66f3ddf95655727c09c58f8f958152",
+"0x95818621e3c774e30759a9d4f4a3fe774a21378e",
+"0x9a90728a567882e893e0e8e5bd8f3f90347e2aae",
+"0xecfc7db090e1a137e1df74584467066d2435d133",
+"0xca515a784173fdee67f1ff8835003f8ae09cc68a",
+"0x2f2320c7a4eeb587c3ebe86996559e0f4202a33e",
+"0x12e047e05ae0acff77eb5dda5eb92defd8bd75d7",
+"0x15b45fa2fe50d221341eae358eb5167a24a7d797",
+"0x57eed428aa24dc486794dd6f2c0440aafd4cdc1d",
+"0x807efc8a6f9fb8fae3a9cb6349f026ab35f87fdb",
+"0x018497b903a95c3320035a537ecf622e251ef228",
+"0xf2fc682dba573af87b8956fc461649d39e457613",
+"0xef7d4b062fb45f0213d4bf1f0da8402041f78c14",
+"0xbdf095b7fd4ad3bd6eefe5a364e33d0719478b27",
+"0x43e51344fb7df0769b1ede9aed211780a376549d",
+"0x9dc56d3cdab59b5522a20bfb1c62e360b0417c6a",
+"0x5f5ceabea2c2697f5b324e608e22ce823cbfa11b",
+"0xefa2923252265db8d97ea3913b6b7b016b8d15e4",
+"0xd0272d7095d5c25582ddaef559334069aa5ef68e",
+"0x99e4561961f9cb5cabf338c7475421093f4314d8",
+"0x11b14e604e4163cbdcdbfc2bf726d14f5a4ef6e8",
+"0xdb8d0c6f1c6e933ac2a50ca88c4572c2d9f4474c",
+"0xca2f40efd3b3d7b28aca65dbd17a8dee67d1b64e",
+"0xc6afd790490c7047dfef4ebc04d1d828019b3222",
+"0x4b7341567eb2cba43d518470bd8155f5958216e4",
+"0xd53942feb65768111b87a9d6d4a709cbeafd18a8",
+"0xc579c8836074bca499fe75ed65314ed39ddef137",
+"0x82fbbcb6fd0a79ed27f0c1e745a6ff930bb2f7fa",
+"0xbaa17a62af8f3eeb76cf38478398f3b9db9d543d",
+"0xcf0e21389d381f78849ce325d14b43b05b4e94e6",
+"0x31bca09b2de92ba8de2f0f5f8c42731919366e31",
+"0xf509c90ac1e92773aebdf3f91d307c9ee11dc234",
+"0x790ad1c88d614e62c6781961f3bebe63e3471388",
+"0x10b781ad5d12ef3e0be03ca50b4b28b253431efb",
+"0xfcd30fa5af13c762a584dcb1cf62f4520cf35f08",
+"0x9ec51d2bdbe04de84ff6b66b3de35018acbe3dd1",
+"0x9be48c301832effa85c048157442050b9e286c0a",
+"0xded08f4222f4e58743d8acdc0f965b8fcafa4416",
+"0x11c53c7c8934d1867ee75d8855ec0cee5efce462",
+"0xa777f62251faa83333a22bacfd8680faa16a03e2",
+"0x2d7b809ca1f76cb4375844a60ddf5be4c14f78f1",
+"0x48e0687f5d3a9badcb9d401023704ce6e65f5595",
+"0xee72d6afbc97421f1774abf5b179e3419d696b5d",
+"0x048c34b6ebfa96731a1c943697755d82629c181d",
+"0x3df9ff79f9743f5b988d4e8dbcb699bbe9946e02",
+"0x5d823c345f70f3aae0d20345ffe416841ca26520",
+"0xd8fb14c46f0563b871e5d726f6a92a80a74d7890",
+"0x3c3d8584f1e0a117f822859bdbfe16cd58db2dfc",
+"0x0c24a1e11aea6e71577f2739ab8a2399a81ebdf9",
+"0xafb6680fe6dc30139f0d895d105324c138a5cb71",
+"0x92b2cec5046aa08e153563154a91b8c051c88981",
+"0x1013b3bcaaa7a38ef96bcf304836e8a2a12755f0",
+"0x0955bf754a1cfd81b3a2928c1c08b9390301ba6b",
+"0x770b9a4d3f4ff2689552bbd46742207f7a8f8392",
+"0xf42a3c94136418dd31aed24f19a711d612d0d4d4",
+"0xd4ffd8ae43054e1a04fe9e505494e5bf0a841bd7",
+"0x4a34ffc5a373b974b7ebf2a600d697b123181538",
+"0x967a36a80db594680a6113f921f3144e7565642b",
+"0x31c2bbfcf2200d38e860a0073406f99c4876176a",
+"0xe6d0e8cc99e75467e9454d50627970f847e571d7",
+"0x6456e5247d37b835a43926a89072c7bf959c8222",
+"0x0ac2a0a6cee9cad6d62bbca36ef6a82d5ce9e6f4",
+"0x6249d2beb6863981d518eb715fdf287605d9f9f1",
+"0xd59680681162d02ea0dc7e699c9a5239bed6ad4c",
+"0x81c21db91ab732fdc74a05d91f9c38a9ee388c7a",
+"0xd7562308aba75743b6d5e86e44984a368bb784d9",
+"0x5444a1b1caf6ecb89d83ce78e7f16317ca290af3",
+"0x0ca49dbebf352483243e4f5cdbd4d6a9111b07bf",
+"0x6c05d776f910764a006da1a2cefeb6c6549f06d4",
+"0xfc05cc08020c2b63dc3db0434d54f48d0bb6c10b",
+"0x648e504f142cd4427135abd12270064227b0b240",
+"0x6d648e3f69b9403322c97c024038950cf695ba7c",
+"0xdc43ae584e2f20d3dfdbefcb8c84383fcc2b6062",
+"0xb52723d8503b0dc28e55ecbc4a363373cd16a5bf",
+"0xb8b5b5dee3126e625e6fccc1e1f8565ab7c0d952",
+"0x19b63686c7560d604c8687cebabdbc6ee4ef5091",
+"0x993cf41172b7244acfab6327843116016229ae5d",
+"0xd3e7268405aaf877ee5cd8b1a9183019fa1c0034",
+"0xd8fc1e5c7cbe6fbabf2bcc74587ec52c8d1dcb27",
+"0x503a392e15c457531d3699da03b070b41a656c6e",
+"0x0b8cba056037887e3eb466a8d150e155eb12aa5a",
+"0x99fae01761d2a0c2a12592f09230565b5e2dee2a",
+"0x7d0788f8dd9f0c0dcea9abdd3f67f45a6c747abc",
+"0x9cb3b759d6cd3a86bccee58a821e9ccdb985dc94",
+"0x3f0373fb1818a5e36d397ece2672de080fe58289",
+"0x2de6461323555250b16fc65a07dfb2f24b2de72e",
+"0xe884cdbb910af86dc83839c28f26495714825c19",
+"0x23b566a4cfe9a21780bfa02d945fcafb9dd9a54e",
+"0xbbf4d1a6e7d0ccab1b8194aa901ef9ab23912c99",
+"0x64eee79d896f48cfecb0687d4a68ec64e4e63ff3",
+"0x46b763613c9b79ca3f142c7cd76369a92b0ec780",
+"0x5defe51c641d26124f0afe7f3acca0deacb50156",
+"0xbcaa503d49e429e22b3c5ebd53dbf31259db6e15",
+"0x8f332a2692cd5d3c5d32cd0b69b1488b9db5728d",
+"0x98ca28e394c5729e7d318e3f7ae5001cea2589f2",
+"0x7b00488830cc5e93f438f47ee663529750edf563",
+"0xf7adc25ff5c8dfe5c28e3b3fc84fe06c8ec2abe1",
+"0xc78dbfbcad80f9b56caa3362e5913e79ae0543c1",
+"0xb8ebdccf093fff89e32b620348076a50f97bb4f9",
+"0x6a307c984324bbeee86a5f617b4ac437b18aa237",
+"0x87c101cc97a4c9c182d480ff93b1e85f6e000447",
+"0xe4b3faa798707d1525442dd43ec0beeeb1806933",
+"0xade7e09733a06bae0db917745331944a25dba0b0",
+"0x4061d03d5cfa7765073f2b4e02e96f077efcd282",
+"0x048ffed9f487101d9e950a1e9c896fc902ec06c1",
+"0x41106e2e8d581add4be95147bbc30d8adae7c61e",
+"0xbcfa1ff643cc79f56fea2b30d313ad2b698bb1e6",
+"0x105f292f4d73d44936fbc70dba34a155c8c0da74",
+"0x31de77ea3c0e3772e5ed6cb85cfe31e51b6e1534",
+"0xead530b2406f338b6263a1560bf7f54e13ae4494",
+"0x8c6657b886d7551ee47270e1745c73d5f8c8df1a",
+"0x6c571bb9e48aec4b4eef4e7de83f27195b942bef",
+"0xe7a62316c52afd60c470352e46474333ae88fd5c",
+"0xa98c1a230c919479ab3133f6ac8621625bad34b4",
+"0x7cf03637e02e42d745421e7d7522c795dcfc0cc4",
+"0x38da6f3008e6f5213952c093155ce4819187b8e1",
+"0xe66d78b4ef8bf635d08b572cd9b8ba2b4d07ad6f",
+"0x8a0b8e590f8861626d4361df63c8da8c67b73f5d",
+"0x05321c12bb9a63af903bc9ba7f2822278a377ab1",
+"0xbd4872236fc6a1ed3ef6d1da97f85b2999fe55f7",
+"0xffda509067f9b774a363b82bfbc5773b98127c12",
+"0xc263576866ee3c39a4301d872a9ae97328a2650e",
+"0x95dd6eee5b82ca767383e2ff081092b2129a9e67",
+"0x4c615ada1200e54ea81a4a85f263f1c94be73dad",
+"0x890d19b18c1fed4f91a580f3774de2ba888cbee9",
+"0x6917f61c22c7f14e89b992f1543340f74764af07",
+"0x9fbb59ca1c7933b76f0fe4a6a6413caa81997f0c",
+"0xfcc25286c86b559f82e13fb0615a9535aaf453e3",
+"0xc454953004dc32bd18983863f526e44445cc2be2",
+"0x65d10e066a027e6950d8098bab0b1741ff4819b3",
+"0x1444fd9da74cb67612540dfb0695787552dd24bd",
+"0xf150856ecc4885396f5246a7e2f375c62fac9a04",
+"0xa493c2ce42d71178d41da08804420cf97151ed53",
+"0x08efbdde0a0b80037ab0cd8e13573b604d43e7ed",
+"0x41699b279e1bd9c4635d01853b654aba3682281f",
+"0x7516489d9b6ae9b6cf484f9dc605739abae3ae22",
+"0xb1a4af115aa36939072f8fbfc9bf2e30e2f6b838",
+"0xbda3e629c4133db06a690b67c730ee75a6f46cad",
+"0x570f011d888973f50f7d4a2892308094fedf9a9c",
+"0x60a7085941c6af028da0fd4651ef816087acd1fc",
+"0xe380749e43de17b28d6c8129e909af8860a18ee9",
+"0x425614f47f48b367b7856d6ad5876a08c108a7ad",
+"0x1ee0f3917956a942ef8a0fe2ae19e10c9c5959c2",
+"0x0f054227b72d54b11aecc1f43bba0777e427e535",
+"0xf7225a0fa615e48e4b0e4d4dd0ba2f10bb4e7c98",
+"0x896f882faf5d2286a3303f927b52347d77f03070",
+"0xffc3a4ab9af31d84e8c7036d45a234d0f13f37c5",
+"0x1516db2431da2e5ff83ec0859d0551d33dadb63b",
+"0x595b01e10d006f0f221343c1ccd222de9b866141",
+"0xc96dcf05d5e4760b5d9aec76ea8b2db7ba48f1a6",
+"0xed5b8f1b9eaa0cb747c0c3d1d5e65a1b69741a00",
+"0x9f7774be2280b24de7a3ad1fdebd773b267dbc8b",
+"0xccb4e78d4b1fbdd87f8c75a4ef3d468bef7dba0e",
+"0xb23b8a30255340c0a4f406948b1cf8742f0c52eb",
+"0xa2967b9b2c02ab9d127e62382c804d919befcea0",
+"0xd0d7ca5c900ee798293899b8892c1a97eb2d66d7",
+"0xc0d1112f59a8c0a4931c2d72754a8995aac81593",
+"0x9fadd0a04ed534eabad15f696de97ce8842449b8",
+"0xc690c21b77cccd8abcae043b4f27f56c25ded375",
+"0xac42ce47c95398be9551a1825b9c3bc5076ea200",
+"0xc7d07cd3110df4e15a3f54ad20e79ff678b09d31",
+"0x2115210156b802dc7916f7630192739a122457c6",
+"0x85f54f9c00704022c7c6e575d9fc540e1a35dd23",
+"0x0cfa766e025a80e439cde0854ec4d1e3050cf192",
+"0x1dc4009f181d2aa2f0cdbffbd159492ea4800108",
+"0x9e4b16836f24274f8bcf2f07121fb36290fedea3",
+"0x0c859ef2af6c20d1fb1756ca128fe11190d00f12",
+"0xd058445d53e344e8b90cc8fba150d2bbebd2708d",
+"0x2222b34ea869497468fbe901f992980be545cf42",
+"0x2417ab6fa44e68d5787b0e3de2c5fd75e14e5208",
+"0x493d183f914256ca116ab9f5e0dd610d5473bcf0",
+"0xda9f4a2950d0b06fb569d948fa67c569ef957204",
+"0x0b8dd12b64caaefe50ead3310609aa5b2f50549e",
+"0xb32103972db338404c42929091a7b0ea281de740",
+"0x722d61574590fc429eef755f76073efcbab88e9a",
+"0x39caa6dfe55e43420abe024240a42a419dc9e21d",
+"0xbbf829dc110773efd66b5fe0810197d52188e884",
+"0x9975be12fd6857ad300770b7db54a6081c5e07f3",
+"0x54b7a26d0fcabbf6ed0703479e5d43657d886bef",
+"0x6ee23f7e7a6753dae87a994fa41d951511f5963f",
+"0x8969b1528cc3377d8856e5913e8f66f65e8fcd83",
+"0x50b5fe6569c3a8566c36e7ac6785d2ae6d15a595",
+"0x7a221a00df65569775335f03a0ac7c476e19fe11",
+"0x0195bf142ac2023ed1d06895a7ea9f6016f88b3d",
+"0x57fb6fb6231106ce0aeee40c5878e94b173f9299",
+"0x86c7a27b96747224a7f9421b725a164280546d89",
+"0x5af52e194a11eb259aeaddf41fb72b1bcb68f534",
+"0xb0480a43d1eb5d2f1cc4e8940e96947ed607fc43",
+"0xaa2eb3b296f7e49fcc91ceba9baf5b77a7bccf16",
+"0xba892e057fe68e2530d686ffacac05330d411e4a",
+"0x74f8c6530858e8c9d71e0ee3e5f26ee2194410b8",
+"0xa441a7ced7b1392261030a07f1477ad386f31172",
+"0x7d34301f08643ddf1373ab3ad810c019dbfe6a3f",
+"0x91debfd67bccd8d6b92c2119963450c96bcdba3b",
+"0x43a112b26e84c71d2dd0fa431eebe637786d0249",
+"0x6198cc8a69df3ec8e820618dd0056d5fbc30ed70",
+"0xb56b10f2caf227c63762e23d56a730001e1c9dd1",
+"0x343a49fd3689b959a20f16799664df4d538b4792"];
+var TOTAL = RECIPIENTS.length * PER_ADDR;
+
+/* ===== State (memori sesi ini saja) ===== */
+var provider = null, signer = null, account = null, chainOk = false;
+var doneChunks = {}, sending = false, preBalances = null;
+var chunks = [];
+for (var i = 0; i < RECIPIENTS.length; i += CHUNK) chunks.push(RECIPIENTS.slice(i, i + CHUNK));
+
+function $(id){ return document.getElementById(id); }
+function fmt(n){ return Math.round(n).toLocaleString("id-ID"); }
+function short(a){ return a.slice(0,6) + "…" + a.slice(-4); }
+function toRaw(human){ return ethers.parseUnits(String(human), 18); }
+function fromRaw(raw){ return parseFloat(ethers.formatUnits(raw, 18)); }
+function log(msg, cls){
+  var el = $("log"), t = new Date().toLocaleTimeString("id-ID");
+  el.innerHTML += '<span class="t">' + t + "</span> " + msg + "\n";
+  el.scrollTop = el.scrollHeight;
+}
+function readProvider(){
+  return new ethers.JsonRpcProvider(RPC, CHAIN_ID, { staticNetwork: true });
+}
+function setStep(){
+  var s1 = !!account, s2 = s1 && allowanceEnough, s3 = allDone();
+  $("st1").className = "step" + (s1 ? " done" : " on");
+  $("st2").className = "step" + (s2 ? " done" : (s1 ? " on" : ""));
+  $("st3").className = "step" + (s3 ? " done" : (s2 ? " on" : ""));
+  var main = $("btn-main"), hint = $("main-hint");
+  main.disabled = false;
+  if (s3){ main.textContent = "✓ Semua Terkirim"; main.disabled = true; hint.textContent = "Distribusi selesai"; }
+  else if (!s1){ main.textContent = "Hubungkan Rabby Wallet"; hint.textContent = "Langkah 1 dari 3 · via Mises Browser"; }
+  else if (!chainOk){ main.textContent = "Pindah ke GIWA Sepolia"; hint.textContent = "Jaringan masih salah"; }
+  else if (!s2){ main.textContent = "Approve 9.990.000 AURA+"; hint.textContent = "Langkah 2 dari 3"; }
+  else { main.textContent = "Kirim Semua Batch"; hint.textContent = "Langkah 3 dari 3 · " + doneCount() + " / 999 terkirim"; }
+}
+var allowanceEnough = false;
+function doneCount(){ var n=0; for (var k in doneChunks) n += chunks[+k].length; return n; }
+function allDone(){ return doneCount() >= RECIPIENTS.length; }
+
+/* ===== Saldo read-only ===== */
+function refreshReadonly(){
+  if (typeof ethers === "undefined"){ $("ro-bal").textContent = "Library Web3 belum termuat — muat ulang halaman"; return; }
+  var rp = readProvider();
+  var token = new ethers.Contract(TOKEN, ERC20_ABI, rp);
+  token.balanceOf(SENDER).then(function(bal){
+    var v = fromRaw(bal);
+    $("ro-bal").textContent = fmt(v) + " AURA+";
+    var ok = v >= TOTAL;
+    $("ro-status").textContent = ok ? "Cukup untuk distribusi penuh" : "Kurang " + fmt(TOTAL - v) + " AURA+";
+    $("ro-status").style.color = ok ? "var(--ok)" : "var(--err)";
+  }).catch(function(){ $("ro-bal").textContent = "Gagal memuat — cek koneksi"; });
+}
+$("btn-ro-refresh").addEventListener("click", refreshReadonly);
+
+/* ===== Wallet: Rabby di Mises Browser ===== */
+function injectedProvider(){
+  var eth = window.ethereum;
+  if (!eth) return null;
+  if (eth.providers && eth.providers.length){
+    for (var i = 0; i < eth.providers.length; i++){ if (eth.providers[i].isRabby) return eth.providers[i]; }
+    return eth.providers[0];
+  }
+  return eth;
+}
+function hasWallet(){ return !!injectedProvider(); }
+function isRabby(){ var p = injectedProvider(); return !!(p && p.isRabby); }
+function isMises(){ return /Mises/i.test(navigator.userAgent || ""); }
+function updateEnvPills(){
+  var pb = $("pill-browser"), pr = $("pill-rabby");
+  if (pb){ pb.textContent = isMises() ? "Browser: Mises ✓" : "Browser: bukan Mises — buka di Mises Browser"; pb.className = "pill " + (isMises() ? "ok" : "warn"); }
+  if (pr){ pr.textContent = isRabby() ? "Rabby: terdeteksi ✓" : (hasWallet() ? "Rabby: wallet lain terdeteksi — aktifkan Rabby" : "Rabby: belum terdeteksi — install / aktifkan ekstensi Rabby di Mises"); pr.className = "pill " + (isRabby() ? "ok" : "warn"); }
+}
+function updateWalletUI(){
+  updateEnvPills();
+  var pw = $("pill-wallet"), pn = $("pill-net");
+  if (!account){
+    pw.textContent = "Rabby: belum terhubung"; pw.className = "pill";
+    pn.textContent = "Jaringan: —"; pn.className = "pill";
+    $("wallet-info").classList.add("hidden");
+  } else {
+    var isSender = account.toLowerCase() === SENDER.toLowerCase();
+    pw.textContent = "Rabby: " + short(account) + (isSender ? " ✓ pengirim" : "");
+    pw.className = "pill " + (isSender ? "ok" : "err");
+    pn.textContent = "Jaringan: " + (chainOk ? "GIWA Sepolia ✓" : "salah jaringan");
+    pn.className = "pill " + (chainOk ? "ok" : "err");
+    $("wrong-wallet").classList.toggle("hidden", isSender);
+    $("wallet-info").classList.remove("hidden");
+    $("wi-addr").textContent = account;
+    $("btn-switchnet").classList.toggle("hidden", chainOk);
+    $("btn-refresh").classList.remove("hidden");
+  }
+  var canAct = !!account && chainOk && account.toLowerCase() === SENDER.toLowerCase();
+  $("btn-approve").disabled = !canAct || allowanceEnough;
+  $("btn-send").disabled = !canAct || !allowanceEnough || sending || allDone();
+  setStep();
+}
+function refreshWalletBalances(){
+  if (!signer) return;
+  var token = new ethers.Contract(TOKEN, ERC20_ABI, signer);
+  token.balanceOf(account).then(function(b){ $("wi-bal").textContent = fmt(fromRaw(b)) + " AURA+"; }).catch(function(){});
+  provider.getBalance(account).then(function(b){ $("wi-eth").textContent = parseFloat(ethers.formatEther(b)).toFixed(6) + " ETH"; }).catch(function(){});
+  token.allowance(SENDER, MULTICALL3).then(function(a){
+    var v = fromRaw(a);
+    allowanceEnough = a >= toRaw(TOTAL);
+    $("wi-allow").textContent = fmt(v) + " AURA+";
+    $("ap-allow").textContent = fmt(v) + " AURA+";
+    $("approve-done").classList.toggle("hidden", !allowanceEnough);
+    updateWalletUI();
+  }).catch(function(){});
+}
+function connectWallet(){
+  if (!hasWallet()){ $("no-wallet").classList.remove("hidden"); $("no-wallet").scrollIntoView({behavior:"smooth", block:"center"}); return; }
+  $("no-wallet").classList.add("hidden");
+  provider = new ethers.BrowserProvider(injectedProvider());
+  provider.send("eth_requestAccounts", []).then(function(){
+    return provider.getSigner();
+  }).then(function(s){
+    signer = s;
+    return s.getAddress();
+  }).then(function(addr){
+    account = addr;
+    return provider.getNetwork();
+  }).then(function(net){
+    chainOk = Number(net.chainId) === CHAIN_ID;
+    updateWalletUI();
+    refreshWalletBalances();
+    log("Rabby terhubung: " + account);
+    if (!chainOk) log("Jaringan salah — pindah ke GIWA Sepolia (91342).");
+  }).catch(function(e){ log("Gagal menghubungkan Rabby: " + (e.shortMessage || e.message)); });
+}
+function switchNetwork(){
+  if (!hasWallet()) return;
+  injectedProvider().request({ method: "wallet_switchEthereumChain", params: [{ chainId: CHAIN_HEX }] })
+  .catch(function(e){
+    if (e.code === 4902 || /Unrecognized|not added/i.test(e.message || "")){
+      return injectedProvider().request({ method: "wallet_addEthereumChain", params: [{
+        chainId: CHAIN_HEX, chainName: "GIWA Sepolia",
+        rpcUrls: [RPC], nativeCurrency: { name: "ETH", symbol: "ETH", decimals: 18 }
+      }]});
+    }
+    throw e;
+  })
+  .then(function(){ setTimeout(function(){ connectWallet(); }, 600); })
+  .catch(function(e){ log("Gagal pindah jaringan: " + (e.message || e)); });
+}
+$("btn-connect").addEventListener("click", connectWallet);
+$("btn-switchnet").addEventListener("click", switchNetwork);
+$("btn-refresh").addEventListener("click", refreshWalletBalances);
+if (hasWallet() && injectedProvider().on){
+  injectedProvider().on("accountsChanged", function(){ account = null; signer = null; updateWalletUI(); });
+  injectedProvider().on("chainChanged", function(){ connectWallet(); });
+}
+
+/* ===== Approve ===== */
+$("btn-approve").addEventListener("click", function(){
+  if (!signer) return;
+  var token = new ethers.Contract(TOKEN, ERC20_ABI, signer);
+  log("Mengirim approve " + fmt(TOTAL) + " AURA+ ke Multicall3… konfirmasi di Rabby.");
+  $("btn-approve").disabled = true;
+  token.approve(MULTICALL3, toRaw(TOTAL)).then(function(tx){
+    log("Approve terkirim: " + tx.hash);
+    return tx.wait();
+  }).then(function(){
+    log("Approve terkonfirmasi ✓");
+    refreshWalletBalances();
+  }).catch(function(e){
+    log("Approve gagal: " + (e.shortMessage || e.message));
+    updateWalletUI();
+  });
+});
+
+/* ===== Kirim batch ===== */
+function renderBatches(){
+  var box = $("batches"); box.innerHTML = "";
+  chunks.forEach(function(c, idx){
+    var d = document.createElement("div");
+    d.className = "batch" + (doneChunks[idx] ? " done" : "");
+    d.id = "batch-" + idx;
+    d.innerHTML = "Batch " + (idx + 1) + "<small>" + c.length + " alamat</small>";
+    box.appendChild(d);
+  });
+  $("prog").value = doneCount();
+  $("prog-text").textContent = doneCount() + " / 999 alamat terkirim";
+}
+function batchedBalances(rp, addrs){
+  var mc = new ethers.Contract(MULTICALL3, MC_ABI, rp);
+  var tokenIface = new ethers.Interface(ERC20_ABI);
+  var out = {}, chain = Promise.resolve();
+  chunks.forEach(function(_, ci){
+    chain = chain.then(function(){
+      var batch = addrs.slice(ci * CHUNK, ci * CHUNK + CHUNK);
+      var calls = batch.map(function(a){ return [TOKEN, true, tokenIface.encodeFunctionData("balanceOf", [a])]; });
+      return mc.aggregate3.staticCall(calls).then(function(res){
+        res.forEach(function(r, j){ out[batch[j].toLowerCase()] = BigInt(r[1]); });
+      });
+    });
+  });
+  return chain.then(function(){ return out; });
+}
+$("btn-send").addEventListener("click", function(){
+  if (!signer || sending) return;
+  sending = true; updateWalletUI();
+  var token = new ethers.Contract(TOKEN, ERC20_ABI, signer);
+  var mc = new ethers.Contract(MULTICALL3, MC_ABI, signer);
+  var tokenIface = new ethers.Interface(ERC20_ABI);
+  var totalRaw = toRaw(TOTAL);
+
+  token.balanceOf(SENDER).then(function(bal){
+    if (bal < totalRaw) throw new Error("Saldo AURA+ kurang: " + fmt(fromRaw(bal)) + " < " + fmt(TOTAL));
+    log("Saldo cukup: " + fmt(fromRaw(bal)) + " AURA+");
+    if (!preBalances){
+      log("Mencatat saldo penerima sebelum pengiriman (untuk verifikasi)…");
+      return batchedBalances(readProvider(), RECIPIENTS).then(function(pb){ preBalances = pb; });
+    }
+  }).then(function(){
+    var chain = Promise.resolve();
+    chunks.forEach(function(chunk, ci){
+      chain = chain.then(function(){
+        if (doneChunks[ci]){ log("Batch " + (ci + 1) + " sudah terkirim — dilewati."); return; }
+        var el = $("batch-" + ci); if (el) el.className = "batch sending";
+        var calls = chunk.map(function(addr){
+          return [TOKEN, false, tokenIface.encodeFunctionData("transferFrom", [SENDER, addr, toRaw(PER_ADDR)])];
+        });
+        log("Batch " + (ci + 1) + "/10: simulasi…");
+        return mc.aggregate3.staticCall(calls).then(function(){
+          log("Batch " + (ci + 1) + "/10: simulasi OK, mengirim… konfirmasi di Rabby.");
+          return mc.aggregate3(calls);
+        }).then(function(tx){
+          log("Batch " + (ci + 1) + " tx: " + tx.hash);
+          return tx.wait();
+        }).then(function(){
+          doneChunks[ci] = true;
+          if (el) el.className = "batch done";
+          renderBatches(); setStep();
+          log("Batch " + (ci + 1) + "/10 terkonfirmasi ✓ (" + doneCount() + "/999)");
+          refreshWalletBalances();
+        }).catch(function(e){
+          if (el) el.className = "batch failed";
+          log("Batch " + (ci + 1) + " GAGAL: " + (e.shortMessage || e.message) + " — batch berikutnya tetap dicoba; tap Kirim lagi untuk mengulang batch yang gagal.");
+        });
+      });
+    });
+    return chain;
+  }).then(function(){
+    sending = false;
+    if (allDone()){
+      $("send-done").classList.remove("hidden");
+      $("btn-verify").classList.remove("hidden");
+      log("SELESAI — semua 999 alamat terkirim, total " + fmt(TOTAL) + " AURA+.");
+    }
+    updateWalletUI();
+  }).catch(function(e){
+    sending = false;
+    log("Berhenti: " + (e.shortMessage || e.message));
+    updateWalletUI();
+  });
+});
+$("btn-verify").addEventListener("click", function(){
+  if (!preBalances){ log("Saldo awal sesi ini tidak tercatat — verifikasi selisih tidak tersedia. Saldo penerima bisa dicek lewat daftar di bawah."); return; }
+  log("Memeriksa saldo penerima…");
+  batchedBalances(readProvider(), RECIPIENTS).then(function(post){
+    var bad = 0;
+    RECIPIENTS.forEach(function(a){
+      var got = (post[a.toLowerCase()] || 0n) - (preBalances[a.toLowerCase()] || 0n);
+      if (got < toRaw(PER_ADDR)) bad++;
+    });
+    log(bad === 0 ? "Verifikasi ✓ — semua 999 penerima naik tepat ≥ 10.000 AURA+." : "Verifikasi: " + bad + " penerima belum naik penuh. Cek batch yang gagal lalu kirim ulang.");
+  }).catch(function(e){ log("Verifikasi gagal: " + (e.shortMessage || e.message)); });
+});
+
+/* ===== Tombol utama (sticky) ===== */
+$("btn-main").addEventListener("click", function(){
+  if (!account) connectWallet();
+  else if (!chainOk) switchNetwork();
+  else if (!allowanceEnough){ $("card-approve").scrollIntoView({behavior:"smooth"}); $("btn-approve").click(); }
+  else { $("card-send").scrollIntoView({behavior:"smooth"}); $("btn-send").click(); }
+});
+
+/* ===== Daftar penerima ===== */
+var shown = 50;
+function renderList(){
+  var q = $("search").value.trim().toLowerCase();
+  var list = RECIPIENTS.map(function(a, i){ return { a: a, rank: i + 1 }; })
+    .filter(function(r){ return !q || r.a.indexOf(q) !== -1; });
+  var slice = list.slice(0, shown);
+  $("rlist").innerHTML = slice.map(function(r){
+    return '<div class="rrow"><span class="rk">#' + r.rank + '</span><span class="ra mono">' + r.a + '</span><span class="rm">10.000</span></div>';
+  }).join("") || '<p style="color:var(--muted)">Tidak ada alamat cocok.</p>';
+  $("btn-more").textContent = "Tampilkan Lebih Banyak (" + slice.length + " / " + list.length + ")";
+  $("btn-more").style.display = slice.length >= list.length ? "none" : "";
+}
+$("search").addEventListener("input", function(){ shown = 50; renderList(); });
+$("btn-more").addEventListener("click", function(){ shown += 100; renderList(); });
+$("btn-copy").addEventListener("click", function(){
+  var txt = RECIPIENTS.join("\n");
+  function done(){ var m = $("copy-msg"); m.textContent = "✓ 999 alamat tersalin."; m.classList.remove("hidden"); setTimeout(function(){ m.classList.add("hidden"); }, 3000); }
+  if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(txt).then(done).catch(function(){ fallback(); });
+  else fallback();
+  function fallback(){
+    var ta = document.createElement("textarea"); ta.value = txt; document.body.appendChild(ta);
+    ta.select(); try { document.execCommand("copy"); done(); } catch(e){} document.body.removeChild(ta);
+  }
+});
+$("btn-dl").addEventListener("click", function(){
+  var data = RECIPIENTS.map(function(a, i){ return { rank: i + 1, address: a, aura: PER_ADDR }; });
+  var blob = new Blob([JSON.stringify(data, null, 1)], { type: "application/json" });
+  var a = document.createElement("a");
+  a.href = URL.createObjectURL(blob); a.download = "gamatiles-aura-dist-999.json"; a.click();
+  setTimeout(function(){ URL.revokeObjectURL(a.href); }, 2000);
+});
+
+/* ===== Init ===== */
+renderBatches();
+renderList();
+if (typeof ethers === "undefined") log("Library ethers gagal dimuat — cek koneksi internet lalu muat ulang halaman.");
+refreshReadonly();
+updateWalletUI();
+if (!hasWallet()) $("no-wallet").classList.remove("hidden");
+</script>
+</body>
+</html>
