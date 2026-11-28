@@ -45,6 +45,36 @@ Butuh Python + web3 (`pip install web3`). State tersimpan di `state.json`
 (posisi terbuka, total spent, daftar yang sudah dibeli) — bot bisa di-stop
 (Ctrl+C) dan dijalankan lagi, posisinya lanjut.
 
+## Jalan di HP saja (Termux, Android)
+`bot.py` butuh web3 yang berat dipasang di HP. Pakai **`bot-lite.py`** —
+fungsinya sama persis, tapi tanpa web3 (hanya butuh `ecdsa`, pure Python).
+
+```bash
+# 1. Install Termux dari F-Droid (BUKAN Play Store — versi Play Store sudah rusak)
+#    https://f-droid.org/packages/com.termux/
+# 2. Di Termux:
+pkg update && pkg install python git
+pip install ecdsa
+git clone https://github.com/IpongJkBase/Apaajagabut.git
+cd Apaajagabut/gama-sniper-bot
+
+# 3. Set key (ketik langsung di HP, jangan kirim ke siapa pun):
+export GAMA_SNIPER_KEY='0x...'
+
+# 4. Tes dry-run, lalu live:
+python3 bot-lite.py
+DRY_RUN=0 python3 bot-lite.py
+```
+
+Supaya bot tidak mati saat HP tidur:
+```bash
+termux-wake-lock
+```
+Dan di Pengaturan Android → matikan optimasi baterai untuk Termux, dan
+biarkan HP tetap online (WiFi/data nyala). Kalau HP mati / sinyal hilang,
+bot berhenti — itu risiko jalan di HP. VPS selalu-nyala tetap lebih andal
+daripada HP untuk bot 24 jam.
+
 ## Keamanan
 - Key hanya dibaca dari environment variable, tidak pernah di-print/log.
 - Bot hanya memakai wallet 0xB4F86d2fF7F093081b5aa2E300990C464a5a8815.

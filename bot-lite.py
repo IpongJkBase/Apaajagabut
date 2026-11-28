@@ -1,0 +1,473 @@
+#!/usr/bin/env python3
+"""
+Gama sniper bot — VERSI LITE (untuk HP / Termux).
+SAMA dengan bot.py, tapi TANPA web3: hanya butuh Python standar + `ecdsa`
+(pure Python, tanpa compiler). Cocok untuk Termux di Android.
+
+Aturan (sama seperti bot.py):
+  - Beli di DETIK KE-2 setelah launch (pajak snipe 3%)
+  - 0.3 ETH per beli, total anggaran 5 ETH (~16 beli)
+  - Jual SEMUA saat nilai posisi >= 0.5 ETH
+  - Tidak ada stop-loss; token buatan sendiri di-skip
+
+Deteksi launch LANGSUNG dari chain (event TokenCreated, ~1 detik).
+API gamatiles.com hanya cadangan + pantau harga jual.
+
+Install di Termux:
+  pkg install python git
+  pip install ecdsa
+  git clone https://github.com/IpongJkBase/Apaajagabut.git
+  cd Apaajagabut/gama-sniper-bot
+
+Jalankan:
+  export GAMA_SNIPER_KEY='0x...'   # private key wallet bot (JANGAN di-chat)
+  python3 bot-lite.py               # dry-run default ON (tidak ada tx)
+  DRY_RUN=0 python3 bot-lite.py     # LIVE
+
+Supaya bot tidak mati saat HP tidur:
+  termux-wake-lock
+  (dan matikan optimasi baterai untuk Termux di Pengaturan Android)
+"""
+import hashlib, json, os, sys, time, urllib.request, urllib.error
+
+# ---------------------------------------------------------------- config
+RPC = "https://sepolia-rpc.giwa.io"
+LAUNCHPAD = "0x5A1AEbbF39753a346FA99536fd123ABBBcDb859a"
+API = "https://gamatiles.com/api/tokens?limit=100&sort=createdAt&order=desc"
+WALLET = "0xB4F86d2fF7F093081b5aa2E300990C464a5a8815"   # wallet bot (user)
+SKIP_CREATORS = {
+    WALLET.lower(),
+    "0x0bf6af64903f8627d557ffb6d8d4d93019e9bbdb",  # wallet utama user (IpongJk)
+}
+BUY_ETH = 0.3            # ETH per beli
+BUY_AT_ELAPSED = 2       # beli saat token berumur N detik (pajak snipe 3%)
+SELL_TARGET_ETH = 0.5    # jual semua saat nilai posisi >= ini
+TOTAL_BUDGET_ETH = 5.0   # total anggaran beli
+POLL_S = 0.7             # interval pantau token baru
+CHAIN_ID = 91342
+STATE_FILE = os.path.join(os.path.dirname(os.path.abspath(__file__)), "state.json")
+
+# Selector & topic (sudah diverifikasi sama dengan web3):
+SEL_BUY = bytes.fromhex("cce7ec13")
+SEL_SELL = bytes.fromhex("6a272462")
+SEL_QUOTE_BUY_FOR = bytes.fromhex("1eef969c")
+SEL_QUOTE_SELL = bytes.fromhex("d98b2f5c")
+SEL_CREATOR_FEES = bytes.fromhex("9016af09")
+SEL_SNIPE_TAX = bytes.fromhex("e6829fb0")
+SEL_TRADE_FEE = bytes.fromhex("5faad8c5")
+SEL_BALANCE_OF = bytes.fromhex("70a08231")
+TOPIC_TOKEN_CREATED = "0x7073be125de4e2e7c98f6b818d7d0ff8fbc71384e2a45c83d54c8ffcb0c3912e"
+
+# ---------------------------------------------------------------- keccak-256 (pure python)
+_MASK64 = (1 << 64) - 1
+_RC = [0x0000000000000001, 0x0000000000008082, 0x800000000000808A,
+       0x8000000080008000, 0x000000000000808B, 0x0000000080000001,
+       0x8000000080008081, 0x8000000000008009, 0x000000000000008A,
+       0x0000000000000088, 0x0000000080008009, 0x000000008000000A,
+       0x000000008000808B, 0x800000000000008B, 0x8000000000008089,
+       0x8000000000008003, 0x8000000000008002, 0x8000000000000080,
+       0x000000000000800A, 0x800000008000000A, 0x8000000080008081,
+       0x8000000000008080, 0x0000000080000001, 0x8000000080008008]
+_R = [[0, 36, 3, 41, 18], [1, 44, 10, 45, 2], [62, 6, 43, 15, 61],
+      [28, 55, 25, 21, 56], [27, 20, 39, 8, 14]]
+
+def _rol(x, n):
+    return ((x << n) | (x >> (64 - n))) & _MASK64
+
+def _keccak_f(state):
+    for rnd in range(24):
+        C = [state[x] ^ state[x+5] ^ state[x+10] ^ state[x+15] ^ state[x+20] for x in range(5)]
+        D = [C[(x+4) % 5] ^ _rol(C[(x+1) % 5], 1) for x in range(5)]
+        state = [state[x+5*y] ^ D[x] for y in range(5) for x in range(5)]
+        B = [0]*25
+        for x in range(5):
+            for y in range(5):
+                B[y + 5*((2*x + 3*y) % 5)] = _rol(state[x + 5*y], _R[x][y])
+        for x in range(5):
+            for y in range(5):
+                state[x+5*y] = B[x+5*y] ^ ((~B[(x+1) % 5 + 5*y]) & B[(x+2) % 5 + 5*y])
+        state[0] ^= _RC[rnd]
+    return state
+
+def keccak_256(data=b''):
+    rate = 136
+    state = [0]*25
+    padded = bytearray(data)
+    padded.append(0x01)
+    while len(padded) % rate != rate - 1:
+        padded.append(0x00)
+    padded.append(0x80)
+    for off in range(0, len(padded), rate):
+        block = padded[off:off+rate]
+        for i in range(rate // 8):
+            state[i] ^= int.from_bytes(block[i*8:(i+1)*8], 'little')
+        state = _keccak_f(state)
+    out = b''
+    while len(out) < 32:
+        for i in range(rate // 8):
+            out += state[i].to_bytes(8, 'little')
+        if len(out) >= 32:
+            break
+        state = _keccak_f(state)
+    return out[:32]
+
+# ---------------------------------------------------------------- RLP
+def _rlp_len(l, offset):
+    if l < 56:
+        return bytes([offset + l])
+    bl = l.to_bytes((l.bit_length()+7)//8, 'big')
+    return bytes([offset + 55 + len(bl)]) + bl
+
+def rlp_encode(item):
+    if isinstance(item, bytes):
+        if len(item) == 1 and item[0] < 0x80:
+            return item
+        return _rlp_len(len(item), 0x80) + item
+    if isinstance(item, int):
+        return rlp_encode(b'' if item == 0 else item.to_bytes((item.bit_length()+7)//8, 'big'))
+    if isinstance(item, list):
+        payload = b''.join(rlp_encode(x) for x in item)
+        return _rlp_len(len(payload), 0xc0) + payload
+    raise TypeError(type(item))
+
+# ---------------------------------------------------------------- RPC (urllib saja)
+def rpc(method, params=None):
+    body = json.dumps({"jsonrpc": "2.0", "id": 1, "method": method,
+                       "params": params or []}).encode()
+    req = urllib.request.Request(RPC, data=body, headers={"Content-Type": "application/json",
+                                                         "User-Agent": "Mozilla/5.0"})
+    with urllib.request.urlopen(req, timeout=15) as r:
+        d = json.load(r)
+    if "error" in d:
+        raise RuntimeError(d["error"])
+    return d["result"]
+
+def rpc_int(result_hex):
+    return int(result_hex, 16)
+
+def eth_call(to, data):
+    res = rpc("eth_call", [{"to": to, "data": "0x" + data.hex()}, "latest"])
+    return bytes.fromhex(res[2:])
+
+def u256(b, i):
+    return int.from_bytes(b[i*32:(i+1)*32], 'big')
+
+def enc_addr(a):
+    return bytes.fromhex(a[2:].rjust(64, '0'))
+
+def enc_u256(n):
+    return int(n).to_bytes(32, 'big')
+
+# ---------------------------------------------------------------- signing (ecdsa, EIP-155)
+def sign_tx(privkey_hex, nonce, gas_price, gas, to, value_wei, data):
+    from ecdsa import SigningKey, SECP256k1
+    from ecdsa.ellipticcurve import Point
+    sk = SigningKey.from_string(bytes.fromhex(privkey_hex[2:] if privkey_hex.startswith("0x") else privkey_hex),
+                                curve=SECP256k1)
+    curve = SECP256k1
+    n, p = curve.order, curve.curve.p()
+    G = curve.generator
+    unsigned = [nonce, gas_price, gas, bytes.fromhex(to[2:]), value_wei, data, CHAIN_ID, 0, 0]
+    digest = keccak_256(rlp_encode(unsigned))
+    digest_int = int.from_bytes(digest, 'big')
+    # RFC6979 deterministic (r, s); paksa low-s
+    sig = sk.sign_digest_deterministic(digest, hashfunc=hashlib.sha256,
+                                       sigencode=lambda r, s, o: (r, s))
+    r, s = sig
+    if s > n // 2:
+        s = n - s  # low-s (canonical); recovery id dicari ulang dari s final
+    # cari recovery id yang cocok dengan pubkey wallet (dari s final)
+    pub = sk.verifying_key.pubkey.point
+    r_inv = pow(r, -1, n)
+    found = None
+    for recid in (0, 1):
+        y2 = (pow(r, 3, p) + 7) % p
+        y = pow(y2, (p + 1) // 4, p)
+        if (y & 1) != recid:
+            y = p - y
+        R = Point(curve.curve, r, y)
+        Q = (-digest_int * r_inv % n) * G + (s * r_inv % n) * R
+        if Q == pub:
+            found = recid
+            break
+    assert found is not None, "recovery id tidak ketemu"
+    v = CHAIN_ID * 2 + 35 + found
+    signed = [nonce, gas_price, gas, bytes.fromhex(to[2:]), value_wei, data, v, r, s]
+    return "0x" + rlp_encode(signed).hex()
+
+def address_from_key(privkey_hex):
+    from ecdsa import SigningKey, SECP256k1
+    sk = SigningKey.from_string(bytes.fromhex(privkey_hex[2:] if privkey_hex.startswith("0x") else privkey_hex),
+                                curve=SECP256k1)
+    pub = sk.verifying_key.to_string()
+    return "0x" + keccak_256(pub)[-20:].hex()
+
+# ---------------------------------------------------------------- helpers
+def snipe_bps(elapsed_s):
+    if elapsed_s <= 0: return 9900
+    return {1: 2500, 2: 300, 3: 40, 4: 5}.get(elapsed_s, 0)
+
+def log(msg):
+    print(f"[{time.strftime('%H:%M:%S')}] {msg}", flush=True)
+
+def fetch_tokens():
+    req = urllib.request.Request(API, headers={"User-Agent": "Mozilla/5.0"})
+    with urllib.request.urlopen(req, timeout=10) as r:
+        return json.load(r)
+
+def load_state():
+    if os.path.exists(STATE_FILE):
+        return json.load(open(STATE_FILE))
+    return {"spent_eth": 0.0, "bought": [], "positions": []}
+
+def save_state(s):
+    tmp = STATE_FILE + ".tmp"
+    json.dump(s, open(tmp, "w"), indent=1)
+    os.replace(tmp, STATE_FILE)
+
+def quote_buy(virt_eth, virt_tok, value_eth, total_bps):
+    fee = value_eth * total_bps / 10000
+    eth_in = value_eth - fee
+    if eth_in <= 0: return 0.0
+    return virt_tok * eth_in / (virt_eth + eth_in)
+
+def quote_sell(virt_eth, virt_tok, real_eth, amount_tok, fee_bps):
+    gross = virt_eth * amount_tok / (virt_tok + amount_tok)
+    gross = min(gross, real_eth)
+    return gross * (1 - fee_bps / 10000)
+
+def decode_token_created(lg):
+    """Decode log TokenCreated -> dict token."""
+    topics = lg["topics"]
+    token = "0x" + topics[1][-40:]
+    creator = "0x" + topics[2][-40:]
+    data = bytes.fromhex(lg["data"][2:])
+    def read_str(off):
+        ln = int.from_bytes(data[off:off+32], 'big')
+        return data[off+32:off+32+ln].decode('utf-8', 'replace')
+    name = read_str(int.from_bytes(data[0:32], 'big'))
+    symbol = read_str(int.from_bytes(data[32:64], 'big'))
+    virt_eth = int.from_bytes(data[128:160], 'big') / 10**18
+    virt_tok = int.from_bytes(data[160:192], 'big') / 10**18
+    return {"address": token, "name": name, "symbol": symbol, "creator": creator,
+            "virtual_eth": virt_eth, "virtual_token": virt_tok, "creator_fee_bps": None}
+
+def main():
+    dry = os.environ.get("DRY_RUN", "1") != "0"
+    key = os.environ.get("GAMA_SNIPER_KEY", "")
+    wallet = WALLET.lower()
+    state = load_state()
+    spent = state["spent_eth"]
+    bought = set(a.lower() for a in state["bought"])
+    positions = state["positions"]
+    log(f"DRY_RUN={dry}  wallet={WALLET}  beli di detik {BUY_AT_ELAPSED}  spent={spent:.3f}/{TOTAL_BUDGET_ETH} ETH  posisi terbuka={len(positions)}")
+    if not dry:
+        assert key, "GAMA_SNIPER_KEY belum di-set"
+        assert address_from_key(key).lower() == wallet, "key bukan wallet bot!"
+        bal = rpc_int(rpc("eth_getBalance", [WALLET, "latest"])) / 10**18
+        log(f"Saldo wallet: {bal:.4f} ETH")
+        assert bal >= BUY_ETH + 0.01, "saldo kurang dari 0.3 ETH — isi dulu walletnya"
+    try:
+        trade_fee_bps = u256(eth_call(LAUNCHPAD, SEL_TRADE_FEE), 0)
+    except Exception:
+        trade_fee_bps = 100
+
+    def chain_quote_buy(token, value_wei):
+        data = SEL_QUOTE_BUY_FOR + enc_addr(token) + enc_u256(value_wei) + enc_addr(WALLET)
+        return eth_call(LAUNCHPAD, data)
+
+    def chain_quote_sell(token, amount_wei):
+        data = SEL_QUOTE_SELL + enc_addr(token) + enc_u256(amount_wei)
+        return eth_call(LAUNCHPAD, data)
+
+    def do_buy(t):
+        nonlocal spent
+        addr = t["address"].lower()
+        if addr in bought:
+            return
+        creator = (t.get("creator") or "").lower()
+        if creator in SKIP_CREATORS:
+            log(f"SKIP {t.get('name')} {t['address'][:10]}... (buatan sendiri)")
+            return
+        if spent + BUY_ETH > TOTAL_BUDGET_ETH:
+            log(f"Anggaran habis ({spent:.2f}/{TOTAL_BUDGET_ETH} ETH) — berhenti beli")
+            return
+        elapsed = max(0, int(time.time()) - int(t["created_at"]))
+        if t.get("creator_fee_bps") is None:
+            try:
+                cf = eth_call(LAUNCHPAD, SEL_CREATOR_FEES + enc_addr(t["address"]))
+                t["creator_fee_bps"] = u256(cf, 1)
+            except Exception:
+                t["creator_fee_bps"] = 0
+        try:
+            sn = eth_call(LAUNCHPAD, SEL_SNIPE_TAX + enc_addr(t["address"]) + enc_addr(WALLET))
+            snipe = u256(sn, 0)
+        except Exception:
+            snipe = snipe_bps(elapsed)
+        total_bps = trade_fee_bps + int(t.get("creator_fee_bps") or 0) + snipe
+        exp = quote_buy(float(t["virtual_eth"]), float(t["virtual_token"]), BUY_ETH, total_bps)
+        try:
+            q = chain_quote_buy(t["address"], int(BUY_ETH * 10**18))
+            if u256(q, 0) > 0:
+                exp = u256(q, 0) / 10**18
+        except Exception:
+            pass
+        min_out = int(exp * 0.5)
+        log(f"BELI {t.get('name')} ({t.get('symbol')}) {t['address'][:12]}... elapsed~{elapsed}s pajak~{total_bps/100:.1f}% perkiraan token {exp:,.0f}")
+        if dry:
+            log(f"  [DRY] beli 0.3 ETH, minOut {min_out:,.0f}")
+            bought.add(addr)
+            return
+        try:
+            data = SEL_BUY + enc_addr(t["address"]) + enc_u256(min_out)
+            nonce = rpc_int(rpc("eth_getTransactionCount", [WALLET, "latest"]))
+            gas_price = rpc_int(rpc("eth_gasPrice", []))
+            raw = sign_tx(key, nonce, gas_price, 500_000, LAUNCHPAD, int(BUY_ETH * 10**18), data)
+            h = rpc("eth_sendRawTransaction", [raw])
+            log(f"  buy tx {h} — menunggu...")
+            for _ in range(30):
+                rc = rpc("eth_getTransactionReceipt", [h])
+                if rc:
+                    break
+                time.sleep(1)
+            if not rc or int(rc["status"], 16) != 1:
+                log("  buy GAGAL (revert)")
+                return
+            bal_b = eth_call(t["address"], SEL_BALANCE_OF + enc_addr(WALLET))
+            amt = u256(bal_b, 0) / 10**18
+            spent += BUY_ETH
+            bought.add(addr)
+            positions.append({"token": t["address"], "name": t.get("name"), "amount": amt, "bought_at": int(time.time())})
+            state.update({"spent_eth": spent, "bought": sorted(bought), "positions": positions})
+            save_state(state)
+            log(f"  BELI OK: {amt:,.0f} {t.get('symbol')} (spent {spent:.2f}/{TOTAL_BUDGET_ETH} ETH)")
+        except Exception as e:
+            log(f"  buy error: {e}")
+
+    seen = set()
+    last_created = 0
+    pending = []
+    queued = set()
+    first_poll = True
+    last_block = rpc_int(rpc("eth_blockNumber", []))
+    block_ts = {}
+    while True:
+        # --- deteksi on-chain (UTAMA, ~1 detik): event TokenCreated ---
+        try:
+            latest = rpc_int(rpc("eth_blockNumber", []))
+            if latest > last_block:
+                logs = rpc("eth_getLogs", [{"fromBlock": hex(last_block + 1), "toBlock": hex(latest),
+                                            "address": LAUNCHPAD, "topics": [TOPIC_TOKEN_CREATED]}])
+                for lg in logs:
+                    t = decode_token_created(lg)
+                    addr = t["address"].lower()
+                    if addr in seen:
+                        continue
+                    seen.add(addr)
+                    bnum = int(lg["blockNumber"], 16)
+                    if bnum not in block_ts:
+                        block_ts[bnum] = int(rpc("eth_getBlockByNumber", [hex(bnum), False])["timestamp"], 16)
+                    ts = block_ts[bnum]
+                    t["created_at"] = ts
+                    elapsed = int(time.time()) - ts
+                    if elapsed < BUY_AT_ELAPSED:
+                        if addr not in queued:
+                            queued.add(addr)
+                            pending.append((ts + BUY_AT_ELAPSED, t))
+                            log(f"BARU (chain) {t['name']} ({t['symbol']}) — antre beli di detik {BUY_AT_ELAPSED}")
+                    else:
+                        do_buy(t)
+                last_block = latest
+        except Exception as e:
+            log(f"chain poll gagal: {e}")
+        # --- API sebagai cadangan + data harga jual ---
+        try:
+            toks = fetch_tokens()
+        except Exception as e:
+            log(f"API gagal: {e} — coba lagi")
+            time.sleep(2)
+            continue
+        if first_poll:
+            for t in toks:
+                seen.add(t["address"].lower())
+                last_created = max(last_created, int(t.get("created_at") or 0))
+            first_poll = False
+            log(f"Baseline: {len(seen)} token terbaru sudah ada — hanya beli yang LAUNCH SETELAH ini")
+            time.sleep(POLL_S)
+            continue
+        by_addr = {}
+        for t in toks:
+            by_addr[t["address"].lower()] = t
+            if t["address"].lower() not in seen:
+                seen.add(t["address"].lower())
+                if t.get("created_at", 0) > last_created:
+                    last_created = t["created_at"]
+                    elapsed = max(0, int(time.time()) - int(t["created_at"]))
+                    if elapsed < BUY_AT_ELAPSED:
+                        if t["address"].lower() not in queued:
+                            queued.add(t["address"].lower())
+                            pending.append((int(t["created_at"]) + BUY_AT_ELAPSED, t))
+                            log(f"BARU {t.get('name')} ({t.get('symbol')}) — antre beli di detik {BUY_AT_ELAPSED}")
+                    else:
+                        do_buy(t)
+        now = time.time()
+        ready = [p for p in pending if p[0] <= now]
+        pending = [p for p in pending if p[0] > now]
+        for _, t in ready:
+            fresh = by_addr.get(t["address"].lower())
+            do_buy(fresh if fresh else t)
+        # --- cek posisi: jual jika nilai >= target ---
+        for p in list(positions):
+            t = by_addr.get(p["token"].lower())
+            q = None
+            try:
+                bal_b = eth_call(p["token"], SEL_BALANCE_OF + enc_addr(WALLET))
+                bal = u256(bal_b, 0)
+                qs = chain_quote_sell(p["token"], bal)
+                q = u256(qs, 0) / 10**18
+            except Exception:
+                pass
+            if q is None and t:
+                try:
+                    fee_bps = 100 + int(t.get("creator_fee_bps") or 0)
+                    q = quote_sell(float(t["virtual_eth"]), float(t["virtual_token"]),
+                                   float(t["real_eth"]), p["amount"], fee_bps)
+                except Exception:
+                    continue
+            if q is None or q < SELL_TARGET_ETH:
+                continue
+            log(f"JUAL {p['name']}: nilai ~{q:.3f} ETH >= {SELL_TARGET_ETH} (punya {p['amount']:,.0f})")
+            if dry:
+                log("  [DRY] akan jual semua")
+                continue
+            try:
+                bal_b = eth_call(p["token"], SEL_BALANCE_OF + enc_addr(WALLET))
+                bal = u256(bal_b, 0)
+                min_eth = int(q * 0.95 * 10**18)
+                data = SEL_SELL + enc_addr(p["token"]) + enc_u256(bal) + enc_u256(min_eth)
+                nonce = rpc_int(rpc("eth_getTransactionCount", [WALLET, "latest"]))
+                gas_price = rpc_int(rpc("eth_gasPrice", []))
+                raw = sign_tx(key, nonce, gas_price, 500_000, LAUNCHPAD, 0, data)
+                h = rpc("eth_sendRawTransaction", [raw])
+                rc = None
+                for _ in range(30):
+                    rc = rpc("eth_getTransactionReceipt", [h])
+                    if rc:
+                        break
+                    time.sleep(1)
+                if rc and int(rc["status"], 16) == 1:
+                    log(f"  JUAL OK tx {h[:18]}...")
+                    positions.remove(p)
+                    state["positions"] = positions
+                    save_state(state)
+                else:
+                    log("  jual GAGAL (revert)")
+            except Exception as e:
+                log(f"  sell error: {e}")
+        time.sleep(POLL_S)
+
+if __name__ == "__main__":
+    try:
+        main()
+    except KeyboardInterrupt:
+        print("\nBerhenti (Ctrl+C). State tersimpan di state.json — jalankan lagi untuk lanjut.")
