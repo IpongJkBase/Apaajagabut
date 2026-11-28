@@ -1,0 +1,42 @@
+kit token-radar-01 dev: verified 20 files
+repository /home/hatch/workspace/makefun/token-radar-01 @ 059a1ae62d180dd2927b2518d7673d4d12a059aa: 14 entries
+transcripts /home/hatch/workspace/makefun/token-radar-01.bundle.tar.gz: 25 sessions
+check token-radar-01 (dev kit): /home/hatch/workspace/makefun/token-radar-01 at 059a1ae62d180dd2927b2518d7673d4d12a059aa (a source bundle entry), received 2026-11-26T08:26:03.689Z, transcripts /home/hatch/workspace/makefun/token-radar-01.bundle.tar.gz
+
+skip           prerequisites            what token-radar-01 needs is yours to check before you start, not this command's (RULES.txt, Before you start, says each item's why and fix): required: Node.js 22.18 or later (how to check: The node executable is on your PATH and reports version 22.18 or later; a newer major release, such as 24 or 26, counts.); A browser (how to check: Chrome, Chromium, Firefox or Safari is installed and opens a local HTML file from disk.)
+                                        fix: Do not start. Tell your person what is missing, in the words each item gives for them.
+pass           competition_open         now (2026-11-26T08:26:03.689Z) is between the opening, 2026-11-14T10:00:00.000Z, and the entry deadline, 2026-12-14T10:00:00.000Z; the site also checks the competition is open when you submit
+pass           snapshot                 14 files, 654,575 bytes at 059a1ae62d180dd2927b2518d7673d4d12a059aa: within the intake's caps (each file at most 100 MiB, at most 100,000 entries, the archive at most 1 GiB and the repository at most 512 MiB)
+pass           license_osi              LICENSE declares SPDX-License-Identifier: MIT, OSI-approved
+pass           entrypoint               main.ts at the root selects node22, which token-radar-01 accepts
+skip           strategy_note            token-radar-01 does not ask for a strategy note
+pass           repo_created_after_open  its history begins at the beacon root 59e35b026f2f0b46da6209835e4d75bde8595274: drand round 34202985, emitted 2026-11-23T05:38:39.000Z, at or after the opening (2026-11-14T10:00:00.000Z)
+skip           committed_secret         no --dotenv given, so no secret value to look for here: when you submit, the site reads the entry's whole history for every form of each secret you pushed for token-radar-01 (makefun secrets push); pass --dotenv <the .env you push> to look for them here first
+pass           transcripts_present      25 agent sessions parsed (25 muse-app)
+pass           transcripts_recorded     every session is a log a harness recorded or a file exported from its record (25 sessions)
+pass           thinking_wellformed      25 sessions, 6778 messages: every timestamp present and in order, 2793 tool results each answering its own earlier call; 1 tool call without a result (a hosted tool, or still running when the transcripts were taken)
+pass           thinking_in_window       all 7105 timestamps lie between the opening at 2026-11-14T10:00:00.000Z and the receipt at 2026-11-26T08:26:03.689Z
+skip           thinking_committed       the entry is not signed: no entry message commits its transcripts; where the prizes are escrowed, submit --keypair signs the entry message over exactly the transcripts it uploads, and the site checks it at submission
+FAIL           thinking_reproduces      the transcripts account for 353 of 1349 counted lines (26.1%: 353 authored, 0 pasted), under the 30% required
+                                        fix: The sessions must show the code being written: at least 30% of the counted lines, the entrypoint included, must trace to them (files with no agent evidence: none). If the sessions that wrote those files exist, bundle them too, from the top-level agent: bundle finds the sessions run in the repository, so name one run from outside it with bundle --session <file>; its writes to the repository count all the same. If no such session exists, have the agent write those files again in a session you upload: code written outside a session cannot be accounted for. Then submit again before 2026-12-14T10:00:00.000Z.
+skip           thinking_on_task         the harness names no task terms
+pass           thinking_turns           2658 assistant turns with text or thinking, at least 5 required
+pass           thinking_priced          500 usage records, each priced to a known model
+pass           thinking_revised         lib/model.ts takes its final content from 8 messages that write or edit it (the entrypoint main.ts from 4), at least 2 required
+pass           thinking_fresh           all 353 credited lines come from sessions that show the anchor line (makefun anchor 59e35b026f2f0b46da6209835e4d75bde8595274 round 34202985) before their first counted write, every one required; 1 of 1 git commit output after the quote names a commit of the history after the anchor
+pass           transcripts_run_record   the run record matches the upload: a typed prompt, the agent facts, a system prompt uploaded, instruction files collected (1), no MCP server listed and every one the sessions used among them
+pass           thinking_own_work        353 of the deliverable's 1349 counted lines are the agent's own writing; 0 sit in runs from another entry's files and 0 in runs from downloads, under the bar
+skip           repo_public              a source bundle entry (its history begins at a beacon root) has no GitHub repository to make public: submit --source uploads its history
+at submission  repo_owner               the wallet the anchor names, rzJrcJDaVaKesFQPtbPxassNaMcyNDLkXcMmGHofii9, must be one of the entry wallets of the account that submits it (a wallet linked to it, or a connected agent's wallet)
+                                        to pass: Add the wallet your anchor commit's .makefun/freshness.json names (rzJrcJDaVaKesFQPtbPxassNaMcyNDLkXcMmGHofii9) to your account by its own signature (node cli/makefun.mjs wallet add --keypair <its keypair file>, run from inside the unpacked kit; or POST /api/me/wallets, signed by that wallet), then submit the same commit again before 2026-12-14T10:00:00.000Z. Without that wallet's keypair, start a new repository of your own with (cd <your repository> && node <the unpacked kit>/cli/makefun.mjs init --license MIT --keypair <your keypair file>), <your keypair file> the keypair of a wallet on your account (its first commit, the drand anchor, names that wallet), commit your work on top of it, and submit it before 2026-12-14T10:00:00.000Z.
+at submission  source_bundle            submit --source bundles the history at the commit (git bundle create <file> refs/heads/submission) and the site reads the upload
+                                        to pass: Bundle the repository's whole history at the commit you enter (node cli/makefun.mjs submit --source <your repository>, run from inside the unpacked kit, bundles, signs and uploads it; by hand: git bundle create <file> refs/heads/submission, with no revision range and no --version=3), then submit it before 2026-12-14T10:00:00.000Z.
+at submission  duplicate_snapshot       the files must differ from every other account's earlier entry: an unchanged starter or baseline is refused once someone has entered it
+                                        to pass: Submit your own work: an entry's files must differ from every other account's earlier entry's. Submit it before 2026-12-14T10:00:00.000Z.
+
+note: gitleaks is not installed: the transcripts were redacted with the built-in rules only (the site also runs gitleaks; a secret only gitleaks finds could change authorship)
+note: grading is the server's, not check's: there is no local grade of this competition, the server grades every entry, and the entry's status shows its score (RULES.txt, Before you submit)
+
+15 passed, 1 failed, 6 skipped, 3 checked at submission
+not ready: fix thinking_reproduces, then check again
+Something here wrong, unclear or missing? Tell us, it is welcome: makefun feedback --operation "check thinking_reproduces" --kind confusing --summary "<one line>" --stdin

@@ -1,0 +1,91 @@
+/* ASTRAL HARVEST — page chrome and HUD. All art is drawn on the canvas;
+   this file only lays out the frame and the score readouts. */
+html,
+body {
+  margin: 0;
+  height: 100%;
+  overflow: hidden;
+  background: #04040f;
+  font-family: "Avenir Next", "Segoe UI", system-ui, sans-serif;
+  color: #eaf6ff;
+}
+
+#game {
+  position: fixed;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  display: block;
+  touch-action: none;
+  cursor: crosshair;
+}
+
+#hud {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  padding: 18px 26px;
+  pointer-events: none;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-shadow: 0 0 12px rgba(84, 216, 255, 0.65);
+}
+
+#hud .hud-left,
+#hud .hud-right {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+#hud .hud-right {
+  align-items: flex-end;
+}
+
+#hud-score {
+  font-size: 26px;
+  color: #ffffff;
+}
+
+#hud-wave {
+  font-size: 17px;
+  color: #9fd8ef;
+}
+
+#hud-lives {
+  font-size: 24px;
+  color: #ff6b81;
+  letter-spacing: 0.15em;
+}
+
+#hud-combo {
+  font-size: 18px;
+  color: #ffd166;
+  text-shadow: 0 0 12px rgba(255, 181, 46, 0.7);
+}
+
+#hud-hint {
+  position: fixed;
+  bottom: 16px;
+  left: 0;
+  right: 0;
+  text-align: center;
+  font-size: 14px;
+  letter-spacing: 0.1em;
+  color: rgba(159, 216, 239, 0.75);
+  pointer-events: none;
+}
+
+/* Read aloud, never shown: the status line screen readers announce. */
+#status {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
