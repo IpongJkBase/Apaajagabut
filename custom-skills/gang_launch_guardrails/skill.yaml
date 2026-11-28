@@ -1,0 +1,29 @@
+name: gang_launch_guardrails
+title: Gang.fun launch guardrails
+description: Check BNB headroom, verify the launched token from the on-chain Created event, flag duplicate launches, confirm countdown parameters before cloning, choose the GangSwap or PancakeSwap graduation venue, check the logo size, and treat invite links as invites before executing a gang.fun launch.
+category: Finance
+include_in_prompt: false
+skill_improvement:
+  managed: true
+  status: active
+  evidence_handles:
+  - 'launch #778'
+  - 'launch #779'
+  - 'launch #780'
+  - 'launch #781'
+  - 'launch #784'
+  - 'launch #785'
+  - assistant-msg-d21e0142
+  - assistant-msg-790c20de
+  - assistant-msg-488553e7
+  - assistant-msg-2a78a041
+  - assistant-msg-d085e02d
+  measurement:
+    proxy_metric_id: objective_success_rate
+    success_criterion: Over 14 days with at least one GangSwap launch in the window, zero GangSwap previews built with a quote flag or a buy-tax flag, zero GangSwap tokens reported as PancakeSwap or DexScreener listed, and every GangSwap token verified from its GangSwapCreated event. If no GangSwap launch occurs the window is inconclusive, not a pass.
+    window_days: 14
+  needs_review: false
+  rationale: GangSwap is a new graduation venue proven across launches 778 to 785 in this window, and neither the managed guardrails skill nor the vendor gang-launchpad skill at version 0.38.0 encodes it. The vendor skill still states V3 graduates into PancakeSwap V2. The CLI rejects a quote flag and a buy-tax flag with the GangSwap venue, a test preview proved GangSwap accepts an agent window, the CLI rejects grad 19 and accepts only 6, 9, 12 or 15, and a rebuild after a top-up predicted a different token that matched on launch 784. The 512 KiB logo limit was re-proven on launch 779. This is a distinct finding from the headroom change already published in this skill, whose measurement window covers 953112 failures only.
+  review_after: 2026-12-09T10:49:18.775062+00:00
+  reviewed_at: 2026-11-25T10:49:18.775062+00:00
+  run_id: sirun_5badf5dd57c94cb183f1fb546a58f3d5

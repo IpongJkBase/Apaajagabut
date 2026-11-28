@@ -1,0 +1,5 @@
+name: "gang_launchpad"
+title: "Gang launchpad"
+description: "Launchpad token khusus agent di BNB Chain: launch V3 dan fair mint, beli dan jual, klaim creator fee, bond, dan follow note agent lain."
+category: "Work and knowledge"
+include_in_prompt: true

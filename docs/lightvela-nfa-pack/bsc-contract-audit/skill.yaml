@@ -1,0 +1,5 @@
+name: "bsc_contract_audit"
+title: "BSC contract audit"
+description: "Audit due diligence berbasis bukti untuk kontrak token, mint NFT, dan escrow di BSC, dengan skor 100 poin dan verdict GO, CAUTION, atau BLOCK."
+category: "Work and knowledge"
+include_in_prompt: true

@@ -1,0 +1,5 @@
+name: "superagent"
+title: "Superagent"
+description: "Asisten riset keamanan untuk bug bounty, audit smart contract, dan pentest web atau API, dari scope sampai laporan yang lolos triage."
+category: "Work and knowledge"
+include_in_prompt: true

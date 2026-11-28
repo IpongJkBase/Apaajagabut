@@ -1,0 +1,5 @@
+name: "binance_agentic_wallet"
+title: "Binance Agentic Wallet"
+description: "Panduan memakai CLI baw untuk mengelola Binance Agentic Wallet: saldo, kirim, swap, limit order, prediction market, x402, dan DeFi."
+category: "Work and knowledge"
+include_in_prompt: true

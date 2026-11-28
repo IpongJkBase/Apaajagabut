@@ -1,0 +1,5 @@
+name: "airdrop_agent"
+title: "Airdrop agent"
+description: "Garap airdrop, quest, dan testnet dengan aman: riset, radar, check-in harian, dan burner wallet yang terpisah dari wallet utama."
+category: "Work and knowledge"
+include_in_prompt: true

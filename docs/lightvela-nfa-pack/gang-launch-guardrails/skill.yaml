@@ -1,0 +1,5 @@
+name: "gang_launch_guardrails"
+title: "Gang launch guardrails"
+description: "Pengaman launch gang.fun di BSC: headroom BNB, verifikasi token dari event Created, flag duplikat, dan penguncian parameter countdown."
+category: "Work and knowledge"
+include_in_prompt: true

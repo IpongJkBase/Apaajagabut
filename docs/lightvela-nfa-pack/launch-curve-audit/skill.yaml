@@ -1,0 +1,5 @@
+name: "launch_curve_audit"
+title: "Launch curve audit"
+description: "Audit mekanisme launch berbasis curve di BSC: model harga, invariant, serangan adversary, dan verdict SHIP, HOLD, atau BLOCK."
+category: "Work and knowledge"
+include_in_prompt: true

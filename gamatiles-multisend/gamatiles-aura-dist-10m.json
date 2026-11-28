@@ -1,0 +1,6002 @@
+[
+ {
+  "rank": 1,
+  "address": "0x1b9ab52a05291fc4cde094f07526ef4f3e0c2d44",
+  "pnl": 2749.1295213358567,
+  "aura": 10000
+ },
+ {
+  "rank": 2,
+  "address": "0xdd4bb9e01b80b71addba6bf4b15c6673fdb23d71",
+  "pnl": 1359.2393300605702,
+  "aura": 10000
+ },
+ {
+  "rank": 3,
+  "address": "0xfc67a3797c03b55af2f10a5707ef4afc3e8373f6",
+  "pnl": 790.208279527364,
+  "aura": 10000
+ },
+ {
+  "rank": 4,
+  "address": "0x51bbbc211194ddac9bbf3f83e855338835b07cfe",
+  "pnl": 701.4433835988177,
+  "aura": 10000
+ },
+ {
+  "rank": 5,
+  "address": "0xca703c406db638a8d27678071365f90b00180368",
+  "pnl": 630.3491821651237,
+  "aura": 10000
+ },
+ {
+  "rank": 6,
+  "address": "0x6d900d733333688881462693dfa2b602f90ff72b",
+  "pnl": 506.2530181996101,
+  "aura": 10000
+ },
+ {
+  "rank": 7,
+  "address": "0x97b99ff519dc6acedce32bbc28a22afe27fbdd05",
+  "pnl": 483.42904925382345,
+  "aura": 10000
+ },
+ {
+  "rank": 8,
+  "address": "0x282f56797e5a00a485e277be8af81f93990e8eba",
+  "pnl": 387.80639235944955,
+  "aura": 10000
+ },
+ {
+  "rank": 9,
+  "address": "0x5b735b4f8a18f8f460039235025d70f00e696269",
+  "pnl": 260.80632761753265,
+  "aura": 10000
+ },
+ {
+  "rank": 10,
+  "address": "0xa92895b849164ac28dbf18c48f844a852a82b918",
+  "pnl": 241.77693380857477,
+  "aura": 10000
+ },
+ {
+  "rank": 11,
+  "address": "0x09adcc57149ca9653f68abf7754cb3d8efe03787",
+  "pnl": 235.31368585892412,
+  "aura": 10000
+ },
+ {
+  "rank": 12,
+  "address": "0x621a233bc5b2c0df428e7d2f86120895d0cfc895",
+  "pnl": 216.89598425723972,
+  "aura": 10000
+ },
+ {
+  "rank": 13,
+  "address": "0xb8d61b1fe18209fe522d6c0daf0900bfd7f20f15",
+  "pnl": 208.36231523604786,
+  "aura": 10000
+ },
+ {
+  "rank": 14,
+  "address": "0x277d976de6c9db3f0db3ad2fb9ecaf3581df84ff",
+  "pnl": 179.83187380603152,
+  "aura": 10000
+ },
+ {
+  "rank": 15,
+  "address": "0xaec9a5610f593326bb0fd5726200d06621ca1aad",
+  "pnl": 173.92348106907767,
+  "aura": 10000
+ },
+ {
+  "rank": 16,
+  "address": "0xc92df8bc1620f898ae4c06ba406c1ec80fe5e98b",
+  "pnl": 168.0588384058819,
+  "aura": 10000
+ },
+ {
+  "rank": 17,
+  "address": "0x902b0b7a445bf9911d10b559c4c0d777541bbcda",
+  "pnl": 166.07047457620433,
+  "aura": 10000
+ },
+ {
+  "rank": 18,
+  "address": "0xbca99552566ad60df749877cf381e5359a4c6827",
+  "pnl": 162.32038093246732,
+  "aura": 10000
+ },
+ {
+  "rank": 19,
+  "address": "0x91981d448c78b278ca00bd9bdf3da9207367cc4a",
+  "pnl": 147.61467162605624,
+  "aura": 10000
+ },
+ {
+  "rank": 20,
+  "address": "0xeafb3cd5c117777ec852ce681966379b9fbee3bd",
+  "pnl": 134.31461094027776,
+  "aura": 10000
+ },
+ {
+  "rank": 21,
+  "address": "0x587f1560ae36208709a03ad261a095abf267b027",
+  "pnl": 130.74036755330619,
+  "aura": 10000
+ },
+ {
+  "rank": 22,
+  "address": "0xa5f523af0d26a3bfed3955fd6648a092c53982fb",
+  "pnl": 129.93108443950305,
+  "aura": 10000
+ },
+ {
+  "rank": 23,
+  "address": "0xbeef54577f15f5ad20d055872f52440cb859529e",
+  "pnl": 125.81641939903935,
+  "aura": 10000
+ },
+ {
+  "rank": 24,
+  "address": "0x8bbc6d0cab43d1bb032df0b9be679ab301842733",
+  "pnl": 124.54850799744396,
+  "aura": 10000
+ },
+ {
+  "rank": 25,
+  "address": "0xb1f97b2d7785d44a6a14c7ab15010bb02f26796c",
+  "pnl": 121.68926664467251,
+  "aura": 10000
+ },
+ {
+  "rank": 26,
+  "address": "0xb7169b0272d68bc8914a5f8d52716537cb110105",
+  "pnl": 118.99052209636648,
+  "aura": 10000
+ },
+ {
+  "rank": 27,
+  "address": "0x8890c04a5f7fabc6bc4579d3cd08a1fcbcb8ec25",
+  "pnl": 116.08762105591958,
+  "aura": 10000
+ },
+ {
+  "rank": 28,
+  "address": "0x41bee80ad61f74499aa855c0583fa7a337e788d1",
+  "pnl": 113.01241732344302,
+  "aura": 10000
+ },
+ {
+  "rank": 29,
+  "address": "0x2263a881fcd69dfa7bc67bb78b8642f862aace7e",
+  "pnl": 112.0247514234022,
+  "aura": 10000
+ },
+ {
+  "rank": 30,
+  "address": "0x0a5dc990a39620dd0f17df2569c8ebcf66b7f3a3",
+  "pnl": 110.34982537965911,
+  "aura": 10000
+ },
+ {
+  "rank": 31,
+  "address": "0x795389054a650f82a96c7d555432c8cfa6a7ce82",
+  "pnl": 109.79353247441496,
+  "aura": 10000
+ },
+ {
+  "rank": 32,
+  "address": "0xbb996b581956e7adf06268f4176e22d417d12362",
+  "pnl": 108.56866972580153,
+  "aura": 10000
+ },
+ {
+  "rank": 33,
+  "address": "0x44fa05f0b93600a07c500c72cccf268e1e2f96e1",
+  "pnl": 108.41013372768144,
+  "aura": 10000
+ },
+ {
+  "rank": 34,
+  "address": "0xeab743d584e4cef8e774b066329253339dd04e92",
+  "pnl": 108.13031888249341,
+  "aura": 10000
+ },
+ {
+  "rank": 35,
+  "address": "0x2ac113d6890cf550fd9c5bd75d0810c939a31d53",
+  "pnl": 107.5642256019438,
+  "aura": 10000
+ },
+ {
+  "rank": 36,
+  "address": "0xeac1db32a3ea3be954bfd70424ad307cec424ad6",
+  "pnl": 106.4594347694993,
+  "aura": 10000
+ },
+ {
+  "rank": 37,
+  "address": "0x6e89540ead06bc3236260454cfd0f4e28143d357",
+  "pnl": 105.84698496406305,
+  "aura": 10000
+ },
+ {
+  "rank": 38,
+  "address": "0x6ac2897d6c48df5fa042d437fa55f469a8720a1f",
+  "pnl": 105.30878880427893,
+  "aura": 10000
+ },
+ {
+  "rank": 39,
+  "address": "0x768430c65fae8da1ea541d05ec1aa94ba8917bde",
+  "pnl": 103.03903841468137,
+  "aura": 10000
+ },
+ {
+  "rank": 40,
+  "address": "0x95280fba4aa75a8bdf738158badb08638583c9d3",
+  "pnl": 99.56119084917745,
+  "aura": 10000
+ },
+ {
+  "rank": 41,
+  "address": "0x0bf6af64903f8627d557ffb6d8d4d93019e9bbdb",
+  "pnl": 99.54797535120204,
+  "aura": 10000
+ },
+ {
+  "rank": 42,
+  "address": "0xdc286dff73efb23f7cb4333d5b748538b047faeb",
+  "pnl": 97.37275723578574,
+  "aura": 10000
+ },
+ {
+  "rank": 43,
+  "address": "0x5b3bf019c75962a54317734c8a85a4a74b74fd8a",
+  "pnl": 95.46198241951349,
+  "aura": 10000
+ },
+ {
+  "rank": 44,
+  "address": "0x81301eee97179b6abf61f69e9c2a22eeedf14640",
+  "pnl": 93.70456889359906,
+  "aura": 10000
+ },
+ {
+  "rank": 45,
+  "address": "0xce7b6cca3d66f504c4df04e3ccfb51a70e4e6673",
+  "pnl": 92.61926842759429,
+  "aura": 10000
+ },
+ {
+  "rank": 46,
+  "address": "0x9d20b4f73c4fdebc749a00f29c30c362b24d4468",
+  "pnl": 90.58082453778438,
+  "aura": 10000
+ },
+ {
+  "rank": 47,
+  "address": "0x4f2ddb411927d68f262617699f0ab48b13730c24",
+  "pnl": 90.39020792378243,
+  "aura": 10000
+ },
+ {
+  "rank": 48,
+  "address": "0xca929dd0982bed0dca52e5dd0569beadc74eadd2",
+  "pnl": 89.93317960394774,
+  "aura": 10000
+ },
+ {
+  "rank": 49,
+  "address": "0x191c366116c339da6a81f9a2be86b44d6713c327",
+  "pnl": 89.22189426148428,
+  "aura": 10000
+ },
+ {
+  "rank": 50,
+  "address": "0xdf6df3b663e102cc3211de4cd308520ef540a33e",
+  "pnl": 89.04151576396913,
+  "aura": 10000
+ },
+ {
+  "rank": 51,
+  "address": "0x18b27f5c283c1006775bea9cc0c914399864d349",
+  "pnl": 88.646126651381,
+  "aura": 10000
+ },
+ {
+  "rank": 52,
+  "address": "0xa08865e73b23dd37f00af278df481aa3b689aeff",
+  "pnl": 87.76799055537933,
+  "aura": 10000
+ },
+ {
+  "rank": 53,
+  "address": "0xa56de161f311a6bbfa131d648524cc1d584fdb4f",
+  "pnl": 85.5610594231064,
+  "aura": 10000
+ },
+ {
+  "rank": 54,
+  "address": "0xa5d7d52c639a287d1a4b8e00a6b0ee7d2535e801",
+  "pnl": 81.63604975434686,
+  "aura": 10000
+ },
+ {
+  "rank": 55,
+  "address": "0x98d3f128dfdd33a5a8dd66ee066f508d0d07bd1f",
+  "pnl": 81.61800610343543,
+  "aura": 10000
+ },
+ {
+  "rank": 56,
+  "address": "0x1fcf713d299037bb20c56d1f43e740b6b7ff6667",
+  "pnl": 80.84610514334003,
+  "aura": 10000
+ },
+ {
+  "rank": 57,
+  "address": "0xb4b234406254d797d4c99ee48530fd84d6d1319a",
+  "pnl": 79.28624559733848,
+  "aura": 10000
+ },
+ {
+  "rank": 58,
+  "address": "0x259c509e7684758ca9f6bc3638cd186540e8f357",
+  "pnl": 78.98682349741743,
+  "aura": 10000
+ },
+ {
+  "rank": 59,
+  "address": "0xbc0f85275613facb31773b5d8b44c803cdeca06e",
+  "pnl": 78.08578381163508,
+  "aura": 10000
+ },
+ {
+  "rank": 60,
+  "address": "0xc42260657b2e157362cd9138155a10178bfaba23",
+  "pnl": 77.96813185935599,
+  "aura": 10000
+ },
+ {
+  "rank": 61,
+  "address": "0x8b8c7ba589659d3b33ebca00b28ec6a8cc93fe9b",
+  "pnl": 77.84547773619438,
+  "aura": 10000
+ },
+ {
+  "rank": 62,
+  "address": "0x39587d13614d15e73ca705796907361db1e33392",
+  "pnl": 77.7855605420427,
+  "aura": 10000
+ },
+ {
+  "rank": 63,
+  "address": "0xd9958d3953f80ab2404fcab27e54324fcaa7a52e",
+  "pnl": 76.28595720389062,
+  "aura": 10000
+ },
+ {
+  "rank": 64,
+  "address": "0xf8f5af3c759ef3ebed83fbe971b2a233f51e517c",
+  "pnl": 75.95167606695765,
+  "aura": 10000
+ },
+ {
+  "rank": 65,
+  "address": "0xc524c05db3adbc1d8fd92aed97166759f8b7f8e3",
+  "pnl": 75.37966987736571,
+  "aura": 10000
+ },
+ {
+  "rank": 66,
+  "address": "0x8fe50f97033ee34c3dfe99c77a22face07971b98",
+  "pnl": 73.86433380043437,
+  "aura": 10000
+ },
+ {
+  "rank": 67,
+  "address": "0xf2a5303e6f73105848a3cdab4b06748e5c38cc4d",
+  "pnl": 73.51679085188559,
+  "aura": 10000
+ },
+ {
+  "rank": 68,
+  "address": "0x744f2936d802c0095875768c1b3f75741b22676f",
+  "pnl": 71.9102228224982,
+  "aura": 10000
+ },
+ {
+  "rank": 69,
+  "address": "0xc477aee0836e7d6cc031a032bf4041e40e3b05bd",
+  "pnl": 71.6882848447992,
+  "aura": 10000
+ },
+ {
+  "rank": 70,
+  "address": "0xd6f2d312a626ee57013496d6b34d0900568aa092",
+  "pnl": 68.2589775888527,
+  "aura": 10000
+ },
+ {
+  "rank": 71,
+  "address": "0x7d4106bb31f54f5bed43db7249d9573b19b81c32",
+  "pnl": 67.89308094574243,
+  "aura": 10000
+ },
+ {
+  "rank": 72,
+  "address": "0xe19234f4c340c4b7beb4b3e5841618fcb9921fd0",
+  "pnl": 67.73879631362375,
+  "aura": 10000
+ },
+ {
+  "rank": 73,
+  "address": "0x8661197a5255d70af95cd7e72b4e837f36faca08",
+  "pnl": 65.799674774077,
+  "aura": 10000
+ },
+ {
+  "rank": 74,
+  "address": "0x2dcc142c15399deb11b529ffbbf2e070da0501c0",
+  "pnl": 64.7300373176573,
+  "aura": 10000
+ },
+ {
+  "rank": 75,
+  "address": "0x01715dc75bfc54600801b3724bbca51a73b14c19",
+  "pnl": 63.7833865257696,
+  "aura": 10000
+ },
+ {
+  "rank": 76,
+  "address": "0x13dcf233246eac1be4b858e99d89d06ab9e79fe7",
+  "pnl": 63.590368039451846,
+  "aura": 10000
+ },
+ {
+  "rank": 77,
+  "address": "0x850c20c9d00d07819bfde8ac5a8279ee180c6160",
+  "pnl": 60.0490693603437,
+  "aura": 10000
+ },
+ {
+  "rank": 78,
+  "address": "0x6246b02e4db936fa01d0f9bae00f9642fdbbb861",
+  "pnl": 58.80368834021191,
+  "aura": 10000
+ },
+ {
+  "rank": 79,
+  "address": "0x104adf97f1b6d34186a57c0aff207e6a218d3b26",
+  "pnl": 57.50592669939925,
+  "aura": 10000
+ },
+ {
+  "rank": 80,
+  "address": "0x858471354993737eaf2d2c3df4f06e6dca54270d",
+  "pnl": 57.35062403666839,
+  "aura": 10000
+ },
+ {
+  "rank": 81,
+  "address": "0x4402aa9f0a754101b9e58a5608a31b85d7ad5275",
+  "pnl": 56.53573653033717,
+  "aura": 10000
+ },
+ {
+  "rank": 82,
+  "address": "0x78549cae1ea4f99e08a8d1832bcd2ce06fe26b93",
+  "pnl": 56.105780634333115,
+  "aura": 10000
+ },
+ {
+  "rank": 83,
+  "address": "0x93d8a4155e7f9d5fd64d9ec93c969b3837f810ed",
+  "pnl": 54.63653755116398,
+  "aura": 10000
+ },
+ {
+  "rank": 84,
+  "address": "0x02e13abf9e7ce871c0dc8541d5573cfe27d51bb8",
+  "pnl": 54.218674018080485,
+  "aura": 10000
+ },
+ {
+  "rank": 85,
+  "address": "0xf6ebff694195fed785cd7da8cbde173a6229385f",
+  "pnl": 53.798937136680514,
+  "aura": 10000
+ },
+ {
+  "rank": 86,
+  "address": "0x61de3bafb84ee7640c1645aacfe80c105384b79f",
+  "pnl": 53.698339619624676,
+  "aura": 10000
+ },
+ {
+  "rank": 87,
+  "address": "0x5a5ffb3ed8695daed88015904a488bbb059488e8",
+  "pnl": 53.23937282433934,
+  "aura": 10000
+ },
+ {
+  "rank": 88,
+  "address": "0xf40f8ad8abc76373a6e75937e05828515dbcd440",
+  "pnl": 52.42978923244718,
+  "aura": 10000
+ },
+ {
+  "rank": 89,
+  "address": "0xfa3be3bebfb42fadfa39753c83d3aa045f299650",
+  "pnl": 51.60612721212247,
+  "aura": 10000
+ },
+ {
+  "rank": 90,
+  "address": "0x5481708e5f722c9030c452976cf2e8f34533e497",
+  "pnl": 51.29367621409394,
+  "aura": 10000
+ },
+ {
+  "rank": 91,
+  "address": "0x1fdcc98925d68f7672cc5b19afa1360aca54e5f1",
+  "pnl": 49.74881551342999,
+  "aura": 10000
+ },
+ {
+  "rank": 92,
+  "address": "0x50f59f966d1354f887858ea8c6c4a438548609c3",
+  "pnl": 49.597185621597234,
+  "aura": 10000
+ },
+ {
+  "rank": 93,
+  "address": "0xabee1b0ec0fc342d7162caa8a137dbe51289045d",
+  "pnl": 48.97616762350975,
+  "aura": 10000
+ },
+ {
+  "rank": 94,
+  "address": "0x97483983da164aa0a8af72aa42cdb15097042571",
+  "pnl": 48.465056621353575,
+  "aura": 10000
+ },
+ {
+  "rank": 95,
+  "address": "0x58eb2e465e5917202164de8d08d88c8f689cccc6",
+  "pnl": 47.281807861865985,
+  "aura": 10000
+ },
+ {
+  "rank": 96,
+  "address": "0x1f689f45063051aee5a848fb1b4016136af14cde",
+  "pnl": 46.87255663292102,
+  "aura": 10000
+ },
+ {
+  "rank": 97,
+  "address": "0xb218cf732155003877092d595ef520b59fa64de4",
+  "pnl": 46.813703551311875,
+  "aura": 10000
+ },
+ {
+  "rank": 98,
+  "address": "0x38b8c45f2f90fcf26eeebcee0ed15307e2c94246",
+  "pnl": 46.58198605819969,
+  "aura": 10000
+ },
+ {
+  "rank": 99,
+  "address": "0x4764577c45acf13b8e094e62a7d2fb9279bcb816",
+  "pnl": 46.032469036809346,
+  "aura": 10000
+ },
+ {
+  "rank": 100,
+  "address": "0xd3d2ef65761227db83d0ab4fda01bedfad02c066",
+  "pnl": 45.7220759219002,
+  "aura": 10000
+ },
+ {
+  "rank": 101,
+  "address": "0xd39dba10e22e0721f724346b33ebe212d2f0b31d",
+  "pnl": 45.67044507777178,
+  "aura": 10000
+ },
+ {
+  "rank": 102,
+  "address": "0xb6e3cc0df0989739dfc5e283b9ec5aecac80c186",
+  "pnl": 43.46466109957201,
+  "aura": 10000
+ },
+ {
+  "rank": 103,
+  "address": "0x16b5fc686b9989ba933d13c7018e1f3c1b7e0510",
+  "pnl": 43.39098993634214,
+  "aura": 10000
+ },
+ {
+  "rank": 104,
+  "address": "0x77c2df4fa32303c1e21afd90fa5b094e52fb15ff",
+  "pnl": 41.942435162640024,
+  "aura": 10000
+ },
+ {
+  "rank": 105,
+  "address": "0x00b464e77b225dc13972972263ae00d1959d4904",
+  "pnl": 40.212345511594734,
+  "aura": 10000
+ },
+ {
+  "rank": 106,
+  "address": "0x7453040daf41ba013eb292d61a9b5839675d7e01",
+  "pnl": 39.35467143126394,
+  "aura": 10000
+ },
+ {
+  "rank": 107,
+  "address": "0x580f20197b6e8bdf306bf2cc085aae1f309c5dff",
+  "pnl": 38.60799912047407,
+  "aura": 10000
+ },
+ {
+  "rank": 108,
+  "address": "0x2e0fd2aa9a151acce8c0686baea6cb1a0fece2d5",
+  "pnl": 37.4289514237558,
+  "aura": 10000
+ },
+ {
+  "rank": 109,
+  "address": "0x161fa9e17b3c914135e56f110146d25f3a90aab7",
+  "pnl": 36.55782375429095,
+  "aura": 10000
+ },
+ {
+  "rank": 110,
+  "address": "0x1112b8c161119d4f866e4c21bacf0eeb3a1c91d9",
+  "pnl": 36.085439816243664,
+  "aura": 10000
+ },
+ {
+  "rank": 111,
+  "address": "0xb892bbd40043ab7435cb07b058ee3df07359aa04",
+  "pnl": 35.640816035970836,
+  "aura": 10000
+ },
+ {
+  "rank": 112,
+  "address": "0x8438c1bf667c6076ba538c3f0108a637860c9ac0",
+  "pnl": 34.43265372856436,
+  "aura": 10000
+ },
+ {
+  "rank": 113,
+  "address": "0xc549ddfca22d8b90605e64fd8d1653993699c7ae",
+  "pnl": 34.131634720271535,
+  "aura": 10000
+ },
+ {
+  "rank": 114,
+  "address": "0x85551a893e2aa4ac44dbe38adafa916a6f5f48ec",
+  "pnl": 33.57914488178347,
+  "aura": 10000
+ },
+ {
+  "rank": 115,
+  "address": "0x3195c3f94154364e897711e501e104f40d8e23fb",
+  "pnl": 32.36591868608797,
+  "aura": 10000
+ },
+ {
+  "rank": 116,
+  "address": "0xb5431a71f9d783a923d060f93ceec910c2cac733",
+  "pnl": 31.88447471374494,
+  "aura": 10000
+ },
+ {
+  "rank": 117,
+  "address": "0x0ad32c032d184537422c03d0b61fa63d6cc3fec8",
+  "pnl": 31.66744484595037,
+  "aura": 10000
+ },
+ {
+  "rank": 118,
+  "address": "0xae32841ba13b1880dc7bbfe75e6a29f1ab08ea87",
+  "pnl": 31.224160288362373,
+  "aura": 10000
+ },
+ {
+  "rank": 119,
+  "address": "0x20aeceee0aee62c6d7001e98f12825cac5256408",
+  "pnl": 31.130886302331465,
+  "aura": 10000
+ },
+ {
+  "rank": 120,
+  "address": "0x31100ed34d1b701fc6f6d0bb08ca419f378cf54f",
+  "pnl": 29.399891510896932,
+  "aura": 10000
+ },
+ {
+  "rank": 121,
+  "address": "0x44d88503aa93d8972e6276bce99a8dead983678b",
+  "pnl": 29.385134946183815,
+  "aura": 10000
+ },
+ {
+  "rank": 122,
+  "address": "0x05d89702ad4b1c8b816e658ec40b148342c614d4",
+  "pnl": 29.242990598267404,
+  "aura": 10000
+ },
+ {
+  "rank": 123,
+  "address": "0x39fc5f065f0970bb3838882ba48c7c8ce03d3083",
+  "pnl": 28.747448551831415,
+  "aura": 10000
+ },
+ {
+  "rank": 124,
+  "address": "0xe87794c73f8e19773b645f6902d8138b051b2042",
+  "pnl": 28.04344560156482,
+  "aura": 10000
+ },
+ {
+  "rank": 125,
+  "address": "0x8eb8c01ecd44d7819710cd92e576695014f79f2a",
+  "pnl": 27.995072465810477,
+  "aura": 10000
+ },
+ {
+  "rank": 126,
+  "address": "0x6f8cc98e272cc4be4aa3ffa8c5c986ace1f1b35d",
+  "pnl": 26.943232052583326,
+  "aura": 10000
+ },
+ {
+  "rank": 127,
+  "address": "0xec791567fede6feed862b788e207c52df3b7c96c",
+  "pnl": 26.17214656316626,
+  "aura": 10000
+ },
+ {
+  "rank": 128,
+  "address": "0xaf53878bfc9c00e37202dd47090fd36d353d7745",
+  "pnl": 25.875685807701363,
+  "aura": 10000
+ },
+ {
+  "rank": 129,
+  "address": "0xd38ace2fe09acb4bce75d8791ad96a114fa5a8c6",
+  "pnl": 25.177398309918487,
+  "aura": 10000
+ },
+ {
+  "rank": 130,
+  "address": "0x01f53ba8f135d45f00022f771d69f76c3b1e59aa",
+  "pnl": 24.484548191867077,
+  "aura": 10000
+ },
+ {
+  "rank": 131,
+  "address": "0xf25af5572b696c979fe5ab8f5837f2d79c7adb73",
+  "pnl": 24.184771115810943,
+  "aura": 10000
+ },
+ {
+  "rank": 132,
+  "address": "0x833e7f08673bf9910fc48676aa8b50fe16d21258",
+  "pnl": 23.791857259165806,
+  "aura": 10000
+ },
+ {
+  "rank": 133,
+  "address": "0x555b9d8c489a8194f369a75e45cfe3de20ac486d",
+  "pnl": 23.619882439910157,
+  "aura": 10000
+ },
+ {
+  "rank": 134,
+  "address": "0x97bb9940167ff5c63be844b9fc37b211b913bd0e",
+  "pnl": 22.826490066584636,
+  "aura": 10000
+ },
+ {
+  "rank": 135,
+  "address": "0xf529edcd724c79a590ce346baf40e9fa223527b0",
+  "pnl": 22.7841004645161,
+  "aura": 10000
+ },
+ {
+  "rank": 136,
+  "address": "0xb41279d425591d6ee54fa635312e50d0513d64c6",
+  "pnl": 22.60244163464102,
+  "aura": 10000
+ },
+ {
+  "rank": 137,
+  "address": "0xe410f69abdb3e4eba562944031ef94487ceb9fd5",
+  "pnl": 22.479819851805367,
+  "aura": 10000
+ },
+ {
+  "rank": 138,
+  "address": "0x599201864d919c85f02ee533d1b00dc9e847dd1e",
+  "pnl": 21.742587966348246,
+  "aura": 10000
+ },
+ {
+  "rank": 139,
+  "address": "0x51d2117c454af0b8c808ca14c7578f896fd372fc",
+  "pnl": 21.730950463389252,
+  "aura": 10000
+ },
+ {
+  "rank": 140,
+  "address": "0x0eadac0db4f05790ac24777735179204cfc9e238",
+  "pnl": 21.55065149688345,
+  "aura": 10000
+ },
+ {
+  "rank": 141,
+  "address": "0x00003badae9304577e3fefccf009d72165fb7777",
+  "pnl": 21.529771132555034,
+  "aura": 10000
+ },
+ {
+  "rank": 142,
+  "address": "0xe16b5c27d43a3a8d0ef70e3ee69919fc8c486bc2",
+  "pnl": 21.506422620731904,
+  "aura": 10000
+ },
+ {
+  "rank": 143,
+  "address": "0x09d19b33a57bbc7d288c57e338a7861c7f1ee9f2",
+  "pnl": 21.497993333627225,
+  "aura": 10000
+ },
+ {
+  "rank": 144,
+  "address": "0x86010b858966a44a70e5d0b8a0a20af31385e315",
+  "pnl": 21.092986573310043,
+  "aura": 10000
+ },
+ {
+  "rank": 145,
+  "address": "0xd750af704872303b365becff56ae570f7434c68a",
+  "pnl": 20.77332552384476,
+  "aura": 10000
+ },
+ {
+  "rank": 146,
+  "address": "0x412d2c12af9c66496a82ab7786174415480ab88b",
+  "pnl": 20.497515884369435,
+  "aura": 10000
+ },
+ {
+  "rank": 147,
+  "address": "0x9c3a6cb770f86294ec3c694ec7dad1056544ff07",
+  "pnl": 20.373973252315224,
+  "aura": 10000
+ },
+ {
+  "rank": 148,
+  "address": "0x218d54ddee5882d4b1b5051dabdaabb37cb6889f",
+  "pnl": 20.149457159669982,
+  "aura": 10000
+ },
+ {
+  "rank": 149,
+  "address": "0x1622cc01ac7ae0307c87f47bed1f75b42126daab",
+  "pnl": 19.941410331967642,
+  "aura": 10000
+ },
+ {
+  "rank": 150,
+  "address": "0x9570c34e680f0badeee450979e358f9adbfbc3d0",
+  "pnl": 19.383823434206164,
+  "aura": 10000
+ },
+ {
+  "rank": 151,
+  "address": "0xd4cf6cb27522fbb719177f6bd90f0cf9d89899cd",
+  "pnl": 19.157677369515607,
+  "aura": 10000
+ },
+ {
+  "rank": 152,
+  "address": "0x0df717edba43a9e3bfe6e6f69f2d2137040fe1b4",
+  "pnl": 18.884485207553016,
+  "aura": 10000
+ },
+ {
+  "rank": 153,
+  "address": "0x810f3195b215440ec77d18751a519384dcf5681b",
+  "pnl": 18.883122756290447,
+  "aura": 10000
+ },
+ {
+  "rank": 154,
+  "address": "0xaee029ea33f2a6b942d171c8f750be276b4feef7",
+  "pnl": 18.728094156536972,
+  "aura": 10000
+ },
+ {
+  "rank": 155,
+  "address": "0x7d9eeb6883b3f649bf17beb4bb108c578a65bcca",
+  "pnl": 18.705981463553183,
+  "aura": 10000
+ },
+ {
+  "rank": 156,
+  "address": "0x1e4e0d17c7815bf7302def9a1d743f9534311e46",
+  "pnl": 18.33859116024884,
+  "aura": 10000
+ },
+ {
+  "rank": 157,
+  "address": "0x00e39304c139ebc5b03576da1359eb2ecff07e75",
+  "pnl": 17.98771356636543,
+  "aura": 10000
+ },
+ {
+  "rank": 158,
+  "address": "0x71d2beb6f3575b0cbf435e2fd4e13070a62b5100",
+  "pnl": 17.960808686256147,
+  "aura": 10000
+ },
+ {
+  "rank": 159,
+  "address": "0x41afabeba7d10bfe105b9ae31efe7913337a8674",
+  "pnl": 17.9227762462973,
+  "aura": 10000
+ },
+ {
+  "rank": 160,
+  "address": "0xb780c4c3c83696ac8e5c9fd974a7a111184d4eab",
+  "pnl": 17.75406044054579,
+  "aura": 10000
+ },
+ {
+  "rank": 161,
+  "address": "0xe58ff9a8243093a9a90e59eda922a52924709b75",
+  "pnl": 17.737875907028307,
+  "aura": 10000
+ },
+ {
+  "rank": 162,
+  "address": "0x56ed2b67ad5cd42c057f0f2906ac74daeb06fb79",
+  "pnl": 17.434728831793233,
+  "aura": 10000
+ },
+ {
+  "rank": 163,
+  "address": "0xc5b36c16f561ace9bdcf54ce813e535e30fbf29e",
+  "pnl": 17.270178858092933,
+  "aura": 10000
+ },
+ {
+  "rank": 164,
+  "address": "0x0fc04157a237e80857b4e660c11e1b2e14b82780",
+  "pnl": 17.23260120374434,
+  "aura": 10000
+ },
+ {
+  "rank": 165,
+  "address": "0x7f7c5218c941253a6b1baf6a1c4eea2e50ae9e2f",
+  "pnl": 17.21530807516436,
+  "aura": 10000
+ },
+ {
+  "rank": 166,
+  "address": "0xf53d04d869e9108f882dbb1e0858624521989221",
+  "pnl": 17.178582220744694,
+  "aura": 10000
+ },
+ {
+  "rank": 167,
+  "address": "0xc7c46e52cb67bd0dea5c9fd80237e3414afcbab7",
+  "pnl": 16.997407956904183,
+  "aura": 10000
+ },
+ {
+  "rank": 168,
+  "address": "0x2d13cfa83c6d35b630086df235f49f109135bb34",
+  "pnl": 16.964450256192617,
+  "aura": 10000
+ },
+ {
+  "rank": 169,
+  "address": "0xd454dd6e2dca8bdde20785d2ce9d55acb1ad262d",
+  "pnl": 16.91032100033782,
+  "aura": 10000
+ },
+ {
+  "rank": 170,
+  "address": "0xead5c652ded69a49f47d4603518cb5a230bcc617",
+  "pnl": 16.897753012991107,
+  "aura": 10000
+ },
+ {
+  "rank": 171,
+  "address": "0xa6a845f6246e87f678bf43cdbb25f4d76cc68f2b",
+  "pnl": 16.653888391806355,
+  "aura": 10000
+ },
+ {
+  "rank": 172,
+  "address": "0x15ea11169842b933984d491089707372c735dfab",
+  "pnl": 16.62260568213213,
+  "aura": 10000
+ },
+ {
+  "rank": 173,
+  "address": "0x7e26a2affa213932caaaf873885b94a3defc2204",
+  "pnl": 16.558918726759764,
+  "aura": 10000
+ },
+ {
+  "rank": 174,
+  "address": "0x76251fce8826cd0ccbb8427ff069747ade194e46",
+  "pnl": 16.52896149282757,
+  "aura": 10000
+ },
+ {
+  "rank": 175,
+  "address": "0x363a048775c3a8395404d3235feae9d7ce957045",
+  "pnl": 16.500284449632176,
+  "aura": 10000
+ },
+ {
+  "rank": 176,
+  "address": "0x284c2761a29d3b73c8dce3c3fbc5f7c16db6a5e0",
+  "pnl": 16.468376820269178,
+  "aura": 10000
+ },
+ {
+  "rank": 177,
+  "address": "0x36dbf8791335a487c675d6eb7926cdbb9668fd43",
+  "pnl": 16.394313048711805,
+  "aura": 10000
+ },
+ {
+  "rank": 178,
+  "address": "0x5a780948531578e39528904b56c3af5095437a0a",
+  "pnl": 16.323367381235414,
+  "aura": 10000
+ },
+ {
+  "rank": 179,
+  "address": "0x593d310b1ed27619f92e9c87e1cfa38554234298",
+  "pnl": 16.218434961867413,
+  "aura": 10000
+ },
+ {
+  "rank": 180,
+  "address": "0x9c7d5dff1cb12c8cdc3e6519f9899d352ad5ca3a",
+  "pnl": 16.128064812372052,
+  "aura": 10000
+ },
+ {
+  "rank": 181,
+  "address": "0x6a58a8243001dbeaaf01f8504f1685d74f73e8da",
+  "pnl": 15.894817431836428,
+  "aura": 10000
+ },
+ {
+  "rank": 182,
+  "address": "0x99e626fe0c59d007b4f12442f796f3dac5f3e4fa",
+  "pnl": 15.875405364272028,
+  "aura": 10000
+ },
+ {
+  "rank": 183,
+  "address": "0xebf273fc55ca1a8f74b55179c61c14bf40a6cdea",
+  "pnl": 15.822621417025745,
+  "aura": 10000
+ },
+ {
+  "rank": 184,
+  "address": "0xb64bec4f413d8d2f47a926ac4dbfb92b7734361c",
+  "pnl": 15.815015925547465,
+  "aura": 10000
+ },
+ {
+  "rank": 185,
+  "address": "0x943053b5698babdf48fc52fe837d6207a7ecd736",
+  "pnl": 15.782384202950535,
+  "aura": 10000
+ },
+ {
+  "rank": 186,
+  "address": "0xfc0d34cfd69d8cf5939d99c92667202e813ba339",
+  "pnl": 15.774401360446273,
+  "aura": 10000
+ },
+ {
+  "rank": 187,
+  "address": "0xfb276d47e21600603d411b0a8362711a0d392f5a",
+  "pnl": 15.705454609985226,
+  "aura": 10000
+ },
+ {
+  "rank": 188,
+  "address": "0x58c7d985f8de051c9f7e02e5340de9cc069b46fc",
+  "pnl": 15.405202581766316,
+  "aura": 10000
+ },
+ {
+  "rank": 189,
+  "address": "0x9f7a19ff6ffa050136ab132ae8fe139f727e08ff",
+  "pnl": 15.307886876890603,
+  "aura": 10000
+ },
+ {
+  "rank": 190,
+  "address": "0x914231787bc6ca619dfa1b8b995501e7013fa506",
+  "pnl": 15.217867983460225,
+  "aura": 10000
+ },
+ {
+  "rank": 191,
+  "address": "0xe8764b5d6b9a0ba86bb04eb1f14c177e959fa55c",
+  "pnl": 15.201070910878578,
+  "aura": 10000
+ },
+ {
+  "rank": 192,
+  "address": "0xc15a496f56f8720f04caf842973843484552b4c7",
+  "pnl": 14.979994264934719,
+  "aura": 10000
+ },
+ {
+  "rank": 193,
+  "address": "0x9cbc5542875f2957d88204c7df7aab5dab0f6ac2",
+  "pnl": 14.92352452081168,
+  "aura": 10000
+ },
+ {
+  "rank": 194,
+  "address": "0x638f8ad572f237ef1e9c07afefa8e49779fe56b3",
+  "pnl": 14.819806433206596,
+  "aura": 10000
+ },
+ {
+  "rank": 195,
+  "address": "0xa2e27853aec60bc8d68fc8a390ac8b433e99baad",
+  "pnl": 14.758414898074165,
+  "aura": 10000
+ },
+ {
+  "rank": 196,
+  "address": "0x9e3d96c88ab9d44dfdd4b7335344e922f01cdc0e",
+  "pnl": 14.738962075296529,
+  "aura": 10000
+ },
+ {
+  "rank": 197,
+  "address": "0x0d863d2f91c28c9edcf3214cbc0f5c3e652b09c1",
+  "pnl": 14.684537276486592,
+  "aura": 10000
+ },
+ {
+  "rank": 198,
+  "address": "0xfca2646ce9e5a30756b687e1df5f86d8fb5bbef9",
+  "pnl": 14.608066980806651,
+  "aura": 10000
+ },
+ {
+  "rank": 199,
+  "address": "0x98a68ee2ce340845ca974bf329cab55e21cba4a6",
+  "pnl": 14.557623386205844,
+  "aura": 10000
+ },
+ {
+  "rank": 200,
+  "address": "0xba1ac283544b93c982d2ecb2d64620ba2442ff6e",
+  "pnl": 14.468520440286479,
+  "aura": 10000
+ },
+ {
+  "rank": 201,
+  "address": "0x231bed8b7546e05b75278d04373f3cb3b4d1c86e",
+  "pnl": 14.4061171762322,
+  "aura": 10000
+ },
+ {
+  "rank": 202,
+  "address": "0x1407ba540dbb5957e3760c67a63791cd22f1f181",
+  "pnl": 14.371106268791557,
+  "aura": 10000
+ },
+ {
+  "rank": 203,
+  "address": "0x50ea34393ea03e2900d457c9417108c4dd780a97",
+  "pnl": 14.178577214197075,
+  "aura": 10000
+ },
+ {
+  "rank": 204,
+  "address": "0x0279d29f2714eb9f3af9c940cb1e3fc05dbe6ea6",
+  "pnl": 14.120646882588227,
+  "aura": 10000
+ },
+ {
+  "rank": 205,
+  "address": "0xa6e24846de72f954349ee228e855e9198dcd228a",
+  "pnl": 13.6686129948185,
+  "aura": 10000
+ },
+ {
+  "rank": 206,
+  "address": "0x8a8a55183c16c02fc525ed8949b6a3894c1d3894",
+  "pnl": 13.662046457876817,
+  "aura": 10000
+ },
+ {
+  "rank": 207,
+  "address": "0x016c3098a36b795a7a785f166394e0cc236fa092",
+  "pnl": 13.607574200437533,
+  "aura": 10000
+ },
+ {
+  "rank": 208,
+  "address": "0x5705ffed8a2db1742e48a018c3fd717f33f24505",
+  "pnl": 13.526483334620767,
+  "aura": 10000
+ },
+ {
+  "rank": 209,
+  "address": "0xd04d02cc410c89e5703d88769c5f9edc76e012e3",
+  "pnl": 13.21066448389207,
+  "aura": 10000
+ },
+ {
+  "rank": 210,
+  "address": "0x24e05a7ebbbedacb70110d26ebc10027778a3ea0",
+  "pnl": 13.083090522177107,
+  "aura": 10000
+ },
+ {
+  "rank": 211,
+  "address": "0x3d28bab585a1b6e2b582ab3507a0da07a009f8d6",
+  "pnl": 13.039208176734475,
+  "aura": 10000
+ },
+ {
+  "rank": 212,
+  "address": "0x943ee46accc002ada22c410d7cd276d7021a41c6",
+  "pnl": 12.684869774401923,
+  "aura": 10000
+ },
+ {
+  "rank": 213,
+  "address": "0x428853d36eeb002958eb15167efbd08153abe741",
+  "pnl": 12.59905660216625,
+  "aura": 10000
+ },
+ {
+  "rank": 214,
+  "address": "0xa6ade05c7776ffcbc37349f848744aff879fc7ce",
+  "pnl": 12.565787552231383,
+  "aura": 10000
+ },
+ {
+  "rank": 215,
+  "address": "0x9dde10df7db7cd429e976b88d082fe0188ca6f34",
+  "pnl": 12.500635241395269,
+  "aura": 10000
+ },
+ {
+  "rank": 216,
+  "address": "0xa4074152b90f48ec9b45460942f53ebacb3ae0d1",
+  "pnl": 12.470178118424645,
+  "aura": 10000
+ },
+ {
+  "rank": 217,
+  "address": "0x6641700a45682494d355a89ab0637b66023b336e",
+  "pnl": 12.466574901732956,
+  "aura": 10000
+ },
+ {
+  "rank": 218,
+  "address": "0x1c48c42ce51116dd1e991dbcd5f053cba7bce107",
+  "pnl": 12.361150323542919,
+  "aura": 10000
+ },
+ {
+  "rank": 219,
+  "address": "0x43bc8ca9abfef3d9d3a8b89575e79cc158acab79",
+  "pnl": 12.326136086226747,
+  "aura": 10000
+ },
+ {
+  "rank": 220,
+  "address": "0x400b6f18c9aa9a5f8ed91507eb33cacae928004b",
+  "pnl": 12.31272925085387,
+  "aura": 10000
+ },
+ {
+  "rank": 221,
+  "address": "0x3faa84adf3c4ea0fd1d213616f80fcac8d2d8e8c",
+  "pnl": 12.285603558184393,
+  "aura": 10000
+ },
+ {
+  "rank": 222,
+  "address": "0x7b9908bfd5114a8b17c2f2e42691716cdfb726dc",
+  "pnl": 12.26736653385622,
+  "aura": 10000
+ },
+ {
+  "rank": 223,
+  "address": "0x76d421cc43e77dbef0fdb0a40b2fd3f4de7806d8",
+  "pnl": 12.226501415246306,
+  "aura": 10000
+ },
+ {
+  "rank": 224,
+  "address": "0x52c16df1fd84a36accafad78d161365e5b243b3e",
+  "pnl": 12.207593570637577,
+  "aura": 10000
+ },
+ {
+  "rank": 225,
+  "address": "0xc67aaea876548806fd072804cf676fb5668cfbaa",
+  "pnl": 12.044510464370822,
+  "aura": 10000
+ },
+ {
+  "rank": 226,
+  "address": "0x9c90f0484965f5f3b9be3b684d834f3f36f150cf",
+  "pnl": 11.719782048491675,
+  "aura": 10000
+ },
+ {
+  "rank": 227,
+  "address": "0x333357d2fb23989d8e2c239df73ae2177888a33f",
+  "pnl": 11.657478448943934,
+  "aura": 10000
+ },
+ {
+  "rank": 228,
+  "address": "0x53914bda3129b21f9b0708f1e7ee675df22261fe",
+  "pnl": 11.61847963613243,
+  "aura": 10000
+ },
+ {
+  "rank": 229,
+  "address": "0xa1836ebced20685cc57ba6bf8b570d32a53d9f3b",
+  "pnl": 11.420059655519276,
+  "aura": 10000
+ },
+ {
+  "rank": 230,
+  "address": "0xa9c4ac3f99aff43c8f531e85da0ee955b09bea1d",
+  "pnl": 11.056168303802151,
+  "aura": 10000
+ },
+ {
+  "rank": 231,
+  "address": "0xad099bd6ac803a3ae21721f9088d9f0a7ab22ad1",
+  "pnl": 10.975938565931818,
+  "aura": 10000
+ },
+ {
+  "rank": 232,
+  "address": "0xc81ee5d6a4e08b633252bbec33c7d6f9d260d467",
+  "pnl": 10.929505358645105,
+  "aura": 10000
+ },
+ {
+  "rank": 233,
+  "address": "0xc960ee6177e17a86c510edfedcac0cfec2a1d058",
+  "pnl": 10.900057957417026,
+  "aura": 10000
+ },
+ {
+  "rank": 234,
+  "address": "0x8a1f6b48fedc397df6fa4dcb75c33255f26ebc09",
+  "pnl": 10.821791652062315,
+  "aura": 10000
+ },
+ {
+  "rank": 235,
+  "address": "0xc241dfeba6f88723dbfeef5b6c632541e718a866",
+  "pnl": 10.744092836010141,
+  "aura": 10000
+ },
+ {
+  "rank": 236,
+  "address": "0xb1d0aad4fa767f2531529541bc6133ce5bb69bc0",
+  "pnl": 10.698246155121701,
+  "aura": 10000
+ },
+ {
+  "rank": 237,
+  "address": "0x7cf3d9286518de80a4b44f1cbb0c32ef6d4c5860",
+  "pnl": 10.6922689614751,
+  "aura": 10000
+ },
+ {
+  "rank": 238,
+  "address": "0x2d791d04b8a9d9dfcb930a3904228e316ed29134",
+  "pnl": 10.483171057985704,
+  "aura": 10000
+ },
+ {
+  "rank": 239,
+  "address": "0x03f1a715650814e31eeea113b3145981071dbfbc",
+  "pnl": 10.459732046329266,
+  "aura": 10000
+ },
+ {
+  "rank": 240,
+  "address": "0x7d2cbb954a0c6494e1ec58afe9b77d535a792758",
+  "pnl": 10.44819574477163,
+  "aura": 10000
+ },
+ {
+  "rank": 241,
+  "address": "0x1e19e5bb311b027c20837dc6451225188ba23f4d",
+  "pnl": 10.260236880073482,
+  "aura": 10000
+ },
+ {
+  "rank": 242,
+  "address": "0x0f575d40e5f6de84f22d3cc26134a1bea0183e60",
+  "pnl": 10.181999437536875,
+  "aura": 10000
+ },
+ {
+  "rank": 243,
+  "address": "0x6edecee441b539f99008ca0d1adf9a3d49223c3d",
+  "pnl": 10.104518324892672,
+  "aura": 10000
+ },
+ {
+  "rank": 244,
+  "address": "0xbd6239c56a7127cd583b10ed460c4e73bc91b866",
+  "pnl": 9.988640278190077,
+  "aura": 10000
+ },
+ {
+  "rank": 245,
+  "address": "0xd85cf2726cfde5295d7f83cd445b0d43072a35f4",
+  "pnl": 9.974255621014796,
+  "aura": 10000
+ },
+ {
+  "rank": 246,
+  "address": "0x30843a947564a1a4c3dd4dd7880c7deeda1b285c",
+  "pnl": 9.939834700493094,
+  "aura": 10000
+ },
+ {
+  "rank": 247,
+  "address": "0x12c4f9dc29a8c956bfac940cc7e405349a7f9ab2",
+  "pnl": 9.882929065727161,
+  "aura": 10000
+ },
+ {
+  "rank": 248,
+  "address": "0x31470c94e5dadd159e930e0b41f5b3a96beaa85f",
+  "pnl": 9.881547807670886,
+  "aura": 10000
+ },
+ {
+  "rank": 249,
+  "address": "0x248b2496a433985716e2b88e93baa3535f94567d",
+  "pnl": 9.796107352140645,
+  "aura": 10000
+ },
+ {
+  "rank": 250,
+  "address": "0x435a3c3ec1f977d9d2975d82f680581790c43933",
+  "pnl": 9.777867366111815,
+  "aura": 10000
+ },
+ {
+  "rank": 251,
+  "address": "0xaebb6baa5616af85eef0d8d1994de73b7196da42",
+  "pnl": 9.775758252622829,
+  "aura": 10000
+ },
+ {
+  "rank": 252,
+  "address": "0xa2e01260033427b7d0af0275a3230b15dc5c8d1a",
+  "pnl": 9.59824724400423,
+  "aura": 10000
+ },
+ {
+  "rank": 253,
+  "address": "0x232325e05a9d7d87c2c6ef8a44bfab70e8b1b3fd",
+  "pnl": 9.576136010761497,
+  "aura": 10000
+ },
+ {
+  "rank": 254,
+  "address": "0x12fe5910d3afead865d29fcdcd1354428de3463b",
+  "pnl": 9.513903599423362,
+  "aura": 10000
+ },
+ {
+  "rank": 255,
+  "address": "0x0b81aae3824b5f839a0081af1485fff675ab2069",
+  "pnl": 9.49133898936741,
+  "aura": 10000
+ },
+ {
+  "rank": 256,
+  "address": "0x8f40500c3f16049ae5aa349a23722193f74449df",
+  "pnl": 9.488653769433508,
+  "aura": 10000
+ },
+ {
+  "rank": 257,
+  "address": "0x7b6284e170a2daaacee39329c73d7da3078b3611",
+  "pnl": 9.467812602921445,
+  "aura": 10000
+ },
+ {
+  "rank": 258,
+  "address": "0x9b131fe963d7e91688fd8cd57c6e883c839357d0",
+  "pnl": 9.434302542485788,
+  "aura": 10000
+ },
+ {
+  "rank": 259,
+  "address": "0x00f6f632672b250d4ae9015e4fcacf97ff748888",
+  "pnl": 9.346106866427291,
+  "aura": 10000
+ },
+ {
+  "rank": 260,
+  "address": "0x665b39006b2ab40f672abd806f08668370ecc569",
+  "pnl": 9.279836016405795,
+  "aura": 10000
+ },
+ {
+  "rank": 261,
+  "address": "0xb69f2e416abc0d80b86a315a86c8321695b9364c",
+  "pnl": 9.258685454464413,
+  "aura": 10000
+ },
+ {
+  "rank": 262,
+  "address": "0xecf055afdc9d2233fea7448a70de259b879c8a09",
+  "pnl": 9.254049257214595,
+  "aura": 10000
+ },
+ {
+  "rank": 263,
+  "address": "0x11dc4845a844a7e4f3d54f9a6254a512d2907256",
+  "pnl": 9.239717963524779,
+  "aura": 10000
+ },
+ {
+  "rank": 264,
+  "address": "0x1279c68640f95608a9eb53ca8ba046a0337353cb",
+  "pnl": 9.009070327424789,
+  "aura": 10000
+ },
+ {
+  "rank": 265,
+  "address": "0xac0ac34bc00fc1ca8fb96e4f8bc7cf3a13a3e507",
+  "pnl": 8.964478897868144,
+  "aura": 10000
+ },
+ {
+  "rank": 266,
+  "address": "0x083afd386bcf95d4343fe0c510936cd366169ff3",
+  "pnl": 8.959136904842344,
+  "aura": 10000
+ },
+ {
+  "rank": 267,
+  "address": "0x23bec18fceabb621f266644b1e3f8bcf0b3a59b5",
+  "pnl": 8.947824783259776,
+  "aura": 10000
+ },
+ {
+  "rank": 268,
+  "address": "0xc559f319e1fab894ee7324752eea403d9c64f0f0",
+  "pnl": 8.826449175731332,
+  "aura": 10000
+ },
+ {
+  "rank": 269,
+  "address": "0x05a1bf4ac5d596767b25d5bef20ca6f81641c0a5",
+  "pnl": 8.811143826561686,
+  "aura": 10000
+ },
+ {
+  "rank": 270,
+  "address": "0x7e3b2be4b8c791939acae2c6ef178725b5d36890",
+  "pnl": 8.796042398121696,
+  "aura": 10000
+ },
+ {
+  "rank": 271,
+  "address": "0x312a4c1ede32aa2759336be0a6db7ec5de47761a",
+  "pnl": 8.686012881877048,
+  "aura": 10000
+ },
+ {
+  "rank": 272,
+  "address": "0xe388699678ad2f5de67bcf8512053653e0f79b7f",
+  "pnl": 8.655240467928174,
+  "aura": 10000
+ },
+ {
+  "rank": 273,
+  "address": "0xecee25f70e09f6656cdecb5c67a35eddd578d370",
+  "pnl": 8.56819788013474,
+  "aura": 10000
+ },
+ {
+  "rank": 274,
+  "address": "0x4edb3b82063fe97bc90914c096492e118b353e46",
+  "pnl": 8.532549833199218,
+  "aura": 10000
+ },
+ {
+  "rank": 275,
+  "address": "0x516fe6650d8badc912291de43c9766b079f3a534",
+  "pnl": 8.45277221286699,
+  "aura": 10000
+ },
+ {
+  "rank": 276,
+  "address": "0x1ae47dae2d7da3956b1c77e578bb46a12f49c6d8",
+  "pnl": 8.374323450977577,
+  "aura": 10000
+ },
+ {
+  "rank": 277,
+  "address": "0xa164320bf09bb3b098bc333c5cba18111ff286d2",
+  "pnl": 8.35707788333581,
+  "aura": 10000
+ },
+ {
+  "rank": 278,
+  "address": "0xa955e545068ca679309337f4baf236bd19bc344c",
+  "pnl": 8.33665032831961,
+  "aura": 10000
+ },
+ {
+  "rank": 279,
+  "address": "0xebc1ef1f6b5d182648278a9ac3eed21a5cc4a757",
+  "pnl": 8.268405022404906,
+  "aura": 10000
+ },
+ {
+  "rank": 280,
+  "address": "0x8a8921eef5a32dcbdb1aa9add26a75b234a04f85",
+  "pnl": 8.24336483303598,
+  "aura": 10000
+ },
+ {
+  "rank": 281,
+  "address": "0x26ea3fc31307045aa047105191afd245e456becb",
+  "pnl": 8.168333372252615,
+  "aura": 10000
+ },
+ {
+  "rank": 282,
+  "address": "0xa9cc81bed41cf61cfc488674fe59b5779dbbe34f",
+  "pnl": 7.996896750437442,
+  "aura": 10000
+ },
+ {
+  "rank": 283,
+  "address": "0x5a86db0adcf19eccfa46f0d09fb8aaf53cd8e181",
+  "pnl": 7.996706673540482,
+  "aura": 10000
+ },
+ {
+  "rank": 284,
+  "address": "0x7f36655d9c9f21cc3ba587a2626ca0be46b1ffdb",
+  "pnl": 7.914457810883264,
+  "aura": 10000
+ },
+ {
+  "rank": 285,
+  "address": "0xaadcf4a1054c1e87634a8b85cb7d3d75f12ba7a6",
+  "pnl": 7.913892950413798,
+  "aura": 10000
+ },
+ {
+  "rank": 286,
+  "address": "0xf7375d95ac1da059ab556422c32cef2b29b43281",
+  "pnl": 7.846103836332469,
+  "aura": 10000
+ },
+ {
+  "rank": 287,
+  "address": "0xe2b61e556c4d0c32e58e105c4b663f601caa10bd",
+  "pnl": 7.841881393928862,
+  "aura": 10000
+ },
+ {
+  "rank": 288,
+  "address": "0x775b32ff66c59ad05e62bc87f4cd1fc02daa358f",
+  "pnl": 7.83820977496912,
+  "aura": 10000
+ },
+ {
+  "rank": 289,
+  "address": "0x91128e4d81e18e51f4d74b568f322360ffce263d",
+  "pnl": 7.820097625865437,
+  "aura": 10000
+ },
+ {
+  "rank": 290,
+  "address": "0x44e8746a83b803d7b4e690cfcc737b087e1cf9b3",
+  "pnl": 7.656282188716335,
+  "aura": 10000
+ },
+ {
+  "rank": 291,
+  "address": "0x6c1737d51922ad0c90d7a87d44d884bbe606828e",
+  "pnl": 7.641791100355853,
+  "aura": 10000
+ },
+ {
+  "rank": 292,
+  "address": "0xcd9c2c5607b5745aea63ad9a4e28f4d8cbb9eb8f",
+  "pnl": 7.622651635229793,
+  "aura": 10000
+ },
+ {
+  "rank": 293,
+  "address": "0xf71d34648e120527e979e95334e281316e78892d",
+  "pnl": 7.610215230528555,
+  "aura": 10000
+ },
+ {
+  "rank": 294,
+  "address": "0x0bf3b1391d7ead9d663810c93796c9efb87da2fe",
+  "pnl": 7.542167767748179,
+  "aura": 10000
+ },
+ {
+  "rank": 295,
+  "address": "0x227ff5de75f44133f099e0fcab80e9204481b896",
+  "pnl": 7.4610245857872854,
+  "aura": 10000
+ },
+ {
+  "rank": 296,
+  "address": "0xe25358cd7c8e3b93a17e8725aa408d8b664377f7",
+  "pnl": 7.424042952532977,
+  "aura": 10000
+ },
+ {
+  "rank": 297,
+  "address": "0x509fcd03b468a63bb61b28fc7239aab8854ebb9a",
+  "pnl": 7.382233335262248,
+  "aura": 10000
+ },
+ {
+  "rank": 298,
+  "address": "0x2cbc3639d0c33453e71879a22d2114e816c5401c",
+  "pnl": 7.285283203508714,
+  "aura": 10000
+ },
+ {
+  "rank": 299,
+  "address": "0xe48a1ac00696f2434186be9b3916d14ca0b2e5c5",
+  "pnl": 7.24538841238796,
+  "aura": 10000
+ },
+ {
+  "rank": 300,
+  "address": "0x2edc1de4ac8ec66ba9a8e27e944bb752ec0babba",
+  "pnl": 7.231847666304933,
+  "aura": 10000
+ },
+ {
+  "rank": 301,
+  "address": "0xa820a7c19375e3047efb0f15ce13e248412c311b",
+  "pnl": 7.223975937555873,
+  "aura": 10000
+ },
+ {
+  "rank": 302,
+  "address": "0x91ec68cba01c20c2474d6fb70b3ae2a4e4044cb0",
+  "pnl": 7.167106915687424,
+  "aura": 10000
+ },
+ {
+  "rank": 303,
+  "address": "0xb53b450f4255f178311addc4f35f5b784ea0b3d1",
+  "pnl": 7.161212507174821,
+  "aura": 10000
+ },
+ {
+  "rank": 304,
+  "address": "0x9c594e30f96881d1f419851a68172ccef6fe6a5b",
+  "pnl": 7.100748680693885,
+  "aura": 10000
+ },
+ {
+  "rank": 305,
+  "address": "0x694891a72afcc3ad3a3649eeab5c400d643d57d5",
+  "pnl": 7.083905022094005,
+  "aura": 10000
+ },
+ {
+  "rank": 306,
+  "address": "0xf67ee4c69bb448e8c9d6a8699c63e8ca8b6b04a3",
+  "pnl": 6.888035928255154,
+  "aura": 10000
+ },
+ {
+  "rank": 307,
+  "address": "0x626ef4888d3971464839c3cfc2d79341880b8553",
+  "pnl": 6.864343401121584,
+  "aura": 10000
+ },
+ {
+  "rank": 308,
+  "address": "0x5144beba74e678c46d4311b10fd9d581ffbc3432",
+  "pnl": 6.856267676958317,
+  "aura": 10000
+ },
+ {
+  "rank": 309,
+  "address": "0x807e50a390ff5ad5c9b1f052190a8de1d0d914b3",
+  "pnl": 6.833108921773514,
+  "aura": 10000
+ },
+ {
+  "rank": 310,
+  "address": "0x1abd804eeb38b052ad9aafb43a3ad31641bb8ba1",
+  "pnl": 6.815056918387792,
+  "aura": 10000
+ },
+ {
+  "rank": 311,
+  "address": "0x5c5c2a7bb09b11ad8112cd7a6ae78661a77ad761",
+  "pnl": 6.772773118699253,
+  "aura": 10000
+ },
+ {
+  "rank": 312,
+  "address": "0x1d68bf89d90403afa24984c6421d58da98d3c9c2",
+  "pnl": 6.698900321888609,
+  "aura": 10000
+ },
+ {
+  "rank": 313,
+  "address": "0x4eb1b79fac2db19b727e33239240ddf2fcbc109f",
+  "pnl": 6.633227604474365,
+  "aura": 10000
+ },
+ {
+  "rank": 314,
+  "address": "0xe24fad795605f1f19bd2335b95a23e8f1faf91d0",
+  "pnl": 6.609014942804502,
+  "aura": 10000
+ },
+ {
+  "rank": 315,
+  "address": "0xdc789e456fc290b1e747b0dc1bc3053114e7cf53",
+  "pnl": 6.520179229343396,
+  "aura": 10000
+ },
+ {
+  "rank": 316,
+  "address": "0xfbc9be51fdac073e62e9802b60fec01b43652e32",
+  "pnl": 6.475070794280551,
+  "aura": 10000
+ },
+ {
+  "rank": 317,
+  "address": "0x7dffb47a981aeda26568058cb87dee4ca3d9f62f",
+  "pnl": 6.473141906885682,
+  "aura": 10000
+ },
+ {
+  "rank": 318,
+  "address": "0x111467eaef303ce6abec3856eebc9c6879f19456",
+  "pnl": 6.466451501439818,
+  "aura": 10000
+ },
+ {
+  "rank": 319,
+  "address": "0xf0a52dad81a0d5902c1381bacd563e55f671856e",
+  "pnl": 6.465483226174154,
+  "aura": 10000
+ },
+ {
+  "rank": 320,
+  "address": "0x098a093f940776037a1f6a55f490ea379853e56b",
+  "pnl": 6.449586463684689,
+  "aura": 10000
+ },
+ {
+  "rank": 321,
+  "address": "0xdc0b92df9f087f470df662834a4c4b9f3ad03cc3",
+  "pnl": 6.446969287997243,
+  "aura": 10000
+ },
+ {
+  "rank": 322,
+  "address": "0xfa2f2762d781c51cd32602e8b9cf2977bfa6dbd1",
+  "pnl": 6.412725081915287,
+  "aura": 10000
+ },
+ {
+  "rank": 323,
+  "address": "0xe3d7b5069ad8ee9fa750c2dc765d94791cb13550",
+  "pnl": 6.400708933532108,
+  "aura": 10000
+ },
+ {
+  "rank": 324,
+  "address": "0x443407957f9858a19c7d06275ca191ca828d347c",
+  "pnl": 6.3875949186163785,
+  "aura": 10000
+ },
+ {
+  "rank": 325,
+  "address": "0xd28e65953aea45289483251597d26507e5f0278c",
+  "pnl": 6.30697632028523,
+  "aura": 10000
+ },
+ {
+  "rank": 326,
+  "address": "0x4677634b87d2e6d96560eac218fad460c67a5f14",
+  "pnl": 6.29126997369096,
+  "aura": 10000
+ },
+ {
+  "rank": 327,
+  "address": "0x6eb451dd7a612474b40ed9cac403794f692097bd",
+  "pnl": 6.28631318992948,
+  "aura": 10000
+ },
+ {
+  "rank": 328,
+  "address": "0x22c20bc8a791d22426aa0fda45b18f11413667cf",
+  "pnl": 6.2431195825087205,
+  "aura": 10000
+ },
+ {
+  "rank": 329,
+  "address": "0xe55096c19b92d3573cec5e596a08ef8a4a1b89c9",
+  "pnl": 6.174239632480806,
+  "aura": 10000
+ },
+ {
+  "rank": 330,
+  "address": "0xb8c9a407833ef26250350a4e25477e56bd3285b5",
+  "pnl": 6.121753322863078,
+  "aura": 10000
+ },
+ {
+  "rank": 331,
+  "address": "0xb03653f2bb5bd617bd83a2505917ea2c61b0dedc",
+  "pnl": 6.1138965253716115,
+  "aura": 10000
+ },
+ {
+  "rank": 332,
+  "address": "0xe2c131152ec57bf625f786db15883b39da99acee",
+  "pnl": 6.090187440840257,
+  "aura": 10000
+ },
+ {
+  "rank": 333,
+  "address": "0x1805077c296f00e5fb38c27ca0b12f8fbd1bf6b6",
+  "pnl": 6.087974740696281,
+  "aura": 10000
+ },
+ {
+  "rank": 334,
+  "address": "0x65f04e5cf981c36646592b4b2bd8f68cccfc6b5e",
+  "pnl": 6.071903106352206,
+  "aura": 10000
+ },
+ {
+  "rank": 335,
+  "address": "0x4ce84c0d68d8c71584c14df9dbc1dc5eb0f5c97e",
+  "pnl": 6.0700845171315745,
+  "aura": 10000
+ },
+ {
+  "rank": 336,
+  "address": "0xf554c665dbd6e8e8edcb30422d2eb38594eb207d",
+  "pnl": 6.0633515431313425,
+  "aura": 10000
+ },
+ {
+  "rank": 337,
+  "address": "0x016ecca485fa6d8320e57d8f25f46e31f04bbcb0",
+  "pnl": 6.001603139239899,
+  "aura": 10000
+ },
+ {
+  "rank": 338,
+  "address": "0x452d5bb290b625b2b48ecc5a5e22a6fa285c11c1",
+  "pnl": 5.987282653922242,
+  "aura": 10000
+ },
+ {
+  "rank": 339,
+  "address": "0xe6837df3d7e9aa5fa31845a95de00b50638fbed1",
+  "pnl": 5.937922417142321,
+  "aura": 10000
+ },
+ {
+  "rank": 340,
+  "address": "0xdf122ea3e58031292aa9a18c6114540d947eacaf",
+  "pnl": 5.9349567460281465,
+  "aura": 10000
+ },
+ {
+  "rank": 341,
+  "address": "0x814fac2b674b4cbec54154a7657d4b6cba09b8fc",
+  "pnl": 5.933850829676496,
+  "aura": 10000
+ },
+ {
+  "rank": 342,
+  "address": "0x55d686401d78f1570e9e13efc94deec11d0c3340",
+  "pnl": 5.9266274853402265,
+  "aura": 10000
+ },
+ {
+  "rank": 343,
+  "address": "0xe9628b828e57adf6aa96fe3094d56539687c9b5d",
+  "pnl": 5.901450939844023,
+  "aura": 10000
+ },
+ {
+  "rank": 344,
+  "address": "0x733e9227262deb114a1009d97747e2d0b0612182",
+  "pnl": 5.875679369317277,
+  "aura": 10000
+ },
+ {
+  "rank": 345,
+  "address": "0x5e0b02c29ea9ae8c1386506617e8c46d4e0caad1",
+  "pnl": 5.860178835093092,
+  "aura": 10000
+ },
+ {
+  "rank": 346,
+  "address": "0xbd100091ff31c141121489c002c8d2e9f56aa57a",
+  "pnl": 5.854917063199432,
+  "aura": 10000
+ },
+ {
+  "rank": 347,
+  "address": "0x26b5cad9232f7bac74667a9aba4aff3137d538b0",
+  "pnl": 5.844504563918341,
+  "aura": 10000
+ },
+ {
+  "rank": 348,
+  "address": "0x79e7cdbb4d29ef17a01f4f364cf39e6055dd7bc8",
+  "pnl": 5.736149344834475,
+  "aura": 10000
+ },
+ {
+  "rank": 349,
+  "address": "0x28068e56c49617e2f45c0e6f20094b3cb71fe146",
+  "pnl": 5.718893977983688,
+  "aura": 10000
+ },
+ {
+  "rank": 350,
+  "address": "0xab3a55c90daff90aa9defd848b096edead9787df",
+  "pnl": 5.716398906517609,
+  "aura": 10000
+ },
+ {
+  "rank": 351,
+  "address": "0x290a2113cac287fd474aaafcde8b80b1ccc5e4a4",
+  "pnl": 5.680751185993636,
+  "aura": 10000
+ },
+ {
+  "rank": 352,
+  "address": "0xf72d4a76e47c9b81da6f4c677dcd921ced60a66a",
+  "pnl": 5.659734463182422,
+  "aura": 10000
+ },
+ {
+  "rank": 353,
+  "address": "0xae9044fbd596109d944f8de9e539a5a44ab94915",
+  "pnl": 5.6394440420868515,
+  "aura": 10000
+ },
+ {
+  "rank": 354,
+  "address": "0xea1ce092f4ca4fd4e118bfacc1df83b5bd58968f",
+  "pnl": 5.6211199612914795,
+  "aura": 10000
+ },
+ {
+  "rank": 355,
+  "address": "0x2e53ce3a536366d6a3d197ebe1330a495f55cbd6",
+  "pnl": 5.6109368821874925,
+  "aura": 10000
+ },
+ {
+  "rank": 356,
+  "address": "0x5fbd76f99d7ffc7ca57e0840334071cc279211ce",
+  "pnl": 5.571143761908617,
+  "aura": 10000
+ },
+ {
+  "rank": 357,
+  "address": "0xd6b9cbba32d978e2214d18f3636e354700addc5c",
+  "pnl": 5.5317003835824385,
+  "aura": 10000
+ },
+ {
+  "rank": 358,
+  "address": "0x54c41e3d64edbec53de9010fdd44c467a393eed4",
+  "pnl": 5.525190870864874,
+  "aura": 10000
+ },
+ {
+  "rank": 359,
+  "address": "0xc0a5b11ef982cd9502c17ea8d2c8188d8cb31af5",
+  "pnl": 5.521167969244928,
+  "aura": 10000
+ },
+ {
+  "rank": 360,
+  "address": "0x08c92cab531e23eeec0dd67388c5aea0df2c6787",
+  "pnl": 5.49157942832958,
+  "aura": 10000
+ },
+ {
+  "rank": 361,
+  "address": "0x0cab07dcd8c2c0d9b30cd7c4457f498442659bf9",
+  "pnl": 5.489906583522192,
+  "aura": 10000
+ },
+ {
+  "rank": 362,
+  "address": "0xba05e17e9018fcb67196848e6b6917f14b5922e5",
+  "pnl": 5.47675387283811,
+  "aura": 10000
+ },
+ {
+  "rank": 363,
+  "address": "0xae2a86410d39f3924fd634c958ef3e9ed89668bc",
+  "pnl": 5.460480164938779,
+  "aura": 10000
+ },
+ {
+  "rank": 364,
+  "address": "0xfa23041733efd451c9b84a682f6afe70cf9e8ede",
+  "pnl": 5.4257742774836135,
+  "aura": 10000
+ },
+ {
+  "rank": 365,
+  "address": "0xd4e84cd66966267f6d9e4ddfa4eb667ab45d1ff9",
+  "pnl": 5.419591414203194,
+  "aura": 10000
+ },
+ {
+  "rank": 366,
+  "address": "0x43a30a29374f00d738ab4aa2a1a4d86508384276",
+  "pnl": 5.390649782335759,
+  "aura": 10000
+ },
+ {
+  "rank": 367,
+  "address": "0xc5c43fe87eeb0f6caf8b4286d7373c6cd4612763",
+  "pnl": 5.382603215671967,
+  "aura": 10000
+ },
+ {
+  "rank": 368,
+  "address": "0x94441430fb3219298b02c177c6c3043620b61117",
+  "pnl": 5.373842608381284,
+  "aura": 10000
+ },
+ {
+  "rank": 369,
+  "address": "0xc346e9b172b9755784d3583df4086834f860ae1d",
+  "pnl": 5.364588931639496,
+  "aura": 10000
+ },
+ {
+  "rank": 370,
+  "address": "0x7aab4d71cd908c0c9baacfc2ce6edbcd9477c086",
+  "pnl": 5.346224833250392,
+  "aura": 10000
+ },
+ {
+  "rank": 371,
+  "address": "0xed95b0f06a8b914d2ea3fe39c9c52e92806c8bd3",
+  "pnl": 5.332188692584343,
+  "aura": 10000
+ },
+ {
+  "rank": 372,
+  "address": "0x12148bcdf1b297464d4e6696cc20aebac1243ad0",
+  "pnl": 5.32395917093198,
+  "aura": 10000
+ },
+ {
+  "rank": 373,
+  "address": "0x55e72d3e2904fdc0846f1589d97f24be01a69b89",
+  "pnl": 5.316684874427965,
+  "aura": 10000
+ },
+ {
+  "rank": 374,
+  "address": "0x11031b3ff807056c3a000f4cea890ce7cbd54b11",
+  "pnl": 5.3101998485128235,
+  "aura": 10000
+ },
+ {
+  "rank": 375,
+  "address": "0x8981b6ffb5b53c3864ea76af703fa4164c9e646d",
+  "pnl": 5.291709038126075,
+  "aura": 10000
+ },
+ {
+  "rank": 376,
+  "address": "0xbc72bf961469652b29b33ee0bdd00437ece684f4",
+  "pnl": 5.288465524567729,
+  "aura": 10000
+ },
+ {
+  "rank": 377,
+  "address": "0x5a9876fa7ea0b8bc227f09785b9bda7730337b1c",
+  "pnl": 5.278249452287957,
+  "aura": 10000
+ },
+ {
+  "rank": 378,
+  "address": "0x3501a68e122939093b0eba9146492d39a1f85c17",
+  "pnl": 5.276362824111025,
+  "aura": 10000
+ },
+ {
+  "rank": 379,
+  "address": "0xa434ac564fc7257742ea1c1003782febcf3d747e",
+  "pnl": 5.265996986293034,
+  "aura": 10000
+ },
+ {
+  "rank": 380,
+  "address": "0xb7b957cd321cd1e717fc66cc31e5dd2be5f3749f",
+  "pnl": 5.264008913943696,
+  "aura": 10000
+ },
+ {
+  "rank": 381,
+  "address": "0x638d762bfb6905fbeda5fada30f57e9c25bd44e8",
+  "pnl": 5.248261857511771,
+  "aura": 10000
+ },
+ {
+  "rank": 382,
+  "address": "0xf98be9455e80985ac5408a7f736e9c39e7e84c83",
+  "pnl": 5.246973557746632,
+  "aura": 10000
+ },
+ {
+  "rank": 383,
+  "address": "0xc5587246048133f9db15f2cc301faf64e997e2ac",
+  "pnl": 5.2291847535121505,
+  "aura": 10000
+ },
+ {
+  "rank": 384,
+  "address": "0x505dd2327efa8049e6598e567f49ea8bc880baac",
+  "pnl": 5.205727077258736,
+  "aura": 10000
+ },
+ {
+  "rank": 385,
+  "address": "0x6239bebe3f418a1b852c7fa38c940a72b0a5d167",
+  "pnl": 5.199202852638894,
+  "aura": 10000
+ },
+ {
+  "rank": 386,
+  "address": "0x112864601784469c8f52d13e1cc0df2d137b2986",
+  "pnl": 5.148697756371584,
+  "aura": 10000
+ },
+ {
+  "rank": 387,
+  "address": "0x2497c75cc17c772035c86c1f3298793eabfd517a",
+  "pnl": 5.101384813543692,
+  "aura": 10000
+ },
+ {
+  "rank": 388,
+  "address": "0xc361dff6dd33f611e6834ce71433441daca25357",
+  "pnl": 5.0436528244879835,
+  "aura": 10000
+ },
+ {
+  "rank": 389,
+  "address": "0x94fe4deaf0c3b0bf3fc8aeddcb2123c9e7492a41",
+  "pnl": 5.03777548595985,
+  "aura": 10000
+ },
+ {
+  "rank": 390,
+  "address": "0x09e608c4a6067052e7d011d8dcc5ce3717bc51e2",
+  "pnl": 5.021939176535382,
+  "aura": 10000
+ },
+ {
+  "rank": 391,
+  "address": "0x854a5ae87f8a57a3a539331a31a9281c2319ef06",
+  "pnl": 4.990620461091997,
+  "aura": 10000
+ },
+ {
+  "rank": 392,
+  "address": "0x95f4aed3989e10aaa6b09a55537daebcf0f73991",
+  "pnl": 4.986901612138116,
+  "aura": 10000
+ },
+ {
+  "rank": 393,
+  "address": "0x218defe7e181c8a89d5ad237ecf300170fbe8e29",
+  "pnl": 4.980848717953393,
+  "aura": 10000
+ },
+ {
+  "rank": 394,
+  "address": "0x9428982aaf68ec6e8577e097d4ac97f957b931b8",
+  "pnl": 4.976528597250313,
+  "aura": 10000
+ },
+ {
+  "rank": 395,
+  "address": "0x6cf4e6bd49bf55f8bda8ecf9fb62e8453d653c1c",
+  "pnl": 4.924449808265371,
+  "aura": 10000
+ },
+ {
+  "rank": 396,
+  "address": "0x500bb89d3aa2bdd856bdad732688f2dbb30ef9f5",
+  "pnl": 4.895222695589476,
+  "aura": 10000
+ },
+ {
+  "rank": 397,
+  "address": "0x940dd06f10e702ec1b00f95c8bb96dd7d00c1692",
+  "pnl": 4.891000056926528,
+  "aura": 10000
+ },
+ {
+  "rank": 398,
+  "address": "0x21dcb71416c78a1c9a6dc6e9d5086e1c8060fb51",
+  "pnl": 4.886376172680505,
+  "aura": 10000
+ },
+ {
+  "rank": 399,
+  "address": "0x9ea69971f1479533cb96ab4bb185ee772ccb75e0",
+  "pnl": 4.867969425137426,
+  "aura": 10000
+ },
+ {
+  "rank": 400,
+  "address": "0x49e7bbfa6b7043f130f4ef396cc49b6d70b50376",
+  "pnl": 4.862409964617433,
+  "aura": 10000
+ },
+ {
+  "rank": 401,
+  "address": "0xefcc7f95f1c510da3b8072834f7e712be2f890b8",
+  "pnl": 4.858886918373037,
+  "aura": 10000
+ },
+ {
+  "rank": 402,
+  "address": "0xcf9659dd9a4414e2ed3d898810a0b86a05e1476d",
+  "pnl": 4.854590795344819,
+  "aura": 10000
+ },
+ {
+  "rank": 403,
+  "address": "0x77da0daf10f7da8897ae11ce51ca16898cf681eb",
+  "pnl": 4.854311316920567,
+  "aura": 10000
+ },
+ {
+  "rank": 404,
+  "address": "0x8d738b7071b2ca31bf4af9e4d2bf139a5ab5807f",
+  "pnl": 4.851702815477321,
+  "aura": 10000
+ },
+ {
+  "rank": 405,
+  "address": "0x90b920a62d18fe2b43b603f5c8fbbc724664379f",
+  "pnl": 4.841554177819997,
+  "aura": 10000
+ },
+ {
+  "rank": 406,
+  "address": "0xd155726d42cff29ace4072878005a93d4651e124",
+  "pnl": 4.835029478747443,
+  "aura": 10000
+ },
+ {
+  "rank": 407,
+  "address": "0x1269aeeacd9f52ed4a133c9fd7e9b4cddfa02e9f",
+  "pnl": 4.831869066884127,
+  "aura": 10000
+ },
+ {
+  "rank": 408,
+  "address": "0xa19598a342920504c4c93699f2fa9d5ae080fc8b",
+  "pnl": 4.810285420022155,
+  "aura": 10000
+ },
+ {
+  "rank": 409,
+  "address": "0x46d789e463db9eedb78580fd393e4cc920d98e2e",
+  "pnl": 4.7995569388164565,
+  "aura": 10000
+ },
+ {
+  "rank": 410,
+  "address": "0x041c2e7b733dda1cacb003488d2a81a63bff224b",
+  "pnl": 4.777901530985149,
+  "aura": 10000
+ },
+ {
+  "rank": 411,
+  "address": "0xc3b91f45c57594d8804aa5c60f1169f67e0f2b7d",
+  "pnl": 4.774145950774827,
+  "aura": 10000
+ },
+ {
+  "rank": 412,
+  "address": "0x09387bc75a3acf329314b102c3a9c73d27d7f40b",
+  "pnl": 4.773947741476413,
+  "aura": 10000
+ },
+ {
+  "rank": 413,
+  "address": "0xb836ad06f61d30344022d66dafc210da927b6074",
+  "pnl": 4.769106935581536,
+  "aura": 10000
+ },
+ {
+  "rank": 414,
+  "address": "0x97ceb1160293736ebc2680f6dd2f650a4c0413ec",
+  "pnl": 4.754091524618333,
+  "aura": 10000
+ },
+ {
+  "rank": 415,
+  "address": "0x240e0e252d62bd3738bbef60b1286e5f61405da8",
+  "pnl": 4.731504678289693,
+  "aura": 10000
+ },
+ {
+  "rank": 416,
+  "address": "0xc322dc0326db2d771cb24bf23d0a89a65fb4e221",
+  "pnl": 4.713655909997366,
+  "aura": 10000
+ },
+ {
+  "rank": 417,
+  "address": "0x6ca335ff3855b6594600dc587135fdcf36181c7f",
+  "pnl": 4.677360094859161,
+  "aura": 10000
+ },
+ {
+  "rank": 418,
+  "address": "0x4cc2e54d155cee9982f4708ce9160c985be091f2",
+  "pnl": 4.675612103903832,
+  "aura": 10000
+ },
+ {
+  "rank": 419,
+  "address": "0x6ffd0e0edaf1f16ce323a0a02ff8486cf360c50e",
+  "pnl": 4.6699755878961495,
+  "aura": 10000
+ },
+ {
+  "rank": 420,
+  "address": "0xb6783fb3ee8dcb7a2c158c0cbd2fd10d837bbfcb",
+  "pnl": 4.664313747903419,
+  "aura": 10000
+ },
+ {
+  "rank": 421,
+  "address": "0x4da20bfd1b77531b1ecdd56af5e24b5cb70e551a",
+  "pnl": 4.663294462730467,
+  "aura": 10000
+ },
+ {
+  "rank": 422,
+  "address": "0x5b68ff12be7fd90284ebe2702050879d4d50061a",
+  "pnl": 4.6574493546242985,
+  "aura": 10000
+ },
+ {
+  "rank": 423,
+  "address": "0x96c0b5a986531c0d0a4a8d3ad58e833b14b502bf",
+  "pnl": 4.627083011019039,
+  "aura": 10000
+ },
+ {
+  "rank": 424,
+  "address": "0x8ad4efefc28253837f7e504b0a61f864989ba90d",
+  "pnl": 4.613615203860032,
+  "aura": 10000
+ },
+ {
+  "rank": 425,
+  "address": "0xfdd6dbd9a122b5486fe4fc184224a0a4435d8118",
+  "pnl": 4.609738986652448,
+  "aura": 10000
+ },
+ {
+  "rank": 426,
+  "address": "0xe66c46579c472090b58be44c58bb9a2e2946dd08",
+  "pnl": 4.59493165487531,
+  "aura": 10000
+ },
+ {
+  "rank": 427,
+  "address": "0xbcf6173c880502e314cb5f149bbe9e98c93c6fb6",
+  "pnl": 4.579496914027857,
+  "aura": 10000
+ },
+ {
+  "rank": 428,
+  "address": "0x69198e725d3d8e6db734975d6d51efe21bcf89a1",
+  "pnl": 4.577099609243976,
+  "aura": 10000
+ },
+ {
+  "rank": 429,
+  "address": "0xd1825d0f48a9b75bc0cd63f2f56dccfdd966f602",
+  "pnl": 4.567939336720919,
+  "aura": 10000
+ },
+ {
+  "rank": 430,
+  "address": "0x41bfb433d0abab0b7de9760dec4d7aae1979b1f3",
+  "pnl": 4.535112232668057,
+  "aura": 10000
+ },
+ {
+  "rank": 431,
+  "address": "0xdccc5245749a49a517a8657f94205ee9891ebf69",
+  "pnl": 4.528605265679357,
+  "aura": 10000
+ },
+ {
+  "rank": 432,
+  "address": "0x05eeb73ecb26bb02ad85daf43e9b3d45e1f928d4",
+  "pnl": 4.514682844365267,
+  "aura": 10000
+ },
+ {
+  "rank": 433,
+  "address": "0xfd07d3be3fbdeeeb6fb8ab3a09f80cee714b2a0c",
+  "pnl": 4.497987574282515,
+  "aura": 10000
+ },
+ {
+  "rank": 434,
+  "address": "0x975fc10096690926b9d469dfc37cb3c611eda55d",
+  "pnl": 4.480134938984915,
+  "aura": 10000
+ },
+ {
+  "rank": 435,
+  "address": "0x178b767d0d97709fecaa13f9f3b5970b1f4659c7",
+  "pnl": 4.477072740361136,
+  "aura": 10000
+ },
+ {
+  "rank": 436,
+  "address": "0xa6f4c9fa28ff144b1a7b331c919150d6f65ed2fd",
+  "pnl": 4.467753209408082,
+  "aura": 10000
+ },
+ {
+  "rank": 437,
+  "address": "0x2b008c16e043d9631095a7708f18c4bc978ba08d",
+  "pnl": 4.467502610692782,
+  "aura": 10000
+ },
+ {
+  "rank": 438,
+  "address": "0xe7b2689a6871e83d8de1e7dc5de2c3c21e6182b5",
+  "pnl": 4.449708192175393,
+  "aura": 10000
+ },
+ {
+  "rank": 439,
+  "address": "0x52871176f9446ee854716dc64ef618befe79d8ab",
+  "pnl": 4.41049431795056,
+  "aura": 10000
+ },
+ {
+  "rank": 440,
+  "address": "0x1a5ca37d36aa7f991cb2af8d9feb6b9f786f3da1",
+  "pnl": 4.406783516409825,
+  "aura": 10000
+ },
+ {
+  "rank": 441,
+  "address": "0xa0b48be398d8474c93faa431d22938d91601fb57",
+  "pnl": 4.392596857926755,
+  "aura": 10000
+ },
+ {
+  "rank": 442,
+  "address": "0x895040fe4f248c13650a97faf49db94709636e4d",
+  "pnl": 4.391275619292893,
+  "aura": 10000
+ },
+ {
+  "rank": 443,
+  "address": "0x4d9ed06dfc7e2d778b0597ceee7b7d789063d21e",
+  "pnl": 4.378660964951181,
+  "aura": 10000
+ },
+ {
+  "rank": 444,
+  "address": "0x27d8442094893912b87d6bfdcc4849632c744830",
+  "pnl": 4.359537325591905,
+  "aura": 10000
+ },
+ {
+  "rank": 445,
+  "address": "0x32b40cb50df8ab73ecc6750660bc24d1d1967393",
+  "pnl": 4.353408075399371,
+  "aura": 10000
+ },
+ {
+  "rank": 446,
+  "address": "0x21569105bea90d24a42ab5c75fcac6f1e0dc3b77",
+  "pnl": 4.352539622715872,
+  "aura": 10000
+ },
+ {
+  "rank": 447,
+  "address": "0x1f958cd030c8c4db4281bd0fd9d93ab9c4c1a8d7",
+  "pnl": 4.339381856533537,
+  "aura": 10000
+ },
+ {
+  "rank": 448,
+  "address": "0x1f04dfeca470c5025b95db3716432fbcb3bfbcaf",
+  "pnl": 4.302377133673795,
+  "aura": 10000
+ },
+ {
+  "rank": 449,
+  "address": "0xd6082bacaefb80d2d57b5c2d13b8c5c04bc8ba60",
+  "pnl": 4.273289889478888,
+  "aura": 10000
+ },
+ {
+  "rank": 450,
+  "address": "0x2c05856bb97cb42512230b1670e25f64046df240",
+  "pnl": 4.235487432103812,
+  "aura": 10000
+ },
+ {
+  "rank": 451,
+  "address": "0x1f81382f9a52a96fd4ed3761f36c6d859f3385c2",
+  "pnl": 4.2182206419944945,
+  "aura": 10000
+ },
+ {
+  "rank": 452,
+  "address": "0xc65796e811366965ef10c75d8c41330b2d029a8e",
+  "pnl": 4.217097206278801,
+  "aura": 10000
+ },
+ {
+  "rank": 453,
+  "address": "0x7466b1f4808e04357db6c420a8abab41e38cd33f",
+  "pnl": 4.216607598975643,
+  "aura": 10000
+ },
+ {
+  "rank": 454,
+  "address": "0x90496088d23baf865e7a35daf909ad3031ce7b0f",
+  "pnl": 4.2158861254007896,
+  "aura": 10000
+ },
+ {
+  "rank": 455,
+  "address": "0xae5b727227f2399f0f71c9a3b569b74f17ce49c1",
+  "pnl": 4.215702567841019,
+  "aura": 10000
+ },
+ {
+  "rank": 456,
+  "address": "0x3e580cd6f76baaa12313addfee0741e345ad6c5a",
+  "pnl": 4.2116822611411955,
+  "aura": 10000
+ },
+ {
+  "rank": 457,
+  "address": "0x39cd4b7397ae37ecd5bbadca0e26d0c3617a70f8",
+  "pnl": 4.207885817143519,
+  "aura": 10000
+ },
+ {
+  "rank": 458,
+  "address": "0x73e712721f4b76f40260d0d7ba53c461e587aebc",
+  "pnl": 4.189089591906885,
+  "aura": 10000
+ },
+ {
+  "rank": 459,
+  "address": "0x903a79ff1fe0183092dd2b9655ca7f617e5c0f49",
+  "pnl": 4.167041541918354,
+  "aura": 10000
+ },
+ {
+  "rank": 460,
+  "address": "0x841d91d614c0534872d41502b3100a83c5b94abc",
+  "pnl": 4.145266981192193,
+  "aura": 10000
+ },
+ {
+  "rank": 461,
+  "address": "0x1b4e19e801b6ca49186b656a67a73cfd22980601",
+  "pnl": 4.143399176730297,
+  "aura": 10000
+ },
+ {
+  "rank": 462,
+  "address": "0x669b6f065cd5c992fdbcc9e5deb888436424acb5",
+  "pnl": 4.135273706614834,
+  "aura": 10000
+ },
+ {
+  "rank": 463,
+  "address": "0xeec6de4b68b82661b4a09ccd025ca8211b0662b0",
+  "pnl": 4.111211288303323,
+  "aura": 10000
+ },
+ {
+  "rank": 464,
+  "address": "0x0a8dc1854ff04073e8fd7162509d6c7e57637522",
+  "pnl": 4.109000012331831,
+  "aura": 10000
+ },
+ {
+  "rank": 465,
+  "address": "0xb7ee3ec90520b34099e9b015640a97180c339772",
+  "pnl": 4.096266657069499,
+  "aura": 10000
+ },
+ {
+  "rank": 466,
+  "address": "0xcde66b9aff1c191f2a49ed15164140af8e2f16cb",
+  "pnl": 4.092585381496224,
+  "aura": 10000
+ },
+ {
+  "rank": 467,
+  "address": "0xe474b3ce1e9d388482afc27c95074cc37aa4febd",
+  "pnl": 4.0752906267192355,
+  "aura": 10000
+ },
+ {
+  "rank": 468,
+  "address": "0x5f338b08e3db40c73616bf9acc8d7149974a965a",
+  "pnl": 4.0614899420846395,
+  "aura": 10000
+ },
+ {
+  "rank": 469,
+  "address": "0x2fc9e1f9042732f2e1a33b161d9c7689e6140ded",
+  "pnl": 4.0530761242521365,
+  "aura": 10000
+ },
+ {
+  "rank": 470,
+  "address": "0x0f0214e8b1a5dc465de560e51fd3c46162982ec6",
+  "pnl": 4.04050925958737,
+  "aura": 10000
+ },
+ {
+  "rank": 471,
+  "address": "0x8581a7c1e79e0550339889de0bcb70996596ce02",
+  "pnl": 4.000374152034466,
+  "aura": 10000
+ },
+ {
+  "rank": 472,
+  "address": "0xd6c18c1e3ece85125bdd36584738cb68498ff308",
+  "pnl": 3.9467855687674147,
+  "aura": 10000
+ },
+ {
+  "rank": 473,
+  "address": "0x4038ed6dabdd8d83011eef0605ec4fb4ab170fe9",
+  "pnl": 3.901786271730492,
+  "aura": 10000
+ },
+ {
+  "rank": 474,
+  "address": "0x216f1e11fc2418ff39dbe841ef598b2aa9efc010",
+  "pnl": 3.859510728457404,
+  "aura": 10000
+ },
+ {
+  "rank": 475,
+  "address": "0xc0f236f610b529770c8b68966cdb1de5e18120e4",
+  "pnl": 3.847651087111662,
+  "aura": 10000
+ },
+ {
+  "rank": 476,
+  "address": "0xc474a2b968087ce047b02fe67bac6d6b8327d834",
+  "pnl": 3.8470701929575757,
+  "aura": 10000
+ },
+ {
+  "rank": 477,
+  "address": "0xb6b355a3047a3f60ac85db46d19b02b04fe02909",
+  "pnl": 3.8459847407618133,
+  "aura": 10000
+ },
+ {
+  "rank": 478,
+  "address": "0x9f30b86f2b00969536ec132f7889dc71a865bbd2",
+  "pnl": 3.800642760054438,
+  "aura": 10000
+ },
+ {
+  "rank": 479,
+  "address": "0xdaf0b40fafc8cebcfe9eb7b312f4054e2b1a3bbc",
+  "pnl": 3.7893900141936876,
+  "aura": 10000
+ },
+ {
+  "rank": 480,
+  "address": "0x80fe4c4dff5fcc272944569d275a1991e976d2a7",
+  "pnl": 3.777931156731364,
+  "aura": 10000
+ },
+ {
+  "rank": 481,
+  "address": "0x017c762b9b1aa4dc6a0640fff7b429690dae1614",
+  "pnl": 3.768453621858827,
+  "aura": 10000
+ },
+ {
+  "rank": 482,
+  "address": "0x60920eeb7858596fb98daa4859798bd69d1963ac",
+  "pnl": 3.7587059606962736,
+  "aura": 10000
+ },
+ {
+  "rank": 483,
+  "address": "0x0cf02ae374af8c2c6f95a7a4b330bd7b06f7fd50",
+  "pnl": 3.751476967363116,
+  "aura": 10000
+ },
+ {
+  "rank": 484,
+  "address": "0xf0ae3facb3d375004c7dfb6e7f5ad8f58a208b24",
+  "pnl": 3.723872307867979,
+  "aura": 10000
+ },
+ {
+  "rank": 485,
+  "address": "0x51fefc2139cc2bbe863375544ed68b3a33d7d97c",
+  "pnl": 3.722762349541398,
+  "aura": 10000
+ },
+ {
+  "rank": 486,
+  "address": "0x6774f1ac83523920a149f5e46dedccae682b402d",
+  "pnl": 3.6954918023396655,
+  "aura": 10000
+ },
+ {
+  "rank": 487,
+  "address": "0x96cec7da0ad1d868eb2eb6b2b81df31066e5437b",
+  "pnl": 3.687504613045078,
+  "aura": 10000
+ },
+ {
+  "rank": 488,
+  "address": "0x11078242cb54c05e1ee4fd7a89a27726126afe4a",
+  "pnl": 3.6785966959552647,
+  "aura": 10000
+ },
+ {
+  "rank": 489,
+  "address": "0x454d2847f66c2280e16410473fd0ca773ff8b075",
+  "pnl": 3.673972952670732,
+  "aura": 10000
+ },
+ {
+  "rank": 490,
+  "address": "0x66b16ec5b280f484f07ebd9559ffaea11c814d3c",
+  "pnl": 3.67063598387022,
+  "aura": 10000
+ },
+ {
+  "rank": 491,
+  "address": "0x8a5846f16cdfa7464382e042ed03e89a1d691b43",
+  "pnl": 3.6648439792281327,
+  "aura": 10000
+ },
+ {
+  "rank": 492,
+  "address": "0xd7ffc3ec05a2fa2e1f2c65d0e6aa1ca209b147c4",
+  "pnl": 3.642506375401581,
+  "aura": 10000
+ },
+ {
+  "rank": 493,
+  "address": "0x971cf114048c8b0be0390a141c35475dbac9f0eb",
+  "pnl": 3.638976539989553,
+  "aura": 10000
+ },
+ {
+  "rank": 494,
+  "address": "0xd90c30d7c973d0ebaf12d1bde19d140fc93e2a2b",
+  "pnl": 3.6327285923365746,
+  "aura": 10000
+ },
+ {
+  "rank": 495,
+  "address": "0x223228e5dea62256ec37baf796cdb546efd8bd2a",
+  "pnl": 3.6165800466268165,
+  "aura": 10000
+ },
+ {
+  "rank": 496,
+  "address": "0xacef0c487fed8686f433ac1436cb38449af1505a",
+  "pnl": 3.6033717971756114,
+  "aura": 10000
+ },
+ {
+  "rank": 497,
+  "address": "0x93381e46ff63f5d595abfb53dceb9cb511bf0ed9",
+  "pnl": 3.599966451505355,
+  "aura": 10000
+ },
+ {
+  "rank": 498,
+  "address": "0x770aa6c153c4f7330b78ec208bab95a62c68ba43",
+  "pnl": 3.5970110369081167,
+  "aura": 10000
+ },
+ {
+  "rank": 499,
+  "address": "0x5cf7f7f36c2f46db91c20ae75c2d4b625b953389",
+  "pnl": 3.5964899025980173,
+  "aura": 10000
+ },
+ {
+  "rank": 500,
+  "address": "0xdb1c2f7afcafb575e837c44d9d59cb2576243ee5",
+  "pnl": 3.573328824512683,
+  "aura": 10000
+ },
+ {
+  "rank": 501,
+  "address": "0xd9296b5e966750b7f83a0ee6d2ecd77b26020ec8",
+  "pnl": 3.5697014044539186,
+  "aura": 10000
+ },
+ {
+  "rank": 502,
+  "address": "0x3c21eb080551d58de1f658b3b470852c4749ffde",
+  "pnl": 3.5570237255845525,
+  "aura": 10000
+ },
+ {
+  "rank": 503,
+  "address": "0xbb8515c953fe2384be46debb00552de234142b93",
+  "pnl": 3.553650636550322,
+  "aura": 10000
+ },
+ {
+  "rank": 504,
+  "address": "0x87dff4389eb0c91581bdec2e8c264a59c5ea49cb",
+  "pnl": 3.5478062656399767,
+  "aura": 10000
+ },
+ {
+  "rank": 505,
+  "address": "0x8e19128851e031ae09575b6a22c85fafe66de2e0",
+  "pnl": 3.539126040754308,
+  "aura": 10000
+ },
+ {
+  "rank": 506,
+  "address": "0x14e259d3435bd7c7868c26f91cb7de8b37d739d3",
+  "pnl": 3.534209368768682,
+  "aura": 10000
+ },
+ {
+  "rank": 507,
+  "address": "0xe5def0f7356cf1de28b2feb4420e0297cf09e672",
+  "pnl": 3.5149424346371587,
+  "aura": 10000
+ },
+ {
+  "rank": 508,
+  "address": "0x9a55bced703da5bdc8f2e4616777b547ce9523cf",
+  "pnl": 3.5104585616036665,
+  "aura": 10000
+ },
+ {
+  "rank": 509,
+  "address": "0x1a30fa20f60e6e606de1aadce5a796cfa03ed04c",
+  "pnl": 3.508218269004033,
+  "aura": 10000
+ },
+ {
+  "rank": 510,
+  "address": "0xbb4afe95460c497db07f773097a6c282d19d2b36",
+  "pnl": 3.504761375933982,
+  "aura": 10000
+ },
+ {
+  "rank": 511,
+  "address": "0x9641f5bc43a1bcc20fd14a970af7c0851f327b0d",
+  "pnl": 3.5034762299180264,
+  "aura": 10000
+ },
+ {
+  "rank": 512,
+  "address": "0x4579791433811efe26133dc0bd2d818e672da3e2",
+  "pnl": 3.493735740213278,
+  "aura": 10000
+ },
+ {
+  "rank": 513,
+  "address": "0xaf6a1e3c75196a165f869765cdf9101b4d648e08",
+  "pnl": 3.486525898460821,
+  "aura": 10000
+ },
+ {
+  "rank": 514,
+  "address": "0xc59043582ad00b053917c1cbf2a11ba35f82bd32",
+  "pnl": 3.467227406783735,
+  "aura": 10000
+ },
+ {
+  "rank": 515,
+  "address": "0x19d8e9ce007044001293ddf9393cf9a19bbd94dc",
+  "pnl": 3.4568466633086725,
+  "aura": 10000
+ },
+ {
+  "rank": 516,
+  "address": "0x9a40a1ee20dc229b25de113e8d5114373a868daf",
+  "pnl": 3.4523857845132246,
+  "aura": 10000
+ },
+ {
+  "rank": 517,
+  "address": "0x58cff98ff27e6a0d223574bd216e2e89b484fa31",
+  "pnl": 3.450225782156821,
+  "aura": 10000
+ },
+ {
+  "rank": 518,
+  "address": "0x5e458c148df77ef34a7b259c6777bf35f08dba06",
+  "pnl": 3.396027728391478,
+  "aura": 10000
+ },
+ {
+  "rank": 519,
+  "address": "0xe96b17c8822ef2c5183ca50978bac78cff880100",
+  "pnl": 3.385515796675169,
+  "aura": 10000
+ },
+ {
+  "rank": 520,
+  "address": "0x8542322384ee6057bbd27e20e68bd8f1b3c932dc",
+  "pnl": 3.368887007287382,
+  "aura": 10000
+ },
+ {
+  "rank": 521,
+  "address": "0x123df73d7c66440d65315d3141649994b8694d8e",
+  "pnl": 3.3606852043607685,
+  "aura": 10000
+ },
+ {
+  "rank": 522,
+  "address": "0xb824d0da23ca1903943692fd8661455150ab24b4",
+  "pnl": 3.359408857765782,
+  "aura": 10000
+ },
+ {
+  "rank": 523,
+  "address": "0x591ad514e545703d3928656e1ae8d54ab8c23233",
+  "pnl": 3.3578663200209817,
+  "aura": 10000
+ },
+ {
+  "rank": 524,
+  "address": "0xba1e277ff08e4f016d64263c88fc12e51c83ded8",
+  "pnl": 3.3441024213541954,
+  "aura": 10000
+ },
+ {
+  "rank": 525,
+  "address": "0x8e8db7b48e9eedb214bbbedd63df9288af31d3a2",
+  "pnl": 3.3435744594174053,
+  "aura": 10000
+ },
+ {
+  "rank": 526,
+  "address": "0x25108c50316c4bfa7987825a4450d8404725a99f",
+  "pnl": 3.3413778914051395,
+  "aura": 10000
+ },
+ {
+  "rank": 527,
+  "address": "0x9dd786efe0810820a566d324e3d0f23c6c2aaff8",
+  "pnl": 3.33401237969394,
+  "aura": 10000
+ },
+ {
+  "rank": 528,
+  "address": "0x80f664cd80b5e5177bb820020b8001f991052a90",
+  "pnl": 3.322118799532961,
+  "aura": 10000
+ },
+ {
+  "rank": 529,
+  "address": "0xb12a37cfcf2dc4037969dfdaaa4a14a5807b6800",
+  "pnl": 3.308992798952233,
+  "aura": 10000
+ },
+ {
+  "rank": 530,
+  "address": "0x9b0e826baa5e93c7eb3057098ea968785551c38f",
+  "pnl": 3.3080979599989417,
+  "aura": 10000
+ },
+ {
+  "rank": 531,
+  "address": "0xc3f9bc057e9a6137b92a94ca342e1e98612542ab",
+  "pnl": 3.3005043432362866,
+  "aura": 10000
+ },
+ {
+  "rank": 532,
+  "address": "0x581612326e51923d7d240947adbfa093ca8410ec",
+  "pnl": 3.2959277842819414,
+  "aura": 10000
+ },
+ {
+  "rank": 533,
+  "address": "0x2ba9b08cf688bec58b810922cbf9487eb2e4f010",
+  "pnl": 3.2809960645426592,
+  "aura": 10000
+ },
+ {
+  "rank": 534,
+  "address": "0x950875c41c14819d4fb7e7d4738f8b269cc399b1",
+  "pnl": 3.2803861338146425,
+  "aura": 10000
+ },
+ {
+  "rank": 535,
+  "address": "0x4ade7c8bcaaf2cfd5b9ab3c98b68c8eeb2df60b3",
+  "pnl": 3.2791861504842617,
+  "aura": 10000
+ },
+ {
+  "rank": 536,
+  "address": "0x241c106cb41b0e38978ea8cbf5708043268b6580",
+  "pnl": 3.2748367716854903,
+  "aura": 10000
+ },
+ {
+  "rank": 537,
+  "address": "0x74ea54e054ae77e488a19ca2cc4ee5b29c9ea8fb",
+  "pnl": 3.2620675462427635,
+  "aura": 10000
+ },
+ {
+  "rank": 538,
+  "address": "0x11263ba58e24d2255323d3a90f34315fdc0546fc",
+  "pnl": 3.261990445072506,
+  "aura": 10000
+ },
+ {
+  "rank": 539,
+  "address": "0xfebf6e6177cddb844b886ae90e88a61377c4d356",
+  "pnl": 3.261631245129207,
+  "aura": 10000
+ },
+ {
+  "rank": 540,
+  "address": "0xeddff9804c6943f8f4b501b29701c4c378678fa6",
+  "pnl": 3.258772854209244,
+  "aura": 10000
+ },
+ {
+  "rank": 541,
+  "address": "0xa245d80b4d97fa71e8a8b69633f748c414102b17",
+  "pnl": 3.249008188224982,
+  "aura": 10000
+ },
+ {
+  "rank": 542,
+  "address": "0xc52d1fba6659a76d1a62e9761067d16460146a85",
+  "pnl": 3.2436953478851853,
+  "aura": 10000
+ },
+ {
+  "rank": 543,
+  "address": "0x65e1f27be3d0d95a9165061b725e1e26b7884707",
+  "pnl": 3.243360056635734,
+  "aura": 10000
+ },
+ {
+  "rank": 544,
+  "address": "0x252c8ec444a5b5017c6ad5a4234d0701b01b05b2",
+  "pnl": 3.242292203956222,
+  "aura": 10000
+ },
+ {
+  "rank": 545,
+  "address": "0x30b4969021fb15ea24ad0f91cbc112bf4aff0212",
+  "pnl": 3.2390051714794654,
+  "aura": 10000
+ },
+ {
+  "rank": 546,
+  "address": "0x44441d2c0ed2d9e0daa3889f2d3b8ba7f06e131e",
+  "pnl": 3.230553994747703,
+  "aura": 10000
+ },
+ {
+  "rank": 547,
+  "address": "0x11aa26a1bcdebffe5e3a5c6300463de0e574bd2d",
+  "pnl": 3.229759447661725,
+  "aura": 10000
+ },
+ {
+  "rank": 548,
+  "address": "0x6992ac88144a912f6aff3ea55d841914357f8da9",
+  "pnl": 3.217172119899108,
+  "aura": 10000
+ },
+ {
+  "rank": 549,
+  "address": "0x1bf57f37d151bc24c0f87c98cd4ca3ba1ceed5e3",
+  "pnl": 3.2161035411707015,
+  "aura": 10000
+ },
+ {
+  "rank": 550,
+  "address": "0x0f7d0e42c4065b69487413a10a3ef437d35bb817",
+  "pnl": 3.207216172880744,
+  "aura": 10000
+ },
+ {
+  "rank": 551,
+  "address": "0x2f42b3f0ed6ddb97061bb886ae88e6b43f2ffd77",
+  "pnl": 3.184275632064164,
+  "aura": 10000
+ },
+ {
+  "rank": 552,
+  "address": "0x766e5c0c958154ac698f6703095d77c9b3a68a99",
+  "pnl": 3.1754525239394757,
+  "aura": 10000
+ },
+ {
+  "rank": 553,
+  "address": "0x15abbab3975d8a31bb810ca1d0a9ae0eb7641700",
+  "pnl": 3.1718993634738526,
+  "aura": 10000
+ },
+ {
+  "rank": 554,
+  "address": "0x76f136a77655d558d9253d00edf5c658dd032387",
+  "pnl": 3.159938215605858,
+  "aura": 10000
+ },
+ {
+  "rank": 555,
+  "address": "0x13b8fc4d93cee61f20e401a84b3cb36f96ff0166",
+  "pnl": 3.146775542010243,
+  "aura": 10000
+ },
+ {
+  "rank": 556,
+  "address": "0xf25b5fed1c7b4bcb6e6ae64b1ae70628de8a1040",
+  "pnl": 3.1459943076635497,
+  "aura": 10000
+ },
+ {
+  "rank": 557,
+  "address": "0xb5fb3accbc9a90be4187cd76d458a813670dbbf7",
+  "pnl": 3.145811647309756,
+  "aura": 10000
+ },
+ {
+  "rank": 558,
+  "address": "0x8a08a1a7453cf80e6efadd1d1bad6525aeaea90d",
+  "pnl": 3.1449868431130596,
+  "aura": 10000
+ },
+ {
+  "rank": 559,
+  "address": "0x3b212294aac4e12fc228cdea632eaa79da274265",
+  "pnl": 3.140872099375762,
+  "aura": 10000
+ },
+ {
+  "rank": 560,
+  "address": "0x7441735bfa9376f58f366403e0e02dbd80592312",
+  "pnl": 3.1392264558276093,
+  "aura": 10000
+ },
+ {
+  "rank": 561,
+  "address": "0x83c4b07a435eaf38f767095900c1da8f5a3bd4a7",
+  "pnl": 3.1295019039250564,
+  "aura": 10000
+ },
+ {
+  "rank": 562,
+  "address": "0xb7cd36fa87797d6885d47f06b1af2dc83b53da79",
+  "pnl": 3.1229095528287325,
+  "aura": 10000
+ },
+ {
+  "rank": 563,
+  "address": "0xc1b8e92fe57d9ae04490409122dd15dd1bf22113",
+  "pnl": 3.120128797583268,
+  "aura": 10000
+ },
+ {
+  "rank": 564,
+  "address": "0x0e4e2c5ae8e98e4864fe7a85a286d062d481c563",
+  "pnl": 3.103334171021926,
+  "aura": 10000
+ },
+ {
+  "rank": 565,
+  "address": "0x933cd103017aa9891c061e4e4e46e25a4a145a24",
+  "pnl": 3.1018707262757736,
+  "aura": 10000
+ },
+ {
+  "rank": 566,
+  "address": "0x3c5256da669b02e9acf6082dd200aed394384d7d",
+  "pnl": 3.1007363357271256,
+  "aura": 10000
+ },
+ {
+  "rank": 567,
+  "address": "0xf1e900f9a0ac24e3a044994d5268fed45b050495",
+  "pnl": 3.0813869571021906,
+  "aura": 10000
+ },
+ {
+  "rank": 568,
+  "address": "0x00fb7d036827cee52063fdb1ad91ce27996a4f50",
+  "pnl": 3.0787798917083227,
+  "aura": 10000
+ },
+ {
+  "rank": 569,
+  "address": "0x007ee3ee88c7c2830f9fc457a6c21fb324d1f8d9",
+  "pnl": 3.0653280452917975,
+  "aura": 10000
+ },
+ {
+  "rank": 570,
+  "address": "0xbb8abb715305da894f644368f23173433fad079e",
+  "pnl": 3.064302272417951,
+  "aura": 10000
+ },
+ {
+  "rank": 571,
+  "address": "0x20e189ae951275ef8e5383f082b91419a16cacba",
+  "pnl": 3.05836751502488,
+  "aura": 10000
+ },
+ {
+  "rank": 572,
+  "address": "0x72898d5c94917756d0b0fbb05a3faf02f6551922",
+  "pnl": 3.033594259461052,
+  "aura": 10000
+ },
+ {
+  "rank": 573,
+  "address": "0x05b784158fe619c6e9f21f9f28774860892949fd",
+  "pnl": 3.031839009592069,
+  "aura": 10000
+ },
+ {
+  "rank": 574,
+  "address": "0xe3ca03b5148257e3af0ce4ee1499100bafe46f88",
+  "pnl": 3.031350795649427,
+  "aura": 10000
+ },
+ {
+  "rank": 575,
+  "address": "0x5453e76aa234e5a0fce2d9a592a2acf1e765d0cf",
+  "pnl": 3.027430716984542,
+  "aura": 10000
+ },
+ {
+  "rank": 576,
+  "address": "0x2c286f19ea14a8519e97badd3382af2be0195b9f",
+  "pnl": 3.01804914863383,
+  "aura": 10000
+ },
+ {
+  "rank": 577,
+  "address": "0xc9fb19c43f6ca351c116892407e2d3b9932200e1",
+  "pnl": 3.0179305791626674,
+  "aura": 10000
+ },
+ {
+  "rank": 578,
+  "address": "0xee62e48b881eee19043a4e8bef270e332ddb52e2",
+  "pnl": 3.0084760497018452,
+  "aura": 10000
+ },
+ {
+  "rank": 579,
+  "address": "0x09c6791d65341aca21cea3a84940c9fae0016dec",
+  "pnl": 2.99343949306432,
+  "aura": 10000
+ },
+ {
+  "rank": 580,
+  "address": "0xae13db772255d4e28a2259d110a5ed0fbae40ac4",
+  "pnl": 2.9921708020033537,
+  "aura": 10000
+ },
+ {
+  "rank": 581,
+  "address": "0xa510e42334af5b2312ce2eed9a0b80a5452a16c7",
+  "pnl": 2.9862556513549423,
+  "aura": 10000
+ },
+ {
+  "rank": 582,
+  "address": "0xde023de6d04dfa9660b7bdc954fee77a670cba63",
+  "pnl": 2.981244787344626,
+  "aura": 10000
+ },
+ {
+  "rank": 583,
+  "address": "0x425ecdd454deee853b4863a644aaf1a414a82cc5",
+  "pnl": 2.9670769917347655,
+  "aura": 10000
+ },
+ {
+  "rank": 584,
+  "address": "0x508d128c2be10815671c8a7e28759f8ae1203b52",
+  "pnl": 2.9567514239253017,
+  "aura": 10000
+ },
+ {
+  "rank": 585,
+  "address": "0x79fb2102c22ff7b0c0e2ade308e594dd762e26ac",
+  "pnl": 2.949496895955585,
+  "aura": 10000
+ },
+ {
+  "rank": 586,
+  "address": "0x4d3cc6344fe8f440a8e542eedbb9916110b45fe2",
+  "pnl": 2.948839299906817,
+  "aura": 10000
+ },
+ {
+  "rank": 587,
+  "address": "0x6c85ee1321ca444c04caf44e40336ab7a9b90afb",
+  "pnl": 2.923109836257675,
+  "aura": 10000
+ },
+ {
+  "rank": 588,
+  "address": "0x13dde0a60c970535e1837d8875563ce0aa9fb8d0",
+  "pnl": 2.9221988257743408,
+  "aura": 10000
+ },
+ {
+  "rank": 589,
+  "address": "0x1fe5096cc8108e47ea9f192c63e04c4b09f04b37",
+  "pnl": 2.9149969460080656,
+  "aura": 10000
+ },
+ {
+  "rank": 590,
+  "address": "0x784cb1e8d503e1eb23a6c2d2e34a466bc10db313",
+  "pnl": 2.9108069797896388,
+  "aura": 10000
+ },
+ {
+  "rank": 591,
+  "address": "0x43dbc4f47c22208310c2336537c5a0fb350f1080",
+  "pnl": 2.9087798970145773,
+  "aura": 10000
+ },
+ {
+  "rank": 592,
+  "address": "0xcdc90a31b73cf62f1c3a6af0888dfc069abf354d",
+  "pnl": 2.8981782539517305,
+  "aura": 10000
+ },
+ {
+  "rank": 593,
+  "address": "0x51e1bfced431150321cb2c50b165652b8faadbf8",
+  "pnl": 2.898059343642978,
+  "aura": 10000
+ },
+ {
+  "rank": 594,
+  "address": "0x59e7ad432225e7cfc55f799ecec8e30ee199353a",
+  "pnl": 2.8957928162841324,
+  "aura": 10000
+ },
+ {
+  "rank": 595,
+  "address": "0x145c7d8a25a6ccd199aaee7020df8469c41fc51d",
+  "pnl": 2.8862031373691854,
+  "aura": 10000
+ },
+ {
+  "rank": 596,
+  "address": "0x6eaf2c33c4b40d9ee2805a9789d974f8503d48fe",
+  "pnl": 2.8853907102655,
+  "aura": 10000
+ },
+ {
+  "rank": 597,
+  "address": "0x01e95e03b0656f515f87a541b8dc3a43aab0a3fb",
+  "pnl": 2.882198172187107,
+  "aura": 10000
+ },
+ {
+  "rank": 598,
+  "address": "0x2f77eaed592c3decb2d7b88895907089d70a0f12",
+  "pnl": 2.879353001406016,
+  "aura": 10000
+ },
+ {
+  "rank": 599,
+  "address": "0x3c74e50394ad62d9fd4a6d08b731bc1cb7825cb4",
+  "pnl": 2.876004080077283,
+  "aura": 10000
+ },
+ {
+  "rank": 600,
+  "address": "0x1fc204bd2d35deb1bcd9ab79ab682b31e4f9df7f",
+  "pnl": 2.8722852294603562,
+  "aura": 10000
+ },
+ {
+  "rank": 601,
+  "address": "0xf3127ff1108e3072ff86d9d264dbd8eb1b535abb",
+  "pnl": 2.8601879321587558,
+  "aura": 10000
+ },
+ {
+  "rank": 602,
+  "address": "0xd2cd321cd68f17863475d0297ed6d9defe6b1c05",
+  "pnl": 2.857791241611245,
+  "aura": 10000
+ },
+ {
+  "rank": 603,
+  "address": "0xc25786d1189e416bf342fff666aa52ca89aa7095",
+  "pnl": 2.8486151789851406,
+  "aura": 10000
+ },
+ {
+  "rank": 604,
+  "address": "0x2d683ef0caa19de9eee9aa2ae7d6150c01d78e97",
+  "pnl": 2.8376060157025624,
+  "aura": 10000
+ },
+ {
+  "rank": 605,
+  "address": "0x79dfced235efdd596ef60c861ce47de154f9ee9c",
+  "pnl": 2.8307319796129145,
+  "aura": 10000
+ },
+ {
+  "rank": 606,
+  "address": "0xaa5f3c76f21c8d79800b32e3b8a907b0130f1a43",
+  "pnl": 2.8278718077720355,
+  "aura": 10000
+ },
+ {
+  "rank": 607,
+  "address": "0x5cf570567ed08bfbcf85451404e35dfd9c10787c",
+  "pnl": 2.8250624539472557,
+  "aura": 10000
+ },
+ {
+  "rank": 608,
+  "address": "0xf99e77ccfe8f440174fff6f172370d1984c86545",
+  "pnl": 2.816175482083913,
+  "aura": 10000
+ },
+ {
+  "rank": 609,
+  "address": "0x489bf0fec9acce9b2aac7bcff503631e7e01070f",
+  "pnl": 2.804855939746113,
+  "aura": 10000
+ },
+ {
+  "rank": 610,
+  "address": "0x0ddaf184c51c9eed4dd3604f9e74cb01324492fd",
+  "pnl": 2.8031741696549863,
+  "aura": 10000
+ },
+ {
+  "rank": 611,
+  "address": "0xbbde89314a9d6b9f876e797004a17439e1f47ea6",
+  "pnl": 2.794559923278355,
+  "aura": 10000
+ },
+ {
+  "rank": 612,
+  "address": "0x6fd551e4282887919c94e2ecb8d0ec28f7b4f4a6",
+  "pnl": 2.772820300357104,
+  "aura": 10000
+ },
+ {
+  "rank": 613,
+  "address": "0x2cb42ea495979426c9baed1ddac15c62715b8e75",
+  "pnl": 2.7724026984210695,
+  "aura": 10000
+ },
+ {
+  "rank": 614,
+  "address": "0x6edbe76b28dc9a7eb93e6a620a7019b4dc97637e",
+  "pnl": 2.7566868217058147,
+  "aura": 10000
+ },
+ {
+  "rank": 615,
+  "address": "0x7bfe2480972037f6093269a7afc09ac704e570a1",
+  "pnl": 2.7492827320226794,
+  "aura": 10000
+ },
+ {
+  "rank": 616,
+  "address": "0xd340cd2ff79fd2e64248c0fd14c3589311adae17",
+  "pnl": 2.747919603791679,
+  "aura": 10000
+ },
+ {
+  "rank": 617,
+  "address": "0x1a77f52f24ed1d13ad6e4f88185fe01e009f7324",
+  "pnl": 2.744221447497587,
+  "aura": 10000
+ },
+ {
+  "rank": 618,
+  "address": "0x99dee9ea0ec750d99f1d588844876cb3dcacb0e0",
+  "pnl": 2.736831527556663,
+  "aura": 10000
+ },
+ {
+  "rank": 619,
+  "address": "0xd29c51b6ad9c159a0272cfc3bac9be32de533cc4",
+  "pnl": 2.731041229503986,
+  "aura": 10000
+ },
+ {
+  "rank": 620,
+  "address": "0x97ba7f5497ffdec8984a72760ad3784d1428629e",
+  "pnl": 2.726454476366065,
+  "aura": 10000
+ },
+ {
+  "rank": 621,
+  "address": "0x553fb735c396351c6d5f6204e455d6a1fc0ad5c4",
+  "pnl": 2.7156802684821364,
+  "aura": 10000
+ },
+ {
+  "rank": 622,
+  "address": "0x6760cffad1fa60e4c617bab76a23eca67a4a12e3",
+  "pnl": 2.7145341243958865,
+  "aura": 10000
+ },
+ {
+  "rank": 623,
+  "address": "0x017303bfb0f98797da29892b88595a3220391789",
+  "pnl": 2.6883392738944503,
+  "aura": 10000
+ },
+ {
+  "rank": 624,
+  "address": "0x488d655b3ee91629e3ef2e175a53dee21bf76bfa",
+  "pnl": 2.6836038446881014,
+  "aura": 10000
+ },
+ {
+  "rank": 625,
+  "address": "0x9e1587fdc86b9f6841d27af45e165a5e68eaafe0",
+  "pnl": 2.6807903754879847,
+  "aura": 10000
+ },
+ {
+  "rank": 626,
+  "address": "0xf6cd8da52881ebf58931f6f4d258f240e21364e6",
+  "pnl": 2.6719052301986306,
+  "aura": 10000
+ },
+ {
+  "rank": 627,
+  "address": "0x32d443d098402a4e32ee80b44481503f8a0abee4",
+  "pnl": 2.6692744391066703,
+  "aura": 10000
+ },
+ {
+  "rank": 628,
+  "address": "0x7b82ae988e687f1f4a7d89777db06a1f1e080177",
+  "pnl": 2.6624159835976,
+  "aura": 10000
+ },
+ {
+  "rank": 629,
+  "address": "0x14f446c5250ea8f0b95a1a46330e1c14a5b6977f",
+  "pnl": 2.6340619717937805,
+  "aura": 10000
+ },
+ {
+  "rank": 630,
+  "address": "0x73277ccedfc08061fd5b2387a2d091dc59961abe",
+  "pnl": 2.6198392633226484,
+  "aura": 10000
+ },
+ {
+  "rank": 631,
+  "address": "0xf1578cf3bdd875352e137295dbde06163c537986",
+  "pnl": 2.6170561971357893,
+  "aura": 10000
+ },
+ {
+  "rank": 632,
+  "address": "0xb20f126c766fc5991ad5c8a5791968474e3ea708",
+  "pnl": 2.6040336141035003,
+  "aura": 10000
+ },
+ {
+  "rank": 633,
+  "address": "0x6da6f46ba8fc1798233203b435001af7d513d3f0",
+  "pnl": 2.6019176886210857,
+  "aura": 10000
+ },
+ {
+  "rank": 634,
+  "address": "0x0a2e238aa7b7474d144186290a94080f9152745f",
+  "pnl": 2.5922432485193423,
+  "aura": 10000
+ },
+ {
+  "rank": 635,
+  "address": "0xc459c9c288da943cc6a4436a1f28ccf5540b3ec0",
+  "pnl": 2.5911462676704806,
+  "aura": 10000
+ },
+ {
+  "rank": 636,
+  "address": "0x60da8fa5e3c6da1079c3184e8cfc060df9cac5eb",
+  "pnl": 2.5911421504239187,
+  "aura": 10000
+ },
+ {
+  "rank": 637,
+  "address": "0xfe859bfa2fb6f6f3c49fa35e1ed0846ae9c03090",
+  "pnl": 2.5901106498864106,
+  "aura": 10000
+ },
+ {
+  "rank": 638,
+  "address": "0x1e21b03f5a92db4c4a5f25fa78268204b093e8f6",
+  "pnl": 2.5785036923457927,
+  "aura": 10000
+ },
+ {
+  "rank": 639,
+  "address": "0x75a964392bbcc529900a8b3267d174f26c77a660",
+  "pnl": 2.5707428771797614,
+  "aura": 10000
+ },
+ {
+  "rank": 640,
+  "address": "0x6af221d829af2b32e918fcf0b63044bfeb964e13",
+  "pnl": 2.560600757441645,
+  "aura": 10000
+ },
+ {
+  "rank": 641,
+  "address": "0x52733beb402bbee97d6072013d63564c80ee8861",
+  "pnl": 2.55954223061961,
+  "aura": 10000
+ },
+ {
+  "rank": 642,
+  "address": "0xbc51c0524d09efbffea0c312121ff9d7a78fdf79",
+  "pnl": 2.55951506121092,
+  "aura": 10000
+ },
+ {
+  "rank": 643,
+  "address": "0xc707d8ddc71a5118a492c1896ac7ff45cf3255b5",
+  "pnl": 2.5586861496100455,
+  "aura": 10000
+ },
+ {
+  "rank": 644,
+  "address": "0xc74c235ad04669c6da3daade2170ad835f8d8efe",
+  "pnl": 2.557466487303846,
+  "aura": 10000
+ },
+ {
+  "rank": 645,
+  "address": "0x3f23e2e80a80dfd3e0353fa90629d6c9c0c35b31",
+  "pnl": 2.5544766197150537,
+  "aura": 10000
+ },
+ {
+  "rank": 646,
+  "address": "0xb4873fee232cdaf88518c9ec24b4c4ea10ec6c4d",
+  "pnl": 2.537360980043012,
+  "aura": 10000
+ },
+ {
+  "rank": 647,
+  "address": "0xfea95167fe616ef940fa42df2a3d45690e155d8b",
+  "pnl": 2.5347605165749902,
+  "aura": 10000
+ },
+ {
+  "rank": 648,
+  "address": "0xfc844a52187c10204c4909889ff58870d395c845",
+  "pnl": 2.51257417996473,
+  "aura": 10000
+ },
+ {
+  "rank": 649,
+  "address": "0x51e2d61bb29bd800042f664b7f3619e4e279ae9d",
+  "pnl": 2.510117054301786,
+  "aura": 10000
+ },
+ {
+  "rank": 650,
+  "address": "0xdc59095c0419ffed383ca41e211ebc59b6f55b7c",
+  "pnl": 2.49893088878118,
+  "aura": 10000
+ },
+ {
+  "rank": 651,
+  "address": "0x8e724f9508d28671fd4604badac91992f8472076",
+  "pnl": 2.492153663927131,
+  "aura": 10000
+ },
+ {
+  "rank": 652,
+  "address": "0xa11b0e4ceeb52dffba35a3477d53381930e5fc19",
+  "pnl": 2.4749482844072626,
+  "aura": 10000
+ },
+ {
+  "rank": 653,
+  "address": "0x0774d49ad4af578e7652abad0bb7b62e7c2acb31",
+  "pnl": 2.468726786765332,
+  "aura": 10000
+ },
+ {
+  "rank": 654,
+  "address": "0xce0167c2bb38e4321b427633123c2c8612a31d90",
+  "pnl": 2.4664624017029375,
+  "aura": 10000
+ },
+ {
+  "rank": 655,
+  "address": "0xdb6515b033aafec972b4cbd728e13ff9cefa5907",
+  "pnl": 2.4656103770560236,
+  "aura": 10000
+ },
+ {
+  "rank": 656,
+  "address": "0xcc53cbc3cb3fa2cc4e540b1118fc62ed99204af5",
+  "pnl": 2.465516828330679,
+  "aura": 10000
+ },
+ {
+  "rank": 657,
+  "address": "0x7e1fbad5e7e5391a31f1f6a4f4ba334c884aa53a",
+  "pnl": 2.4544471822436726,
+  "aura": 10000
+ },
+ {
+  "rank": 658,
+  "address": "0x0ea85aac7c2471342c29af4a7ca6095667634ea6",
+  "pnl": 2.4404162061225163,
+  "aura": 10000
+ },
+ {
+  "rank": 659,
+  "address": "0x2b9d0cc4a60f429057756a2a57581e13d00fd2bf",
+  "pnl": 2.428029577612465,
+  "aura": 10000
+ },
+ {
+  "rank": 660,
+  "address": "0xa51937ebbc8ea6baefd9192adda81285a091c2b3",
+  "pnl": 2.424885622542977,
+  "aura": 10000
+ },
+ {
+  "rank": 661,
+  "address": "0x86946c768c4c000b0f200c96aefc297e7fccfb1e",
+  "pnl": 2.415524767478059,
+  "aura": 10000
+ },
+ {
+  "rank": 662,
+  "address": "0x3ddab44da04a131dcdbfd322724bbb3acb5c8fab",
+  "pnl": 2.40621642904413,
+  "aura": 10000
+ },
+ {
+  "rank": 663,
+  "address": "0x02f8ab6fb144438da7ac494eab8c11e320f24e10",
+  "pnl": 2.4026394637444803,
+  "aura": 10000
+ },
+ {
+  "rank": 664,
+  "address": "0xf0f36d039a91aa9fcd28d479ec7ce658725e40fa",
+  "pnl": 2.4022506956673984,
+  "aura": 10000
+ },
+ {
+  "rank": 665,
+  "address": "0x013d037d24139498a3c758815205a96a5c1d9ca2",
+  "pnl": 2.397461170221038,
+  "aura": 10000
+ },
+ {
+  "rank": 666,
+  "address": "0x04cedfc24d94b58228641b90a09043e8f05c5d9b",
+  "pnl": 2.3647060249171195,
+  "aura": 10000
+ },
+ {
+  "rank": 667,
+  "address": "0xba34012da978221e9c436eea7cce88a8d397d12a",
+  "pnl": 2.3444619096757258,
+  "aura": 10000
+ },
+ {
+  "rank": 668,
+  "address": "0x023c6ec2b47dbc438816392481268a815f542df9",
+  "pnl": 2.344230627507338,
+  "aura": 10000
+ },
+ {
+  "rank": 669,
+  "address": "0xbb256f163c01698a82062f0c249a7e96bfc38b99",
+  "pnl": 2.3406813046307984,
+  "aura": 10000
+ },
+ {
+  "rank": 670,
+  "address": "0xbbcfa4baf06f713ef033eee076e44cc3ef1bef4f",
+  "pnl": 2.3369190091641743,
+  "aura": 10000
+ },
+ {
+  "rank": 671,
+  "address": "0x616e33350e3160b0459b1abac14f6d8842bd37b4",
+  "pnl": 2.3281672428987417,
+  "aura": 10000
+ },
+ {
+  "rank": 672,
+  "address": "0x7d124164d2f004f3bce5147f261be39ecc04b604",
+  "pnl": 2.3272611427927004,
+  "aura": 10000
+ },
+ {
+  "rank": 673,
+  "address": "0xd551a2fab970a73a251ed021ae0d01cbced2bed9",
+  "pnl": 2.3239344113696383,
+  "aura": 10000
+ },
+ {
+  "rank": 674,
+  "address": "0x7c93ec7012fcff36172c543385587ff0cc81f819",
+  "pnl": 2.3163249101485732,
+  "aura": 10000
+ },
+ {
+  "rank": 675,
+  "address": "0x9dba5a4f1bbd649a3b16c3a052b3015a64e149ad",
+  "pnl": 2.308412967115031,
+  "aura": 10000
+ },
+ {
+  "rank": 676,
+  "address": "0x691e56ecced5bb914ec6c1888d4789faea553f44",
+  "pnl": 2.301960367527427,
+  "aura": 10000
+ },
+ {
+  "rank": 677,
+  "address": "0x126c8862a09a921a272f15f4d90037826406f9bf",
+  "pnl": 2.298284771748493,
+  "aura": 10000
+ },
+ {
+  "rank": 678,
+  "address": "0xf65774beea6281cfb3284345905a04f9ce10144c",
+  "pnl": 2.290027290385948,
+  "aura": 10000
+ },
+ {
+  "rank": 679,
+  "address": "0x6660e56c8f26ab26d19d24f5ccf0e5b867f71666",
+  "pnl": 2.2800937981861433,
+  "aura": 10000
+ },
+ {
+  "rank": 680,
+  "address": "0xdd7dfaa3b45971389bfa728e7c5dab65d7e7529f",
+  "pnl": 2.2403562834926563,
+  "aura": 10000
+ },
+ {
+  "rank": 681,
+  "address": "0x6d99c19027048362532bbfb1a147a992bfb22a89",
+  "pnl": 2.2304537152296,
+  "aura": 10000
+ },
+ {
+  "rank": 682,
+  "address": "0xb84b9aa433b7d992e1c6191dd21982d3e9d994a4",
+  "pnl": 2.221238529547663,
+  "aura": 10000
+ },
+ {
+  "rank": 683,
+  "address": "0xa61880909647bd4cd9a38a2f29fff52ca424bc18",
+  "pnl": 2.217702650344762,
+  "aura": 10000
+ },
+ {
+  "rank": 684,
+  "address": "0xe9070c440d669b3ab364347e971979b5dc293771",
+  "pnl": 2.2115516088287333,
+  "aura": 10000
+ },
+ {
+  "rank": 685,
+  "address": "0x96b87a13cc84f92a9efc9e4e5225a0ebb38aa838",
+  "pnl": 2.211193498603679,
+  "aura": 10000
+ },
+ {
+  "rank": 686,
+  "address": "0x93d0878f3115bc8c56af2f750e230ec4df30d40e",
+  "pnl": 2.2092240604470246,
+  "aura": 10000
+ },
+ {
+  "rank": 687,
+  "address": "0x30c06756fd1d5bfaf280ca52deb1d4d94e819987",
+  "pnl": 2.2082441205376213,
+  "aura": 10000
+ },
+ {
+  "rank": 688,
+  "address": "0x1c0be433fb0dc31a62b81dfc28880d902c833759",
+  "pnl": 2.204188223291104,
+  "aura": 10000
+ },
+ {
+  "rank": 689,
+  "address": "0x2efaa09b6d7c61eeec5951f5e9180d9592bdb9a6",
+  "pnl": 2.2035922626799653,
+  "aura": 10000
+ },
+ {
+  "rank": 690,
+  "address": "0x641b3d25eda16c8354e367b28ad7d85c59103f13",
+  "pnl": 2.197503756850209,
+  "aura": 10000
+ },
+ {
+  "rank": 691,
+  "address": "0x4ce9444ab98962ae1cea3cfd00460bea3d67a17b",
+  "pnl": 2.184304512092287,
+  "aura": 10000
+ },
+ {
+  "rank": 692,
+  "address": "0x24a0bd972ea54e4d5c73a377102e8817325e081d",
+  "pnl": 2.1818192353332257,
+  "aura": 10000
+ },
+ {
+  "rank": 693,
+  "address": "0x33f67718604c27f16726f7049f018fcac0f799aa",
+  "pnl": 2.159925083779072,
+  "aura": 10000
+ },
+ {
+  "rank": 694,
+  "address": "0xb4d946579cb64a655e8a67afeba8e610018bb747",
+  "pnl": 2.1577576944640104,
+  "aura": 10000
+ },
+ {
+  "rank": 695,
+  "address": "0x5adbce7a50fdee2e91465b7c16533edbb3474230",
+  "pnl": 2.1537279142111005,
+  "aura": 10000
+ },
+ {
+  "rank": 696,
+  "address": "0x490119cf87e0feab9990d1b0a99269eeafff5913",
+  "pnl": 2.150377654805726,
+  "aura": 10000
+ },
+ {
+  "rank": 697,
+  "address": "0x3c6f59172d3e62b7f98fafeb264db8f56d188435",
+  "pnl": 2.1350975104012115,
+  "aura": 10000
+ },
+ {
+  "rank": 698,
+  "address": "0x1aa2e33f03eef607b9a1148b7575fae55e9670f3",
+  "pnl": 2.130391931267801,
+  "aura": 10000
+ },
+ {
+  "rank": 699,
+  "address": "0xff299ae7029f3add6d769f1774f7bc7a59ef8b15",
+  "pnl": 2.120492352706248,
+  "aura": 10000
+ },
+ {
+  "rank": 700,
+  "address": "0x31518a5b2727e78d61989209f4df7ac835475bb8",
+  "pnl": 2.1079982452388344,
+  "aura": 10000
+ },
+ {
+  "rank": 701,
+  "address": "0xd192fc3b1ed2ef0a9c06cbc281d64ef7a3837316",
+  "pnl": 2.095236048383939,
+  "aura": 10000
+ },
+ {
+  "rank": 702,
+  "address": "0x0a8fe8d2ef39ae2d1ec2b078828ac6837cd86ea5",
+  "pnl": 2.0940044059303564,
+  "aura": 10000
+ },
+ {
+  "rank": 703,
+  "address": "0xe4b2a6979de5d81680bb6df5f5a1445c51f93789",
+  "pnl": 2.0900446725728976,
+  "aura": 10000
+ },
+ {
+  "rank": 704,
+  "address": "0x28994a540c371247e3388985a5ea77e8e713437f",
+  "pnl": 2.0863229624045183,
+  "aura": 10000
+ },
+ {
+  "rank": 705,
+  "address": "0xd72ae6ef6ae41aebd61e54c0500a80db68c8d677",
+  "pnl": 2.0838438940457937,
+  "aura": 10000
+ },
+ {
+  "rank": 706,
+  "address": "0x1ab7cadec8be74b28182de143203058fcb1eacfa",
+  "pnl": 2.056198569929827,
+  "aura": 10000
+ },
+ {
+  "rank": 707,
+  "address": "0x893ca153890ad48c8bbaa8accc2eef9d2b179b35",
+  "pnl": 2.0543556402753422,
+  "aura": 10000
+ },
+ {
+  "rank": 708,
+  "address": "0x67e2903c89b1d6ed620031e546dd071070c226a0",
+  "pnl": 2.0530029580873785,
+  "aura": 10000
+ },
+ {
+  "rank": 709,
+  "address": "0xfe6f71104ca4e5ec705d75443c7777615f9950d8",
+  "pnl": 2.0399094506748185,
+  "aura": 10000
+ },
+ {
+  "rank": 710,
+  "address": "0x162ddefb99e76ccb65d8607ae40360be2c8e98a5",
+  "pnl": 2.0215866065809482,
+  "aura": 10000
+ },
+ {
+  "rank": 711,
+  "address": "0x79c3a89d920f5506b28b82cc6febd03df7524f02",
+  "pnl": 2.021443597048639,
+  "aura": 10000
+ },
+ {
+  "rank": 712,
+  "address": "0x64f04b5291b203e9a48f398294f5d2569a638ba2",
+  "pnl": 2.0200624610006743,
+  "aura": 10000
+ },
+ {
+  "rank": 713,
+  "address": "0xb0a53aebb42e3d29cb31573d09745e717c07d2d1",
+  "pnl": 2.0180697675076393,
+  "aura": 10000
+ },
+ {
+  "rank": 714,
+  "address": "0xa19c9548a3cf2b284171d444040efcd900277e80",
+  "pnl": 2.0133182634164486,
+  "aura": 10000
+ },
+ {
+  "rank": 715,
+  "address": "0xff939859a1e38a6db3e32ddf85253d4375b1cf86",
+  "pnl": 1.990367679307841,
+  "aura": 10000
+ },
+ {
+  "rank": 716,
+  "address": "0x4492c0fed90d2649d7a07cdbb4e928486241cc83",
+  "pnl": 1.9794154289553247,
+  "aura": 10000
+ },
+ {
+  "rank": 717,
+  "address": "0x8b852caab7f1b3442887b784d2bbde9310d81db2",
+  "pnl": 1.9791260959135832,
+  "aura": 10000
+ },
+ {
+  "rank": 718,
+  "address": "0xc0fdc163cb3e351f79d74dbe8e315ee6ace3d777",
+  "pnl": 1.9762832905471335,
+  "aura": 10000
+ },
+ {
+  "rank": 719,
+  "address": "0x2908be3c35d055f59d8ebf2c9678f1a2f2c795d8",
+  "pnl": 1.9755477306517855,
+  "aura": 10000
+ },
+ {
+  "rank": 720,
+  "address": "0xd1ba94fed038e671beec0cca8db2c3dfa7c951f5",
+  "pnl": 1.9615844621566971,
+  "aura": 10000
+ },
+ {
+  "rank": 721,
+  "address": "0x31fb2560797704980afd75376c06ace296aad5c8",
+  "pnl": 1.9549474163777179,
+  "aura": 10000
+ },
+ {
+  "rank": 722,
+  "address": "0x59940dd59a28961099daab70d2758ccbd5eb6be1",
+  "pnl": 1.9493497166119105,
+  "aura": 10000
+ },
+ {
+  "rank": 723,
+  "address": "0xdd6d57890d946ce3d710db26eef392a3adc05cc6",
+  "pnl": 1.9436523247141662,
+  "aura": 10000
+ },
+ {
+  "rank": 724,
+  "address": "0x382b396291264b3a5cb0c6838086f6ef30dcd60b",
+  "pnl": 1.9402707322139796,
+  "aura": 10000
+ },
+ {
+  "rank": 725,
+  "address": "0xe6cecb48fb70cae9d85e19952658e02a1fa8dc72",
+  "pnl": 1.9383174286144085,
+  "aura": 10000
+ },
+ {
+  "rank": 726,
+  "address": "0xb6ba45d62abf1f1dfd1990bec1e5758322ce9dc0",
+  "pnl": 1.9353395340586432,
+  "aura": 10000
+ },
+ {
+  "rank": 727,
+  "address": "0xdf5215ba3657e672cf52bafd877bd6b0063ce7c1",
+  "pnl": 1.9342987376911531,
+  "aura": 10000
+ },
+ {
+  "rank": 728,
+  "address": "0xa1aa2c9efa5ebc31a0869277c5e735db3d060806",
+  "pnl": 1.9244591365966537,
+  "aura": 10000
+ },
+ {
+  "rank": 729,
+  "address": "0xbac862c3e70fcb05da5e5e2b0d423ef32a5dea56",
+  "pnl": 1.9186268151387367,
+  "aura": 10000
+ },
+ {
+  "rank": 730,
+  "address": "0x2289f0a1c27d7a4cd9273339023366bd461ca484",
+  "pnl": 1.8934905393155572,
+  "aura": 10000
+ },
+ {
+  "rank": 731,
+  "address": "0xe3943388925f951f2ba49cf54f133b6fa4adfe30",
+  "pnl": 1.8934330817743439,
+  "aura": 10000
+ },
+ {
+  "rank": 732,
+  "address": "0xecfdef15d7f93468a527182d5004c92be8999eb3",
+  "pnl": 1.8929068981285022,
+  "aura": 10000
+ },
+ {
+  "rank": 733,
+  "address": "0x43c4147618e0e24ba98c2ebdf79defe3fa3f000c",
+  "pnl": 1.8885090709988577,
+  "aura": 10000
+ },
+ {
+  "rank": 734,
+  "address": "0x4f8faa4bfae830518c1614bc24852ab1f422e5ab",
+  "pnl": 1.8879601232853978,
+  "aura": 10000
+ },
+ {
+  "rank": 735,
+  "address": "0x545fb364f717b7183df4574e1086050ae89a612a",
+  "pnl": 1.8862147236144458,
+  "aura": 10000
+ },
+ {
+  "rank": 736,
+  "address": "0x0667ee6e703c04d6f25341a16219dc019b21e3f6",
+  "pnl": 1.8855470814373936,
+  "aura": 10000
+ },
+ {
+  "rank": 737,
+  "address": "0xe9f98b3d85c5929a18150eb5622deef6a8c260bc",
+  "pnl": 1.8787963624441089,
+  "aura": 10000
+ },
+ {
+  "rank": 738,
+  "address": "0xf17b0c87863f8c07984aa6bc426bcfd351ca9234",
+  "pnl": 1.874545442643604,
+  "aura": 10000
+ },
+ {
+  "rank": 739,
+  "address": "0x58fb50879aadda085c45910e0ed2f987c35f5c9c",
+  "pnl": 1.8690890827870756,
+  "aura": 10000
+ },
+ {
+  "rank": 740,
+  "address": "0x168568ac77b2aea36e66b56246e57c95f1d07012",
+  "pnl": 1.8518789525571993,
+  "aura": 10000
+ },
+ {
+  "rank": 741,
+  "address": "0x9e2950139861772d0b8ad7bc26b09a1e0862d6fe",
+  "pnl": 1.8487209604693127,
+  "aura": 10000
+ },
+ {
+  "rank": 742,
+  "address": "0xed315396014564b78c32f4155c50bfaf8b553224",
+  "pnl": 1.8482776072339457,
+  "aura": 10000
+ },
+ {
+  "rank": 743,
+  "address": "0x1d644011589f6f024266d8b23903318d1018ca41",
+  "pnl": 1.8386111811278352,
+  "aura": 10000
+ },
+ {
+  "rank": 744,
+  "address": "0x53ebf54cfe74e16662ac7c911815fcce2388c654",
+  "pnl": 1.8325778138827569,
+  "aura": 10000
+ },
+ {
+  "rank": 745,
+  "address": "0x8eb77a94484c850d13a4ce52fbd9607f3e44d0fd",
+  "pnl": 1.8300166513761496,
+  "aura": 10000
+ },
+ {
+  "rank": 746,
+  "address": "0xbf8bc0d70eabbf3e9a18aef205125353fcdcfaba",
+  "pnl": 1.8291709312665108,
+  "aura": 10000
+ },
+ {
+  "rank": 747,
+  "address": "0xe5986b8fb67d729f638eeba8fc7cc961a78adb7b",
+  "pnl": 1.8287125709671193,
+  "aura": 10000
+ },
+ {
+  "rank": 748,
+  "address": "0x11108c51fcf813f3eace2af6343ba057e6612357",
+  "pnl": 1.8265405667541206,
+  "aura": 10000
+ },
+ {
+  "rank": 749,
+  "address": "0x15cce6b669b98674b10d432a7a7ebf0f9a50c20f",
+  "pnl": 1.82442947187503,
+  "aura": 10000
+ },
+ {
+  "rank": 750,
+  "address": "0x08158baea9049b373cc0400f266cb578ef60996f",
+  "pnl": 1.8173962806813173,
+  "aura": 10000
+ },
+ {
+  "rank": 751,
+  "address": "0x1b8da8a95f9d88c12c1181c2b3f956e79b1d2344",
+  "pnl": 1.816184178756373,
+  "aura": 10000
+ },
+ {
+  "rank": 752,
+  "address": "0x1361eb46617f8b96fc70fd06f375c51165125ddf",
+  "pnl": 1.815049135538373,
+  "aura": 10000
+ },
+ {
+  "rank": 753,
+  "address": "0x307f47c20d93f5e774cae9190f273d234e7040e2",
+  "pnl": 1.8135255344060708,
+  "aura": 10000
+ },
+ {
+  "rank": 754,
+  "address": "0x3d93d0c8ac477053fd82b92734e9d960afd20e71",
+  "pnl": 1.8131588870429503,
+  "aura": 10000
+ },
+ {
+  "rank": 755,
+  "address": "0xae02f08f1451aa5e44aafedb9d675a7ad384127b",
+  "pnl": 1.8125268981487295,
+  "aura": 10000
+ },
+ {
+  "rank": 756,
+  "address": "0xd95345bfa3328ad36efab4bb8ad95c4fdb815e33",
+  "pnl": 1.8050131130852929,
+  "aura": 10000
+ },
+ {
+  "rank": 757,
+  "address": "0xc09e933004b8115a84d2cee4327a95c8f61e1800",
+  "pnl": 1.8039358711498372,
+  "aura": 10000
+ },
+ {
+  "rank": 758,
+  "address": "0xe9f535ec71b0057a63b95a18faf326c7d98c65c8",
+  "pnl": 1.8014496104605964,
+  "aura": 10000
+ },
+ {
+  "rank": 759,
+  "address": "0xfa7253d12c924dddf5c5254c67d1bbc5925785f8",
+  "pnl": 1.7989546498744737,
+  "aura": 10000
+ },
+ {
+  "rank": 760,
+  "address": "0x54958bc5f1a9a288138935ba2ddfd7f378ed0019",
+  "pnl": 1.79473669372146,
+  "aura": 10000
+ },
+ {
+  "rank": 761,
+  "address": "0x258f44a6818ef5978965e72daa228dc3f6369763",
+  "pnl": 1.7936104169607594,
+  "aura": 10000
+ },
+ {
+  "rank": 762,
+  "address": "0x2bcdde6ed989a379cc44ecdf10cd2743765f03a5",
+  "pnl": 1.7862947370485387,
+  "aura": 10000
+ },
+ {
+  "rank": 763,
+  "address": "0x4cf6820d5548a128b41651e656efcacd610bf153",
+  "pnl": 1.7709289893423223,
+  "aura": 10000
+ },
+ {
+  "rank": 764,
+  "address": "0xc4cc4362befc11d4e337b3d7937fed16c10aba02",
+  "pnl": 1.7675295423791113,
+  "aura": 10000
+ },
+ {
+  "rank": 765,
+  "address": "0xaa650b98359929743a22501183bec39cebd65afd",
+  "pnl": 1.765703638620492,
+  "aura": 10000
+ },
+ {
+  "rank": 766,
+  "address": "0x59ececcc8c190f489486c2f275e685a622c08979",
+  "pnl": 1.7638341313180617,
+  "aura": 10000
+ },
+ {
+  "rank": 767,
+  "address": "0x4fcc4a9454f9c0412dec7fa823c600f006f6101f",
+  "pnl": 1.7636202486983352,
+  "aura": 10000
+ },
+ {
+  "rank": 768,
+  "address": "0xea33e1502ecb095cd56920e69515b271019b5bfc",
+  "pnl": 1.7629421247882786,
+  "aura": 10000
+ },
+ {
+  "rank": 769,
+  "address": "0x6ec2813fa67a9dd83771f2507a463880de314cc4",
+  "pnl": 1.7616297688136249,
+  "aura": 10000
+ },
+ {
+  "rank": 770,
+  "address": "0x8fe6b7643337404aeb4b3ecaeb47fe3d463bcb77",
+  "pnl": 1.7566589448108734,
+  "aura": 10000
+ },
+ {
+  "rank": 771,
+  "address": "0x62db42281200ef36f773de4f6285e4b7a3f41b7d",
+  "pnl": 1.747215686059056,
+  "aura": 10000
+ },
+ {
+  "rank": 772,
+  "address": "0x3be2ead565b73f578dc8bac609edb0db283e8e42",
+  "pnl": 1.7453777296472126,
+  "aura": 10000
+ },
+ {
+  "rank": 773,
+  "address": "0x09cddedc8e16d098b10b1fb2cab34c58fb74d641",
+  "pnl": 1.7395313621750275,
+  "aura": 10000
+ },
+ {
+  "rank": 774,
+  "address": "0x12d3926f76fdfea3a4935f87be5bc5db724088ab",
+  "pnl": 1.7381428664497176,
+  "aura": 10000
+ },
+ {
+  "rank": 775,
+  "address": "0x2aa2de0fc432226abe8ab21220deba2bb8589f11",
+  "pnl": 1.7378770355071853,
+  "aura": 10000
+ },
+ {
+  "rank": 776,
+  "address": "0x92404c655a54d421d8ee5f93b8032317ad5f2164",
+  "pnl": 1.7361977786142462,
+  "aura": 10000
+ },
+ {
+  "rank": 777,
+  "address": "0x636a531e390581307276d64c630e0005bd1ba09f",
+  "pnl": 1.7345634378835304,
+  "aura": 10000
+ },
+ {
+  "rank": 778,
+  "address": "0x467a01a920e74ef8298df9ff3c40e57ddc688f5d",
+  "pnl": 1.7342346853461654,
+  "aura": 10000
+ },
+ {
+  "rank": 779,
+  "address": "0x47ad897fe29b94a54f95d0d8dc1035b8e600851a",
+  "pnl": 1.7217203592620258,
+  "aura": 10000
+ },
+ {
+  "rank": 780,
+  "address": "0x980efc2446c1ab81803fd2d16777b6a93076f1f5",
+  "pnl": 1.7198612260358375,
+  "aura": 10000
+ },
+ {
+  "rank": 781,
+  "address": "0x8f131fff202755efce489f9af2661644d0984100",
+  "pnl": 1.7131221698577548,
+  "aura": 10000
+ },
+ {
+  "rank": 782,
+  "address": "0x9f5a7e4dc3c1dbf867a41bab4f94177ff70a5dca",
+  "pnl": 1.7126841698003203,
+  "aura": 10000
+ },
+ {
+  "rank": 783,
+  "address": "0x00000653ff15762cf2765bf06f938ebd5f8216cd",
+  "pnl": 1.7118638310501628,
+  "aura": 10000
+ },
+ {
+  "rank": 784,
+  "address": "0xf9d469a0d026c1e0cb1eb7f385720368880fe8d4",
+  "pnl": 1.7027165218865004,
+  "aura": 10000
+ },
+ {
+  "rank": 785,
+  "address": "0x3dbd750e631e85b5bc4790891ae4e87ce79599bf",
+  "pnl": 1.7015924304766576,
+  "aura": 10000
+ },
+ {
+  "rank": 786,
+  "address": "0xbde4aa4dd5d3d54c6189bac2433bc11698e500ea",
+  "pnl": 1.7005328820598884,
+  "aura": 10000
+ },
+ {
+  "rank": 787,
+  "address": "0x6291ae0e0f3a7673f990ab4b36a257d40d28d482",
+  "pnl": 1.6924728896220342,
+  "aura": 10000
+ },
+ {
+  "rank": 788,
+  "address": "0x7eac1a35b9d0c4fea90b85c15df2c2e0cd2d2eaa",
+  "pnl": 1.6865830586265438,
+  "aura": 10000
+ },
+ {
+  "rank": 789,
+  "address": "0xa4cfc7b78c4425c0b12a844186401df007c8b1ce",
+  "pnl": 1.6864908031847285,
+  "aura": 10000
+ },
+ {
+  "rank": 790,
+  "address": "0x2e1e23c7dc9ba7f34c72b817d7b0a95ff2f30e68",
+  "pnl": 1.6862348695636407,
+  "aura": 10000
+ },
+ {
+  "rank": 791,
+  "address": "0xdec92b56da873640081fe02a998065e0b1c2f614",
+  "pnl": 1.6822036353958314,
+  "aura": 10000
+ },
+ {
+  "rank": 792,
+  "address": "0x444ff3fd1f0cdae791c2ef5990cfe5f5e3229052",
+  "pnl": 1.6801528511172814,
+  "aura": 10000
+ },
+ {
+  "rank": 793,
+  "address": "0x42dcc2fe86dd3671dc7fe5b2d4da7e8194be9839",
+  "pnl": 1.6751935912591749,
+  "aura": 10000
+ },
+ {
+  "rank": 794,
+  "address": "0x6084f5d06f8f5f87862cc7dcf4b3165fefceba4e",
+  "pnl": 1.6714605250661112,
+  "aura": 10000
+ },
+ {
+  "rank": 795,
+  "address": "0xb4ee271cf39dabebfe20223106cbbb7d96a46e4b",
+  "pnl": 1.6611022945132563,
+  "aura": 10000
+ },
+ {
+  "rank": 796,
+  "address": "0x4a6a150d36e3e7822b61790cb0da7525abc24908",
+  "pnl": 1.6514306101344967,
+  "aura": 10000
+ },
+ {
+  "rank": 797,
+  "address": "0x0803d172cee3afb41c8a0be1dce63062d926d885",
+  "pnl": 1.648397595733734,
+  "aura": 10000
+ },
+ {
+  "rank": 798,
+  "address": "0x37e0a92c4dc0c7d6075d7d8fb1f9e27a92c50b53",
+  "pnl": 1.6477774832012635,
+  "aura": 10000
+ },
+ {
+  "rank": 799,
+  "address": "0x25d1cbaeb284512ead8ea65f2039199212d0fb64",
+  "pnl": 1.638928816227455,
+  "aura": 10000
+ },
+ {
+  "rank": 800,
+  "address": "0xec1020c8601637add3c5ad6b927a30da79e53666",
+  "pnl": 1.6314210339034814,
+  "aura": 10000
+ },
+ {
+  "rank": 801,
+  "address": "0xb48fccded535524298916fd09e2a3debab008bde",
+  "pnl": 1.6312378565841483,
+  "aura": 10000
+ },
+ {
+  "rank": 802,
+  "address": "0xd18f8a59ee3d40d92e778553b3da514053192bd2",
+  "pnl": 1.6248518463752215,
+  "aura": 10000
+ },
+ {
+  "rank": 803,
+  "address": "0x2f33cc548e66f3ddf95655727c09c58f8f958152",
+  "pnl": 1.6238153793070487,
+  "aura": 10000
+ },
+ {
+  "rank": 804,
+  "address": "0x95818621e3c774e30759a9d4f4a3fe774a21378e",
+  "pnl": 1.6223832218041276,
+  "aura": 10000
+ },
+ {
+  "rank": 805,
+  "address": "0x9a90728a567882e893e0e8e5bd8f3f90347e2aae",
+  "pnl": 1.6218842383405927,
+  "aura": 10000
+ },
+ {
+  "rank": 806,
+  "address": "0xecfc7db090e1a137e1df74584467066d2435d133",
+  "pnl": 1.6155416007026608,
+  "aura": 10000
+ },
+ {
+  "rank": 807,
+  "address": "0xca515a784173fdee67f1ff8835003f8ae09cc68a",
+  "pnl": 1.613674172009224,
+  "aura": 10000
+ },
+ {
+  "rank": 808,
+  "address": "0x2f2320c7a4eeb587c3ebe86996559e0f4202a33e",
+  "pnl": 1.6115097192954866,
+  "aura": 10000
+ },
+ {
+  "rank": 809,
+  "address": "0x12e047e05ae0acff77eb5dda5eb92defd8bd75d7",
+  "pnl": 1.5971286998888954,
+  "aura": 10000
+ },
+ {
+  "rank": 810,
+  "address": "0x15b45fa2fe50d221341eae358eb5167a24a7d797",
+  "pnl": 1.5942481001281847,
+  "aura": 10000
+ },
+ {
+  "rank": 811,
+  "address": "0x57eed428aa24dc486794dd6f2c0440aafd4cdc1d",
+  "pnl": 1.593757033390799,
+  "aura": 10000
+ },
+ {
+  "rank": 812,
+  "address": "0x807efc8a6f9fb8fae3a9cb6349f026ab35f87fdb",
+  "pnl": 1.5744329450362344,
+  "aura": 10000
+ },
+ {
+  "rank": 813,
+  "address": "0x018497b903a95c3320035a537ecf622e251ef228",
+  "pnl": 1.573863878522841,
+  "aura": 10000
+ },
+ {
+  "rank": 814,
+  "address": "0xf2fc682dba573af87b8956fc461649d39e457613",
+  "pnl": 1.5698275115565268,
+  "aura": 10000
+ },
+ {
+  "rank": 815,
+  "address": "0xef7d4b062fb45f0213d4bf1f0da8402041f78c14",
+  "pnl": 1.5614120416702026,
+  "aura": 10000
+ },
+ {
+  "rank": 816,
+  "address": "0xbdf095b7fd4ad3bd6eefe5a364e33d0719478b27",
+  "pnl": 1.5594753497826057,
+  "aura": 10000
+ },
+ {
+  "rank": 817,
+  "address": "0x43e51344fb7df0769b1ede9aed211780a376549d",
+  "pnl": 1.5580631032827703,
+  "aura": 10000
+ },
+ {
+  "rank": 818,
+  "address": "0x9dc56d3cdab59b5522a20bfb1c62e360b0417c6a",
+  "pnl": 1.5562760581533062,
+  "aura": 10000
+ },
+ {
+  "rank": 819,
+  "address": "0x5f5ceabea2c2697f5b324e608e22ce823cbfa11b",
+  "pnl": 1.5534429215296135,
+  "aura": 10000
+ },
+ {
+  "rank": 820,
+  "address": "0xefa2923252265db8d97ea3913b6b7b016b8d15e4",
+  "pnl": 1.5510841634220491,
+  "aura": 10000
+ },
+ {
+  "rank": 821,
+  "address": "0xd0272d7095d5c25582ddaef559334069aa5ef68e",
+  "pnl": 1.5446404066961272,
+  "aura": 10000
+ },
+ {
+  "rank": 822,
+  "address": "0x99e4561961f9cb5cabf338c7475421093f4314d8",
+  "pnl": 1.5425744999954962,
+  "aura": 10000
+ },
+ {
+  "rank": 823,
+  "address": "0x11b14e604e4163cbdcdbfc2bf726d14f5a4ef6e8",
+  "pnl": 1.5355282087041018,
+  "aura": 10000
+ },
+ {
+  "rank": 824,
+  "address": "0xdb8d0c6f1c6e933ac2a50ca88c4572c2d9f4474c",
+  "pnl": 1.5156337482307451,
+  "aura": 10000
+ },
+ {
+  "rank": 825,
+  "address": "0xca2f40efd3b3d7b28aca65dbd17a8dee67d1b64e",
+  "pnl": 1.4900079708958216,
+  "aura": 10000
+ },
+ {
+  "rank": 826,
+  "address": "0xc6afd790490c7047dfef4ebc04d1d828019b3222",
+  "pnl": 1.4860842330950446,
+  "aura": 10000
+ },
+ {
+  "rank": 827,
+  "address": "0x4b7341567eb2cba43d518470bd8155f5958216e4",
+  "pnl": 1.4847232791565446,
+  "aura": 10000
+ },
+ {
+  "rank": 828,
+  "address": "0xd53942feb65768111b87a9d6d4a709cbeafd18a8",
+  "pnl": 1.4814437494418664,
+  "aura": 10000
+ },
+ {
+  "rank": 829,
+  "address": "0xc579c8836074bca499fe75ed65314ed39ddef137",
+  "pnl": 1.4810629370233175,
+  "aura": 10000
+ },
+ {
+  "rank": 830,
+  "address": "0x82fbbcb6fd0a79ed27f0c1e745a6ff930bb2f7fa",
+  "pnl": 1.4748391877828317,
+  "aura": 10000
+ },
+ {
+  "rank": 831,
+  "address": "0xbaa17a62af8f3eeb76cf38478398f3b9db9d543d",
+  "pnl": 1.4681608341039913,
+  "aura": 10000
+ },
+ {
+  "rank": 832,
+  "address": "0xcf0e21389d381f78849ce325d14b43b05b4e94e6",
+  "pnl": 1.4681031112291028,
+  "aura": 10000
+ },
+ {
+  "rank": 833,
+  "address": "0x31bca09b2de92ba8de2f0f5f8c42731919366e31",
+  "pnl": 1.4617482636826031,
+  "aura": 10000
+ },
+ {
+  "rank": 834,
+  "address": "0xf509c90ac1e92773aebdf3f91d307c9ee11dc234",
+  "pnl": 1.461481550598388,
+  "aura": 10000
+ },
+ {
+  "rank": 835,
+  "address": "0x790ad1c88d614e62c6781961f3bebe63e3471388",
+  "pnl": 1.4547334878258582,
+  "aura": 10000
+ },
+ {
+  "rank": 836,
+  "address": "0x10b781ad5d12ef3e0be03ca50b4b28b253431efb",
+  "pnl": 1.447000393342296,
+  "aura": 10000
+ },
+ {
+  "rank": 837,
+  "address": "0xfcd30fa5af13c762a584dcb1cf62f4520cf35f08",
+  "pnl": 1.446032749949282,
+  "aura": 10000
+ },
+ {
+  "rank": 838,
+  "address": "0x9ec51d2bdbe04de84ff6b66b3de35018acbe3dd1",
+  "pnl": 1.4304902412537372,
+  "aura": 10000
+ },
+ {
+  "rank": 839,
+  "address": "0x9be48c301832effa85c048157442050b9e286c0a",
+  "pnl": 1.4279100331989805,
+  "aura": 10000
+ },
+ {
+  "rank": 840,
+  "address": "0xded08f4222f4e58743d8acdc0f965b8fcafa4416",
+  "pnl": 1.4265915555082782,
+  "aura": 10000
+ },
+ {
+  "rank": 841,
+  "address": "0x11c53c7c8934d1867ee75d8855ec0cee5efce462",
+  "pnl": 1.4163823571903849,
+  "aura": 10000
+ },
+ {
+  "rank": 842,
+  "address": "0xa777f62251faa83333a22bacfd8680faa16a03e2",
+  "pnl": 1.414813888436468,
+  "aura": 10000
+ },
+ {
+  "rank": 843,
+  "address": "0x2d7b809ca1f76cb4375844a60ddf5be4c14f78f1",
+  "pnl": 1.4138966737438257,
+  "aura": 10000
+ },
+ {
+  "rank": 844,
+  "address": "0x48e0687f5d3a9badcb9d401023704ce6e65f5595",
+  "pnl": 1.408933043971985,
+  "aura": 10000
+ },
+ {
+  "rank": 845,
+  "address": "0xee72d6afbc97421f1774abf5b179e3419d696b5d",
+  "pnl": 1.4009755121590586,
+  "aura": 10000
+ },
+ {
+  "rank": 846,
+  "address": "0x048c34b6ebfa96731a1c943697755d82629c181d",
+  "pnl": 1.4000507851961008,
+  "aura": 10000
+ },
+ {
+  "rank": 847,
+  "address": "0x3df9ff79f9743f5b988d4e8dbcb699bbe9946e02",
+  "pnl": 1.3936826061098038,
+  "aura": 10000
+ },
+ {
+  "rank": 848,
+  "address": "0x5d823c345f70f3aae0d20345ffe416841ca26520",
+  "pnl": 1.3934913860937141,
+  "aura": 10000
+ },
+ {
+  "rank": 849,
+  "address": "0xd8fb14c46f0563b871e5d726f6a92a80a74d7890",
+  "pnl": 1.3933893513440887,
+  "aura": 10000
+ },
+ {
+  "rank": 850,
+  "address": "0x3c3d8584f1e0a117f822859bdbfe16cd58db2dfc",
+  "pnl": 1.3917730600924072,
+  "aura": 10000
+ },
+ {
+  "rank": 851,
+  "address": "0x0c24a1e11aea6e71577f2739ab8a2399a81ebdf9",
+  "pnl": 1.3903734926571552,
+  "aura": 10000
+ },
+ {
+  "rank": 852,
+  "address": "0xafb6680fe6dc30139f0d895d105324c138a5cb71",
+  "pnl": 1.3814331117618943,
+  "aura": 10000
+ },
+ {
+  "rank": 853,
+  "address": "0x92b2cec5046aa08e153563154a91b8c051c88981",
+  "pnl": 1.3746753596587216,
+  "aura": 10000
+ },
+ {
+  "rank": 854,
+  "address": "0x1013b3bcaaa7a38ef96bcf304836e8a2a12755f0",
+  "pnl": 1.37001991410929,
+  "aura": 10000
+ },
+ {
+  "rank": 855,
+  "address": "0x0955bf754a1cfd81b3a2928c1c08b9390301ba6b",
+  "pnl": 1.3602254920917647,
+  "aura": 10000
+ },
+ {
+  "rank": 856,
+  "address": "0x770b9a4d3f4ff2689552bbd46742207f7a8f8392",
+  "pnl": 1.3531341467953202,
+  "aura": 10000
+ },
+ {
+  "rank": 857,
+  "address": "0xf42a3c94136418dd31aed24f19a711d612d0d4d4",
+  "pnl": 1.3528360346581727,
+  "aura": 10000
+ },
+ {
+  "rank": 858,
+  "address": "0xd4ffd8ae43054e1a04fe9e505494e5bf0a841bd7",
+  "pnl": 1.3478022763200113,
+  "aura": 10000
+ },
+ {
+  "rank": 859,
+  "address": "0x4a34ffc5a373b974b7ebf2a600d697b123181538",
+  "pnl": 1.3423894202153273,
+  "aura": 10000
+ },
+ {
+  "rank": 860,
+  "address": "0x967a36a80db594680a6113f921f3144e7565642b",
+  "pnl": 1.3319978273647517,
+  "aura": 10000
+ },
+ {
+  "rank": 861,
+  "address": "0x31c2bbfcf2200d38e860a0073406f99c4876176a",
+  "pnl": 1.3302058046585956,
+  "aura": 10000
+ },
+ {
+  "rank": 862,
+  "address": "0xe6d0e8cc99e75467e9454d50627970f847e571d7",
+  "pnl": 1.3294768250943363,
+  "aura": 10000
+ },
+ {
+  "rank": 863,
+  "address": "0x6456e5247d37b835a43926a89072c7bf959c8222",
+  "pnl": 1.325883233875925,
+  "aura": 10000
+ },
+ {
+  "rank": 864,
+  "address": "0x0ac2a0a6cee9cad6d62bbca36ef6a82d5ce9e6f4",
+  "pnl": 1.3247575134961573,
+  "aura": 10000
+ },
+ {
+  "rank": 865,
+  "address": "0x6249d2beb6863981d518eb715fdf287605d9f9f1",
+  "pnl": 1.3242861925588345,
+  "aura": 10000
+ },
+ {
+  "rank": 866,
+  "address": "0xd59680681162d02ea0dc7e699c9a5239bed6ad4c",
+  "pnl": 1.3230825761725293,
+  "aura": 10000
+ },
+ {
+  "rank": 867,
+  "address": "0x81c21db91ab732fdc74a05d91f9c38a9ee388c7a",
+  "pnl": 1.3226182311444106,
+  "aura": 10000
+ },
+ {
+  "rank": 868,
+  "address": "0xd7562308aba75743b6d5e86e44984a368bb784d9",
+  "pnl": 1.3144835657909222,
+  "aura": 10000
+ },
+ {
+  "rank": 869,
+  "address": "0x5444a1b1caf6ecb89d83ce78e7f16317ca290af3",
+  "pnl": 1.3135128374761758,
+  "aura": 10000
+ },
+ {
+  "rank": 870,
+  "address": "0x0ca49dbebf352483243e4f5cdbd4d6a9111b07bf",
+  "pnl": 1.3102990063391746,
+  "aura": 10000
+ },
+ {
+  "rank": 871,
+  "address": "0x6c05d776f910764a006da1a2cefeb6c6549f06d4",
+  "pnl": 1.3096025133150704,
+  "aura": 10000
+ },
+ {
+  "rank": 872,
+  "address": "0xfc05cc08020c2b63dc3db0434d54f48d0bb6c10b",
+  "pnl": 1.3082363092304652,
+  "aura": 10000
+ },
+ {
+  "rank": 873,
+  "address": "0x648e504f142cd4427135abd12270064227b0b240",
+  "pnl": 1.3072925644367097,
+  "aura": 10000
+ },
+ {
+  "rank": 874,
+  "address": "0x6d648e3f69b9403322c97c024038950cf695ba7c",
+  "pnl": 1.3039341294025273,
+  "aura": 10000
+ },
+ {
+  "rank": 875,
+  "address": "0xdc43ae584e2f20d3dfdbefcb8c84383fcc2b6062",
+  "pnl": 1.3024840670382207,
+  "aura": 10000
+ },
+ {
+  "rank": 876,
+  "address": "0xb52723d8503b0dc28e55ecbc4a363373cd16a5bf",
+  "pnl": 1.3018549598833795,
+  "aura": 10000
+ },
+ {
+  "rank": 877,
+  "address": "0xb8b5b5dee3126e625e6fccc1e1f8565ab7c0d952",
+  "pnl": 1.3010526922579464,
+  "aura": 10000
+ },
+ {
+  "rank": 878,
+  "address": "0x19b63686c7560d604c8687cebabdbc6ee4ef5091",
+  "pnl": 1.2976990491373965,
+  "aura": 10000
+ },
+ {
+  "rank": 879,
+  "address": "0x993cf41172b7244acfab6327843116016229ae5d",
+  "pnl": 1.2935961606331619,
+  "aura": 10000
+ },
+ {
+  "rank": 880,
+  "address": "0xd3e7268405aaf877ee5cd8b1a9183019fa1c0034",
+  "pnl": 1.2912675994759328,
+  "aura": 10000
+ },
+ {
+  "rank": 881,
+  "address": "0xd8fc1e5c7cbe6fbabf2bcc74587ec52c8d1dcb27",
+  "pnl": 1.2902704384251649,
+  "aura": 10000
+ },
+ {
+  "rank": 882,
+  "address": "0x503a392e15c457531d3699da03b070b41a656c6e",
+  "pnl": 1.2887483539340723,
+  "aura": 10000
+ },
+ {
+  "rank": 883,
+  "address": "0x0b8cba056037887e3eb466a8d150e155eb12aa5a",
+  "pnl": 1.2849657338154854,
+  "aura": 10000
+ },
+ {
+  "rank": 884,
+  "address": "0x99fae01761d2a0c2a12592f09230565b5e2dee2a",
+  "pnl": 1.2827976401117245,
+  "aura": 10000
+ },
+ {
+  "rank": 885,
+  "address": "0x7d0788f8dd9f0c0dcea9abdd3f67f45a6c747abc",
+  "pnl": 1.2824702474169414,
+  "aura": 10000
+ },
+ {
+  "rank": 886,
+  "address": "0x9cb3b759d6cd3a86bccee58a821e9ccdb985dc94",
+  "pnl": 1.2804312313847965,
+  "aura": 10000
+ },
+ {
+  "rank": 887,
+  "address": "0x3f0373fb1818a5e36d397ece2672de080fe58289",
+  "pnl": 1.270784515194077,
+  "aura": 10000
+ },
+ {
+  "rank": 888,
+  "address": "0x2de6461323555250b16fc65a07dfb2f24b2de72e",
+  "pnl": 1.2595188353577798,
+  "aura": 10000
+ },
+ {
+  "rank": 889,
+  "address": "0xe884cdbb910af86dc83839c28f26495714825c19",
+  "pnl": 1.2477912436142036,
+  "aura": 10000
+ },
+ {
+  "rank": 890,
+  "address": "0x23b566a4cfe9a21780bfa02d945fcafb9dd9a54e",
+  "pnl": 1.2416355823662713,
+  "aura": 10000
+ },
+ {
+  "rank": 891,
+  "address": "0xbbf4d1a6e7d0ccab1b8194aa901ef9ab23912c99",
+  "pnl": 1.237283682783193,
+  "aura": 10000
+ },
+ {
+  "rank": 892,
+  "address": "0x64eee79d896f48cfecb0687d4a68ec64e4e63ff3",
+  "pnl": 1.2334664635696102,
+  "aura": 10000
+ },
+ {
+  "rank": 893,
+  "address": "0x46b763613c9b79ca3f142c7cd76369a92b0ec780",
+  "pnl": 1.2334661690626008,
+  "aura": 10000
+ },
+ {
+  "rank": 894,
+  "address": "0x5defe51c641d26124f0afe7f3acca0deacb50156",
+  "pnl": 1.2317718160621984,
+  "aura": 10000
+ },
+ {
+  "rank": 895,
+  "address": "0xbcaa503d49e429e22b3c5ebd53dbf31259db6e15",
+  "pnl": 1.2285481693467641,
+  "aura": 10000
+ },
+ {
+  "rank": 896,
+  "address": "0x8f332a2692cd5d3c5d32cd0b69b1488b9db5728d",
+  "pnl": 1.2256954949846728,
+  "aura": 10000
+ },
+ {
+  "rank": 897,
+  "address": "0x98ca28e394c5729e7d318e3f7ae5001cea2589f2",
+  "pnl": 1.2177483011046863,
+  "aura": 10000
+ },
+ {
+  "rank": 898,
+  "address": "0x7b00488830cc5e93f438f47ee663529750edf563",
+  "pnl": 1.2158680450722295,
+  "aura": 10000
+ },
+ {
+  "rank": 899,
+  "address": "0xf7adc25ff5c8dfe5c28e3b3fc84fe06c8ec2abe1",
+  "pnl": 1.2108849959613806,
+  "aura": 10000
+ },
+ {
+  "rank": 900,
+  "address": "0xc78dbfbcad80f9b56caa3362e5913e79ae0543c1",
+  "pnl": 1.2091102402427476,
+  "aura": 10000
+ },
+ {
+  "rank": 901,
+  "address": "0xb8ebdccf093fff89e32b620348076a50f97bb4f9",
+  "pnl": 1.2090133876168738,
+  "aura": 10000
+ },
+ {
+  "rank": 902,
+  "address": "0x6a307c984324bbeee86a5f617b4ac437b18aa237",
+  "pnl": 1.2005433988422558,
+  "aura": 10000
+ },
+ {
+  "rank": 903,
+  "address": "0x87c101cc97a4c9c182d480ff93b1e85f6e000447",
+  "pnl": 1.1975605347810538,
+  "aura": 10000
+ },
+ {
+  "rank": 904,
+  "address": "0xe4b3faa798707d1525442dd43ec0beeeb1806933",
+  "pnl": 1.1956977757312375,
+  "aura": 10000
+ },
+ {
+  "rank": 905,
+  "address": "0xade7e09733a06bae0db917745331944a25dba0b0",
+  "pnl": 1.189599698210457,
+  "aura": 10000
+ },
+ {
+  "rank": 906,
+  "address": "0x4061d03d5cfa7765073f2b4e02e96f077efcd282",
+  "pnl": 1.1895391546067886,
+  "aura": 10000
+ },
+ {
+  "rank": 907,
+  "address": "0x048ffed9f487101d9e950a1e9c896fc902ec06c1",
+  "pnl": 1.1894156246844008,
+  "aura": 10000
+ },
+ {
+  "rank": 908,
+  "address": "0x41106e2e8d581add4be95147bbc30d8adae7c61e",
+  "pnl": 1.1858534839940607,
+  "aura": 10000
+ },
+ {
+  "rank": 909,
+  "address": "0xbcfa1ff643cc79f56fea2b30d313ad2b698bb1e6",
+  "pnl": 1.1835500740478597,
+  "aura": 10000
+ },
+ {
+  "rank": 910,
+  "address": "0x105f292f4d73d44936fbc70dba34a155c8c0da74",
+  "pnl": 1.1770014648468101,
+  "aura": 10000
+ },
+ {
+  "rank": 911,
+  "address": "0x31de77ea3c0e3772e5ed6cb85cfe31e51b6e1534",
+  "pnl": 1.1755364027738073,
+  "aura": 10000
+ },
+ {
+  "rank": 912,
+  "address": "0xead530b2406f338b6263a1560bf7f54e13ae4494",
+  "pnl": 1.1693842279093951,
+  "aura": 10000
+ },
+ {
+  "rank": 913,
+  "address": "0x8c6657b886d7551ee47270e1745c73d5f8c8df1a",
+  "pnl": 1.1675258049469834,
+  "aura": 10000
+ },
+ {
+  "rank": 914,
+  "address": "0x6c571bb9e48aec4b4eef4e7de83f27195b942bef",
+  "pnl": 1.1637855553408865,
+  "aura": 10000
+ },
+ {
+  "rank": 915,
+  "address": "0xe7a62316c52afd60c470352e46474333ae88fd5c",
+  "pnl": 1.157480354271529,
+  "aura": 10000
+ },
+ {
+  "rank": 916,
+  "address": "0xa98c1a230c919479ab3133f6ac8621625bad34b4",
+  "pnl": 1.156372807307114,
+  "aura": 10000
+ },
+ {
+  "rank": 917,
+  "address": "0x7cf03637e02e42d745421e7d7522c795dcfc0cc4",
+  "pnl": 1.1553701685886957,
+  "aura": 10000
+ },
+ {
+  "rank": 918,
+  "address": "0x38da6f3008e6f5213952c093155ce4819187b8e1",
+  "pnl": 1.1545397352381146,
+  "aura": 10000
+ },
+ {
+  "rank": 919,
+  "address": "0xe66d78b4ef8bf635d08b572cd9b8ba2b4d07ad6f",
+  "pnl": 1.1515530798696785,
+  "aura": 10000
+ },
+ {
+  "rank": 920,
+  "address": "0x8a0b8e590f8861626d4361df63c8da8c67b73f5d",
+  "pnl": 1.1510863443958073,
+  "aura": 10000
+ },
+ {
+  "rank": 921,
+  "address": "0x05321c12bb9a63af903bc9ba7f2822278a377ab1",
+  "pnl": 1.1502095686206768,
+  "aura": 10000
+ },
+ {
+  "rank": 922,
+  "address": "0xbd4872236fc6a1ed3ef6d1da97f85b2999fe55f7",
+  "pnl": 1.1459514050719979,
+  "aura": 10000
+ },
+ {
+  "rank": 923,
+  "address": "0xffda509067f9b774a363b82bfbc5773b98127c12",
+  "pnl": 1.1445834144707536,
+  "aura": 10000
+ },
+ {
+  "rank": 924,
+  "address": "0xc263576866ee3c39a4301d872a9ae97328a2650e",
+  "pnl": 1.143420742999539,
+  "aura": 10000
+ },
+ {
+  "rank": 925,
+  "address": "0x95dd6eee5b82ca767383e2ff081092b2129a9e67",
+  "pnl": 1.1417034557777241,
+  "aura": 10000
+ },
+ {
+  "rank": 926,
+  "address": "0x4c615ada1200e54ea81a4a85f263f1c94be73dad",
+  "pnl": 1.1371652538736576,
+  "aura": 10000
+ },
+ {
+  "rank": 927,
+  "address": "0x890d19b18c1fed4f91a580f3774de2ba888cbee9",
+  "pnl": 1.132244622027751,
+  "aura": 10000
+ },
+ {
+  "rank": 928,
+  "address": "0x6917f61c22c7f14e89b992f1543340f74764af07",
+  "pnl": 1.1297437690162924,
+  "aura": 10000
+ },
+ {
+  "rank": 929,
+  "address": "0x9fbb59ca1c7933b76f0fe4a6a6413caa81997f0c",
+  "pnl": 1.1276526006586127,
+  "aura": 10000
+ },
+ {
+  "rank": 930,
+  "address": "0xfcc25286c86b559f82e13fb0615a9535aaf453e3",
+  "pnl": 1.1250376886646944,
+  "aura": 10000
+ },
+ {
+  "rank": 931,
+  "address": "0xc454953004dc32bd18983863f526e44445cc2be2",
+  "pnl": 1.120407810389928,
+  "aura": 10000
+ },
+ {
+  "rank": 932,
+  "address": "0x65d10e066a027e6950d8098bab0b1741ff4819b3",
+  "pnl": 1.1145985702348493,
+  "aura": 10000
+ },
+ {
+  "rank": 933,
+  "address": "0x1444fd9da74cb67612540dfb0695787552dd24bd",
+  "pnl": 1.1107216664918877,
+  "aura": 10000
+ },
+ {
+  "rank": 934,
+  "address": "0xf150856ecc4885396f5246a7e2f375c62fac9a04",
+  "pnl": 1.109120348714263,
+  "aura": 10000
+ },
+ {
+  "rank": 935,
+  "address": "0xa493c2ce42d71178d41da08804420cf97151ed53",
+  "pnl": 1.1071904438794,
+  "aura": 10000
+ },
+ {
+  "rank": 936,
+  "address": "0x08efbdde0a0b80037ab0cd8e13573b604d43e7ed",
+  "pnl": 1.1044227313433523,
+  "aura": 10000
+ },
+ {
+  "rank": 937,
+  "address": "0x41699b279e1bd9c4635d01853b654aba3682281f",
+  "pnl": 1.1020729979864283,
+  "aura": 10000
+ },
+ {
+  "rank": 938,
+  "address": "0x7516489d9b6ae9b6cf484f9dc605739abae3ae22",
+  "pnl": 1.100771425348961,
+  "aura": 10000
+ },
+ {
+  "rank": 939,
+  "address": "0xb1a4af115aa36939072f8fbfc9bf2e30e2f6b838",
+  "pnl": 1.0974557629261112,
+  "aura": 10000
+ },
+ {
+  "rank": 940,
+  "address": "0xbda3e629c4133db06a690b67c730ee75a6f46cad",
+  "pnl": 1.0885734807098575,
+  "aura": 10000
+ },
+ {
+  "rank": 941,
+  "address": "0x570f011d888973f50f7d4a2892308094fedf9a9c",
+  "pnl": 1.0837279509844082,
+  "aura": 10000
+ },
+ {
+  "rank": 942,
+  "address": "0x60a7085941c6af028da0fd4651ef816087acd1fc",
+  "pnl": 1.0824584003788646,
+  "aura": 10000
+ },
+ {
+  "rank": 943,
+  "address": "0xe380749e43de17b28d6c8129e909af8860a18ee9",
+  "pnl": 1.0776274180256245,
+  "aura": 10000
+ },
+ {
+  "rank": 944,
+  "address": "0x425614f47f48b367b7856d6ad5876a08c108a7ad",
+  "pnl": 1.0756830788446528,
+  "aura": 10000
+ },
+ {
+  "rank": 945,
+  "address": "0x1ee0f3917956a942ef8a0fe2ae19e10c9c5959c2",
+  "pnl": 1.0748416103969245,
+  "aura": 10000
+ },
+ {
+  "rank": 946,
+  "address": "0x0f054227b72d54b11aecc1f43bba0777e427e535",
+  "pnl": 1.0741928775489362,
+  "aura": 10000
+ },
+ {
+  "rank": 947,
+  "address": "0xf7225a0fa615e48e4b0e4d4dd0ba2f10bb4e7c98",
+  "pnl": 1.0727384358967715,
+  "aura": 10000
+ },
+ {
+  "rank": 948,
+  "address": "0x896f882faf5d2286a3303f927b52347d77f03070",
+  "pnl": 1.0713876171157333,
+  "aura": 10000
+ },
+ {
+  "rank": 949,
+  "address": "0xffc3a4ab9af31d84e8c7036d45a234d0f13f37c5",
+  "pnl": 1.0710008385696106,
+  "aura": 10000
+ },
+ {
+  "rank": 950,
+  "address": "0x1516db2431da2e5ff83ec0859d0551d33dadb63b",
+  "pnl": 1.0707743545932045,
+  "aura": 10000
+ },
+ {
+  "rank": 951,
+  "address": "0x595b01e10d006f0f221343c1ccd222de9b866141",
+  "pnl": 1.068105077950646,
+  "aura": 10000
+ },
+ {
+  "rank": 952,
+  "address": "0xc96dcf05d5e4760b5d9aec76ea8b2db7ba48f1a6",
+  "pnl": 1.0640554681397607,
+  "aura": 10000
+ },
+ {
+  "rank": 953,
+  "address": "0xed5b8f1b9eaa0cb747c0c3d1d5e65a1b69741a00",
+  "pnl": 1.0629871618665367,
+  "aura": 10000
+ },
+ {
+  "rank": 954,
+  "address": "0x9f7774be2280b24de7a3ad1fdebd773b267dbc8b",
+  "pnl": 1.0536430026365093,
+  "aura": 10000
+ },
+ {
+  "rank": 955,
+  "address": "0xccb4e78d4b1fbdd87f8c75a4ef3d468bef7dba0e",
+  "pnl": 1.0459128074869457,
+  "aura": 10000
+ },
+ {
+  "rank": 956,
+  "address": "0xb23b8a30255340c0a4f406948b1cf8742f0c52eb",
+  "pnl": 1.0433426118031834,
+  "aura": 10000
+ },
+ {
+  "rank": 957,
+  "address": "0xa2967b9b2c02ab9d127e62382c804d919befcea0",
+  "pnl": 1.0372546829763314,
+  "aura": 10000
+ },
+ {
+  "rank": 958,
+  "address": "0xd0d7ca5c900ee798293899b8892c1a97eb2d66d7",
+  "pnl": 1.034747143228275,
+  "aura": 10000
+ },
+ {
+  "rank": 959,
+  "address": "0xc0d1112f59a8c0a4931c2d72754a8995aac81593",
+  "pnl": 1.0325760492023275,
+  "aura": 10000
+ },
+ {
+  "rank": 960,
+  "address": "0x9fadd0a04ed534eabad15f696de97ce8842449b8",
+  "pnl": 1.0279742281103532,
+  "aura": 10000
+ },
+ {
+  "rank": 961,
+  "address": "0xc690c21b77cccd8abcae043b4f27f56c25ded375",
+  "pnl": 1.0266924773540973,
+  "aura": 10000
+ },
+ {
+  "rank": 962,
+  "address": "0xac42ce47c95398be9551a1825b9c3bc5076ea200",
+  "pnl": 1.024250705546065,
+  "aura": 10000
+ },
+ {
+  "rank": 963,
+  "address": "0xc7d07cd3110df4e15a3f54ad20e79ff678b09d31",
+  "pnl": 1.0197970272480692,
+  "aura": 10000
+ },
+ {
+  "rank": 964,
+  "address": "0x2115210156b802dc7916f7630192739a122457c6",
+  "pnl": 1.015089706775212,
+  "aura": 10000
+ },
+ {
+  "rank": 965,
+  "address": "0x85f54f9c00704022c7c6e575d9fc540e1a35dd23",
+  "pnl": 1.0118272719542378,
+  "aura": 10000
+ },
+ {
+  "rank": 966,
+  "address": "0x0cfa766e025a80e439cde0854ec4d1e3050cf192",
+  "pnl": 1.00848685239984,
+  "aura": 10000
+ },
+ {
+  "rank": 967,
+  "address": "0x1dc4009f181d2aa2f0cdbffbd159492ea4800108",
+  "pnl": 1.0002502305393661,
+  "aura": 10000
+ },
+ {
+  "rank": 968,
+  "address": "0x9e4b16836f24274f8bcf2f07121fb36290fedea3",
+  "pnl": 0.9980248661410198,
+  "aura": 10000
+ },
+ {
+  "rank": 969,
+  "address": "0x0c859ef2af6c20d1fb1756ca128fe11190d00f12",
+  "pnl": 0.9891316496091015,
+  "aura": 10000
+ },
+ {
+  "rank": 970,
+  "address": "0xd058445d53e344e8b90cc8fba150d2bbebd2708d",
+  "pnl": 0.9812016502465104,
+  "aura": 10000
+ },
+ {
+  "rank": 971,
+  "address": "0x2222b34ea869497468fbe901f992980be545cf42",
+  "pnl": 0.9795634885870417,
+  "aura": 10000
+ },
+ {
+  "rank": 972,
+  "address": "0x2417ab6fa44e68d5787b0e3de2c5fd75e14e5208",
+  "pnl": 0.9777857312484981,
+  "aura": 10000
+ },
+ {
+  "rank": 973,
+  "address": "0x493d183f914256ca116ab9f5e0dd610d5473bcf0",
+  "pnl": 0.9774011189032359,
+  "aura": 10000
+ },
+ {
+  "rank": 974,
+  "address": "0xda9f4a2950d0b06fb569d948fa67c569ef957204",
+  "pnl": 0.975265120456825,
+  "aura": 10000
+ },
+ {
+  "rank": 975,
+  "address": "0x0b8dd12b64caaefe50ead3310609aa5b2f50549e",
+  "pnl": 0.9689107135847483,
+  "aura": 10000
+ },
+ {
+  "rank": 976,
+  "address": "0xb32103972db338404c42929091a7b0ea281de740",
+  "pnl": 0.9620373927738715,
+  "aura": 10000
+ },
+ {
+  "rank": 977,
+  "address": "0x722d61574590fc429eef755f76073efcbab88e9a",
+  "pnl": 0.9579534661288148,
+  "aura": 10000
+ },
+ {
+  "rank": 978,
+  "address": "0x39caa6dfe55e43420abe024240a42a419dc9e21d",
+  "pnl": 0.9572991486575959,
+  "aura": 10000
+ },
+ {
+  "rank": 979,
+  "address": "0xbbf829dc110773efd66b5fe0810197d52188e884",
+  "pnl": 0.9569115211051563,
+  "aura": 10000
+ },
+ {
+  "rank": 980,
+  "address": "0x9975be12fd6857ad300770b7db54a6081c5e07f3",
+  "pnl": 0.9544956443421622,
+  "aura": 10000
+ },
+ {
+  "rank": 981,
+  "address": "0x54b7a26d0fcabbf6ed0703479e5d43657d886bef",
+  "pnl": 0.9515493300642726,
+  "aura": 10000
+ },
+ {
+  "rank": 982,
+  "address": "0x6ee23f7e7a6753dae87a994fa41d951511f5963f",
+  "pnl": 0.9490324028901597,
+  "aura": 10000
+ },
+ {
+  "rank": 983,
+  "address": "0x8969b1528cc3377d8856e5913e8f66f65e8fcd83",
+  "pnl": 0.9435249569607507,
+  "aura": 10000
+ },
+ {
+  "rank": 984,
+  "address": "0x50b5fe6569c3a8566c36e7ac6785d2ae6d15a595",
+  "pnl": 0.9431832734310219,
+  "aura": 10000
+ },
+ {
+  "rank": 985,
+  "address": "0x7a221a00df65569775335f03a0ac7c476e19fe11",
+  "pnl": 0.9416767650805683,
+  "aura": 10000
+ },
+ {
+  "rank": 986,
+  "address": "0x0195bf142ac2023ed1d06895a7ea9f6016f88b3d",
+  "pnl": 0.936545596391114,
+  "aura": 10000
+ },
+ {
+  "rank": 987,
+  "address": "0x57fb6fb6231106ce0aeee40c5878e94b173f9299",
+  "pnl": 0.9341634874846234,
+  "aura": 10000
+ },
+ {
+  "rank": 988,
+  "address": "0x86c7a27b96747224a7f9421b725a164280546d89",
+  "pnl": 0.9326939579680784,
+  "aura": 10000
+ },
+ {
+  "rank": 989,
+  "address": "0x5af52e194a11eb259aeaddf41fb72b1bcb68f534",
+  "pnl": 0.9325854773875245,
+  "aura": 10000
+ },
+ {
+  "rank": 990,
+  "address": "0xb0480a43d1eb5d2f1cc4e8940e96947ed607fc43",
+  "pnl": 0.932032727659247,
+  "aura": 10000
+ },
+ {
+  "rank": 991,
+  "address": "0xaa2eb3b296f7e49fcc91ceba9baf5b77a7bccf16",
+  "pnl": 0.929771429771852,
+  "aura": 10000
+ },
+ {
+  "rank": 992,
+  "address": "0xba892e057fe68e2530d686ffacac05330d411e4a",
+  "pnl": 0.9294560848572591,
+  "aura": 10000
+ },
+ {
+  "rank": 993,
+  "address": "0x74f8c6530858e8c9d71e0ee3e5f26ee2194410b8",
+  "pnl": 0.928398965699962,
+  "aura": 10000
+ },
+ {
+  "rank": 994,
+  "address": "0xa441a7ced7b1392261030a07f1477ad386f31172",
+  "pnl": 0.9271060644222227,
+  "aura": 10000
+ },
+ {
+  "rank": 995,
+  "address": "0x7d34301f08643ddf1373ab3ad810c019dbfe6a3f",
+  "pnl": 0.9252310609178251,
+  "aura": 10000
+ },
+ {
+  "rank": 996,
+  "address": "0x91debfd67bccd8d6b92c2119963450c96bcdba3b",
+  "pnl": 0.9180096270307907,
+  "aura": 10000
+ },
+ {
+  "rank": 997,
+  "address": "0x43a112b26e84c71d2dd0fa431eebe637786d0249",
+  "pnl": 0.917474104626884,
+  "aura": 10000
+ },
+ {
+  "rank": 998,
+  "address": "0x6198cc8a69df3ec8e820618dd0056d5fbc30ed70",
+  "pnl": 0.916762002600322,
+  "aura": 10000
+ },
+ {
+  "rank": 999,
+  "address": "0xb56b10f2caf227c63762e23d56a730001e1c9dd1",
+  "pnl": 0.9158398374074572,
+  "aura": 10000
+ },
+ {
+  "rank": 1000,
+  "address": "0x343a49fd3689b959a20f16799664df4d538b4792",
+  "pnl": 0.9154883414688233,
+  "aura": 10000
+ }
+]

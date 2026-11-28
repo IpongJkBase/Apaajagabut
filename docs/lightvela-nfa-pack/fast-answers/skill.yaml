@@ -1,0 +1,5 @@
+name: "fast_answers"
+title: "Fast answers"
+description: "Jawaban cepat dan pencarian cepat: jawaban dulu dalam satu atau dua kalimat, satu ronde pencarian, dan tanpa verifikasi ulang yang tidak perlu."
+category: "Work and knowledge"
+include_in_prompt: true

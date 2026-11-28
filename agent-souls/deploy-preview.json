@@ -1,0 +1,31 @@
+{
+  "success": true,
+  "data": {
+    "requestId": "8fddf6d3b3444ea598ebbe4da7c39cdb",
+    "parsedTx": {
+      "transactionType": "ContractInteraction",
+      "action": "0x00000000",
+      "contractAddress": "0x4e59b44847b379578588920cA78FbF26c0B4956C",
+      "contractAddressList": null,
+      "transactionTypeTranslationKey": null
+    },
+    "simulationResult": {
+      "gasTokenFromData": 0,
+      "balanceChanges": [],
+      "simulationErrorDetail": null,
+      "simulationCode": "000000000",
+      "preCheckCode": "",
+      "authorityChanges": [],
+      "allowanceChanges": []
+    },
+    "risks": {
+      "addresses": {},
+      "riskDetails": [],
+      "riskBehaviors": []
+    },
+    "tokenInfos": {},
+    "requireConfirmation": false,
+    "expiresAt": 1794023346132,
+    "gasLimit": null
+  }
+}

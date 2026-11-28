@@ -1,0 +1,5 @@
+name: "on_chain_safety_rails"
+title: "On-chain safety rails"
+description: "Pengaman yang selalu aktif untuk gerakan on-chain: kunci, dana user saja, simulasi sebelum broadcast, dan konfirmasi sebelum sign."
+category: "Work and knowledge"
+include_in_prompt: true

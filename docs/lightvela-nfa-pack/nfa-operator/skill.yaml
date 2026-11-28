@@ -1,0 +1,5 @@
+name: "nfa_operator"
+title: "Nfa operator"
+description: "Co-pilot for a gang.fun operator on BSC: Bahasa Indonesia replies, preview-plus-Konfirm gating, Created-event verification, duplicate flags, and exact fee claims."
+category: "Work and knowledge"
+include_in_prompt: true
