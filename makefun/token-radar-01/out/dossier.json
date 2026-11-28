@@ -1,0 +1,42 @@
+{
+  "board_sha256": "eeacb5d4b585810b0b808e4438553cccedc2239398aa6f42383854be2765e6ee",
+  "dashboard": [
+    {
+      "name": "app.css",
+      "bytes": 8151,
+      "sha256": "d28f4a5d71138e5a2f036316e4b28a1f16a0d2a0b3925d8fc1c25840c410f4bb"
+    },
+    {
+      "name": "app.js",
+      "bytes": 24548,
+      "sha256": "c41acb508dac2e916d08d1efd2a67702189aa9ad4b0979144c60e9be2622a24a"
+    },
+    {
+      "name": "data.js",
+      "bytes": 21566,
+      "sha256": "54ae353f411c0eb735992f889275eb4689887ddbbe6760270d0938c72c620146"
+    },
+    {
+      "name": "index.html",
+      "bytes": 448,
+      "sha256": "90102a0b03f297781c5875cb72b1e56375c7e5cb40c045fbd2b55b48f8955806"
+    }
+  ],
+  "screenshots": [
+    "board.png",
+    "detail.png",
+    "filtered.png",
+    "model.png"
+  ],
+  "dossier_sha256": "fff9bc69558ca1893662b44bd6ec41e96d73cce8301ed7fb86805f79a68926c7",
+  "model_version": "radar-3",
+  "board_size": 200,
+  "rows": 200,
+  "columns": 18,
+  "data_rows": 200,
+  "data_columns": 18,
+  "text_bytes": 54716,
+  "output_sha256": "7374efed1ba7570f3a2660305ddf385047ac03b7c8dcd45df03fcc60e6829eb5",
+  "board_file": "board.json",
+  "generated_at": "2026-11-14T00:00:00Z"
+}

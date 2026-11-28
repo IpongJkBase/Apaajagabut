@@ -1,0 +1,39 @@
+{
+ "source": "Steve Jobs on Death - Stanford 2005 (archive.org mirror of YouTube lR6-elnwBmM)",
+ "source_duration_s": 238.4,
+ "transcript_segments": 57,
+ "words": 630,
+ "method": "manual pipeline (tool local mode blocked: no LLM API key): faster-whisper base CPU -> highlight picks -> ffmpeg 9:16 center crop + word-level captions",
+ "shorts": [
+  {
+   "file": "short_01.mp4",
+   "title": "Remembering that I will be dead soon",
+   "score": 95,
+   "start": 40.0,
+   "end": 60.0,
+   "duration_s": 20.0,
+   "hook": "Remembering that I will be dead soon is the most important tool I have ever encountered.",
+   "reason": "Opens with a counter-intuitive claim about death as a decision tool, then lists everything that falls away: expectations, pride, fear."
+  },
+  {
+   "file": "short_02.mp4",
+   "title": "You are already naked",
+   "score": 93,
+   "start": 60.2,
+   "end": 85.3,
+   "duration_s": 25.1,
+   "hook": "You are already naked. There is no reason not to follow your heart.",
+   "reason": "Punchy quotable line, then pivots into the cancer-diagnosis story hook and a funny beat about not knowing what a pancreas was."
+  },
+  {
+   "file": "short_03.mp4",
+   "title": "Your time is limited",
+   "score": 97,
+   "start": 211.8,
+   "end": 237.8,
+   "duration_s": 26.0,
+   "hook": "Your time is limited, so do not waste it living someone else's life.",
+   "reason": "The iconic closer: dogma, other people's opinions, follow your heart and intuition. Highest shareability."
+  }
+ ]
+}
