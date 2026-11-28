@@ -6,7 +6,7 @@ mencapai target. Dijalankan di mesin pemilik wallet.
 ## Aturan
 - Beli di **detik ke-2** setelah launch (pajak snipe 3%, bukan 25% di detik 1)
 - **0,2 ETH** per beli, total anggaran **15 ETH** (~75 beli)
-- Jual SEMUA saat nilai posisi **>= 0,4 ETH**
+- Jual **70%** saat nilai posisi **>= 0,4 ETH** (2x dari beli 0,2 ETH), sisakan 30% (moonbag, tidak dijual lagi otomatis)
 - Tidak ada stop-loss — posisi yang tidak mencapai target tetap terbuka
 - Token buatan wallet sendiri / wallet utama user di-skip
 
@@ -83,3 +83,27 @@ daripada HP untuk bot 24 jam.
   jauh sebelum transaksi masuk, transaksi revert (tidak beli di harga jelek).
 - Ini testnet: ETH-nya tidak ada nilai uang. Jangan pakai bot ini di mainnet
   tanpa audit ulang.
+
+## Bot momentum (`bot-momentum.py` / `bot-lite-momentum.py`)
+Bot kedua, jalan terpisah dari sniper (state sendiri: `state-momentum.json`).
+- Setiap 5 menit: ambil daftar token dari API, hitung volume 5 menit dari
+  selisih volume kumulatif, filter mcap > 4 ETH, ambil 5 teratas.
+- Beli **0,5 ETH** per token (sekali per token), anggaran total **5 ETH**.
+- Jual SEMUA saat nilai posisi >= **1,25x** harga beli (0,625 ETH).
+- Token graduated dibeli/dijual lewat launchpad yang sama (launchpad
+  meneruskan sendiri ke pool); quote-nya lewat router karena launchpad
+  quote revert `QuoteInPool()` untuk token graduated.
+- Peringatan: pool top-volume umumnya tipis dan creator fee sering 10% —
+  beli 0,5 ETH ke pool tipis bisa rugi ~59% bolak-balik (diukur di CAT,
+  28 Nov 2026). Harga harus naik ~58% hanya untuk balik modal di token
+  ber-fee 10%, sebelum slippage.
+
+Jalankan (di folder yang sama, setelah `git pull`):
+```bash
+export GAMA_SNIPER_KEY='0x...'   # key yang sama dengan sniper
+python3 bot-lite-momentum.py       # dry-run default ON
+DRY_RUN=0 python3 bot-lite-momentum.py   # LIVE
+```
+Jangan jalankan sniper dan momentum dari folder yang sama secara
+bersamaan tanpa memperhatikan saldo: keduanya memakai wallet yang sama,
+anggaran terpisah (15 ETH sniper + 5 ETH momentum = 20 ETH total).

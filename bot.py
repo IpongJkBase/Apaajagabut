@@ -9,7 +9,8 @@ dikirim ke siapa pun, hanya dibaca dari environment variable di mesin ini.
 Aturan (sesuai permintaan user, 28 Nov 2026):
   - Beli di DETIK KE-2 setelah launch (pajak snipe 3%, bukan 25% di detik 1)
   - 0.2 ETH per beli, total anggaran 15 ETH (~75 beli)
-  - Jual SEMUA saat nilai posisi >= 0.4 ETH
+  - Jual 70% saat nilai posisi >= 0.4 ETH (2x dari beli 0.2 ETH), sisakan 30%
+    (moonbag — tidak dijual lagi otomatis)
   - Tidak ada stop-loss (posisi yang tidak pernah mencapai 0.4 ETH tetap terbuka)
 
 Fakta snipe tax (terverifikasi dari source code kontrak launchpad):
@@ -38,7 +39,7 @@ SKIP_CREATORS = {
 }
 BUY_ETH = 0.2            # ETH per beli
 BUY_AT_ELAPSED = 2       # beli saat token berumur N detik (pajak snipe 3%)
-SELL_TARGET_ETH = 0.4    # jual semua saat nilai posisi >= ini
+SELL_TARGET_ETH = 0.4    # jual 70% saat nilai posisi >= ini (2x dari beli 0.2 ETH); sisakan 30%
 TOTAL_BUDGET_ETH = 15.0  # total anggaran beli
 POLL_S = 0.7             # interval pantau token baru
 CHAIN_ID = 91342
@@ -346,8 +347,10 @@ def main():
             # pakai data kurva terbaru kalau ada di hasil poll ini
             fresh = by_addr.get(t["address"].lower())
             do_buy(fresh if fresh else t)
-        # --- cek posisi: jual jika nilai >= target ---
+        # --- cek posisi: jual 70% saat nilai >= 2x (0.4 ETH), sisakan 30% ---
         for p in list(positions):
+            if p.get("trimmed"):
+                continue
             t = by_addr.get(p["token"].lower())
             if not t:
                 continue
@@ -358,16 +361,17 @@ def main():
             except Exception:
                 continue
             if q >= SELL_TARGET_ETH:
-                log(f"JUAL {p['name']}: nilai ~{q:.3f} ETH >= {SELL_TARGET_ETH} (punya {p['amount']:,.0f})")
+                log(f"JUAL 70% {p['name']}: nilai ~{q:.3f} ETH >= {SELL_TARGET_ETH} (2x) (punya {p['amount']:,.0f})")
                 if dry:
-                    log("  [DRY] akan jual semua")
+                    log("  [DRY] akan jual 70%, sisakan 30%")
                     continue
                 try:
                     tok = w3.eth.contract(address=w3.to_checksum_address(p["token"]), abi=ERC20_ABI)
                     bal = tok.functions.balanceOf(wallet).call()
-                    min_eth = int(q * 0.95 * 10**18)
+                    sell_amt = bal * 70 // 100
+                    min_eth = int(q * 0.7 * 0.95 * 10**18)
                     nonce = w3.eth.get_transaction_count(wallet)
-                    tx = lp.functions.sell(w3.to_checksum_address(p["token"]), bal, min_eth).build_transaction({
+                    tx = lp.functions.sell(w3.to_checksum_address(p["token"]), sell_amt, min_eth).build_transaction({
                         "from": wallet, "gas": 500_000, "gasPrice": w3.eth.gas_price,
                         "nonce": nonce, "chainId": CHAIN_ID,
                     })
@@ -375,10 +379,12 @@ def main():
                     h = w3.eth.send_raw_transaction(signed.raw_transaction)
                     rc = w3.eth.wait_for_transaction_receipt(h, timeout=30)
                     if rc["status"] == 1:
-                        log(f"  JUAL OK tx {h.hex()[:18]}...")
-                        positions.remove(p)
+                        rem = tok.functions.balanceOf(wallet).call() / 10**18
+                        p["amount"] = rem if rem > 0 else float(p.get("amount") or 0) * 0.3
+                        p["trimmed"] = True
                         state["positions"] = positions
                         save_state(state)
+                        log(f"  JUAL 70% OK tx {h.hex()[:18]}... — sisa {p['amount']:,.0f} (30%) disimpan")
                     else:
                         log("  jual GAGAL (revert)")
                 except Exception as e:

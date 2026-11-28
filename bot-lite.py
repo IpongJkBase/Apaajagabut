@@ -7,7 +7,8 @@ SAMA dengan bot.py, tapi TANPA web3: hanya butuh Python standar + `ecdsa`
 Aturan (sama seperti bot.py):
   - Beli di DETIK KE-2 setelah launch (pajak snipe 3%)
   - 0.2 ETH per beli, total anggaran 15 ETH (~75 beli)
-  - Jual SEMUA saat nilai posisi >= 0.4 ETH
+  - Jual 70% saat nilai posisi >= 0.4 ETH (2x dari beli 0.2 ETH), sisakan 30%
+    (moonbag — tidak dijual lagi otomatis)
   - Tidak ada stop-loss; token buatan sendiri di-skip
 
 Deteksi launch LANGSUNG dari chain (event TokenCreated, ~1 detik).
@@ -41,7 +42,7 @@ SKIP_CREATORS = {
 }
 BUY_ETH = 0.2            # ETH per beli
 BUY_AT_ELAPSED = 2       # beli saat token berumur N detik (pajak snipe 3%)
-SELL_TARGET_ETH = 0.4    # jual semua saat nilai posisi >= ini
+SELL_TARGET_ETH = 0.4    # jual 70% saat nilai posisi >= ini (2x dari beli 0.2 ETH); sisakan 30%
 TOTAL_BUDGET_ETH = 15.0  # total anggaran beli
 POLL_S = 0.7             # interval pantau token baru
 CHAIN_ID = 91342
@@ -469,8 +470,10 @@ def main():
         for _, t in ready:
             fresh = by_addr.get(t["address"].lower())
             do_buy(fresh if fresh else t)
-        # --- cek posisi: jual jika nilai >= target ---
+        # --- cek posisi: jual 70% saat nilai >= 2x (0.4 ETH), sisakan 30% ---
         for p in list(positions):
+            if p.get("trimmed"):
+                continue
             t = by_addr.get(p["token"].lower())
             q = None
             try:
@@ -489,15 +492,21 @@ def main():
                     continue
             if q is None or q < SELL_TARGET_ETH:
                 continue
-            log(f"JUAL {p['name']}: nilai ~{q:.3f} ETH >= {SELL_TARGET_ETH} (punya {p['amount']:,.0f})")
+            log(f"JUAL 70% {p['name']}: nilai ~{q:.3f} ETH >= {SELL_TARGET_ETH} (2x) (punya {p['amount']:,.0f})")
             if dry:
-                log("  [DRY] akan jual semua")
+                log("  [DRY] akan jual 70%, sisakan 30%")
                 continue
             try:
                 bal_b = eth_call(p["token"], SEL_BALANCE_OF + enc_addr(WALLET))
                 bal = u256(bal_b, 0)
-                min_eth = int(q * 0.95 * 10**18)
-                data = SEL_SELL + enc_addr(p["token"]) + enc_u256(bal) + enc_u256(min_eth)
+                sell_amt = bal * 70 // 100
+                try:
+                    qs70 = chain_quote_sell(p["token"], sell_amt)
+                    q70 = u256(qs70, 0) / 10**18
+                except Exception:
+                    q70 = q * 0.7
+                min_eth = int(q70 * 0.95 * 10**18)
+                data = SEL_SELL + enc_addr(p["token"]) + enc_u256(sell_amt) + enc_u256(min_eth)
                 nonce = rpc_int(rpc("eth_getTransactionCount", [WALLET, "latest"]))
                 gas_price = rpc_int(rpc("eth_gasPrice", []))
                 raw = sign_tx(key, nonce, gas_price, 500_000, LAUNCHPAD, 0, data)
@@ -509,10 +518,21 @@ def main():
                         break
                     time.sleep(1)
                 if rc and int(rc["status"], 16) == 1:
-                    log(f"  JUAL OK tx {h[:18]}...")
-                    positions.remove(p)
+                    rem = 0.0
+                    for _try in range(6):
+                        try:
+                            rem_b = eth_call(p["token"], SEL_BALANCE_OF + enc_addr(WALLET))
+                            rem = u256(rem_b, 0) / 10**18
+                        except Exception:
+                            rem = 0.0
+                        if rem > 0:
+                            break
+                        time.sleep(1)
+                    p["amount"] = rem if rem > 0 else float(p.get("amount") or 0) * 0.3
+                    p["trimmed"] = True
                     state["positions"] = positions
                     save_state(state)
+                    log(f"  JUAL 70% OK tx {h[:18]}... — sisa {p['amount']:,.0f} (30%) disimpan")
                 else:
                     log("  jual GAGAL (revert)")
             except Exception as e:
