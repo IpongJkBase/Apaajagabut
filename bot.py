@@ -131,6 +131,25 @@ def main():
     spent = state["spent_eth"]
     bought = set(a.lower() for a in state["bought"])
     positions = state["positions"]  # [{token, name, amount, bought_at}]
+    # --- rekonsiliasi posisi dengan saldo on-chain (perbaiki catatan jumlah
+    # yang pernah terbaca 0 karena RPC tertinggal satu blok) ---
+    _changed = False
+    for _p in list(positions):
+        try:
+            _tok = w3.eth.contract(address=w3.to_checksum_address(_p["token"]), abi=ERC20_ABI)
+            _bal = _tok.functions.balanceOf(wallet).call() / 10**18
+        except Exception:
+            continue
+        if _bal > 0 and abs(_bal - float(_p.get("amount") or 0)) > 1:
+            log(f"  koreksi posisi {_p.get('name')}: {float(_p.get('amount') or 0):,.0f} -> {_bal:,.0f}")
+            _p["amount"] = _bal
+            _changed = True
+        elif _bal <= 0 and float(_p.get("amount") or 0) <= 0:
+            positions.remove(_p)
+            _changed = True
+    if _changed:
+        state["positions"] = positions
+        save_state(state)
     log(f"DRY_RUN={dry}  wallet={WALLET}  beli di detik {BUY_AT_ELAPSED}  spent={spent:.3f}/{TOTAL_BUDGET_ETH} ETH  posisi terbuka={len(positions)}")
     if not dry:
         assert key, "GAMA_SNIPER_KEY belum di-set"
@@ -199,7 +218,20 @@ def main():
                 log("  buy GAGAL (revert)")
                 return
             tok = w3.eth.contract(address=w3.to_checksum_address(t["address"]), abi=ERC20_ABI)
-            amt = tok.functions.balanceOf(wallet).call() / 10**18
+            # baca saldo — ulang beberapa kali karena RPC bisa mengembalikan
+            # state yang tertinggal satu blok (pernah terbaca 0 padahal token sudah masuk)
+            amt = 0.0
+            for _try in range(6):
+                try:
+                    amt = tok.functions.balanceOf(wallet).call() / 10**18
+                except Exception:
+                    amt = 0.0
+                if amt > 0:
+                    break
+                time.sleep(1)
+            if amt <= 0:
+                log(f"  peringatan: saldo {t.get('symbol')} terbaca 0 — pakai perkiraan quote {exp:,.0f} (dikoreksi otomatis saat restart)")
+                amt = exp
             spent += BUY_ETH
             bought.add(addr)
             positions.append({"token": t["address"], "name": t.get("name"), "amount": amt, "bought_at": int(time.time())})
