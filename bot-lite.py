@@ -6,8 +6,8 @@ SAMA dengan bot.py, tapi TANPA web3: hanya butuh Python standar + `ecdsa`
 
 Aturan (sama seperti bot.py):
   - Beli di DETIK KE-2 setelah launch (pajak snipe 3%)
-  - 0.2 ETH per beli, total anggaran 15 ETH (~75 beli)
-  - Jual 70% saat nilai posisi >= 0.4 ETH (2x dari beli 0.2 ETH), sisakan 30%
+  - 0.25 ETH per beli, total anggaran 15 ETH (~60 beli)
+  - Jual 70% saat nilai posisi >= 0.5 ETH (2x dari beli 0.25 ETH), sisakan 30%
     (moonbag — tidak dijual lagi otomatis)
   - Tidak ada stop-loss; token buatan sendiri di-skip
 
@@ -40,9 +40,9 @@ SKIP_CREATORS = {
     WALLET.lower(),
     "0x0bf6af64903f8627d557ffb6d8d4d93019e9bbdb",  # wallet utama user (IpongJk)
 }
-BUY_ETH = 0.2            # ETH per beli
+BUY_ETH = 0.25           # ETH per beli
 BUY_AT_ELAPSED = 2       # beli saat token berumur N detik (pajak snipe 3%)
-SELL_TARGET_ETH = 0.4    # jual 70% saat nilai posisi >= ini (2x dari beli 0.2 ETH); sisakan 30%
+SELL_TARGET_ETH = 0.5    # jual 70% saat nilai posisi >= ini (2x dari beli 0.25 ETH); sisakan 30%
 TOTAL_BUDGET_ETH = 15.0  # total anggaran beli
 POLL_S = 0.7             # interval pantau token baru
 CHAIN_ID = 91342
@@ -286,7 +286,7 @@ def main():
         assert address_from_key(key).lower() == wallet, "key bukan wallet bot!"
         bal = rpc_int(rpc("eth_getBalance", [WALLET, "latest"])) / 10**18
         log(f"Saldo wallet: {bal:.4f} ETH")
-        assert bal >= BUY_ETH + 0.01, "saldo kurang dari 0.2 ETH — isi dulu walletnya"
+        assert bal >= BUY_ETH + 0.01, "saldo kurang dari 0.25 ETH — isi dulu walletnya"
     try:
         trade_fee_bps = u256(eth_call(LAUNCHPAD, SEL_TRADE_FEE), 0)
     except Exception:
@@ -470,7 +470,7 @@ def main():
         for _, t in ready:
             fresh = by_addr.get(t["address"].lower())
             do_buy(fresh if fresh else t)
-        # --- cek posisi: jual 70% saat nilai >= 2x (0.4 ETH), sisakan 30% ---
+        # --- cek posisi: jual 70% saat nilai >= 2x (0.5 ETH), sisakan 30% ---
         for p in list(positions):
             if p.get("trimmed"):
                 continue

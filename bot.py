@@ -8,15 +8,15 @@ dikirim ke siapa pun, hanya dibaca dari environment variable di mesin ini.
 
 Aturan (sesuai permintaan user, 28 Nov 2026):
   - Beli di DETIK KE-2 setelah launch (pajak snipe 3%, bukan 25% di detik 1)
-  - 0.2 ETH per beli, total anggaran 15 ETH (~75 beli)
-  - Jual 70% saat nilai posisi >= 0.4 ETH (2x dari beli 0.2 ETH), sisakan 30%
+  - 0.25 ETH per beli, total anggaran 15 ETH (~60 beli)
+  - Jual 70% saat nilai posisi >= 0.5 ETH (2x dari beli 0.25 ETH), sisakan 30%
     (moonbag — tidak dijual lagi otomatis)
-  - Tidak ada stop-loss (posisi yang tidak pernah mencapai 0.4 ETH tetap terbuka)
+  - Tidak ada stop-loss (posisi yang tidak pernah mencapai 0.5 ETH tetap terbuka)
 
 Fakta snipe tax (terverifikasi dari source code kontrak launchpad):
   elapsed 0 detik: 99%  | 1 detik: 25%  | 2 detik: 3%  | 3 detik: 0.4%
   4 detik: 0.05%  | >= 5 detik: 0%   (+ 1% platform + creator fee 0-10%)
-  Di detik 2, beli 0.2 ETH dapat token senilai ~0.183 ETH (creator fee 0%).
+  Di detik 2, beli 0.25 ETH dapat token senilai ~0.229 ETH (creator fee 0%).
 
 Deteksi launch LANGSUNG dari chain (event TokenCreated, ~1 detik) — API
 gamatiles.com telat ~10 detik, jadi tidak dipakai untuk deteksi beli.
@@ -37,9 +37,9 @@ SKIP_CREATORS = {
     WALLET.lower(),
     "0x0bf6af64903f8627d557ffb6d8d4d93019e9bbdb",  # wallet utama user (IpongJk)
 }
-BUY_ETH = 0.2            # ETH per beli
+BUY_ETH = 0.25           # ETH per beli
 BUY_AT_ELAPSED = 2       # beli saat token berumur N detik (pajak snipe 3%)
-SELL_TARGET_ETH = 0.4    # jual 70% saat nilai posisi >= ini (2x dari beli 0.2 ETH); sisakan 30%
+SELL_TARGET_ETH = 0.5    # jual 70% saat nilai posisi >= ini (2x dari beli 0.25 ETH); sisakan 30%
 TOTAL_BUDGET_ETH = 15.0  # total anggaran beli
 POLL_S = 0.7             # interval pantau token baru
 CHAIN_ID = 91342
@@ -164,7 +164,7 @@ def main():
         assert acct.address.lower() == WALLET.lower(), "key bukan wallet bot!"
         bal = w3.from_wei(w3.eth.get_balance(wallet), "ether")
         log(f"Saldo wallet: {bal:.4f} ETH")
-        assert bal >= BUY_ETH + 0.01, "saldo kurang dari 0.2 ETH — isi dulu walletnya"
+        assert bal >= BUY_ETH + 0.01, "saldo kurang dari 0.25 ETH — isi dulu walletnya"
     else:
         acct = None
     try:
@@ -173,7 +173,7 @@ def main():
         trade_fee_bps = 100
 
     def do_buy(t):
-        """Beli token t (0.2 ETH). Dipanggil saat token sudah masuk detik target."""
+        """Beli token t (0.25 ETH). Dipanggil saat token sudah masuk detik target."""
         nonlocal spent
         addr = t["address"].lower()
         if addr in bought:
@@ -347,7 +347,7 @@ def main():
             # pakai data kurva terbaru kalau ada di hasil poll ini
             fresh = by_addr.get(t["address"].lower())
             do_buy(fresh if fresh else t)
-        # --- cek posisi: jual 70% saat nilai >= 2x (0.4 ETH), sisakan 30% ---
+        # --- cek posisi: jual 70% saat nilai >= 2x (0.5 ETH), sisakan 30% ---
         for p in list(positions):
             if p.get("trimmed"):
                 continue
