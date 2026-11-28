@@ -6,7 +6,8 @@ SAMA dengan bot.py, tapi TANPA web3: hanya butuh Python standar + `ecdsa`
 
 Aturan (sama seperti bot.py):
   - Beli di DETIK KE-2 setelah launch (pajak snipe 3%)
-  - 0.25 ETH per beli, total anggaran 15 ETH (~60 beli)
+  - 0.25 ETH per beli, tanpa batas anggaran — beli terus sampai saldo
+    habis (berhenti beli kalau saldo < 0.26 ETH, sisakan 0.01 ETH buat gas jual)
   - Jual 70% saat nilai posisi >= 0.5 ETH (2x dari beli 0.25 ETH), sisakan 30%
     (moonbag — tidak dijual lagi otomatis)
   - Tidak ada stop-loss; token buatan sendiri di-skip
@@ -46,7 +47,8 @@ BLACKLIST_CREATORS = {
 BUY_ETH = 0.25           # ETH per beli
 BUY_AT_ELAPSED = 2       # beli saat token berumur N detik (pajak snipe 3%)
 SELL_TARGET_ETH = 0.5    # jual 70% saat nilai posisi >= ini (2x dari beli 0.25 ETH); sisakan 30%
-TOTAL_BUDGET_ETH = 15.0  # total anggaran beli
+TOTAL_BUDGET_ETH = None  # None = tanpa batas — beli terus sampai saldo habis (cadangan gas 0.01 ETH)
+GAS_RESERVE_ETH = 0.01    # sisa saldo minimum agar jual tetap bisa bayar gas
 POLL_S = 0.7             # interval pantau token baru
 CHAIN_ID = 91342
 STATE_FILE = os.path.join(os.path.dirname(os.path.abspath(__file__)), "state.json")
@@ -283,7 +285,8 @@ def main():
     if _changed:
         state["positions"] = positions
         save_state(state)
-    log(f"DRY_RUN={dry}  wallet={WALLET}  beli di detik {BUY_AT_ELAPSED}  spent={spent:.3f}/{TOTAL_BUDGET_ETH} ETH  posisi terbuka={len(positions)}")
+    _budget = "tanpa batas" if TOTAL_BUDGET_ETH is None else f"{TOTAL_BUDGET_ETH} ETH"
+    log(f"DRY_RUN={dry}  wallet={WALLET}  beli di detik {BUY_AT_ELAPSED}  spent={spent:.3f}/{_budget}  posisi terbuka={len(positions)}")
     if not dry:
         assert key, "GAMA_SNIPER_KEY belum di-set"
         assert address_from_key(key).lower() == wallet, "key bukan wallet bot!"
@@ -315,8 +318,17 @@ def main():
         if creator in BLACKLIST_CREATORS:
             log(f"SKIP {t.get('name')} {t['address'][:10]}... (creator di-blacklist)")
             return
-        if spent + BUY_ETH > TOTAL_BUDGET_ETH:
+        if TOTAL_BUDGET_ETH is not None and spent + BUY_ETH > TOTAL_BUDGET_ETH:
             log(f"Anggaran habis ({spent:.2f}/{TOTAL_BUDGET_ETH} ETH) — berhenti beli")
+            return
+        # tanpa batas: cek saldo on-chain sebelum beli — berhenti kalau
+        # saldo kurang dari harga beli + cadangan gas (agar jual tetap jalan)
+        try:
+            _bal = rpc_int(rpc("eth_getBalance", [WALLET, "latest"])) / 10**18
+        except Exception:
+            _bal = None
+        if _bal is not None and _bal < BUY_ETH + GAS_RESERVE_ETH:
+            log(f"Saldo wallet {_bal:.4f} ETH < {BUY_ETH + GAS_RESERVE_ETH} ETH — berhenti beli (saldo habis)")
             return
         # pastikan token ini benar-benar dikenal launchpad: API kadang
         # menampilkan token yang bukan tile launchpad (alamat tidak berakhir
