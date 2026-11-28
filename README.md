@@ -5,7 +5,7 @@ mencapai target. Dijalankan di mesin pemilik wallet.
 
 ## Aturan
 - Beli di **detik ke-2** setelah launch (pajak snipe 3%, bukan 25% di detik 1)
-- **0,3 ETH** per beli, total anggaran **5 ETH** (~16 beli)
+- **0,2 ETH** per beli, total anggaran **15 ETH** (~75 beli)
 - Jual SEMUA saat nilai posisi **>= 0,5 ETH**
 - Tidak ada stop-loss — posisi yang tidak mencapai target tetap terbuka
 - Token buatan wallet sendiri / wallet utama user di-skip
@@ -26,7 +26,7 @@ setelah token dibuat, jadi beli paling cepat mendarat di detik 1–2
 
 ## Cara jalan
 ```bash
-# 1. Isi wallet bot dengan 5 ETH testnet dulu (faucet GIWA Sepolia atau
+# 1. Isi wallet bot dengan 15 ETH testnet dulu (faucet GIWA Sepolia atau
 #    transfer dari wallet utama). Wallet bot saat ini hampir kosong (0,002 ETH).
 #    Alamat bot: 0xB4F86d2fF7F093081b5aa2E300990C464a5a8815
 
@@ -78,7 +78,7 @@ daripada HP untuk bot 24 jam.
 ## Keamanan
 - Key hanya dibaca dari environment variable, tidak pernah di-print/log.
 - Bot hanya memakai wallet 0xB4F86d2fF7F093081b5aa2E300990C464a5a8815.
-- Anggaran keras 5 ETH — setelah itu bot berhenti beli (tetap memantau jual).
+- Anggaran keras 15 ETH — setelah itu bot berhenti beli (tetap memantau jual).
 - `minTokensOut` = 50% dari perkiraan saat deteksi — kalau harga sudah lari
   jauh sebelum transaksi masuk, transaksi revert (tidak beli di harga jelek).
 - Ini testnet: ETH-nya tidak ada nilai uang. Jangan pakai bot ini di mainnet

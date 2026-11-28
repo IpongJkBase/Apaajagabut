@@ -8,14 +8,14 @@ dikirim ke siapa pun, hanya dibaca dari environment variable di mesin ini.
 
 Aturan (sesuai permintaan user, 28 Nov 2026):
   - Beli di DETIK KE-2 setelah launch (pajak snipe 3%, bukan 25% di detik 1)
-  - 0.3 ETH per beli, total anggaran 5 ETH (~16 beli)
+  - 0.2 ETH per beli, total anggaran 15 ETH (~75 beli)
   - Jual SEMUA saat nilai posisi >= 0.5 ETH
   - Tidak ada stop-loss (posisi yang tidak pernah mencapai 0.5 ETH tetap terbuka)
 
 Fakta snipe tax (terverifikasi dari source code kontrak launchpad):
   elapsed 0 detik: 99%  | 1 detik: 25%  | 2 detik: 3%  | 3 detik: 0.4%
   4 detik: 0.05%  | >= 5 detik: 0%   (+ 1% platform + creator fee 0-10%)
-  Di detik 2, beli 0.3 ETH dapat token senilai ~0.275 ETH (creator fee 0%).
+  Di detik 2, beli 0.2 ETH dapat token senilai ~0.183 ETH (creator fee 0%).
 
 Deteksi launch LANGSUNG dari chain (event TokenCreated, ~1 detik) — API
 gamatiles.com telat ~10 detik, jadi tidak dipakai untuk deteksi beli.
@@ -36,10 +36,10 @@ SKIP_CREATORS = {
     WALLET.lower(),
     "0x0bf6af64903f8627d557ffb6d8d4d93019e9bbdb",  # wallet utama user (IpongJk)
 }
-BUY_ETH = 0.3            # ETH per beli
+BUY_ETH = 0.2            # ETH per beli
 BUY_AT_ELAPSED = 2       # beli saat token berumur N detik (pajak snipe 3%)
 SELL_TARGET_ETH = 0.5    # jual semua saat nilai posisi >= ini
-TOTAL_BUDGET_ETH = 5.0   # total anggaran beli
+TOTAL_BUDGET_ETH = 15.0  # total anggaran beli
 POLL_S = 0.7             # interval pantau token baru
 CHAIN_ID = 91342
 STATE_FILE = os.path.join(os.path.dirname(os.path.abspath(__file__)), "state.json")
@@ -163,7 +163,7 @@ def main():
         assert acct.address.lower() == WALLET.lower(), "key bukan wallet bot!"
         bal = w3.from_wei(w3.eth.get_balance(wallet), "ether")
         log(f"Saldo wallet: {bal:.4f} ETH")
-        assert bal >= BUY_ETH + 0.01, "saldo kurang dari 0.3 ETH — isi dulu walletnya"
+        assert bal >= BUY_ETH + 0.01, "saldo kurang dari 0.2 ETH — isi dulu walletnya"
     else:
         acct = None
     try:
@@ -172,7 +172,7 @@ def main():
         trade_fee_bps = 100
 
     def do_buy(t):
-        """Beli token t (0.3 ETH). Dipanggil saat token sudah masuk detik target."""
+        """Beli token t (0.2 ETH). Dipanggil saat token sudah masuk detik target."""
         nonlocal spent
         addr = t["address"].lower()
         if addr in bought:
@@ -218,7 +218,7 @@ def main():
         min_out = int(exp * 0.5 * 10**18)
         log(f"BELI {t.get('name')} ({t.get('symbol')}) {t['address'][:12]}... elapsed~{elapsed}s pajak~{total_bps/100:.1f}% perkiraan token {exp:,.0f}")
         if dry:
-            log(f"  [DRY] beli 0.3 ETH, minOut {min_out/1e18:,.0f}")
+            log(f"  [DRY] beli {BUY_ETH} ETH, minOut {min_out/1e18:,.0f}")
             bought.add(addr)
             return
         try:

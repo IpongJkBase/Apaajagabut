@@ -6,7 +6,7 @@ SAMA dengan bot.py, tapi TANPA web3: hanya butuh Python standar + `ecdsa`
 
 Aturan (sama seperti bot.py):
   - Beli di DETIK KE-2 setelah launch (pajak snipe 3%)
-  - 0.3 ETH per beli, total anggaran 5 ETH (~16 beli)
+  - 0.2 ETH per beli, total anggaran 15 ETH (~75 beli)
   - Jual SEMUA saat nilai posisi >= 0.5 ETH
   - Tidak ada stop-loss; token buatan sendiri di-skip
 
@@ -39,10 +39,10 @@ SKIP_CREATORS = {
     WALLET.lower(),
     "0x0bf6af64903f8627d557ffb6d8d4d93019e9bbdb",  # wallet utama user (IpongJk)
 }
-BUY_ETH = 0.3            # ETH per beli
+BUY_ETH = 0.2            # ETH per beli
 BUY_AT_ELAPSED = 2       # beli saat token berumur N detik (pajak snipe 3%)
 SELL_TARGET_ETH = 0.5    # jual semua saat nilai posisi >= ini
-TOTAL_BUDGET_ETH = 5.0   # total anggaran beli
+TOTAL_BUDGET_ETH = 15.0  # total anggaran beli
 POLL_S = 0.7             # interval pantau token baru
 CHAIN_ID = 91342
 STATE_FILE = os.path.join(os.path.dirname(os.path.abspath(__file__)), "state.json")
@@ -285,7 +285,7 @@ def main():
         assert address_from_key(key).lower() == wallet, "key bukan wallet bot!"
         bal = rpc_int(rpc("eth_getBalance", [WALLET, "latest"])) / 10**18
         log(f"Saldo wallet: {bal:.4f} ETH")
-        assert bal >= BUY_ETH + 0.01, "saldo kurang dari 0.3 ETH — isi dulu walletnya"
+        assert bal >= BUY_ETH + 0.01, "saldo kurang dari 0.2 ETH — isi dulu walletnya"
     try:
         trade_fee_bps = u256(eth_call(LAUNCHPAD, SEL_TRADE_FEE), 0)
     except Exception:
@@ -346,7 +346,7 @@ def main():
         min_out = int(exp * 0.5)
         log(f"BELI {t.get('name')} ({t.get('symbol')}) {t['address'][:12]}... elapsed~{elapsed}s pajak~{total_bps/100:.1f}% perkiraan token {exp:,.0f}")
         if dry:
-            log(f"  [DRY] beli 0.3 ETH, minOut {min_out:,.0f}")
+            log(f"  [DRY] beli {BUY_ETH} ETH, minOut {min_out:,.0f}")
             bought.add(addr)
             return
         try:
