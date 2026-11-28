@@ -39,6 +39,7 @@ SKIP_CREATORS = {
 }
 BLACKLIST_CREATORS = {
     "0xbf4856913226944af3ef81ab0a48a81f535e2bf2",  # blacklist user (29 Nov 2026)
+    "0xc25570c73f68464c55d05892876c971e64510701",  # blacklist user (29 Nov 2026)
 }
 BUY_ETH = 0.5            # ETH per beli (per token)
 SELL_MULT = 1.25         # jual semua saat nilai posisi >= 1.25x harga beli

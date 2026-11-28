@@ -9,7 +9,7 @@ mencapai target. Dijalankan di mesin pemilik wallet.
 - Jual **70%** saat nilai posisi **>= 0,5 ETH** (2x dari beli 0,25 ETH), sisakan 30% (moonbag, tidak dijual lagi otomatis)
 - Tidak ada stop-loss — posisi yang tidak mencapai target tetap terbuka
 - Token buatan wallet sendiri / wallet utama user di-skip
-- Token dari creator yang di-blacklist di-skip (BLACKLIST_CREATORS di tiap file bot, saat ini: 0xbf4856913226944af3ef81ab0a48a81f535e2bf2)
+- Token dari creator yang di-blacklist di-skip (BLACKLIST_CREATORS di tiap file bot, saat ini: 0xbf4856913226944af3ef81ab0a48a81f535e2bf2, 0xc25570c73f68464c55d05892876c971e64510701)
 
 ## Snipe tax (sudah terverifikasi dari source code kontrak)
 | Waktu beli | Pajak |

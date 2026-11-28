@@ -44,6 +44,7 @@ MAIN_WALLET = "0x0bf6AF64903f8627d557ffB6d8d4d93019E9BBdB"
 SKIP_CREATORS = {WALLET.lower(), MAIN_WALLET.lower()}
 BLACKLIST_CREATORS = {
     "0xbf4856913226944af3ef81ab0a48a81f535e2bf2",  # blacklist user (29 Nov 2026)
+    "0xc25570c73f68464c55d05892876c971e64510701",  # blacklist user (29 Nov 2026)
 }
 API = "https://gamatiles.com/api/tokens?limit=100"
 
