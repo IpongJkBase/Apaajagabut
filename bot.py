@@ -10,6 +10,7 @@ Aturan (sesuai permintaan user, 28 Nov 2026):
   - Beli di DETIK KE-2 setelah launch (pajak snipe 3%, bukan 25% di detik 1)
   - 0.25 ETH per beli, tanpa batas anggaran — beli terus sampai saldo
     habis (berhenti beli kalau saldo < 0.26 ETH, sisakan 0.01 ETH buat gas jual)
+  - Hanya beli token dengan creator fee <= 2% (buy tax max 2%)
   - Jual 70% saat nilai posisi >= 0.5 ETH (2x dari beli 0.25 ETH), sisakan 30%
     (moonbag — tidak dijual lagi otomatis)
   - Tidak ada stop-loss (posisi yang tidak pernah mencapai 0.5 ETH tetap terbuka)
@@ -47,6 +48,7 @@ BLACKLIST_CREATORS = {
     "0xd8a9d2b0abdbab6beea6c6f9b1b7403fa6096ee2",  # blacklist user (29 Nov 2026)
 }
 BUY_ETH = 0.25           # ETH per beli
+MAX_CREATOR_FEE_BPS = 200  # beli hanya token dengan creator fee <= 2% (buy tax max 2%)
 BUY_AT_ELAPSED = 2       # beli saat token berumur N detik (pajak snipe 3%)
 SELL_TARGET_ETH = 0.5    # jual 70% saat nilai posisi >= ini (2x dari beli 0.25 ETH); sisakan 30%
 TOTAL_BUDGET_ETH = None  # None = tanpa batas — beli terus sampai saldo habis (cadangan gas 0.01 ETH)
@@ -168,7 +170,7 @@ def main():
         state["positions"] = positions
         save_state(state)
     _budget = "tanpa batas" if TOTAL_BUDGET_ETH is None else f"{TOTAL_BUDGET_ETH} ETH"
-    log(f"DRY_RUN={dry}  wallet={WALLET}  beli di detik {BUY_AT_ELAPSED}  spent={spent:.3f}/{_budget}  posisi terbuka={len(positions)}")
+    log(f"DRY_RUN={dry}  wallet={WALLET}  beli di detik {BUY_AT_ELAPSED}  maxFee<={MAX_CREATOR_FEE_BPS / 100:.0f}%  spent={spent:.3f}/{_budget}  posisi terbuka={len(positions)}")
     if not dry:
         assert key, "GAMA_SNIPER_KEY belum di-set"
         acct = w3.eth.account.from_key(key)
@@ -230,6 +232,9 @@ def main():
                 t["creator_fee_bps"] = int(cf[1])
             except Exception:
                 t["creator_fee_bps"] = 0
+        if int(t.get("creator_fee_bps") or 0) > MAX_CREATOR_FEE_BPS:
+            log(f"SKIP {t.get('name')} ({t.get('symbol')}) {t['address'][:12]}... (creator fee {int(t['creator_fee_bps']) / 100:.1f}% > 2%)")
+            return
         try:
             snipe = int(lp.functions.snipeTaxBps(w3.to_checksum_address(t["address"]), wallet).call())
         except Exception:

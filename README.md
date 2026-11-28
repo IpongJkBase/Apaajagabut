@@ -6,6 +6,7 @@ mencapai target. Dijalankan di mesin pemilik wallet.
 ## Aturan
 - Beli di **detik ke-2** setelah launch (pajak snipe 3%, bukan 25% di detik 1)
 - **0,25 ETH** per beli, tanpa batas anggaran — beli terus sampai saldo habis (berhenti beli kalau saldo < 0,26 ETH, sisakan 0,01 ETH buat gas jual)
+- Hanya beli token dengan creator fee **<= 2%** (buy tax max 2%)
 - Jual **70%** saat nilai posisi **>= 0,5 ETH** (2x dari beli 0,25 ETH), sisakan 30% (moonbag, tidak dijual lagi otomatis)
 - Tidak ada stop-loss — posisi yang tidak mencapai target tetap terbuka
 - Token buatan wallet sendiri / wallet utama user di-skip
