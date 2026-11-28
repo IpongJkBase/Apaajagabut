@@ -44,6 +44,7 @@ SKIP_CREATORS = {
 BLACKLIST_CREATORS = {
     "0xbf4856913226944af3ef81ab0a48a81f535e2bf2",  # blacklist user (29 Nov 2026)
     "0xc25570c73f68464c55d05892876c971e64510701",  # blacklist user (29 Nov 2026)
+    "0x400ab21cbbfe4ca7525fb7ee6ad176c0975683de",  # blacklist user (29 Nov 2026)
 }
 BUY_ETH = 0.25           # ETH per beli
 BUY_AT_ELAPSED = 2       # beli saat token berumur N detik (pajak snipe 3%)
