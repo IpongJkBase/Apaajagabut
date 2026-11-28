@@ -40,6 +40,9 @@ SKIP_CREATORS = {
     WALLET.lower(),
     "0x0bf6af64903f8627d557ffb6d8d4d93019e9bbdb",  # wallet utama user (IpongJk)
 }
+BLACKLIST_CREATORS = {
+    "0xbf4856913226944af3ef81ab0a48a81f535e2bf2",  # blacklist user (29 Nov 2026)
+}
 BUY_ETH = 0.25           # ETH per beli
 BUY_AT_ELAPSED = 2       # beli saat token berumur N detik (pajak snipe 3%)
 SELL_TARGET_ETH = 0.5    # jual 70% saat nilai posisi >= ini (2x dari beli 0.25 ETH); sisakan 30%
@@ -309,6 +312,9 @@ def main():
         if creator in SKIP_CREATORS:
             log(f"SKIP {t.get('name')} {t['address'][:10]}... (buatan sendiri)")
             return
+        if creator in BLACKLIST_CREATORS:
+            log(f"SKIP {t.get('name')} {t['address'][:10]}... (creator di-blacklist)")
+            return
         if spent + BUY_ETH > TOTAL_BUDGET_ETH:
             log(f"Anggaran habis ({spent:.2f}/{TOTAL_BUDGET_ETH} ETH) — berhenti beli")
             return
@@ -321,6 +327,10 @@ def main():
             if _cv[12:32] == bytes(20):
                 log(f"SKIP {t.get('name')} ({t.get('symbol')}) {t['address'][:12]}... (tidak dikenal launchpad)")
                 bought.add(addr)
+                return
+            _creator_onchain = "0x" + _cv[12:32].hex()
+            if _creator_onchain in BLACKLIST_CREATORS:
+                log(f"SKIP {t.get('name')} ({t.get('symbol')}) {t['address'][:12]}... (creator di-blacklist, on-chain)")
                 return
         except Exception:
             pass

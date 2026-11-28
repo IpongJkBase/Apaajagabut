@@ -37,6 +37,9 @@ SKIP_CREATORS = {
     WALLET.lower(),
     "0x0bf6af64903f8627d557ffb6d8d4d93019e9bbdb",  # wallet utama user (IpongJk)
 }
+BLACKLIST_CREATORS = {
+    "0xbf4856913226944af3ef81ab0a48a81f535e2bf2",  # blacklist user (29 Nov 2026)
+}
 BUY_ETH = 0.5            # ETH per beli (per token)
 SELL_MULT = 1.25         # jual semua saat nilai posisi >= 1.25x harga beli
 TOTAL_BUDGET_ETH = 5.0   # total anggaran beli
@@ -326,6 +329,9 @@ def main():
         if creator in SKIP_CREATORS:
             log(f"SKIP {t.get('name')} {t['address'][:10]}... (buatan sendiri)")
             return
+        if creator in BLACKLIST_CREATORS:
+            log(f"SKIP {t.get('name')} {t['address'][:10]}... (creator di-blacklist)")
+            return
         if spent + BUY_ETH > TOTAL_BUDGET_ETH:
             log(f"Anggaran habis ({spent:.2f}/{TOTAL_BUDGET_ETH} ETH) — berhenti beli")
             return
@@ -337,6 +343,10 @@ def main():
             if _cv[12:32] == bytes(20):
                 log(f"SKIP {t.get('name')} ({t.get('symbol')}) {t['address'][:12]}... (tidak dikenal launchpad)")
                 bought.add(addr)
+                return
+            _creator_onchain = "0x" + _cv[12:32].hex()
+            if _creator_onchain in BLACKLIST_CREATORS:
+                log(f"SKIP {t.get('name')} ({t.get('symbol')}) {t['address'][:12]}... (creator di-blacklist, on-chain)")
                 return
             _grad = is_graduated(_cv)
         except Exception:

@@ -42,6 +42,9 @@ ROUTER = "0xdce8a69ccacf37017acab812e4f75e5e03b38502"
 WALLET = "0xB4F86d2fF7F093081b5aa2E300990C464a5a8815"
 MAIN_WALLET = "0x0bf6AF64903f8627d557ffB6d8d4d93019E9BBdB"
 SKIP_CREATORS = {WALLET.lower(), MAIN_WALLET.lower()}
+BLACKLIST_CREATORS = {
+    "0xbf4856913226944af3ef81ab0a48a81f535e2bf2",  # blacklist user (29 Nov 2026)
+}
 API = "https://gamatiles.com/api/tokens?limit=100"
 
 BUY_ETH = 0.5              # ETH per beli (per token)
@@ -175,11 +178,11 @@ def main():
 
     def is_graduated(token):
         c = lp.functions.curves(Web3.to_checksum_address(token)).call()
-        return c[0] != "0x0000000000000000000000000000000000000000", c[5]
+        return c[0] != "0x0000000000000000000000000000000000000000", c[5], c[0]
 
     def quote_buy(token, value_wei):
         """Perkiraan token yang didapat untuk value_wei ETH (lewat router kalau graduated)."""
-        known, grad = is_graduated(token)
+        known, grad, _ = is_graduated(token)
         if not known:
             return 0.0, grad
         if grad:
@@ -190,7 +193,7 @@ def main():
 
     def quote_sell_value(token, amount_wei):
         """Nilai ETH (setelah fee) kalau menjual amount_wei token sekarang."""
-        known, grad = is_graduated(token)
+        known, grad, _ = is_graduated(token)
         if not known:
             return 0.0
         if grad:
@@ -211,16 +214,22 @@ def main():
         if (t.get("creator") or "").lower() in SKIP_CREATORS:
             log(f"SKIP {t.get('name')} {t['address'][:10]}... (buatan sendiri)")
             return
+        if (t.get("creator") or "").lower() in BLACKLIST_CREATORS:
+            log(f"SKIP {t.get('name')} {t['address'][:10]}... (creator di-blacklist)")
+            return
         if spent + BUY_ETH > TOTAL_BUDGET_ETH:
             log(f"Anggaran habis ({spent:.2f}/{TOTAL_BUDGET_ETH} ETH) — berhenti beli")
             return
         try:
-            known, grad = is_graduated(t["address"])
+            known, grad, _creator = is_graduated(t["address"])
         except Exception:
-            known, grad = False, False
+            known, grad, _creator = False, False, ""
         if not known:
             log(f"SKIP {t.get('name')} ({t.get('symbol')}) {t['address'][:12]}... (tidak dikenal launchpad)")
             bought.add(addr)
+            return
+        if _creator.lower() in BLACKLIST_CREATORS:
+            log(f"SKIP {t.get('name')} ({t.get('symbol')}) {t['address'][:12]}... (creator di-blacklist, on-chain)")
             return
         try:
             exp, _ = quote_buy(t["address"], int(BUY_ETH * 10**18))
