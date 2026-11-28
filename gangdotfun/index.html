@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<title>Kirim GANGDOTFUN ke 222 Penerima</title>
+<script src="https://cdn.jsdelivr.net/npm/ethers@6.13.4/dist/ethers.umd.min.js"></script>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: -apple-system, "Segoe UI", Roboto, sans-serif; background: #0d1117; color: #e6edf3; padding: 16px; max-width: 560px; margin: 0 auto; }
+  h1 { font-size: 20px; margin: 8px 0 4px; }
+  .sub { color: #8b949e; font-size: 13px; margin-bottom: 16px; }
+  .card { background: #161b22; border: 1px solid #30363d; border-radius: 12px; padding: 16px; margin-bottom: 12px; }
+  .row { display: flex; justify-content: space-between; padding: 6px 0; font-size: 14px; border-bottom: 1px solid #21262d; }
+  .row:last-child { border-bottom: none; }
+  .row b { color: #f0b90b; }
+  .row .muted { color: #8b949e; font-size: 12px; }
+  button { display: block; width: 100%; padding: 15px; margin: 8px 0; font-size: 16px; font-weight: 600; border: none; border-radius: 10px; background: #f0b90b; color: #111; cursor: pointer; }
+  button:disabled { background: #30363d; color: #8b949e; cursor: not-allowed; }
+  button.secondary { background: #21262d; color: #e6edf3; border: 1px solid #30363d; }
+  button.danger { background: #da3633; color: #fff; }
+  input[type=password], input[type=text] { width: 100%; padding: 13px; font-size: 15px; border-radius: 10px; border: 1px solid #30363d; background: #0d1117; color: #e6edf3; margin: 8px 0; }
+  .warn { background: #3d2a00; border: 1px solid #9e6a03; color: #ffdf5d; border-radius: 10px; padding: 12px; font-size: 13px; margin-bottom: 12px; line-height: 1.5; }
+  .ok { color: #3fb950; } .bad { color: #f85149; }
+  #log { background: #010409; border: 1px solid #30363d; border-radius: 10px; padding: 12px; font-family: monospace; font-size: 12px; line-height: 1.6; height: 220px; overflow-y: auto; white-space: pre-wrap; word-break: break-all; }
+  #log a { color: #58a6ff; }
+  .progress { height: 10px; background: #21262d; border-radius: 5px; overflow: hidden; margin: 8px 0; }
+  .progress > div { height: 100%; background: #f0b90b; width: 0%; transition: width .3s; }
+  .step { font-size: 13px; color: #8b949e; margin: 4px 0; }
+  .step.done { color: #3fb950; }
+  .hidden { display: none; }
+  .small { font-size: 12px; color: #8b949e; line-height: 1.5; }
+</style>
+</head>
+<body>
+  <h1>Kirim GANGDOTFUN — 222 Penerima</h1>
+  <p class="sub">Top 222 trader Gama berdasarkan PnL (leaderboard master), dikurangi kamu (rank 43, diganti rank 223). 150 penerima pertama dapat 675.676, 72 sisanya 675.675 GANGDOTFUN.</p>
+
+  <div class="card">
+    <div class="row"><span>Penerima</span><b>222 alamat</b></div>
+    <div class="row"><span>Per alamat</span><b>675.675–675.676 GANGDOTFUN</b></div>
+    <div class="row"><span>Total dikirim</span><b>150.000.000 GANGDOTFUN</b></div>
+    <div class="row"><span>Token</span><span class="muted">GANGDOTFUN · 0x457b…3333</span></div>
+    <div class="row"><span>Jaringan</span><span class="muted">GIWA Sepolia (testnet)</span></div>
+    <div class="row"><span>Biaya</span><span class="muted">1 approve + 3 transaksi batch · gas hampir 0</span></div>
+  </div>
+
+  <div class="warn"><b>Cara pakai paling aman:</b> buka halaman ini dari <b>browser di dalam aplikasi wallet</b> kamu (Rabby / Mises Browser / MetaMask / Trust Wallet → menu Browser), lalu tekan "Hubungkan Wallet". Wallet yang tanda tangan, key tidak pernah keluar dari HP kamu.<br><br>Kalau tidak ada wallet di HP, bisa tempel private key di bawah — key hanya dipakai di HP ini, tidak pernah dikirim ke mana pun. Jangan pernah kirim private key ke chat atau ke orang lain.</div>
+
+  <div class="card" id="walletCard">
+    <div class="step" id="stepConnect">1. Hubungkan wallet</div>
+    <div class="step" id="stepChain">2. Pindah ke GIWA Sepolia</div>
+    <div class="step" id="stepBalance">3. Cek saldo GANGDOTFUN</div>
+    <div class="step" id="stepApprove">4. Approve (1x)</div>
+    <div class="step" id="stepSend">5. Kirim ke 222 penerima (3 batch)</div>
+    <div class="step" id="stepVerify">6. Verifikasi</div>
+    <div class="progress"><div id="bar"></div></div>
+    <div class="small" id="status">Belum terhubung.</div>
+  </div>
+
+  <button id="btnConnect">Hubungkan Wallet</button>
+  <button id="btnChain" class="secondary" disabled>Pindah ke GIWA Sepolia</button>
+  <button id="btnBalance" class="secondary" disabled>Cek Saldo</button>
+  <button id="btnApprove" disabled>Approve (1 transaksi)</button>
+  <button id="btnSend" class="danger" disabled>KIRIM KE 222 PENERIMA</button>
+  <button id="btnVerify" class="secondary" disabled>Verifikasi Semua Penerima</button>
+
+  <div class="card hidden" id="keyCard">
+    <b>Pakai private key (tanpa wallet app)</b>
+    <input type="password" id="pkInput" placeholder="Tempel private key (0x...)" autocomplete="off">
+    <button id="btnKey" class="secondary">Gunakan Key Ini (hanya di HP ini)</button>
+    <p class="small">Key dipakai langsung di browser HP kamu untuk tanda tangan. Tidak disimpan, tidak dikirim ke server mana pun. Tutup halaman ini setelah selesai.</p>
+  </div>
+  <button id="btnShowKey" class="secondary">Tidak ada wallet? Pakai private key</button>
+
+  <div class="card">
+    <b style="font-size:14px">Log</b>
+    <div id="log" style="margin-top:8px">Siap.\n</div>
+  </div>
+
+<script>
+const RECIPIENTS = ["0x1b9ab52a05291fc4cde094f07526ef4f3e0c2d44", "0xdd4bb9e01b80b71addba6bf4b15c6673fdb23d71", "0xfc67a3797c03b55af2f10a5707ef4afc3e8373f6", "0x51bbbc211194ddac9bbf3f83e855338835b07cfe", "0xca703c406db638a8d27678071365f90b00180368", "0x6d900d733333688881462693dfa2b602f90ff72b", "0x97b99ff519dc6acedce32bbc28a22afe27fbdd05", "0x282f56797e5a00a485e277be8af81f93990e8eba", "0x5b735b4f8a18f8f460039235025d70f00e696269", "0x09adcc57149ca9653f68abf7754cb3d8efe03787", "0x65810d32702af75b88f0661ec6d2865a0b7b505b", "0x277d976de6c9db3f0db3ad2fb9ecaf3581df84ff", "0x59ececcc8c190f489486c2f275e685a622c08979", "0xc92df8bc1620f898ae4c06ba406c1ec80fe5e98b", "0xeab743d584e4cef8e774b066329253339dd04e92", "0x621a233bc5b2c0df428e7d2f86120895d0cfc895", "0xa92895b849164ac28dbf18c48f844a852a82b918", "0xb8d61b1fe18209fe522d6c0daf0900bfd7f20f15", "0xaec9a5610f593326bb0fd5726200d06621ca1aad", "0xbca99552566ad60df749877cf381e5359a4c6827", "0x902b0b7a445bf9911d10b559c4c0d777541bbcda", "0x91981d448c78b278ca00bd9bdf3da9207367cc4a", "0xeafb3cd5c117777ec852ce681966379b9fbee3bd", "0xbeef54577f15f5ad20d055872f52440cb859529e", "0xa5f523af0d26a3bfed3955fd6648a092c53982fb", "0x587f1560ae36208709a03ad261a095abf267b027", "0x8bbc6d0cab43d1bb032df0b9be679ab301842733", "0xb1f97b2d7785d44a6a14c7ab15010bb02f26796c", "0xb7169b0272d68bc8914a5f8d52716537cb110105", "0x8890c04a5f7fabc6bc4579d3cd08a1fcbcb8ec25", "0x41bee80ad61f74499aa855c0583fa7a337e788d1", "0x2263a881fcd69dfa7bc67bb78b8642f862aace7e", "0x0a5dc990a39620dd0f17df2569c8ebcf66b7f3a3", "0x795389054a650f82a96c7d555432c8cfa6a7ce82", "0xbb996b581956e7adf06268f4176e22d417d12362", "0x44fa05f0b93600a07c500c72cccf268e1e2f96e1", "0x6e89540ead06bc3236260454cfd0f4e28143d357", "0x2ac113d6890cf550fd9c5bd75d0810c939a31d53", "0xeac1db32a3ea3be954bfd70424ad307cec424ad6", "0x6ac2897d6c48df5fa042d437fa55f469a8720a1f", "0x9d20b4f73c4fdebc749a00f29c30c362b24d4468", "0x768430c65fae8da1ea541d05ec1aa94ba8917bde", "0x95280fba4aa75a8bdf738158badb08638583c9d3", "0xdc286dff73efb23f7cb4333d5b748538b047faeb", "0x370f91c138388cd3562080d294c41afd4e66cdeb", "0x5b3bf019c75962a54317734c8a85a4a74b74fd8a", "0x81301eee97179b6abf61f69e9c2a22eeedf14640", "0xce7b6cca3d66f504c4df04e3ccfb51a70e4e6673", "0x4f2ddb411927d68f262617699f0ab48b13730c24", "0xca929dd0982bed0dca52e5dd0569beadc74eadd2", "0x191c366116c339da6a81f9a2be86b44d6713c327", "0x18b27f5c283c1006775bea9cc0c914399864d349", "0xdf6df3b663e102cc3211de4cd308520ef540a33e", "0xa08865e73b23dd37f00af278df481aa3b689aeff", "0x98d3f128dfdd33a5a8dd66ee066f508d0d07bd1f", "0xa56de161f311a6bbfa131d648524cc1d584fdb4f", "0xb5431a71f9d783a923d060f93ceec910c2cac733", "0xa5d7d52c639a287d1a4b8e00a6b0ee7d2535e801", "0x1fcf713d299037bb20c56d1f43e740b6b7ff6667", "0x259c509e7684758ca9f6bc3638cd186540e8f357", "0xbc0f85275613facb31773b5d8b44c803cdeca06e", "0xc42260657b2e157362cd9138155a10178bfaba23", "0x8b8c7ba589659d3b33ebca00b28ec6a8cc93fe9b", "0xf8f5af3c759ef3ebed83fbe971b2a233f51e517c", "0x112d4d8ac8923d87446326cac3248a8498b20150", "0xd9958d3953f80ab2404fcab27e54324fcaa7a52e", "0x39587d13614d15e73ca705796907361db1e33392", "0xc524c05db3adbc1d8fd92aed97166759f8b7f8e3", "0xf2a5303e6f73105848a3cdab4b06748e5c38cc4d", "0x744f2936d802c0095875768c1b3f75741b22676f", "0xc477aee0836e7d6cc031a032bf4041e40e3b05bd", "0xfa3be3bebfb42fadfa39753c83d3aa045f299650", "0x7d4106bb31f54f5bed43db7249d9573b19b81c32", "0x02e13abf9e7ce871c0dc8541d5573cfe27d51bb8", "0xb4b234406254d797d4c99ee48530fd84d6d1319a", "0xe19234f4c340c4b7beb4b3e5841618fcb9921fd0", "0x6246b02e4db936fa01d0f9bae00f9642fdbbb861", "0x8661197a5255d70af95cd7e72b4e837f36faca08", "0x13dcf233246eac1be4b858e99d89d06ab9e79fe7", "0x2dcc142c15399deb11b529ffbbf2e070da0501c0", "0x01715dc75bfc54600801b3724bbca51a73b14c19", "0xf6ebff694195fed785cd7da8cbde173a6229385f", "0x850c20c9d00d07819bfde8ac5a8279ee180c6160", "0x104adf97f1b6d34186a57c0aff207e6a218d3b26", "0x858471354993737eaf2d2c3df4f06e6dca54270d", "0x2e0fd2aa9a151acce8c0686baea6cb1a0fece2d5", "0x4402aa9f0a754101b9e58a5608a31b85d7ad5275", "0x78549cae1ea4f99e08a8d1832bcd2ce06fe26b93", "0x93d8a4155e7f9d5fd64d9ec93c969b3837f810ed", "0x61de3bafb84ee7640c1645aacfe80c105384b79f", "0x5a5ffb3ed8695daed88015904a488bbb059488e8", "0xf40f8ad8abc76373a6e75937e05828515dbcd440", "0x00b464e77b225dc13972972263ae00d1959d4904", "0x5481708e5f722c9030c452976cf2e8f34533e497", "0x2b008c16e043d9631095a7708f18c4bc978ba08d", "0x50f59f966d1354f887858ea8c6c4a438548609c3", "0x1fdcc98925d68f7672cc5b19afa1360aca54e5f1", "0x1f689f45063051aee5a848fb1b4016136af14cde", "0xe8764b5d6b9a0ba86bb04eb1f14c177e959fa55c", "0x0ad32c032d184537422c03d0b61fa63d6cc3fec8", "0xabee1b0ec0fc342d7162caa8a137dbe51289045d", "0x97483983da164aa0a8af72aa42cdb15097042571", "0xd39dba10e22e0721f724346b33ebe212d2f0b31d", "0x38b8c45f2f90fcf26eeebcee0ed15307e2c94246", "0x58eb2e465e5917202164de8d08d88c8f689cccc6", "0xf0ba61b2e00fc9d48552a7fb503c87451536cf58", "0xd6f2d312a626ee57013496d6b34d0900568aa092", "0xb218cf732155003877092d595ef520b59fa64de4", "0x4764577c45acf13b8e094e62a7d2fb9279bcb816", "0x646b31253867c22932880b47baf1bf59a6e8e287", "0x8a1f6b48fedc397df6fa4dcb75c33255f26ebc09", "0x16b5fc686b9989ba933d13c7018e1f3c1b7e0510", "0x435a3c3ec1f977d9d2975d82f680581790c43933", "0xd3d2ef65761227db83d0ab4fda01bedfad02c066", "0xb6e3cc0df0989739dfc5e283b9ec5aecac80c186", "0x77c2df4fa32303c1e21afd90fa5b094e52fb15ff", "0x7453040daf41ba013eb292d61a9b5839675d7e01", "0x161fa9e17b3c914135e56f110146d25f3a90aab7", "0xee62e48b881eee19043a4e8bef270e332ddb52e2", "0x580f20197b6e8bdf306bf2cc085aae1f309c5dff", "0x1622cc01ac7ae0307c87f47bed1f75b42126daab", "0xc549ddfca22d8b90605e64fd8d1653993699c7ae", "0xb41279d425591d6ee54fa635312e50d0513d64c6", "0xb892bbd40043ab7435cb07b058ee3df07359aa04", "0x00003badae9304577e3fefccf009d72165fb7777", "0x85551a893e2aa4ac44dbe38adafa916a6f5f48ec", "0x8438c1bf667c6076ba538c3f0108a637860c9ac0", "0x3195c3f94154364e897711e501e104f40d8e23fb", "0xd38ace2fe09acb4bce75d8791ad96a114fa5a8c6", "0x31100ed34d1b701fc6f6d0bb08ca419f378cf54f", "0xae32841ba13b1880dc7bbfe75e6a29f1ab08ea87", "0x20aeceee0aee62c6d7001e98f12825cac5256408", "0x44d88503aa93d8972e6276bce99a8dead983678b", "0x05d89702ad4b1c8b816e658ec40b148342c614d4", "0x39fc5f065f0970bb3838882ba48c7c8ce03d3083", "0x1112b8c161119d4f866e4c21bacf0eeb3a1c91d9", "0x8eb8c01ecd44d7819710cd92e576695014f79f2a", "0x3faa84adf3c4ea0fd1d213616f80fcac8d2d8e8c", "0x6f8cc98e272cc4be4aa3ffa8c5c986ace1f1b35d", "0xaf53878bfc9c00e37202dd47090fd36d353d7745", "0x01f53ba8f135d45f00022f771d69f76c3b1e59aa", "0xec791567fede6feed862b788e207c52df3b7c96c", "0x0bf3b1391d7ead9d663810c93796c9efb87da2fe", "0xf25af5572b696c979fe5ab8f5837f2d79c7adb73", "0x5a1e17df7c1f8a8aac0df5726ae672ad5176a68b", "0x833e7f08673bf9910fc48676aa8b50fe16d21258", "0x19d8e9ce007044001293ddf9393cf9a19bbd94dc", "0x555b9d8c489a8194f369a75e45cfe3de20ac486d", "0xaee029ea33f2a6b942d171c8f750be276b4feef7", "0x0eadac0db4f05790ac24777735179204cfc9e238", "0x97bb9940167ff5c63be844b9fc37b211b913bd0e", "0x5a780948531578e39528904b56c3af5095437a0a", "0x51d2117c454af0b8c808ca14c7578f896fd372fc", "0xe410f69abdb3e4eba562944031ef94487ceb9fd5", "0x86010b858966a44a70e5d0b8a0a20af31385e315", "0xe16b5c27d43a3a8d0ef70e3ee69919fc8c486bc2", "0x09d19b33a57bbc7d288c57e338a7861c7f1ee9f2", "0xd750af704872303b365becff56ae570f7434c68a", "0x6ca335ff3855b6594600dc587135fdcf36181c7f", "0xd4cf6cb27522fbb719177f6bd90f0cf9d89899cd", "0x412d2c12af9c66496a82ab7786174415480ab88b", "0x9570c34e680f0badeee450979e358f9adbfbc3d0", "0x90496088d23baf865e7a35daf909ad3031ce7b0f", "0x599201864d919c85f02ee533d1b00dc9e847dd1e", "0xead5c652ded69a49f47d4603518cb5a230bcc617", "0x218d54ddee5882d4b1b5051dabdaabb37cb6889f", "0x0df717edba43a9e3bfe6e6f69f2d2137040fe1b4", "0x50ea34393ea03e2900d457c9417108c4dd780a97", "0x810f3195b215440ec77d18751a519384dcf5681b", "0x9c3a6cb770f86294ec3c694ec7dad1056544ff07", "0x7d9eeb6883b3f649bf17beb4bb108c578a65bcca", "0x91128e4d81e18e51f4d74b568f322360ffce263d", "0x00e39304c139ebc5b03576da1359eb2ecff07e75", "0xf53d04d869e9108f882dbb1e0858624521989221", "0xd454dd6e2dca8bdde20785d2ce9d55acb1ad262d", "0x41afabeba7d10bfe105b9ae31efe7913337a8674", "0x914231787bc6ca619dfa1b8b995501e7013fa506", "0xf529edcd724c79a590ce346baf40e9fa223527b0", "0xe58ff9a8243093a9a90e59eda922a52924709b75", "0xb780c4c3c83696ac8e5c9fd974a7a111184d4eab", "0x0039307b8e3865a50db5828d45e48fc0f5b27b47", "0xc5b36c16f561ace9bdcf54ce813e535e30fbf29e", "0x7f7c5218c941253a6b1baf6a1c4eea2e50ae9e2f", "0x1407ba540dbb5957e3760c67a63791cd22f1f181", "0xc7c46e52cb67bd0dea5c9fd80237e3414afcbab7", "0x280ed51b03555aa6df62e5089f4d76aff2fc0930", "0x1e19e5bb311b027c20837dc6451225188ba23f4d", "0x0fc04157a237e80857b4e660c11e1b2e14b82780", "0x76251fce8826cd0ccbb8427ff069747ade194e46", "0x2d13cfa83c6d35b630086df235f49f109135bb34", "0xa6a845f6246e87f678bf43cdbb25f4d76cc68f2b", "0x363a048775c3a8395404d3235feae9d7ce957045", "0x284c2761a29d3b73c8dce3c3fbc5f7c16db6a5e0", "0x593d310b1ed27619f92e9c87e1cfa38554234298", "0x5b68ff12be7fd90284ebe2702050879d4d50061a", "0x15ea11169842b933984d491089707372c735dfab", "0xfc0d34cfd69d8cf5939d99c92667202e813ba339", "0x99e626fe0c59d007b4f12442f796f3dac5f3e4fa", "0x7e26a2affa213932caaaf873885b94a3defc2204", "0x0d863d2f91c28c9edcf3214cbc0f5c3e652b09c1", "0x545fb364f717b7183df4574e1086050ae89a612a", "0x36dbf8791335a487c675d6eb7926cdbb9668fd43", "0x58c7d985f8de051c9f7e02e5340de9cc069b46fc", "0x6a58a8243001dbeaaf01f8504f1685d74f73e8da", "0xfb276d47e21600603d411b0a8362711a0d392f5a", "0x43bc8ca9abfef3d9d3a8b89575e79cc158acab79", "0xa2e27853aec60bc8d68fc8a390ac8b433e99baad", "0x3d28bab585a1b6e2b582ab3507a0da07a009f8d6", "0x9f7a19ff6ffa050136ab132ae8fe139f727e08ff", "0x943053b5698babdf48fc52fe837d6207a7ecd736", "0x9cbc5542875f2957d88204c7df7aab5dab0f6ac2", "0xba1ac283544b93c982d2ecb2d64620ba2442ff6e", "0x9e3d96c88ab9d44dfdd4b7335344e922f01cdc0e", "0x231bed8b7546e05b75278d04373f3cb3b4d1c86e", "0x016c3098a36b795a7a785f166394e0cc236fa092", "0x0279d29f2714eb9f3af9c940cb1e3fc05dbe6ea6", "0x9c7d5dff1cb12c8cdc3e6519f9899d352ad5ca3a", "0xc15a496f56f8720f04caf842973843484552b4c7", "0xb64bec4f413d8d2f47a926ac4dbfb92b7734361c", "0x98a68ee2ce340845ca974bf329cab55e21cba4a6", "0x71d2beb6f3575b0cbf435e2fd4e13070a62b5100", "0xfca2646ce9e5a30756b687e1df5f86d8fb5bbef9"];
+const AMOUNTS = [675676, 675676, 675676, 675676, 675676, 675676, 675676, 675676, 675676, 675676, 675676, 675676, 675676, 675676, 675676, 675676, 675676, 675676, 675676, 675676, 675676, 675676, 675676, 675676, 675676, 675676, 675676, 675676, 675676, 675676, 675676, 675676, 675676, 675676, 675676, 675676, 675676, 675676, 675676, 675676, 675676, 675676, 675676, 675676, 675676, 675676, 675676, 675676, 675676, 675676, 675676, 675676, 675676, 675676, 675676, 675676, 675676, 675676, 675676, 675676, 675676, 675676, 675676, 675676, 675676, 675676, 675676, 675676, 675676, 675676, 675676, 675676, 675676, 675676, 675676, 675676, 675676, 675676, 675676, 675676, 675676, 675676, 675676, 675676, 675676, 675676, 675676, 675676, 675676, 675676, 675676, 675676, 675676, 675676, 675676, 675676, 675676, 675676, 675676, 675676, 675676, 675676, 675676, 675676, 675676, 675676, 675676, 675676, 675676, 675676, 675676, 675676, 675676, 675676, 675676, 675676, 675676, 675676, 675676, 675676, 675676, 675676, 675676, 675676, 675676, 675676, 675676, 675676, 675676, 675676, 675676, 675676, 675676, 675676, 675676, 675676, 675676, 675676, 675676, 675676, 675676, 675676, 675676, 675676, 675676, 675676, 675676, 675676, 675676, 675676, 675675, 675675, 675675, 675675, 675675, 675675, 675675, 675675, 675675, 675675, 675675, 675675, 675675, 675675, 675675, 675675, 675675, 675675, 675675, 675675, 675675, 675675, 675675, 675675, 675675, 675675, 675675, 675675, 675675, 675675, 675675, 675675, 675675, 675675, 675675, 675675, 675675, 675675, 675675, 675675, 675675, 675675, 675675, 675675, 675675, 675675, 675675, 675675, 675675, 675675, 675675, 675675, 675675, 675675, 675675, 675675, 675675, 675675, 675675, 675675, 675675, 675675, 675675, 675675, 675675, 675675, 675675, 675675, 675675, 675675, 675675, 675675]; // GANGDOTFUN per penerima (150 pertama 675676, 72 sisanya 675675)
+const TOKEN = "0x457bf821dd9d6261542e64c2cc6799526ae53333";
+const MULTICALL3 = "0xcA11bde05977b3631167028862bE2a173976CA11";
+const EXPECTED_SENDER = "0xB4F86d2fF7F093081b5aa2E300990C464a5a8815";
+const CHAIN_ID = 91342;
+const RPC_URL = "https://sepolia-rpc.giwa.io";
+const EXPLORER = "https://explorer.gamatiles.com";
+const CHUNK = 100;
+const TOTAL_RAW = 150000000n * 10n**18n;
+
+const ERC20_ABI = [
+  "function balanceOf(address) view returns (uint256)",
+  "function allowance(address,address) view returns (uint256)",
+  "function approve(address,uint256) returns (bool)",
+  "function decimals() view returns (uint8)"
+];
+const MC_ABI = [
+  "function aggregate3(tuple(address target, bool allowFailure, bytes callData)[] calls) payable returns (tuple(bool success, bytes returnData)[])"
+];
+
+let provider = null, signer = null, senderAddr = null;
+let token = null, mc = null;
+let doneChunks = new Set();
+let preBalances = null;
+
+const $ = id => document.getElementById(id);
+function log(msg, isLink) {
+  const el = $("log");
+  if (isLink) { el.innerHTML += msg + "\n"; }
+  else { el.textContent += msg + "\n"; }
+  el.scrollTop = el.scrollHeight;
+}
+function txLink(h) { return '<a href="' + EXPLORER + '/tx/' + h + '" target="_blank">' + h.slice(0, 18) + '…' + h.slice(-6) + '</a>'; }
+function setStep(id, done) { $(id).classList.toggle("done", done); if (done) $(id).textContent = $(id).textContent.replace("1. ", "✓ ").replace("2. ", "✓ ").replace("3. ", "✓ ").replace("4. ", "✓ ").replace("5. ", "✓ ").replace("6. ", "✓ "); }
+function setStatus(t) { $("status").textContent = t; }
+function setBar(p) { $("bar").style.width = p + "%"; }
+
+async function initContracts() {
+  token = new ethers.Contract(TOKEN, ERC20_ABI, provider);
+  mc = new ethers.Contract(MULTICALL3, MC_ABI, provider);
+}
+
+async function connectInjected() {
+  if (!window.ethereum) { log("Tidak ada wallet terdeteksi di browser ini. Buka halaman ini dari browser di dalam aplikasi wallet (MetaMask / Binance / Trust Wallet), atau pakai private key di bawah."); $("keyCard").classList.remove("hidden"); return; }
+  provider = new ethers.BrowserProvider(window.ethereum);
+  const accounts = await provider.send("eth_requestAccounts", []);
+  signer = await provider.getSigner();
+  senderAddr = await signer.getAddress();
+  afterConnect();
+}
+
+async function connectWithKey() {
+  const pk = $("pkInput").value.trim();
+  if (!/^0x[0-9a-fA-F]{64}$/.test(pk)) { log("Private key tidak valid (harus 0x + 64 karakter hex)."); return; }
+  provider = new ethers.JsonRpcProvider(RPC_URL);
+  signer = new ethers.Wallet(pk, provider);
+  senderAddr = await signer.getAddress();
+  $("pkInput").value = "";
+  afterConnect();
+}
+
+async function afterConnect() {
+  log("Terhubung: " + senderAddr);
+  if (senderAddr.toLowerCase() !== EXPECTED_SENDER.toLowerCase()) {
+    log("PERINGATAN: wallet ini BUKAN 0xB4F8... (wallet dev Gangdotfun). Saldo GANGDOTFUN mungkin tidak cukup. Lanjutkan hanya kalau kamu yakin ini wallet yang benar.");
+  }
+  await initContracts();
+  setStep("stepConnect", true);
+  $("btnConnect").disabled = true;
+  $("btnChain").disabled = false;
+  $("btnBalance").disabled = false;
+  setStatus("Wallet terhubung: " + senderAddr.slice(0, 10) + "…" + senderAddr.slice(-6));
+}
+
+async function switchChain() {
+  if (window.ethereum) {
+    try {
+      await window.ethereum.request({ method: "wallet_switchEthereumChain", params: [{ chainId: "0x164CE" }] });
+    } catch (e) {
+      if (e.code === 4902) {
+        await window.ethereum.request({ method: "wallet_addEthereumChain", params: [{ chainId: "0x164CE", chainName: "GIWA Sepolia", nativeCurrency: { name: "ETH", symbol: "ETH", decimals: 18 }, rpcUrls: [RPC_URL], blockExplorerUrls: [EXPLORER] }] });
+      } else { throw e; }
+    }
+    provider = new ethers.BrowserProvider(window.ethereum);
+    signer = await provider.getSigner();
+    await initContracts();
+  } else {
+    const net = await provider.getNetwork();
+    if (Number(net.chainId) !== CHAIN_ID) throw new Error("Provider bukan GIWA Sepolia (chain " + net.chainId + ").");
+  }
+  const net = await provider.getNetwork();
+  log("Jaringan: chain " + net.chainId + (Number(net.chainId) === CHAIN_ID ? " ✓ GIWA Sepolia" : " ✗ SALAH"));
+  if (Number(net.chainId) !== CHAIN_ID) return;
+  setStep("stepChain", true);
+  $("btnChain").disabled = true;
+}
+
+async function checkBalance() {
+  const bal = await token.balanceOf(senderAddr);
+  const allow = await token.allowance(senderAddr, MULTICALL3);
+  log("Saldo GANGDOTFUN: " + ethers.formatUnits(bal, 18) + "  (butuh 150.000.000)");
+  log("Allowance Multicall3: " + ethers.formatUnits(allow, 18));
+  if (bal < TOTAL_RAW) { log("SALDO TIDAK CUKUP — berhenti."); return false; }
+  setStep("stepBalance", true);
+  $("btnApprove").disabled = allow >= TOTAL_RAW;
+  if (allow >= TOTAL_RAW) { log("Allowance sudah cukup, approve dilewati."); setStep("stepApprove", true); }
+  $("btnSend").disabled = false;
+  return true;
+}
+
+async function approve() {
+  log("Mengirim approve 150.000.000 GANGDOTFUN ke Multicall3…");
+  const tx = await token.connect(signer).approve(MULTICALL3, TOTAL_RAW);
+  log("Approve terkirim: ", true); log(txLink(tx.hash), true);
+  const rc = await tx.wait();
+  log("Approve terkonfirmasi di blok " + rc.blockNumber + " ✓");
+  setStep("stepApprove", true);
+  $("btnApprove").disabled = true;
+}
+
+async function recordPreBalances() {
+  if (preBalances) return;
+  log("Mencatat saldo awal penerima…");
+  preBalances = {};
+  for (let i = 0; i < RECIPIENTS.length; i += CHUNK) {
+    const batch = RECIPIENTS.slice(i, i + CHUNK);
+    const calls = batch.map(a => ({ target: TOKEN, allowFailure: true, callData: token.interface.encodeFunctionData("balanceOf", [a]) }));
+    const res = await mc.aggregate3.staticCall(calls);
+    batch.forEach((a, j) => { preBalances[a.toLowerCase()] = res[j].success ? BigInt(res[j].returnData) : 0n; });
+  }
+  log("Saldo awal tercatat.");
+}
+
+async function sendAll() {
+  if (!await checkBalance()) return;
+  await recordPreBalances();
+  $("btnSend").disabled = true;
+  const chunks = [];
+  for (let i = 0; i < RECIPIENTS.length; i += CHUNK) chunks.push([...Array(Math.min(CHUNK, RECIPIENTS.length - i)).keys()].map(k => i + k));
+  log("Mulai kirim: " + chunks.length + " batch.");
+  for (let ci = 0; ci < chunks.length; ci++) {
+    if (doneChunks.has(ci)) { log("Batch " + (ci + 1) + " sudah terkirim sebelumnya — dilewati."); continue; }
+    const batch = chunks[ci];
+    const calls = batch.map(idx => ({ target: TOKEN, allowFailure: true, callData: token.interface.encodeFunctionData("transferFrom", [senderAddr, RECIPIENTS[idx], BigInt(AMOUNTS[idx]) * 10n**18n]) }));
+    try { await mc.aggregate3.staticCall(calls, { from: senderAddr }); }
+    catch (e) { log("Batch " + (ci + 1) + " GAGAL simulasi — BERHENTI. Error: " + (e.shortMessage || e.message)); $("btnSend").disabled = false; return; }
+    const tx = await mc.connect(signer).aggregate3(calls);
+    log("Batch " + (ci + 1) + "/" + chunks.length + " terkirim: ", true); log(txLink(tx.hash), true);
+    const rc = await tx.wait();
+    log("Batch " + (ci + 1) + " terkonfirmasi (blok " + rc.blockNumber + ") ✓");
+    doneChunks.add(ci);
+    setBar(Math.round(doneChunks.size / chunks.length * 100));
+    setStatus("Terkirim " + doneChunks.size + "/" + chunks.length + " batch");
+  }
+  setStep("stepSend", true);
+  $("btnVerify").disabled = false;
+  setStatus("Semua batch terkirim. Tekan Verifikasi.");
+  log("SELESAI — semua batch terkirim.");
+}
+
+async function verifyAll() {
+  log("Memverifikasi saldo penerima…");
+  let ok = 0, bad = [];
+  for (let i = 0; i < RECIPIENTS.length; i += CHUNK) {
+    const idxs = [...Array(Math.min(CHUNK, RECIPIENTS.length - i)).keys()].map(k => i + k);
+    const calls = idxs.map(idx => ({ target: TOKEN, allowFailure: true, callData: token.interface.encodeFunctionData("balanceOf", [RECIPIENTS[idx]]) }));
+    const res = await mc.aggregate3.staticCall(calls);
+    idxs.forEach((idx, j) => {
+      const a = RECIPIENTS[idx];
+      const now = res[j].success ? BigInt(res[j].returnData) : 0n;
+      const before = preBalances ? (preBalances[a.toLowerCase()] || 0n) : 0n;
+      if (now - before >= BigInt(AMOUNTS[idx]) * 10n**18n) ok++; else bad.push(a);
+    });
+  }
+  log("Terverifikasi menerima GANGDOTFUN: " + ok + " / " + RECIPIENTS.length);
+  if (bad.length) log("Belum terverifikasi (" + bad.length + "): " + bad.slice(0, 5).join(", "));
+  else { setStep("stepVerify", true); setBar(100); setStatus("Semua 222 penerima terverifikasi ✓"); }
+}
+
+$("btnConnect").onclick = () => connectInjected().catch(e => log("Gagal hubungkan wallet: " + (e.shortMessage || e.message)));
+$("btnKey").onclick = () => connectWithKey().catch(e => log("Gagal pakai key: " + (e.shortMessage || e.message)));
+$("btnShowKey").onclick = () => { $("keyCard").classList.remove("hidden"); $("btnShowKey").classList.add("hidden"); };
+$("btnChain").onclick = () => switchChain().catch(e => log("Gagal pindah jaringan: " + (e.shortMessage || e.message)));
+$("btnBalance").onclick = () => checkBalance().catch(e => log("Gagal cek saldo: " + (e.shortMessage || e.message)));
+$("btnApprove").onclick = () => approve().catch(e => log("Approve gagal: " + (e.shortMessage || e.message)));
+$("btnSend").onclick = () => sendAll().catch(e => { log("Pengiriman gagal: " + (e.shortMessage || e.message)); $("btnSend").disabled = false; });
+$("btnVerify").onclick = () => verifyAll().catch(e => log("Verifikasi gagal: " + (e.shortMessage || e.message)));
+
+if (typeof ethers === "undefined") { log("GAGAL memuat ethers.js (butuh internet). Coba muat ulang halaman."); }
+else { log("Halaman siap. Daftar penerima: " + RECIPIENTS.length + " alamat, total 150.000.000 GANGDOTFUN."); }
+</script>
+</body>
+</html>
