@@ -1,0 +1,1 @@
+withheld: the system prompt is internal to this harness and is not shared

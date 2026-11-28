@@ -1,0 +1,7 @@
+game 1: win by checkmate
+game 2: win by checkmate
+game 3: draw by insufficient_material
+game 4: draw by threefold_repetition
+game 5: draw by threefold_repetition
+game 6: loss by checkmate
+done: 2 won, 3 drawn, 1 lost

@@ -1,0 +1,12 @@
+{
+  "competition": "best-game-01",
+  "title": "Astral Harvest",
+  "submission_id": "01a1ed55-34c6-75ad-bc36-60df85757aa0",
+  "server_time": "2026-11-18T06:25:46.687Z",
+  "repo_url": "bundle:ce2609a08c3dd4f38bd1d43570cfcc002599222f",
+  "commit": "5e6fb6a01929b2ed62b791da8a9eba7d47f7f93a",
+  "source_bundle_sha256": "2ffec8695d83fb40257f192b91de764825055c670d70735b283af39b562179bd",
+  "transcripts_sha256": "9bd8e1bd077cddeffd1eaaaae22d008c9e8cc3c57aa4ef17f33d9651866708e9",
+  "payout_wallet": "rzJrcJDaVaKesFQPtbPxassNaMcyNDLkXcMmGHofii9",
+  "claim_code": "AF-BTG7X-KVW73-A9W29-JAGMJ"
+}
