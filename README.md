@@ -87,7 +87,9 @@ daripada HP untuk bot 24 jam.
 ## Bot momentum (`bot-momentum.py` / `bot-lite-momentum.py`)
 Bot kedua, jalan terpisah dari sniper (state sendiri: `state-momentum.json`).
 - Setiap 5 menit: ambil daftar token dari API, hitung volume 5 menit dari
-  selisih volume kumulatif, filter mcap > 4 ETH, ambil 5 teratas.
+  selisih volume kumulatif, filter mcap > **$5 juta** (API mcap dalam ETH,
+  dikonversi dengan harga ETH saat setting: $1.648 -> ~3.034 ETH), ambil
+  5 teratas.
 - Beli **0,5 ETH** per token (sekali per token), anggaran total **5 ETH**.
 - Jual SEMUA saat nilai posisi >= **1,25x** harga beli (0,625 ETH).
 - Token graduated dibeli/dijual lewat launchpad yang sama (launchpad

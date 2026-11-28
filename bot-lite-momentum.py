@@ -6,7 +6,9 @@ SAMA dengan bot-momentum.py, tapi TANPA web3: hanya butuh Python standar
 
 Aturan (sesuai permintaan user, 28 Nov 2026):
   - Setiap 5 menit: ambil daftar token dari API, hitung volume 5 menit dari
-    selisih volume kumulatif, filter mcap > 4 ETH, ambil 5 teratas.
+    selisih volume kumulatif, filter mcap > $5 juta (API mcap dalam ETH,
+    dikonversi dengan harga ETH saat setting: $1.648 -> ~3.034 ETH; hanya
+    ~1 token yang lolos saat ini), ambil 5 teratas.
   - Beli 0.5 ETH per token (sekali per token), anggaran total 5 ETH.
   - Jual SEMUA saat nilai posisi >= 1.25x harga beli (0.625 ETH).
   - Tidak ada stop-loss; token buatan sendiri di-skip.
@@ -38,7 +40,9 @@ SKIP_CREATORS = {
 BUY_ETH = 0.5            # ETH per beli (per token)
 SELL_MULT = 1.25         # jual semua saat nilai posisi >= 1.25x harga beli
 TOTAL_BUDGET_ETH = 5.0   # total anggaran beli
-MCAP_MIN_ETH = 4.0       # filter market cap (ETH)
+MCAP_MIN_USD = float(os.environ.get("MOMENTUM_MCAP_MIN_USD", "5000000"))  # filter market cap (USD)
+ETH_USD = float(os.environ.get("MOMENTUM_ETH_USD", "1648.14"))  # harga ETH saat setting (29 Nov 2026, CoinGecko)
+MCAP_MIN_ETH = MCAP_MIN_USD / ETH_USD  # API mcap dalam ETH -> ~3033.7 ETH untuk $5 jt
 TOP_N = 5                # beli 5 teratas berdasarkan volume 5 menit
 EVAL_S = int(os.environ.get("MOMENTUM_EVAL_S", "300"))  # interval evaluasi
 SELL_CHECK_S = 30        # interval cek jualan
@@ -283,7 +287,7 @@ def main():
     if _changed:
         state["positions"] = positions
         save_state(state)
-    log(f"DRY_RUN={dry}  wallet={WALLET}  beli {BUY_ETH} ETH/token  jual +{int((SELL_MULT-1)*100)}%  spent={spent:.2f}/{TOTAL_BUDGET_ETH} ETH  posisi terbuka={len(positions)}")
+    log(f"DRY_RUN={dry}  wallet={WALLET}  beli {BUY_ETH} ETH/token  jual +{int((SELL_MULT-1)*100)}%  mcap>${MCAP_MIN_USD:,.0f} (~{MCAP_MIN_ETH:,.0f} ETH)  spent={spent:.2f}/{TOTAL_BUDGET_ETH} ETH  posisi terbuka={len(positions)}")
     if not dry:
         assert key, "GAMA_SNIPER_KEY belum di-set"
         assert address_from_key(key).lower() == wallet, "key bukan wallet bot!"
@@ -423,7 +427,7 @@ def main():
                 cands.sort(key=lambda x: -x["_vol5m"])
                 top = cands[:TOP_N]
                 if top:
-                    log(f"Top {TOP_N} volume {EVAL_S // 60} mnt (mcap > {MCAP_MIN_ETH} ETH): " +
+                    log(f"Top {TOP_N} volume {EVAL_S // 60} mnt (mcap > ${MCAP_MIN_USD:,.0f} ~{MCAP_MIN_ETH:,.0f} ETH): " +
                         ", ".join(f"{t.get('symbol')}({t['_vol5m']:.1f})" for t in top))
                 else:
                     log("Top 5: tidak ada kandidat (volume 5 mnt 0 semua)")
