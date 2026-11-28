@@ -42,7 +42,7 @@
     <div class="row"><span>Total dikirim</span><b>150.000.000 GANGDOTFUN</b></div>
     <div class="row"><span>Token</span><span class="muted">GANGDOTFUN · 0x457b…3333</span></div>
     <div class="row"><span>Jaringan</span><span class="muted">GIWA Sepolia (testnet)</span></div>
-    <div class="row"><span>Biaya</span><span class="muted">1 approve + 3 transaksi batch · gas hampir 0</span></div>
+    <div class="row"><span>Biaya</span><span class="muted">1 approve + 1 transaksi batch · gas hampir 0</span></div>
   </div>
 
   <div class="warn"><b>Cara pakai paling aman:</b> buka halaman ini dari <b>browser di dalam aplikasi wallet</b> kamu (Rabby / Mises Browser / MetaMask / Trust Wallet → menu Browser), lalu tekan "Hubungkan Wallet". Wallet yang tanda tangan, key tidak pernah keluar dari HP kamu.<br><br>Kalau tidak ada wallet di HP, bisa tempel private key di bawah — key hanya dipakai di HP ini, tidak pernah dikirim ke mana pun. Jangan pernah kirim private key ke chat atau ke orang lain.</div>
@@ -52,7 +52,7 @@
     <div class="step" id="stepChain">2. Pindah ke GIWA Sepolia</div>
     <div class="step" id="stepBalance">3. Cek saldo GANGDOTFUN</div>
     <div class="step" id="stepApprove">4. Approve (1x)</div>
-    <div class="step" id="stepSend">5. Kirim ke 222 penerima (3 batch)</div>
+    <div class="step" id="stepSend">5. Kirim ke 222 penerima (1 batch)</div>
     <div class="step" id="stepVerify">6. Verifikasi</div>
     <div class="progress"><div id="bar"></div></div>
     <div class="small" id="status">Belum terhubung.</div>
@@ -87,7 +87,7 @@ const EXPECTED_SENDER = "0xB4F86d2fF7F093081b5aa2E300990C464a5a8815";
 const CHAIN_ID = 91342;
 const RPC_URL = "https://sepolia-rpc.giwa.io";
 const EXPLORER = "https://explorer.gamatiles.com";
-const CHUNK = 100;
+const CHUNK = 1000; // 222 penerima muat 1 batch (~13 jt gas dari limit blok 60 jt)
 const TOTAL_RAW = 150000000n * 10n**18n;
 
 const ERC20_ABI = [
