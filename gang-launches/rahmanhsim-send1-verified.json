@@ -1,0 +1,9 @@
+{
+  "tx": "0x1f7afa10c0103c7bbe6832169a65a491bc51701d06f19e93ef0be697047b9bf6",
+  "block": 134456968,
+  "gasUsed": 21000,
+  "gasPriceWei": 80256602,
+  "valueWei": 5200000000000000,
+  "senderBnbWei": 175963192816388,
+  "recipientBnbWei": 5316067413238789
+}

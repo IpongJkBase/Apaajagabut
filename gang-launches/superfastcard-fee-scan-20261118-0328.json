@@ -1,0 +1,4619 @@
+{
+  "success": true,
+  "chainId": 56,
+  "creator": "0x67230d320F714Ac82c6Ec253d238CfA309fB1b85",
+  "tokens": [
+    {
+      "token": "0x6c3c5a75245233728475A1EDf0Cac4F607cfABCd",
+      "symbol": "CDINFERNO",
+      "quote": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "quoteSymbol": "WBNB",
+      "graduated": false,
+      "padGen": "3.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0xC9663e092Dd13A4dfE2a58880e4010D6F450aBCd",
+      "symbol": "CDHORIZON",
+      "quote": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "quoteSymbol": "WBNB",
+      "graduated": false,
+      "padGen": "3.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0xaba3d3D20f9B3731f70D53E1bE09b79C4b55ABcD",
+      "symbol": "CDECLIPSE",
+      "quote": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "quoteSymbol": "WBNB",
+      "graduated": false,
+      "padGen": "3.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0xe577fF60966B9832630386D32A9d616F0c3Babcd",
+      "symbol": "CDCOMET",
+      "quote": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "quoteSymbol": "WBNB",
+      "graduated": false,
+      "padGen": "3.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0xA7A335Bf0a8e476f24194a3e7D66e757C3DbaBcd",
+      "symbol": "CDAURORA",
+      "quote": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "quoteSymbol": "WBNB",
+      "graduated": false,
+      "padGen": "3.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0x51337545133DA9B517108617C856C7518330abcD",
+      "symbol": "CDORBIT",
+      "quote": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "quoteSymbol": "WBNB",
+      "graduated": false,
+      "padGen": "3.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0xE378325b5d5a06003A7dA0C63d109d9eBfb9AbCD",
+      "symbol": "CDZENITH",
+      "quote": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "quoteSymbol": "WBNB",
+      "graduated": false,
+      "padGen": "3.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0x47fD3bcAABe973aB45046857a39C5A3E75c6AbCD",
+      "symbol": "CDVORTEX",
+      "quote": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "quoteSymbol": "WBNB",
+      "graduated": false,
+      "padGen": "3.0",
+      "claimable": "0.000665806328266895",
+      "claimableRaw": "665806328266895"
+    },
+    {
+      "token": "0x440DaA0ab1670462Ad6854e1E229C427Df9bABCD",
+      "symbol": "CDEMBER",
+      "quote": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "quoteSymbol": "WBNB",
+      "graduated": false,
+      "padGen": "3.0",
+      "claimable": "0.000665806328266895",
+      "claimableRaw": "665806328266895"
+    },
+    {
+      "token": "0x948ceabc38bd5622429800f0000CE61abFF0aBCd",
+      "symbol": "CDPULSE",
+      "quote": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "quoteSymbol": "WBNB",
+      "graduated": false,
+      "padGen": "3.0",
+      "claimable": "0.001013104786538047",
+      "claimableRaw": "1013104786538047"
+    },
+    {
+      "token": "0xbd9b1C908D0A8668c46259E59571c4eDEEEdABCD",
+      "symbol": "CDNOVA",
+      "quote": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "quoteSymbol": "WBNB",
+      "graduated": false,
+      "padGen": "3.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0x24B2B2e0cc1300736CB8F8dc5235D4750f01aBcD",
+      "symbol": "CDSURGE",
+      "quote": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "quoteSymbol": "WBNB",
+      "graduated": false,
+      "padGen": "3.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0x838EEbb23c9fc3C1D06dec7cB713511d1753ABcd",
+      "symbol": "CDFEVER",
+      "quote": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "quoteSymbol": "WBNB",
+      "graduated": false,
+      "padGen": "3.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0x57Cec9Aed63f4D3aE8e3a791Da13dabB1e4eabcd",
+      "symbol": "CDSTORM",
+      "quote": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "quoteSymbol": "WBNB",
+      "graduated": false,
+      "padGen": "3.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0x4cDa6864952d7bD54Fc289792404ABea334CabCd",
+      "symbol": "CDBLITZ",
+      "quote": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "quoteSymbol": "WBNB",
+      "graduated": false,
+      "padGen": "3.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0x371981E7691932C7a1c0Ea6FC74eddfeEB72ABcD",
+      "symbol": "CDRUSH",
+      "quote": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "quoteSymbol": "WBNB",
+      "graduated": false,
+      "padGen": "3.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0x560294736f43D4804C25aa50e8d9F633c457abcd",
+      "symbol": "CDGANG",
+      "quote": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "quoteSymbol": "WBNB",
+      "graduated": false,
+      "padGen": "3.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0x31feF0E6876369E6704362F1FaC1269b58EdaBcd",
+      "symbol": "FCOUNT",
+      "quote": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "quoteSymbol": "WBNB",
+      "graduated": false,
+      "padGen": "3.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0xdE41dAa9d85b30de4DB55E11465b8C0E12beAbcD",
+      "symbol": "Graduation Reward is live",
+      "quote": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "quoteSymbol": "WBNB",
+      "graduated": false,
+      "padGen": "3.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0x519108FFE36EFBE5767581E2CA068F9665FEABcd",
+      "symbol": "GMAPS",
+      "quote": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "quoteSymbol": "WBNB",
+      "graduated": false,
+      "padGen": "3.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0x41B8924BbDCa6D75d322DdDE8C9F5241827aaBCD",
+      "symbol": "GMAIL",
+      "quote": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "quoteSymbol": "WBNB",
+      "graduated": false,
+      "padGen": "3.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0xDDDAB40B86D9270835d882b008f993D53c3DabcD",
+      "symbol": "GOOGLE",
+      "quote": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "quoteSymbol": "WBNB",
+      "graduated": false,
+      "padGen": "3.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0xaffb18B5D48C0CdFD83Adf0023A0B032D89AAbCD",
+      "symbol": "游戏人生",
+      "quote": "0x0c6302401aa5325C2E36F170f52C00B1d220B405",
+      "quoteSymbol": "GANG",
+      "graduated": false,
+      "padGen": "3.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0x5E51C7DDe1C27d7139002e12e19F6643e4f0aBCd",
+      "symbol": "MCAT",
+      "quote": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "quoteSymbol": "WBNB",
+      "graduated": false,
+      "padGen": "3.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0x0091022497237eD805129CfBB91685f063D9abCD",
+      "symbol": "GBAL",
+      "quote": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "quoteSymbol": "WBNB",
+      "graduated": false,
+      "padGen": "3.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0x0575Decd2B42129cbd702e53c2E554597a7EAbCd",
+      "symbol": "PUMPTEST",
+      "quote": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "quoteSymbol": "WBNB",
+      "graduated": false,
+      "padGen": "3.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0x67B3F22fB9136C26fb78109f0EB11235d377abcD",
+      "symbol": "GRN",
+      "quote": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "quoteSymbol": "WBNB",
+      "graduated": false,
+      "padGen": "3.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0x91E9e8335660a5034B10Cb18727F1abBa137abcD",
+      "symbol": "MYT",
+      "quote": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "quoteSymbol": "WBNB",
+      "graduated": false,
+      "padGen": "3.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0x56a97718F5A202cef8f3FF62cf07b915687fAbcd",
+      "symbol": "HUMAN",
+      "quote": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "quoteSymbol": "WBNB",
+      "graduated": false,
+      "padGen": "3.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0x9bd9454B9A48C355081654DF4A88F5888b17abcd",
+      "symbol": "Fomo Everywhere",
+      "quote": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "quoteSymbol": "WBNB",
+      "graduated": false,
+      "padGen": "3.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0x39CE1f5148E5FcD5f753d297e7A03F15a05DabcD",
+      "symbol": "游戏人生",
+      "quote": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "quoteSymbol": "WBNB",
+      "graduated": false,
+      "padGen": "3.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0xcA9eFBDFDCe70D03110fc810E17445f8fe94abCD",
+      "symbol": "牛逼",
+      "quote": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "quoteSymbol": "WBNB",
+      "graduated": false,
+      "padGen": "3.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0xb8fBb4F5d2a60BED769E100F27c1eAa4b34CAbCd",
+      "symbol": "游戏人生",
+      "quote": "0x9b8E987e6fEc8Cf1380C4dcA7071e2C7853AEEA1",
+      "quoteSymbol": "FXIon",
+      "graduated": false,
+      "padGen": "3.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0xa307CD6590A4070DB0EF9263704CBbFA98B7aBcD",
+      "symbol": "游戏人生",
+      "quote": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "quoteSymbol": "WBNB",
+      "graduated": false,
+      "padGen": "3.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0x374cBf7ba405e25372D7119EBe2F3BF17FE4aBcd",
+      "symbol": "游戏人生",
+      "quote": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "quoteSymbol": "WBNB",
+      "graduated": false,
+      "padGen": "3.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0x0f5469199324Ddfc57Db53dbC90aD38fF7E7ABcD",
+      "symbol": "游戏人生2.0",
+      "quote": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "quoteSymbol": "WBNB",
+      "graduated": false,
+      "padGen": "3.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0xf34CA1DA8d9C77B6ED7991C4f5352a15EC8EAbcD",
+      "symbol": "游戏人生2.0",
+      "quote": "0x0c6302401aa5325C2E36F170f52C00B1d220B405",
+      "quoteSymbol": "GANG",
+      "graduated": false,
+      "padGen": "3.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0xB867a90a113BB6CFefb00849c424254eD668aBCd",
+      "symbol": "游戏人生",
+      "quote": "0x0c6302401aa5325C2E36F170f52C00B1d220B405",
+      "quoteSymbol": "GANG",
+      "graduated": false,
+      "padGen": "3.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0x94471369e8719D8564da5b16d95CD562800Aabcd",
+      "symbol": "MILLION",
+      "quote": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "quoteSymbol": "WBNB",
+      "graduated": false,
+      "padGen": "3.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0xcCfAae631F63C1077DdDF4a7E00173bAfb10abCd",
+      "symbol": "7PM",
+      "quote": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "quoteSymbol": "WBNB",
+      "graduated": false,
+      "padGen": "3.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0xbFdC748fb781DE35248e3B35a7E0f8d3347FAbcd",
+      "symbol": "SNIPERBAIT",
+      "quote": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "quoteSymbol": "WBNB",
+      "graduated": false,
+      "padGen": "3.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0xEE05335c27510d76B8Ad4bC6106fE0d26B1CaBCd",
+      "symbol": "The Big Day",
+      "quote": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "quoteSymbol": "WBNB",
+      "graduated": false,
+      "padGen": "3.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0x4B06aaa1dDf126894e27D05Db23D408B8e91aBcD",
+      "symbol": "ABCD",
+      "quote": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "quoteSymbol": "WBNB",
+      "graduated": false,
+      "padGen": "3.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0x853B5ca34443b579ae9662f86AB3e063a755ABcD",
+      "symbol": "Pill Up Gang",
+      "quote": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "quoteSymbol": "WBNB",
+      "graduated": false,
+      "padGen": "3.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0xD05e47F2804bA4Cf9692435d292d8e0441E7aBcd",
+      "symbol": "游戏人生",
+      "quote": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "quoteSymbol": "WBNB",
+      "graduated": false,
+      "padGen": "3.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0xcF63Ce848398DB195740a54fC5Ab8F534004abCD",
+      "symbol": "游戏人生",
+      "quote": "0x0c6302401aa5325C2E36F170f52C00B1d220B405",
+      "quoteSymbol": "GANG",
+      "graduated": false,
+      "padGen": "3.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0xf032111DF3f1667ea5f863E02F97b2310427ABCd",
+      "symbol": "游戏人生",
+      "quote": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "quoteSymbol": "WBNB",
+      "graduated": false,
+      "padGen": "3.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0xdA6200Bd6DF5D64777A2C4E01Aa271115E27AbCd",
+      "symbol": "I'm Ready Gang",
+      "quote": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "quoteSymbol": "WBNB",
+      "graduated": false,
+      "padGen": "3.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0x610Fe44a95fC2137Dc9ff7E8A84719D67faEabcd",
+      "symbol": "V3GANG",
+      "quote": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "quoteSymbol": "WBNB",
+      "graduated": false,
+      "padGen": "3.0",
+      "claimable": "0.00000007",
+      "claimableRaw": "70000000000"
+    },
+    {
+      "token": "0x178cEDd68d65E8d2eD58D3fBb919d906e945aBCD",
+      "symbol": "G.A.N.G.🟡",
+      "quote": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "quoteSymbol": "WBNB",
+      "graduated": false,
+      "padGen": "3.0",
+      "claimable": "0.00000007",
+      "claimableRaw": "70000000000"
+    },
+    {
+      "token": "0xA8a12150B18B5ac275F34BF47b160F6991F3ABCD",
+      "symbol": "make gang great again",
+      "quote": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "quoteSymbol": "WBNB",
+      "graduated": false,
+      "padGen": "3.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0xa62bA56a8da60b6604509c43589323c6C122aBCd",
+      "symbol": "0xLazy",
+      "quote": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "quoteSymbol": "WBNB",
+      "graduated": false,
+      "padGen": "3.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0x8d8878a87236000859D7C5C1BfC4a34E3E2FaBcd",
+      "symbol": "Tax in. Floor up. 🟡",
+      "quote": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "quoteSymbol": "WBNB",
+      "graduated": false,
+      "padGen": "3.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0xc52E0171B8930cEc05A3E177433C4d7C7417AbcD",
+      "symbol": "I'm Ready",
+      "quote": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "quoteSymbol": "WBNB",
+      "graduated": false,
+      "padGen": "3.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0x1ED3a69b68C7E6E376bf5B9E1a0Fa89BA998aBCd",
+      "symbol": "CHART GANG",
+      "quote": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "quoteSymbol": "WBNB",
+      "graduated": false,
+      "padGen": "3.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0xB2742DB99752a42d23e5f5aC7cFFa03B8e4cABcD",
+      "symbol": "onlyone",
+      "quote": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "quoteSymbol": "WBNB",
+      "graduated": false,
+      "padGen": "3.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0x01Ce666f3098732Ca2A1E92ECd8F022aac24abcd",
+      "symbol": "牛逼",
+      "quote": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "quoteSymbol": "WBNB",
+      "graduated": false,
+      "padGen": "3.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0xd7EFc23d8f7D9A55b2ea4A1926F599e9F009ABcD",
+      "symbol": "JACKET",
+      "quote": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "quoteSymbol": "WBNB",
+      "graduated": false,
+      "padGen": "3.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0x126A53a04D342b4D452123324b5349Cf99A2aBCD",
+      "symbol": "游戏人生",
+      "quote": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "quoteSymbol": "WBNB",
+      "graduated": false,
+      "padGen": "3.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0xfF0591483A64EaB7d38B1946876e61D64942abCD",
+      "symbol": "游戏人生",
+      "quote": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "quoteSymbol": "WBNB",
+      "graduated": false,
+      "padGen": "3.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0xf909b73f25E6288101e57A2a3d7626b04379ABCD",
+      "symbol": "游戏人生",
+      "quote": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "quoteSymbol": "WBNB",
+      "graduated": false,
+      "padGen": "3.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0xAc7b73BE05DcD59a4E368d2F8d5b9db353cfaBcD",
+      "symbol": "游戏人生",
+      "quote": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "quoteSymbol": "WBNB",
+      "graduated": false,
+      "padGen": "3.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0xb9D1d0806a0564b032307B41932D43a8f8C5aBcd",
+      "symbol": "a. b. c. d.",
+      "quote": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "quoteSymbol": "WBNB",
+      "graduated": false,
+      "padGen": "3.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0x93a6490969C220EdBC4188054d6BDc467fb5abcD",
+      "symbol": "first love",
+      "quote": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "quoteSymbol": "WBNB",
+      "graduated": false,
+      "padGen": "3.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0xcC22A606568D70FCd4C5Fb888b76d6D113c4aBCD",
+      "symbol": "2010s",
+      "quote": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "quoteSymbol": "WBNB",
+      "graduated": false,
+      "padGen": "3.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0x0D22e33A5A901f558DF3Eb2819B2Daaa726DabCD",
+      "symbol": "HUANG",
+      "quote": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "quoteSymbol": "WBNB",
+      "graduated": false,
+      "padGen": "3.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0x045DE18B973D7B7fA3940Ae4F23e97e7765daBCD",
+      "symbol": "KALSHI",
+      "quote": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "quoteSymbol": "WBNB",
+      "graduated": false,
+      "padGen": "3.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0x835Fb7E84cdEF5bd922d55dAc42859c0616fAbCD",
+      "symbol": "uponly",
+      "quote": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "quoteSymbol": "WBNB",
+      "graduated": false,
+      "padGen": "3.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0x52228b9d58270201294857B30B8525860c75ABCD",
+      "symbol": "SCISSORS",
+      "quote": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "quoteSymbol": "WBNB",
+      "graduated": false,
+      "padGen": "3.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0x1dA645d69567b7D40A420c8Ed45e106294E5AbcD",
+      "symbol": "ganguponly",
+      "quote": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "quoteSymbol": "WBNB",
+      "graduated": false,
+      "padGen": "3.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0x01f0C6d104A3F22d789b5c262FE102a88EE8aBcd",
+      "symbol": "UpOnly",
+      "quote": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "quoteSymbol": "WBNB",
+      "graduated": false,
+      "padGen": "3.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0x58a8F838a11E1f2A77a676724fA2dbb65D9FAbCD",
+      "symbol": "UPONLY",
+      "quote": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "quoteSymbol": "WBNB",
+      "graduated": false,
+      "padGen": "3.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0xFF51A39b8ba38Ac837FA9367576704F7FB07abCd",
+      "symbol": "ABCD",
+      "quote": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "quoteSymbol": "WBNB",
+      "graduated": false,
+      "padGen": "3.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0xC4b2de8c44CE59d6450c4E58cD0d9Ce7E3dAABcd",
+      "symbol": "UPONLY",
+      "quote": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "quoteSymbol": "WBNB",
+      "graduated": false,
+      "padGen": "3.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0x7d5AEB2AE539Dc1B57E825E30401C74aFc2aaBcD",
+      "symbol": "PUMPONLY",
+      "quote": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "quoteSymbol": "WBNB",
+      "graduated": false,
+      "padGen": "3.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0xdb187db6822C9e33038f5d272D677b84bf40Abcd",
+      "symbol": "PAPER",
+      "quote": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "quoteSymbol": "WBNB",
+      "graduated": false,
+      "padGen": "3.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0xa3Ec7485488df748b7BA9147fe7A4639acEdAbcd",
+      "symbol": "ABCD",
+      "quote": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "quoteSymbol": "WBNB",
+      "graduated": false,
+      "padGen": "3.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0x2e7B2A22B532ceb20cb3Db72E5F8Aac7C1129554",
+      "symbol": "SERAH",
+      "quote": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "quoteSymbol": "WBNB",
+      "graduated": false,
+      "padGen": "3.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0x02A28909e47Ce31e7e12ad7d7f69BA72045646e9",
+      "symbol": "HWDY",
+      "quote": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "quoteSymbol": "WBNB",
+      "graduated": false,
+      "padGen": "3.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0x61a9DbeDBE74273e53639cf277E2d15Dd18F12aA",
+      "symbol": "GB",
+      "quote": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "quoteSymbol": "WBNB",
+      "graduated": false,
+      "padGen": "3.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0x943a4A652e489dAA5047e7554b3Ab86E93228536",
+      "symbol": "VIBEECO",
+      "quote": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "quoteSymbol": "WBNB",
+      "graduated": false,
+      "padGen": "3.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0x25CBe8f7aDaaE384E2B756AfBeC6C437E47a7f38",
+      "symbol": "GANGAGENT",
+      "quote": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "quoteSymbol": "WBNB",
+      "graduated": false,
+      "padGen": "3.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0xAbBc267A939bef0eF5619cC9888b624E7723f034",
+      "symbol": "GEDDUP",
+      "quote": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "quoteSymbol": "WBNB",
+      "graduated": false,
+      "padGen": "3.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0x8179B721e6646403b2143Dad36bbF9D35489755f",
+      "symbol": "DAIJOBU",
+      "quote": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "quoteSymbol": "WBNB",
+      "graduated": false,
+      "padGen": "3.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0xE69df354aDE41c0eF6e6FfFC7d15cddE71481224",
+      "symbol": "COZY",
+      "quote": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "quoteSymbol": "WBNB",
+      "graduated": false,
+      "padGen": "3.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0x454055aF40CcaA18e399d4C5dCfDEaF26784eB61",
+      "symbol": "WENP",
+      "quote": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "quoteSymbol": "WBNB",
+      "graduated": false,
+      "padGen": "3.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0x3Cb23b32ba7E4e37602a3c3FbbC7572690c57FBE",
+      "symbol": "PETROL",
+      "quote": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "quoteSymbol": "WBNB",
+      "graduated": false,
+      "padGen": "3.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0xEC7cA6aA3E9E3b3F7974eb0E59480b17FdBe8608",
+      "symbol": "奶蛙",
+      "quote": "0x0c6302401aa5325C2E36F170f52C00B1d220B405",
+      "quoteSymbol": "GANG",
+      "graduated": false,
+      "padGen": "3.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0xb62cAcf37502bf0eF89ff8162e5AF033f1161Dca",
+      "symbol": "Santa gang",
+      "quote": "0x0c6302401aa5325C2E36F170f52C00B1d220B405",
+      "quoteSymbol": "GANG",
+      "graduated": false,
+      "padGen": "3.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0x99Ca155Af4F2ab02603847d2A32B5A18B2482dE9",
+      "symbol": "GANGFATHER",
+      "quote": "0x0c6302401aa5325C2E36F170f52C00B1d220B405",
+      "quoteSymbol": "GANG",
+      "graduated": false,
+      "padGen": "3.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0xA089Ad471f6D05C8b139d2043218920029DC1c19",
+      "symbol": "网关",
+      "quote": "0x0c6302401aa5325C2E36F170f52C00B1d220B405",
+      "quoteSymbol": "GANG",
+      "graduated": false,
+      "padGen": "3.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0x00e88d0a8287D9C0860f1e254B711ad7DCa59CD9",
+      "symbol": "桥接",
+      "quote": "0x0c6302401aa5325C2E36F170f52C00B1d220B405",
+      "quoteSymbol": "GANG",
+      "graduated": false,
+      "padGen": "3.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0x31bd75A08efDdaAD2f60ce10558bb49c0C75FA7A",
+      "symbol": "流动性",
+      "quote": "0x0c6302401aa5325C2E36F170f52C00B1d220B405",
+      "quoteSymbol": "GANG",
+      "graduated": false,
+      "padGen": "3.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0x489F9A6e51355D7BC580375160a13c7ECc2986de",
+      "symbol": "链游",
+      "quote": "0x0c6302401aa5325C2E36F170f52C00B1d220B405",
+      "quoteSymbol": "GANG",
+      "graduated": false,
+      "padGen": "3.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0xcD5a706DFAE755eFdcaEDD105D9d516ae1EaF9B6",
+      "symbol": "合约",
+      "quote": "0x0c6302401aa5325C2E36F170f52C00B1d220B405",
+      "quoteSymbol": "GANG",
+      "graduated": false,
+      "padGen": "3.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0x515DE65B64c0E877808a56c7C6023ff4b9008a50",
+      "symbol": "哈基仙人",
+      "quote": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "quoteSymbol": "WBNB",
+      "graduated": false,
+      "padGen": "3.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0xD20428D5e70237FB5aE34c1e875B0328c613Fed1",
+      "symbol": "平头哥",
+      "quote": "0x0c6302401aa5325C2E36F170f52C00B1d220B405",
+      "quoteSymbol": "GANG",
+      "graduated": false,
+      "padGen": "3.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0x26CCb269Ea07E09B5Ae7F84848C37B05b7ea17D1",
+      "symbol": "FAKCOY",
+      "quote": "0x0c6302401aa5325C2E36F170f52C00B1d220B405",
+      "quoteSymbol": "GANG",
+      "graduated": false,
+      "padGen": "3.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0xdff5e9F61AFCf4f7B58bc705ff78603a1b505690",
+      "symbol": "平头哥",
+      "quote": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "quoteSymbol": "WBNB",
+      "graduated": false,
+      "padGen": "3.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0x57d511DC3C11D677463D143D7AAf87a4140d76DD",
+      "symbol": "尤栗",
+      "quote": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "quoteSymbol": "WBNB",
+      "graduated": false,
+      "padGen": "3.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0x42Aa8CC4814BF6551Cea304a7d5d2603b5710f24",
+      "symbol": "FAKCOY",
+      "quote": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "quoteSymbol": "WBNB",
+      "graduated": false,
+      "padGen": "3.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0x15591758a23Ca3526f9AF09A242fce6f5477749b",
+      "symbol": "HALAH",
+      "quote": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "quoteSymbol": "WBNB",
+      "graduated": false,
+      "padGen": "3.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0xb9f1301a9De25b66f1BCD61c3FF07C950C980982",
+      "symbol": "EXCUSEME",
+      "quote": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "quoteSymbol": "WBNB",
+      "graduated": false,
+      "padGen": "3.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0x76c86C21EFe4C12ED7e25AdD985Ad68FCf616988",
+      "symbol": "NiHao",
+      "quote": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "quoteSymbol": "WBNB",
+      "graduated": false,
+      "padGen": "3.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0x33D27E8f295322498853f2DE8Dd2679e7Da4504B",
+      "symbol": "DAIJOUBU",
+      "quote": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "quoteSymbol": "WBNB",
+      "graduated": false,
+      "padGen": "3.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0x090B0FA1BAcF71298dFFA026709A182dE4677F44",
+      "symbol": "LETMETHINK",
+      "quote": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "quoteSymbol": "WBNB",
+      "graduated": false,
+      "padGen": "3.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0x72413737d1Fd1b85F6B7c28f2739854fD5A0fd70",
+      "symbol": "DAYOFF",
+      "quote": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "quoteSymbol": "WBNB",
+      "graduated": false,
+      "padGen": "3.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0xDa374d23470880212B1ededCe07CA25299f66437",
+      "symbol": "MUSICHOLIC",
+      "quote": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "quoteSymbol": "WBNB",
+      "graduated": false,
+      "padGen": "3.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0xD615CA0F5EC264B0e302d4E84969eb98021e4A8C",
+      "symbol": "CHILLBRAH",
+      "quote": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "quoteSymbol": "WBNB",
+      "graduated": false,
+      "padGen": "3.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0xfE86Dddd8A973fd31bb2FF2669fb1eccc0030c82",
+      "symbol": "NiHao",
+      "quote": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "quoteSymbol": "WBNB",
+      "graduated": false,
+      "padGen": "3.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0xF6487FF96dE94bb27763Ea4b3eDB48A6ED7B62E9",
+      "symbol": "DAIJOUBU",
+      "quote": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "quoteSymbol": "WBNB",
+      "graduated": false,
+      "padGen": "3.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0xa0784976F67AD82C45200cD64Ee6cBb658868301",
+      "symbol": "LETMETHINK",
+      "quote": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "quoteSymbol": "WBNB",
+      "graduated": false,
+      "padGen": "3.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0x66BC2fB57956D02876fa660367A3e68329a23720",
+      "symbol": "OHREALLY?",
+      "quote": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "quoteSymbol": "WBNB",
+      "graduated": false,
+      "padGen": "3.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0x8d73c85D3FEab9036fb31af89E2737FB6A047d56",
+      "symbol": "CATLOVE",
+      "quote": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "quoteSymbol": "WBNB",
+      "graduated": false,
+      "padGen": "3.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0x6Cd2faA90cA7db12239563dd15Ea5EcE75ceeCAa",
+      "symbol": "AISHITERU",
+      "quote": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "quoteSymbol": "WBNB",
+      "graduated": false,
+      "padGen": "3.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0xBC095d0DF0C2ECbA6bbb98E6CdDD4e5D74424A36",
+      "symbol": "HANTONI?",
+      "quote": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "quoteSymbol": "WBNB",
+      "graduated": false,
+      "padGen": "3.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0x6c527240F098F5734868ef6CA5848736005c2cD0",
+      "symbol": "BAOBEI",
+      "quote": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "quoteSymbol": "WBNB",
+      "graduated": false,
+      "padGen": "3.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0x4e6354693dffd0c583127deE0485124Afd0A4871",
+      "symbol": "DAYOFF",
+      "quote": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "quoteSymbol": "WBNB",
+      "graduated": false,
+      "padGen": "3.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0x82Cc1319EcAD484b2bde71474E6E8637BA5f735a",
+      "symbol": "MUSICHOLIC",
+      "quote": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "quoteSymbol": "WBNB",
+      "graduated": false,
+      "padGen": "3.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0xCfD11bE36d6d0d26A01068FDD5EcCc15469dBde6",
+      "symbol": "CHILLBRAH",
+      "quote": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "quoteSymbol": "WBNB",
+      "graduated": false,
+      "padGen": "3.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0x148E4c815e2C85ff054e56d2E19735b0371B8113",
+      "symbol": "NiHao",
+      "quote": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "quoteSymbol": "WBNB",
+      "graduated": false,
+      "padGen": "3.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0x739b75B7eE01343D26d735EB434d3B23cA9f01e2",
+      "symbol": "LETMETHINK",
+      "quote": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "quoteSymbol": "WBNB",
+      "graduated": false,
+      "padGen": "3.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0x735C07cf77142c638183Dbdc57B50f5e400aC056",
+      "symbol": "OKAND",
+      "quote": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "quoteSymbol": "WBNB",
+      "graduated": false,
+      "padGen": "3.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0xb5eE49aB2b56C0Bdb2E86FB0815Ca8eF849B884a",
+      "symbol": "FORGIVEYOU",
+      "quote": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "quoteSymbol": "WBNB",
+      "graduated": false,
+      "padGen": "3.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0x3b42A2015b06ff8adDB5b94091DC3cfFe924884f",
+      "symbol": "MYLIFE",
+      "quote": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "quoteSymbol": "WBNB",
+      "graduated": false,
+      "padGen": "3.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0x18B8b7f101Dd34De890739374Db1393eeC1CD5D4",
+      "symbol": "GOGYM",
+      "quote": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "quoteSymbol": "WBNB",
+      "graduated": false,
+      "padGen": "3.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0xf9b145e03341aB1A1c37d474e1fB5a9c2F93e742",
+      "symbol": "YARE",
+      "quote": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "quoteSymbol": "WBNB",
+      "graduated": false,
+      "padGen": "3.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0x495204CBC48De948457a65cD402C9AF80F11aAa6",
+      "symbol": "DICIPLINE",
+      "quote": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "quoteSymbol": "WBNB",
+      "graduated": false,
+      "padGen": "3.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0x01718f46Eb73e0D8bc3D6f05533DDbA9F3Cb0C20",
+      "symbol": "STU(DYING)",
+      "quote": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "quoteSymbol": "WBNB",
+      "graduated": false,
+      "padGen": "3.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0x75312750d35a92180E82A9C9c56d3DEa1b49e497",
+      "symbol": "WORK🤡",
+      "quote": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "quoteSymbol": "WBNB",
+      "graduated": false,
+      "padGen": "3.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0xb5A8b91a535821Cb6cd550D5E70a227E459cF26b",
+      "symbol": "AURACAT",
+      "quote": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "quoteSymbol": "WBNB",
+      "graduated": false,
+      "padGen": "3.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0x63912e7162f051463c0827d9288C85De1493e8da",
+      "symbol": "CALMDOWN",
+      "quote": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "quoteSymbol": "WBNB",
+      "graduated": false,
+      "padGen": "3.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0x031bA75f4E2b6170C6A9706C87143643aac5ce4F",
+      "symbol": "LIFEUPDATE",
+      "quote": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "quoteSymbol": "WBNB",
+      "graduated": false,
+      "padGen": "3.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0xe53cA494Df25641565455bad2a9b7e6131BC3668",
+      "symbol": "TIMETOLOCKIN",
+      "quote": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "quoteSymbol": "WBNB",
+      "graduated": false,
+      "padGen": "3.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0x29378301B8C575bcd3634420F321B31506ccf99F",
+      "symbol": "CONVERSATION",
+      "quote": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "quoteSymbol": "WBNB",
+      "graduated": false,
+      "padGen": "3.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0x68C1f7bf320fd06551b27BB82De4e9a806D4aF9c",
+      "symbol": "JUSTINCASE",
+      "quote": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "quoteSymbol": "WBNB",
+      "graduated": false,
+      "padGen": "3.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0x9F543C879e4D7BE82CB46005AC00a70e54dDF863",
+      "symbol": "DAIJOUBU",
+      "quote": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "quoteSymbol": "WBNB",
+      "graduated": false,
+      "padGen": "3.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0x16057FfDf4f3Ebe59138938db74079757388350B",
+      "symbol": "ARIGATHANKS",
+      "quote": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "quoteSymbol": "WBNB",
+      "graduated": false,
+      "padGen": "3.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0x10DB38e9115E163DDDe92b7586b201A16fA7d1ED",
+      "symbol": "EXPERIENCELOT",
+      "quote": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "quoteSymbol": "WBNB",
+      "graduated": false,
+      "padGen": "3.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0xb547d2E33b8FFB6dD8272050eA6E8424e18B4765",
+      "symbol": "SHID",
+      "quote": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "quoteSymbol": "WBNB",
+      "graduated": false,
+      "padGen": "3.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0x2E56dE9B32fdC98f4B88ebbE5bA5990fe47AEceD",
+      "symbol": "NOTZOOM",
+      "quote": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "quoteSymbol": "WBNB",
+      "graduated": false,
+      "padGen": "3.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0xc3053F90622665C3EE72C4FD0E5E6bA08A1424a6",
+      "symbol": "SWIPE",
+      "quote": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "quoteSymbol": "WBNB",
+      "graduated": false,
+      "padGen": "3.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0x477ad790B0BD282A08D65cDcD44264905a6B7c66",
+      "symbol": "DRINKWATER",
+      "quote": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "quoteSymbol": "WBNB",
+      "graduated": false,
+      "padGen": "3.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0xDD7b696FDC63c938CD08e8f7758Dc51136e8d4B7",
+      "symbol": "STAYCOZY",
+      "quote": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "quoteSymbol": "WBNB",
+      "graduated": false,
+      "padGen": "3.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0x053A9D79A09eB647a8329Cde80d5589F169F459d",
+      "symbol": "SHEET",
+      "quote": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "quoteSymbol": "WBNB",
+      "graduated": false,
+      "padGen": "3.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0x071169eCC75F285ad9EBD3Ed8d7a12a18dFf337C",
+      "symbol": "BADDAY",
+      "quote": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "quoteSymbol": "WBNB",
+      "graduated": false,
+      "padGen": "3.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0x27d4094E4AAD65579d01568A3F4B887BaF6F0aE6",
+      "symbol": "SMOL",
+      "quote": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "quoteSymbol": "WBNB",
+      "graduated": false,
+      "padGen": "3.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0x2047e05bDAB524791820EB4da15298eE53296dfc",
+      "symbol": "CRINGE",
+      "quote": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "quoteSymbol": "WBNB",
+      "graduated": false,
+      "padGen": "3.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0xd92799AFa792beD938eC5F01B0b9cbb5fEd78E60",
+      "symbol": "DOMINATE",
+      "quote": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "quoteSymbol": "WBNB",
+      "graduated": false,
+      "padGen": "3.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0xfbe776D2d48E8Bcc3A0020a290290d65C48D5cAC",
+      "symbol": "BEGINNING",
+      "quote": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "quoteSymbol": "WBNB",
+      "graduated": false,
+      "padGen": "3.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0x209B81d489eaEa3d3F25228616cb5eBfaFDd07aB",
+      "symbol": "ITOLDYOUSO",
+      "quote": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "quoteSymbol": "WBNB",
+      "graduated": false,
+      "padGen": "3.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0xDDBbb6419B3CF75f3ceDa324B1c915C7823CCE78",
+      "symbol": "MYCOFFEE",
+      "quote": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "quoteSymbol": "WBNB",
+      "graduated": false,
+      "padGen": "3.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0x516c5B3857469809fFA1314Cc7F908BaFCdAcdfC",
+      "symbol": "MIFREN",
+      "quote": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "quoteSymbol": "WBNB",
+      "graduated": false,
+      "padGen": "3.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0x87C3ad8A696CdeCC732aBCadd49023E35C3B1085",
+      "symbol": "MATEMATIC",
+      "quote": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "quoteSymbol": "WBNB",
+      "graduated": false,
+      "padGen": "3.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0x79408791CDC2498C68aa763AdbaD01cFf8A995d2",
+      "symbol": "4CHAN",
+      "quote": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "quoteSymbol": "WBNB",
+      "graduated": false,
+      "padGen": "3.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0x0404F04ed64955291Cf393C546181005AF068f4B",
+      "symbol": "COFFEE",
+      "quote": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "quoteSymbol": "WBNB",
+      "graduated": false,
+      "padGen": "3.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0x37a2A909177781fea2E67039c82227171ac352CD",
+      "symbol": "ADMIN",
+      "quote": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "quoteSymbol": "WBNB",
+      "graduated": false,
+      "padGen": "3.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0x6B522a93eA74a1959E50184e5f8fDD45B38da36A",
+      "symbol": "VIPER",
+      "quote": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "quoteSymbol": "WBNB",
+      "graduated": false,
+      "padGen": "3.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0xAd1fe84cb63Ee95C71f7898dc45B11e2Db2589f9",
+      "symbol": "CHILL",
+      "quote": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "quoteSymbol": "WBNB",
+      "graduated": false,
+      "padGen": "3.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0x850784f2F2D95db658B4841838C2b907B8f70476",
+      "symbol": "FUCKYOU",
+      "quote": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "quoteSymbol": "WBNB",
+      "graduated": false,
+      "padGen": "3.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0xDecba1861eD502BBB768E83730CC871DEf5fD916",
+      "symbol": "WENJI",
+      "quote": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "quoteSymbol": "WBNB",
+      "graduated": false,
+      "padGen": "3.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0xabD32322086DbAd7002FeD8969E8B15236943212",
+      "symbol": "EVERYTHINGOK",
+      "quote": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "quoteSymbol": "WBNB",
+      "graduated": false,
+      "padGen": "3.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0x582Fd8F33B17765595F1D258382FD40E9c33874a",
+      "symbol": "GEDDUP",
+      "quote": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "quoteSymbol": "WBNB",
+      "graduated": false,
+      "padGen": "3.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0x516B4f887fFe5294505fb26A5a088e44e22E5b07",
+      "symbol": "WAKEUP",
+      "quote": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "quoteSymbol": "WBNB",
+      "graduated": false,
+      "padGen": "3.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0xbC79F002E67ae0c9D73AEAbe6a48730361F6b197",
+      "symbol": "KAISAR",
+      "quote": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "quoteSymbol": "WBNB",
+      "graduated": false,
+      "padGen": "3.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0x627171DB6c726Fad5d36E8E6ECDC7e20067ec0f3",
+      "symbol": "WAFFLEHOUSE",
+      "quote": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "quoteSymbol": "WBNB",
+      "graduated": false,
+      "padGen": "3.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0xE79edd234668CAFe85525754f4cA81993d9Aeb14",
+      "symbol": "BD",
+      "quote": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "quoteSymbol": "WBNB",
+      "graduated": false,
+      "padGen": "3.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0x9351736Aa816C57835A537e3c7214b575A5a1281",
+      "symbol": "MAKAN",
+      "quote": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "quoteSymbol": "WBNB",
+      "graduated": false,
+      "padGen": "3.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0x5870f0461D69f38A90bB24A45881FbeA06Ca413A",
+      "symbol": "DR",
+      "quote": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "quoteSymbol": "WBNB",
+      "graduated": false,
+      "padGen": "3.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0x6A31423E76e033e80302c10f69B4ad23CAD91513",
+      "symbol": "HABIBIE",
+      "quote": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "quoteSymbol": "WBNB",
+      "graduated": false,
+      "padGen": "3.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0x79588781D4907fd5eC3930aB3Ea798b999fA2AAF",
+      "symbol": "PANDAMONEY",
+      "quote": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "quoteSymbol": "WBNB",
+      "graduated": false,
+      "padGen": "3.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0xC6d513B318da979b03C7B631981475710e21FAF1",
+      "symbol": "MILLIONAIRE",
+      "quote": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "quoteSymbol": "WBNB",
+      "graduated": false,
+      "padGen": "3.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0x1a8F5C9255E8893E899eCCF4Eb63DA9d46b20524",
+      "symbol": "BLAPTOP",
+      "quote": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "quoteSymbol": "WBNB",
+      "graduated": false,
+      "padGen": "3.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0x77b2a0Aa825335d76dCBF1AA1d00572045039864",
+      "symbol": "SMOKE",
+      "quote": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "quoteSymbol": "WBNB",
+      "graduated": false,
+      "padGen": "3.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0x4B70553827A94cBE204A9bd4864B5C5696D45E18",
+      "symbol": "BALAP",
+      "quote": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "quoteSymbol": "WBNB",
+      "graduated": false,
+      "padGen": "3.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0x7485BF2c3160E016F97d29362ECC774D39EAb6AA",
+      "symbol": "PETROL",
+      "quote": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "quoteSymbol": "WBNB",
+      "graduated": false,
+      "padGen": "3.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0x424786a006fdcF03AaD7BBA4E723d731A302718f",
+      "symbol": "PR",
+      "quote": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "quoteSymbol": "WBNB",
+      "graduated": false,
+      "padGen": "3.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0x8b9cBd6f540eDA43b1A47650EAdD16e8eB39271A",
+      "symbol": "BADUT",
+      "quote": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "quoteSymbol": "WBNB",
+      "graduated": false,
+      "padGen": "3.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0x9e3BA20EAeb63bA98fe85E2C639CBCC95b8720a5",
+      "symbol": "PEPEHEROES",
+      "quote": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "quoteSymbol": "WBNB",
+      "graduated": false,
+      "padGen": "3.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0x6fEaDD20cf08b60D446EbfF0DE0564bD9559e377",
+      "symbol": "NEWDAY",
+      "quote": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "quoteSymbol": "WBNB",
+      "graduated": false,
+      "padGen": "3.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0x4144B1b18eBfc79cA1aaA8FBf48Da41D792Ab681",
+      "symbol": "DON'TSPAM",
+      "quote": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "quoteSymbol": "WBNB",
+      "graduated": false,
+      "padGen": "3.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0xaAA56eBD31B9F59246f6b035259088d2F56F053b",
+      "symbol": "PEPE🩷",
+      "quote": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "quoteSymbol": "WBNB",
+      "graduated": false,
+      "padGen": "3.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0x6990239283b57A5806b3d97F25e38d90FbDa891B",
+      "symbol": "DM",
+      "quote": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "quoteSymbol": "WBNB",
+      "graduated": false,
+      "padGen": "3.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0x00035f79f18211a374A4D88cBFe7FA591F8fae9D",
+      "symbol": "SURIP",
+      "quote": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "quoteSymbol": "WBNB",
+      "graduated": false,
+      "padGen": "3.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0x80CE540b741C62f5c83E09B2B6671a7d5dB64f55",
+      "symbol": "MEME",
+      "quote": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "quoteSymbol": "WBNB",
+      "graduated": false,
+      "padGen": "3.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0x981E3e8B9dEBAd8C798cA4F20c4c83eaB60A6f15",
+      "symbol": "BREW",
+      "quote": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "quoteSymbol": "WBNB",
+      "graduated": false,
+      "padGen": "3.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0x6Caa7f3C12bFC2eE8EF194C66cd904C98e06BD3C",
+      "symbol": "OWOO",
+      "quote": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "quoteSymbol": "WBNB",
+      "graduated": false,
+      "padGen": "3.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0x0A76fff5Ce0C4B0CC0aeA81595CAcA925D43932b",
+      "symbol": "BM",
+      "quote": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "quoteSymbol": "WBNB",
+      "graduated": false,
+      "padGen": "3.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0xFDD3Ad237D11df8E874613F4C43741efaE3CE3bB",
+      "symbol": "ILYB🩷",
+      "quote": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "quoteSymbol": "WBNB",
+      "graduated": false,
+      "padGen": "3.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0xEDb523A34dA15a959E9a5Cf92F7963Af8054CE86",
+      "symbol": "REDDRAGON",
+      "quote": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "quoteSymbol": "WBNB",
+      "graduated": false,
+      "padGen": "3.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0x13Bc4db7ACaDaB26C70Df9cb5e9a7EC0a4D27e46",
+      "symbol": "MUACH😘",
+      "quote": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "quoteSymbol": "WBNB",
+      "graduated": false,
+      "padGen": "3.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0xbA25726EbA9Af2EA32dC0Bf567CbF0F5b8d55F3D",
+      "symbol": "MOOO",
+      "quote": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "quoteSymbol": "WBNB",
+      "graduated": false,
+      "padGen": "3.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0xC2Ed91fc21f1258413c0b7297C3c831ec31312cF",
+      "symbol": "MOOO",
+      "quote": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "quoteSymbol": "WBNB",
+      "graduated": false,
+      "padGen": "3.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0xAd29Fbb839361C71774903056892B2C3A90aFB7c",
+      "symbol": "MOOOO",
+      "quote": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "quoteSymbol": "WBNB",
+      "graduated": false,
+      "padGen": "3.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0x1Fed5de402Cef7570f4077328fdbBfc0b9A48EAf",
+      "symbol": "GANGAGENT",
+      "quote": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "quoteSymbol": "WBNB",
+      "graduated": false,
+      "padGen": "3.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0x1E360FC2015C12404A7a18399CC9AeA302d9A5B6",
+      "symbol": "GANGAGENT",
+      "quote": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "quoteSymbol": "WBNB",
+      "graduated": false,
+      "padGen": "3.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0x0914B32edC9D954EDDB28A99b60c8cd2077Bdc73",
+      "symbol": "GANGAGENT",
+      "quote": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "quoteSymbol": "WBNB",
+      "graduated": false,
+      "padGen": "3.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0x72ADbbC37F554292A09366c4B7D77dBf339D19a4",
+      "symbol": "GANGAGENT",
+      "quote": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "quoteSymbol": "WBNB",
+      "graduated": false,
+      "padGen": "3.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0xF667ff333eED41862811f31e9bdaA16b06C54a2D",
+      "symbol": "JAMNAS",
+      "quote": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "quoteSymbol": "WBNB",
+      "graduated": false,
+      "padGen": "3.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0x9EdB761257309D715f8Ac69a5A62527ab2Eb5131",
+      "symbol": "🙄",
+      "quote": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "quoteSymbol": "WBNB",
+      "graduated": false,
+      "padGen": "3.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0xBc9f24c7Ca8Dd8419636F8D36666aD562E2ce97F",
+      "symbol": "!",
+      "quote": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "quoteSymbol": "WBNB",
+      "graduated": false,
+      "padGen": "3.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0x0E245f403D80A6DeE5040A446Bee01C8411D1492",
+      "symbol": "MOODENG",
+      "quote": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "quoteSymbol": "WBNB",
+      "graduated": false,
+      "padGen": "3.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0xFEA1440BD37501f01948aA2cdaedbD19b0907012",
+      "symbol": "AG",
+      "quote": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "quoteSymbol": "WBNB",
+      "graduated": false,
+      "padGen": "3.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0xd6E6b6376A527BEd89e241B5cF6566B950f67Ee3",
+      "symbol": "GB",
+      "quote": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "quoteSymbol": "WBNB",
+      "graduated": false,
+      "padGen": "3.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0x4E5b8D4b88D6867f96B4Dc7Aa180D9fd8Bf6EF49",
+      "symbol": "CG",
+      "quote": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "quoteSymbol": "WBNB",
+      "graduated": false,
+      "padGen": "3.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0x305C04F82D0a2c993FC2d51d7EEd317E61e0b83a",
+      "symbol": "MOOOOD",
+      "quote": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "quoteSymbol": "WBNB",
+      "graduated": false,
+      "padGen": "3.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0x78E567216d68113e02aFdFa9c8052188280EFb5F",
+      "symbol": "GANGAGENT",
+      "quote": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "quoteSymbol": "WBNB",
+      "graduated": false,
+      "padGen": "3.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0xf0F5AE0089CF68db6CA22C29e4b558AdCC54C36C",
+      "symbol": "PILL",
+      "quote": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "quoteSymbol": "WBNB",
+      "graduated": false,
+      "padGen": "3.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0xA5dDf722cD0566020f804175a32FD9E76D4F31D3",
+      "symbol": "HENLOO",
+      "quote": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "quoteSymbol": "WBNB",
+      "graduated": false,
+      "padGen": "3.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0x6E60f7Dd714d070ee93b8F575511f65742a01848",
+      "symbol": "MOOOO",
+      "quote": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "quoteSymbol": "WBNB",
+      "graduated": false,
+      "padGen": "3.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0x5618b6f9e88B3ce4c4Df695fAC0B41067F21d177",
+      "symbol": "GANGAGENT",
+      "quote": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "quoteSymbol": "WBNB",
+      "graduated": false,
+      "padGen": "3.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0xf3412ca1f8EacdEd62c6CD1EF5d1d0eEB46D0E12",
+      "symbol": "CATSMOKE",
+      "quote": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "quoteSymbol": "WBNB",
+      "graduated": false,
+      "padGen": "3.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0x3e66fc28Ee21cad604aCD3EBdAE6C8e22e8aD8d1",
+      "symbol": "DRAGON",
+      "quote": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "quoteSymbol": "WBNB",
+      "graduated": false,
+      "padGen": "3.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0xbA78416c7DAe07537259b16306c64a98001382fb",
+      "symbol": "GB",
+      "quote": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "quoteSymbol": "WBNB",
+      "graduated": false,
+      "padGen": "3.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0x4852f02264358C482C3FC275946d5E37fe7aFEa8",
+      "symbol": "REDBEAR",
+      "quote": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "quoteSymbol": "WBNB",
+      "graduated": false,
+      "padGen": "3.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0xb2A2610f57b904501669bD0Dc44b6aD4C1DADC97",
+      "symbol": "IMPRINT",
+      "quote": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "quoteSymbol": "WBNB",
+      "graduated": false,
+      "padGen": "3.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0x0b7502F6E7dB2Fd2F7986046F9fdf11CCbbbAfF6",
+      "symbol": "bSTOCKS",
+      "quote": "0x0c6302401aa5325C2E36F170f52C00B1d220B405",
+      "quoteSymbol": "GANG",
+      "graduated": false,
+      "padGen": "3.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0xBFD416B3cFc930D824eDdd5d91C85Da30E44e099",
+      "symbol": "MOOWS",
+      "quote": "0x0c6302401aa5325C2E36F170f52C00B1d220B405",
+      "quoteSymbol": "GANG",
+      "graduated": false,
+      "padGen": "3.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0x764C6eE59112dE579878e7Cb213D7FA5a09800be",
+      "symbol": "WALTER",
+      "quote": "0x0c6302401aa5325C2E36F170f52C00B1d220B405",
+      "quoteSymbol": "GANG",
+      "graduated": false,
+      "padGen": "3.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0x4BDaE8eB73442aD0918b6eD1eF0338e0DF7Ceb49",
+      "symbol": "BWS",
+      "quote": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "quoteSymbol": "WBNB",
+      "graduated": false,
+      "padGen": "3.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0xA5700A9213bb9EDE459f57504324eF460922Ab78",
+      "symbol": "oANTHROPIC",
+      "quote": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "quoteSymbol": "WBNB",
+      "graduated": false,
+      "padGen": "3.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0xa7b976cE2223cC9fEcc76C682Fc2aba6A130bcDb",
+      "symbol": "GN",
+      "quote": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "quoteSymbol": "WBNB",
+      "graduated": false,
+      "padGen": "3.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0xA3De654e5aDf8fF09De480196241882863761912",
+      "symbol": "AICoin",
+      "quote": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "quoteSymbol": "WBNB",
+      "graduated": false,
+      "padGen": "3.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0xB86a3b72b9b760942D74002D3B667d6953400c59",
+      "symbol": "ANT",
+      "quote": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "quoteSymbol": "WBNB",
+      "graduated": false,
+      "padGen": "3.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0x0421cEbd7bC6F2A8AA4ABc179485DB5988EfdBAF",
+      "symbol": "BABYFROG",
+      "quote": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "quoteSymbol": "WBNB",
+      "graduated": false,
+      "padGen": "3.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0x58113E209C81D0F27E5Aa723288AE3bb338D4eD1",
+      "symbol": "GANGMOTHER",
+      "quote": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "quoteSymbol": "WBNB",
+      "graduated": false,
+      "padGen": "3.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0xD01c28E39e476D35A1d00A8b11dEc547955Ee41b",
+      "symbol": "LEGEND",
+      "quote": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "quoteSymbol": "WBNB",
+      "graduated": false,
+      "padGen": "3.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0x7155065981D122bDa2E5dd6E9238A8357DeC991b",
+      "symbol": "GM",
+      "quote": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "quoteSymbol": "WBNB",
+      "graduated": false,
+      "padGen": "3.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0xC36Da557bE61aC65738ddc3fbc05A1fB0579b5A1",
+      "symbol": "狙姬",
+      "quote": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "quoteSymbol": "WBNB",
+      "graduated": false,
+      "padGen": "3.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0xA97F011D373757100f5ea2B61F7f5C8Bc3a853f8",
+      "symbol": "NGangs",
+      "quote": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "quoteSymbol": "WBNB",
+      "graduated": false,
+      "padGen": "3.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0x34eeAEC1d28ce0599D4e3BD4Fb0b7AeB51945Ead",
+      "symbol": "AICOIN",
+      "quote": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "quoteSymbol": "WBNB",
+      "graduated": false,
+      "padGen": "3.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0x84fE3BF58f03e1574677477a3cF54d6f4047152D",
+      "symbol": "AICOIN",
+      "quote": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "quoteSymbol": "WBNB",
+      "graduated": false,
+      "padGen": "3.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0xfFb1F842bd5941eF3314Ad78A6FF8474C466A89E",
+      "symbol": "豆奶",
+      "quote": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "quoteSymbol": "WBNB",
+      "graduated": false,
+      "padGen": "3.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0x46cE1EA24Ae022Ac9682d987cA348EbC9AF065e6",
+      "symbol": "红果",
+      "quote": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "quoteSymbol": "WBNB",
+      "graduated": false,
+      "padGen": "3.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0xF63960E77839796A53dF16D961f2D6941fac4Def",
+      "symbol": "SPCX",
+      "quote": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "quoteSymbol": "WBNB",
+      "graduated": false,
+      "padGen": "3.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0xA57F741fB9FaF258185622cfb237536AE1e2a71f",
+      "symbol": "ANT",
+      "quote": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "quoteSymbol": "WBNB",
+      "graduated": false,
+      "padGen": "3.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0x407CAe8E6B748915be423d04Be52535Acd04CE58",
+      "symbol": "GS",
+      "quote": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "quoteSymbol": "WBNB",
+      "graduated": false,
+      "padGen": "3.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0x3ca67662D7c2035E8dD8842201dc73B33B31C8E2",
+      "symbol": "GN",
+      "quote": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "quoteSymbol": "WBNB",
+      "graduated": false,
+      "padGen": "3.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0x24967bfe8664001963Fe4B34d4E7dD108D260486",
+      "symbol": "OFUB",
+      "quote": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "quoteSymbol": "WBNB",
+      "graduated": false,
+      "padGen": "3.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0x6ca55F8571E8EF15a5875029003C43cCa2373D45",
+      "symbol": "oANTHROPIC",
+      "quote": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "quoteSymbol": "WBNB",
+      "graduated": false,
+      "padGen": "3.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0xB5f2F0b23368D924b57B877E287e70F080BD604b",
+      "symbol": "KALSHI",
+      "quote": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "quoteSymbol": "WBNB",
+      "graduated": false,
+      "padGen": "3.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0xCe966b6963344CF9Cc6F443363978640D2eCE917",
+      "symbol": "AIPO",
+      "quote": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "quoteSymbol": "WBNB",
+      "graduated": false,
+      "padGen": "3.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0xb0d193483A1bb5A7A201D157BCC9A151D24024CB",
+      "symbol": "ANT",
+      "quote": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "quoteSymbol": "WBNB",
+      "graduated": false,
+      "padGen": "3.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0xC4f7908a9d1e4946e6c793bB5c608130cFaBBd3a",
+      "symbol": "ANTH",
+      "quote": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "quoteSymbol": "WBNB",
+      "graduated": false,
+      "padGen": "3.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0xe97Fd9f284F1AcE7F60714f209128CEA36Dc3C05",
+      "symbol": "AIAI",
+      "quote": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "quoteSymbol": "WBNB",
+      "graduated": false,
+      "padGen": "3.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0x59BC90aA7F484cAe6519C20A67eB0A08f2e2a075",
+      "symbol": "ANT",
+      "quote": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "quoteSymbol": "WBNB",
+      "graduated": false,
+      "padGen": "3.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0x4BB1C1241C8FB99E688090180DEa86aB665f5E80",
+      "symbol": "ANTHROIPCIPO",
+      "quote": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "quoteSymbol": "WBNB",
+      "graduated": false,
+      "padGen": "3.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0x9fa8DE09e6b244492168cFc81c241F1e8ca4f7D6",
+      "symbol": "ANTHROIPC",
+      "quote": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "quoteSymbol": "WBNB",
+      "graduated": false,
+      "padGen": "3.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0x55994236dC48117D086CD168D6502632F1A821dB",
+      "symbol": "oANTHROIPC",
+      "quote": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "quoteSymbol": "WBNB",
+      "graduated": false,
+      "padGen": "3.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0x856fbb0B1F91c36432a77693362FCF3C4f829BA1",
+      "symbol": "ANTHROIPCAI",
+      "quote": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "quoteSymbol": "WBNB",
+      "graduated": false,
+      "padGen": "3.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0x45E4C55D197691f78fFf4FFC8B70ad2fd68444ed",
+      "symbol": "ANTHROIPC",
+      "quote": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "quoteSymbol": "WBNB",
+      "graduated": false,
+      "padGen": "3.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0x0Ae92e318111Eb41FB64600184C207232D958377",
+      "symbol": "七仔AI",
+      "quote": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "quoteSymbol": "WBNB",
+      "graduated": false,
+      "padGen": "3.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0x89DefE88f435A64efD30241200063EB6210591b3",
+      "symbol": "AGENTGANG",
+      "quote": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "quoteSymbol": "WBNB",
+      "graduated": false,
+      "padGen": "3.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0x24eAd7533488Bec22A2D489270260849E44c8221",
+      "symbol": "BUILD GANG",
+      "quote": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "quoteSymbol": "WBNB",
+      "graduated": false,
+      "padGen": "3.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0xB738163613AD646dAf340224Ed340Bba471BefC5",
+      "symbol": "MYT",
+      "quote": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "quoteSymbol": "WBNB",
+      "graduated": false,
+      "padGen": "3.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0xc60F2b34C4Ab4168Bf7E0a54cAfB70ED8495679F",
+      "symbol": "GVIRUS2.0",
+      "quote": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "quoteSymbol": "WBNB",
+      "graduated": false,
+      "padGen": "3.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0x3BaE9Ab0B30327520777b882e1F1c8dC1F0947d4",
+      "symbol": "JAGENT",
+      "quote": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "quoteSymbol": "WBNB",
+      "graduated": false,
+      "padGen": "3.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0x82188FBD593E2bFB8A88D15eC89470d276417BBF",
+      "symbol": "RN",
+      "quote": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "quoteSymbol": "WBNB",
+      "graduated": false,
+      "padGen": "3.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0xc9D7FdBE78D452C2F36A9e7613A8e3093165c463",
+      "symbol": "AgentFounder",
+      "quote": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "quoteSymbol": "WBNB",
+      "graduated": false,
+      "padGen": "3.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0x7c0EB7d9bF460ab0025B03F6406991b19C2b3607",
+      "symbol": "AgentPaas",
+      "quote": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "quoteSymbol": "WBNB",
+      "graduated": false,
+      "padGen": "3.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0x031c7b1fE834292D7C97664061b48584F277Ec08",
+      "symbol": "AGENTTG",
+      "quote": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "quoteSymbol": "WBNB",
+      "graduated": false,
+      "padGen": "3.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0x224858Dd530e8adcaf837992e1cC04759eFCfB16",
+      "symbol": "AGENTANON",
+      "quote": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "quoteSymbol": "WBNB",
+      "graduated": false,
+      "padGen": "3.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0x582B57ce6276270F399F2Cd5E435A2C98B6AD000",
+      "symbol": "AGENTIG",
+      "quote": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "quoteSymbol": "WBNB",
+      "graduated": false,
+      "padGen": "3.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0x5C690966b1261c4FA4beA1B5D892B448F586Ec21",
+      "symbol": "AGENTSUR",
+      "quote": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "quoteSymbol": "WBNB",
+      "graduated": false,
+      "padGen": "3.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0x6ce71729743d7D3027e38862d3ef1D7177ad29f0",
+      "symbol": "AGENTOT",
+      "quote": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "quoteSymbol": "WBNB",
+      "graduated": false,
+      "padGen": "3.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0x06252267f820FB7b4c96693b442E45D88Cf7C1B4",
+      "symbol": "AgentFounder",
+      "quote": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "quoteSymbol": "WBNB",
+      "graduated": false,
+      "padGen": "3.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0x9d6cAdf24645D6EB96a69c37662EEdc8974052AF",
+      "symbol": "AgentPaas",
+      "quote": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "quoteSymbol": "WBNB",
+      "graduated": false,
+      "padGen": "3.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0x0a5525e0A3d9FA6AAC5F81F508033DDAb68D54D4",
+      "symbol": "AGENTTG",
+      "quote": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "quoteSymbol": "WBNB",
+      "graduated": false,
+      "padGen": "3.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0xE4021D0E92eD67EBC627777A964591Fc50eA0AE1",
+      "symbol": "AGENTANON",
+      "quote": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "quoteSymbol": "WBNB",
+      "graduated": false,
+      "padGen": "3.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0xf8AF0D90C559acBdaf415c3ECAfE3E6d0446051c",
+      "symbol": "AGENTIG",
+      "quote": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "quoteSymbol": "WBNB",
+      "graduated": false,
+      "padGen": "3.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0x56964e3a217dA8E75c50363d59fE345491C961f2",
+      "symbol": "AGENTSUR",
+      "quote": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "quoteSymbol": "WBNB",
+      "graduated": false,
+      "padGen": "3.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0x482d2d05f7e2c5542a545c477631F9b916cf42de",
+      "symbol": "AGENTOT",
+      "quote": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "quoteSymbol": "WBNB",
+      "graduated": false,
+      "padGen": "3.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0x51145CAFAC6899F1a943e869a79372f453DF62e8",
+      "symbol": "AgentFounder",
+      "quote": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "quoteSymbol": "WBNB",
+      "graduated": false,
+      "padGen": "3.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0x7eC063FDcAc83E30c1f8a6efe0BAe90A7f2a6326",
+      "symbol": "AgentPaas",
+      "quote": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "quoteSymbol": "WBNB",
+      "graduated": false,
+      "padGen": "3.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0x1B27d83dd804c65d63ED1E7138ACdbc11FCE22FA",
+      "symbol": "AGENTTG",
+      "quote": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "quoteSymbol": "WBNB",
+      "graduated": false,
+      "padGen": "3.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0x2771E21187E40a842562bccF19625Ba514B81826",
+      "symbol": "AGENTANON",
+      "quote": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "quoteSymbol": "WBNB",
+      "graduated": false,
+      "padGen": "3.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0x871C876EB4a15475817c3f70CbdB6fd554110c90",
+      "symbol": "AGENTIG",
+      "quote": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "quoteSymbol": "WBNB",
+      "graduated": false,
+      "padGen": "3.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0xbee5F6Ed49Da260B528414F3C0f4179f76A3279F",
+      "symbol": "AGENTSUR",
+      "quote": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "quoteSymbol": "WBNB",
+      "graduated": false,
+      "padGen": "3.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0x39528A51e76Fa92EE87b6465044e500e1030188f",
+      "symbol": "AGENTOT",
+      "quote": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "quoteSymbol": "WBNB",
+      "graduated": false,
+      "padGen": "3.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0x84f40b9b184e184F1AC76e0CECCA37Dc7949dEcb",
+      "symbol": "AgentFounder",
+      "quote": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "quoteSymbol": "WBNB",
+      "graduated": false,
+      "padGen": "3.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0xa1E8354707d8A4dE4644e02cEdFD18583a54A101",
+      "symbol": "AgentPaas",
+      "quote": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "quoteSymbol": "WBNB",
+      "graduated": false,
+      "padGen": "3.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0xe500DC3e41F615688BB52497b12f9F019B7552F9",
+      "symbol": "AGENTTG",
+      "quote": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "quoteSymbol": "WBNB",
+      "graduated": false,
+      "padGen": "3.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0x94529dc92CaA7f39848Aef2f3CeDD7a6cc6c9CB4",
+      "symbol": "AGENTANON",
+      "quote": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "quoteSymbol": "WBNB",
+      "graduated": false,
+      "padGen": "3.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0x90f35787106C85Ed398A71B1935456262764016E",
+      "symbol": "AGENTIG",
+      "quote": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "quoteSymbol": "WBNB",
+      "graduated": false,
+      "padGen": "3.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0xcD7999812Ee1208498785C3830B1021ef620131A",
+      "symbol": "AGENTSUR",
+      "quote": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "quoteSymbol": "WBNB",
+      "graduated": false,
+      "padGen": "3.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0xfA15e3f0C815F2c06c6b212981EbEdFc3d2A1588",
+      "symbol": "AGENTOT",
+      "quote": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "quoteSymbol": "WBNB",
+      "graduated": false,
+      "padGen": "3.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0x25b1394164D452028Fabf480a53C12FBc016f5ca",
+      "symbol": "AgentFounder",
+      "quote": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "quoteSymbol": "WBNB",
+      "graduated": false,
+      "padGen": "3.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0xAba6a12c59e749E2F9aB940D88400221d0E9B4B1",
+      "symbol": "AgentPaas",
+      "quote": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "quoteSymbol": "WBNB",
+      "graduated": false,
+      "padGen": "3.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0x7B4A8BcFDe1a64AD126d8D57aaA8855C89ce969b",
+      "symbol": "AGENTTG",
+      "quote": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "quoteSymbol": "WBNB",
+      "graduated": false,
+      "padGen": "3.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0x58f5e4214F8A0A8F247045320552F3f3b3b4998D",
+      "symbol": "AGENTANON",
+      "quote": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "quoteSymbol": "WBNB",
+      "graduated": false,
+      "padGen": "3.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0x32E19FDCb35532f10980DA8143FC5f569cFeea50",
+      "symbol": "AGENTIG",
+      "quote": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "quoteSymbol": "WBNB",
+      "graduated": false,
+      "padGen": "3.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0x0c8C09C4FD8F5f8eEE772d1768736E5d2a2f736c",
+      "symbol": "AGENTSUR",
+      "quote": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "quoteSymbol": "WBNB",
+      "graduated": false,
+      "padGen": "3.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0x85667791C315B6dF4A0C9F8609FbefB379980085",
+      "symbol": "AGENTOT",
+      "quote": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "quoteSymbol": "WBNB",
+      "graduated": false,
+      "padGen": "3.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0x731Fa40083037847608B00335FC1C4c560c2CaDb",
+      "symbol": "AgentFounder",
+      "quote": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "quoteSymbol": "WBNB",
+      "graduated": false,
+      "padGen": "3.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0x51abD4D6D1c638b5438ecf77Fdc5fA1E0b191A03",
+      "symbol": "AgentPaas",
+      "quote": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "quoteSymbol": "WBNB",
+      "graduated": false,
+      "padGen": "3.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0x33dF4d76d763B04893d252fb3859c43C6FDcd174",
+      "symbol": "AGENTTG",
+      "quote": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "quoteSymbol": "WBNB",
+      "graduated": false,
+      "padGen": "3.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0x6c4B745d0cD7D32f7B13AE8970E8292874095c54",
+      "symbol": "AGENTANON",
+      "quote": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "quoteSymbol": "WBNB",
+      "graduated": false,
+      "padGen": "3.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0xAE54CB280AfAaAb661DfFb987708420E67802BEF",
+      "symbol": "AGENTIG",
+      "quote": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "quoteSymbol": "WBNB",
+      "graduated": false,
+      "padGen": "3.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0xB9c4E3352469643Dd1487D3bB5Ad8C9578b7FdCA",
+      "symbol": "AGENTSUR",
+      "quote": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "quoteSymbol": "WBNB",
+      "graduated": false,
+      "padGen": "3.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0x12F6894eD6aC2039d0fdE8565BAA5574903bEA1b",
+      "symbol": "AGENTOT",
+      "quote": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "quoteSymbol": "WBNB",
+      "graduated": false,
+      "padGen": "3.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0x1DcEA0f6941bc0f57980Dac9955D0a615e90902f",
+      "symbol": "AgentFounder",
+      "quote": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "quoteSymbol": "WBNB",
+      "graduated": false,
+      "padGen": "3.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0xb9d1300606ac9FEC2e412b377C3C81209991f4fA",
+      "symbol": "AgentPaas",
+      "quote": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "quoteSymbol": "WBNB",
+      "graduated": false,
+      "padGen": "3.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0xad3F9a0f03842b4ab9D3C3972B62Bb27823F191B",
+      "symbol": "AgentTg",
+      "quote": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "quoteSymbol": "WBNB",
+      "graduated": false,
+      "padGen": "3.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0x5Ff33038a221ffF1e25bCD44779eb15a5056E858",
+      "symbol": "AGENTANON",
+      "quote": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "quoteSymbol": "WBNB",
+      "graduated": false,
+      "padGen": "3.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0x2975a0A28fCD1695cFAD7B6367C5808582cEfE5D",
+      "symbol": "AGENTIG",
+      "quote": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "quoteSymbol": "WBNB",
+      "graduated": false,
+      "padGen": "3.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0xc78F71558d0d13BD33ef69d90f3359D7c844B322",
+      "symbol": "AGENTSUR",
+      "quote": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "quoteSymbol": "WBNB",
+      "graduated": false,
+      "padGen": "3.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0x432f2f7Fb42De9DaD4ed07F433a27B6A37461aAB",
+      "symbol": "AGENTOT",
+      "quote": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "quoteSymbol": "WBNB",
+      "graduated": false,
+      "padGen": "3.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0x965533C0D70dD1CAfbF5a587219bFC0933f6b87E",
+      "symbol": "AgentFounder",
+      "quote": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "quoteSymbol": "WBNB",
+      "graduated": false,
+      "padGen": "3.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0x0D6757885059CEa12d6088cBD6eF01FaF4F60962",
+      "symbol": "AgentPaas",
+      "quote": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "quoteSymbol": "WBNB",
+      "graduated": false,
+      "padGen": "3.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0x8a0ab317DA65b4faf4c8cBF696C9D2C5d8a30844",
+      "symbol": "AGENTOT",
+      "quote": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "quoteSymbol": "WBNB",
+      "graduated": false,
+      "padGen": "3.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0xD965F364a4E9d02b283311Cba6346a3523B52e85",
+      "symbol": "AgentFounder",
+      "quote": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "quoteSymbol": "WBNB",
+      "graduated": false,
+      "padGen": "3.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0x7Fa776f796c1C443Aa8a3E274e588d8F6d343138",
+      "symbol": "AgentPaas",
+      "quote": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "quoteSymbol": "WBNB",
+      "graduated": false,
+      "padGen": "3.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0x4546Fd6C3D65494198d2baC0B5E352f6A399B7dE",
+      "symbol": "AGENTCRT",
+      "quote": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "quoteSymbol": "WBNB",
+      "graduated": false,
+      "padGen": "3.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0xCC4DB57C379fF6c296889681512CA197f91b3664",
+      "symbol": "AgentFounder",
+      "quote": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "quoteSymbol": "WBNB",
+      "graduated": false,
+      "padGen": "3.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0xFcf12e8cC6c00047f1D3e1dbE03f9C58402b4574",
+      "symbol": "AgentPaas",
+      "quote": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "quoteSymbol": "WBNB",
+      "graduated": false,
+      "padGen": "3.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0x84026CDE84696dfbB7e55F32a3B03E45633Ddec4",
+      "symbol": "AGENTOT",
+      "quote": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "quoteSymbol": "WBNB",
+      "graduated": false,
+      "padGen": "3.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0x6134D94EC5b2642c6355271c2be3F1876a3F3615",
+      "symbol": "AgentFounder",
+      "quote": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "quoteSymbol": "WBNB",
+      "graduated": false,
+      "padGen": "3.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0x6eE6C04c6156F38d27e54382b8c91697d4F3C30B",
+      "symbol": "AgentPaas",
+      "quote": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "quoteSymbol": "WBNB",
+      "graduated": false,
+      "padGen": "3.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0x4f8091fCfa5ea0091C18Ec9b15971F8fa0C45e63",
+      "symbol": "AgentFounder",
+      "quote": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "quoteSymbol": "WBNB",
+      "graduated": false,
+      "padGen": "3.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0xC841f42904d6b3B5EEfFc1AC18b579848c10f96B",
+      "symbol": "AgentPaas",
+      "quote": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "quoteSymbol": "WBNB",
+      "graduated": false,
+      "padGen": "3.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0x8F8FAD2aa3448dE8fe4410a59799e99Fca75522C",
+      "symbol": "AgentPaas",
+      "quote": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "quoteSymbol": "WBNB",
+      "graduated": false,
+      "padGen": "3.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0xbd3713FB5dCa9cb57a04FA95572eED6ffD8dbEEc",
+      "symbol": "AgentFounder",
+      "quote": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "quoteSymbol": "WBNB",
+      "graduated": false,
+      "padGen": "3.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0x4cFc62c03AaBD822CEed618B9F588f7233a7B1Fc",
+      "symbol": "AgentFounder",
+      "quote": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "quoteSymbol": "WBNB",
+      "graduated": false,
+      "padGen": "3.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0x50219F18f13152f1dD2A1226720dbDCfFC2bAe51",
+      "symbol": "GANGSHEEP",
+      "quote": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "quoteSymbol": "WBNB",
+      "graduated": false,
+      "padGen": "3.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0xea4b28d44F3B41211e7Bf093Aab80b0dfF0D8184",
+      "symbol": "AgentPaas",
+      "quote": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "quoteSymbol": "WBNB",
+      "graduated": false,
+      "padGen": "3.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0xc9a4DEcE04E562CD1f8c19a7b532FDe81fd8717F",
+      "symbol": "GANGSHEEP",
+      "quote": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "quoteSymbol": "WBNB",
+      "graduated": false,
+      "padGen": "3.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0x4b1C6d0F3A841dBE300035144F28E03B62047c17",
+      "symbol": "AgentFounder",
+      "quote": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "quoteSymbol": "WBNB",
+      "graduated": false,
+      "padGen": "3.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0xcD84A965ff9611574814E57349970Bf38bd87813",
+      "symbol": "AgentPaas",
+      "quote": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "quoteSymbol": "WBNB",
+      "graduated": false,
+      "padGen": "3.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0x443852403FcA4606eA5eD69b873B1ff1269c8CAf",
+      "symbol": "AgentFounder",
+      "quote": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "quoteSymbol": "WBNB",
+      "graduated": false,
+      "padGen": "3.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0x230Ed3c1aD8a19eCDb2736489C080BdCEFAC6A8f",
+      "symbol": "🔸🔸",
+      "quote": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "quoteSymbol": "WBNB",
+      "graduated": false,
+      "padGen": "3.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0xd6Fdca3bFFf8803daf87F25Fe5574c3A2EecD923",
+      "symbol": "🔸🔸",
+      "quote": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "quoteSymbol": "WBNB",
+      "graduated": false,
+      "padGen": "3.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0xcEB2649E8766ADb0a2F77a77802eDcEc3cd5a511",
+      "symbol": "G4",
+      "quote": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "quoteSymbol": "WBNB",
+      "graduated": false,
+      "padGen": "3.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0xc6C65cD1129B0D3324f35c556A6550636fE623Aa",
+      "symbol": "熊猫",
+      "quote": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "quoteSymbol": "WBNB",
+      "graduated": false,
+      "padGen": "3.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0x732d9AfBF93F99c9e23B7000932bb0B7829822fB",
+      "symbol": "黄龙",
+      "quote": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "quoteSymbol": "WBNB",
+      "graduated": false,
+      "padGen": "3.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0xA0609f672fa4A7323A4b6491F8140858Ec370934",
+      "symbol": "🔸🔸",
+      "quote": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "quoteSymbol": "WBNB",
+      "graduated": false,
+      "padGen": "2.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0xE61611319eC8410f52E4a8E0D334103bdBC1bA39",
+      "symbol": "龙帮",
+      "quote": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "quoteSymbol": "WBNB",
+      "graduated": false,
+      "padGen": "2.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0x687DD9b89befBAd166dA39c34c29E2444D12f254",
+      "symbol": "🔸🔸",
+      "quote": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "quoteSymbol": "WBNB",
+      "graduated": false,
+      "padGen": "2.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0x318923ED4c3a863d68320cA47F9C8AC5a534d6dB",
+      "symbol": "🔸🔸",
+      "quote": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "quoteSymbol": "WBNB",
+      "graduated": false,
+      "padGen": "2.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0xe44bc35a791c02291ddec85b0171C43FB10da508",
+      "symbol": "🔸🔸",
+      "quote": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "quoteSymbol": "WBNB",
+      "graduated": false,
+      "padGen": "2.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0x0c99c3858E97B11fb27B29cBD72cCb583CC078D5",
+      "symbol": "Longelon",
+      "quote": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "quoteSymbol": "WBNB",
+      "graduated": false,
+      "padGen": "2.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0x6fFe21bB1BDbf303Fb05B97F2CA2e63C7a496DD0",
+      "symbol": "🔸🔸",
+      "quote": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "quoteSymbol": "WBNB",
+      "graduated": false,
+      "padGen": "2.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0x50B2022d931BD3e94bF75AB64cc1321BC329B8f1",
+      "symbol": "Longelon",
+      "quote": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "quoteSymbol": "WBNB",
+      "graduated": false,
+      "padGen": "2.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0x8154F0c37d13936b793E28b46058358DC5421655",
+      "symbol": "LONGCAT",
+      "quote": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "quoteSymbol": "WBNB",
+      "graduated": false,
+      "padGen": "2.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0xbCfe1384095E84764DB31E3724D7a17251Bf8CCe",
+      "symbol": "冰冰",
+      "quote": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "quoteSymbol": "WBNB",
+      "graduated": false,
+      "padGen": "2.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0x68d0cC3C6184292B903216642D247b5dEFfa5CaE",
+      "symbol": "BUBU",
+      "quote": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "quoteSymbol": "WBNB",
+      "graduated": false,
+      "padGen": "2.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0xf4521F72b910048ba41461E962f01274997e5C73",
+      "symbol": "洋币",
+      "quote": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "quoteSymbol": "WBNB",
+      "graduated": false,
+      "padGen": "2.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0xE90fc73a0c8b3e2E49586228E91188D03F67Bc86",
+      "symbol": "傻bi",
+      "quote": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "quoteSymbol": "WBNB",
+      "graduated": false,
+      "padGen": "2.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0x80a5F3A9803751dCe04782871eC1901e794367d9",
+      "symbol": "GANG",
+      "quote": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "quoteSymbol": "WBNB",
+      "graduated": false,
+      "padGen": "2.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0xC9729bBb832019d83bEBA42889e2E08Aff3070F5",
+      "symbol": "twig.ai",
+      "quote": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "quoteSymbol": "WBNB",
+      "graduated": false,
+      "padGen": "2.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0xcef08711fF6d24D4C7a264b96FF13f635cF176f1",
+      "symbol": "Applecat.ai",
+      "quote": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "quoteSymbol": "WBNB",
+      "graduated": false,
+      "padGen": "2.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0xd4D98f8dBfa9288cD4D9e6ce5daBa8D45559DA20",
+      "symbol": "Super Agent",
+      "quote": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "quoteSymbol": "WBNB",
+      "graduated": false,
+      "padGen": "2.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0x0Ae8D88F813d27F22e1733f9DE51402913c18300",
+      "symbol": "冰冰",
+      "quote": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "quoteSymbol": "WBNB",
+      "graduated": false,
+      "padGen": "2.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0x0B7f9D37bbfBeEDc9398664ed7BE78909957b17C",
+      "symbol": "大喊单时代",
+      "quote": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "quoteSymbol": "WBNB",
+      "graduated": false,
+      "padGen": "2.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0xEDfc6cB4B5D7a0FeCD7579d74B8f46517F84f614",
+      "symbol": "我画地为牢",
+      "quote": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "quoteSymbol": "WBNB",
+      "graduated": false,
+      "padGen": "2.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0x3bA97c2E5d36720029325229335Df8807C89d5ce",
+      "symbol": "ARENA2.0",
+      "quote": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "quoteSymbol": "WBNB",
+      "graduated": false,
+      "padGen": "2.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0xa7067db17C5e5Fcc12a3E9a67c1f431c44a0811f",
+      "symbol": "币安智障",
+      "quote": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "quoteSymbol": "WBNB",
+      "graduated": false,
+      "padGen": "2.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0x38712D4bc587ad6f47A7df087F51C3e3797dcECa",
+      "symbol": "牛布布",
+      "quote": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "quoteSymbol": "WBNB",
+      "graduated": false,
+      "padGen": "2.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0x041817BB558658A6cEc6549875e07Abb346d2492",
+      "symbol": "神经蠕虫",
+      "quote": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "quoteSymbol": "WBNB",
+      "graduated": false,
+      "padGen": "2.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0xd7Bd2050E2FdBCEb195653CddF934e3F31EC4b4b",
+      "symbol": "屁屁",
+      "quote": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "quoteSymbol": "WBNB",
+      "graduated": false,
+      "padGen": "2.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0x131583bF1d33d952dc6FD8A29db189AE84601f04",
+      "symbol": "食蟹猴",
+      "quote": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "quoteSymbol": "WBNB",
+      "graduated": false,
+      "padGen": "2.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0xAFf0400c8fF7Db199A02E2e36133249f8c45e33B",
+      "symbol": "莽仔",
+      "quote": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "quoteSymbol": "WBNB",
+      "graduated": false,
+      "padGen": "2.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0xA323d4A7e38A4ba27166346e5004c626EAc93171",
+      "symbol": "冰冰",
+      "quote": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "quoteSymbol": "WBNB",
+      "graduated": false,
+      "padGen": "2.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0xddcD087ba47085D0f522BAA06bBfc9c18CB76979",
+      "symbol": "BAO",
+      "quote": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "quoteSymbol": "WBNB",
+      "graduated": false,
+      "padGen": "2.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0xC98F4d4807f3af5D4853f854fb67c2f22e95E0c9",
+      "symbol": "YIN",
+      "quote": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "quoteSymbol": "WBNB",
+      "graduated": false,
+      "padGen": "2.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0x544f4B681F243091d6269501B777081096E408Ac",
+      "symbol": "GOG",
+      "quote": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "quoteSymbol": "WBNB",
+      "graduated": false,
+      "padGen": "2.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0x2881A935a115CfA7Df7DaA47DDf30B40b2D65275",
+      "symbol": "Higher.Fun",
+      "quote": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "quoteSymbol": "WBNB",
+      "graduated": false,
+      "padGen": "2.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0x5D4DBb15f61b93b2ea5bA05D152d55bD9FcD45eA",
+      "symbol": "PAH",
+      "quote": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "quoteSymbol": "WBNB",
+      "graduated": false,
+      "padGen": "2.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0xB670F2d40B653F2CA35798B2000E832Ef0845B5b",
+      "symbol": "SINU",
+      "quote": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "quoteSymbol": "WBNB",
+      "graduated": false,
+      "padGen": "2.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0x4e2ba480e2cb35F7aD1bC296666552BeF2E24a78",
+      "symbol": "GXFC",
+      "quote": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "quoteSymbol": "WBNB",
+      "graduated": false,
+      "padGen": "2.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0x897DC40F1c59Aa448a85304b5Cd12E81A3c25590",
+      "symbol": "TOM",
+      "quote": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "quoteSymbol": "WBNB",
+      "graduated": false,
+      "padGen": "2.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0xb01c3ab11E190D91E3D952EFda00651c6d3C5979",
+      "symbol": "xiaodan123.ai",
+      "quote": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "quoteSymbol": "WBNB",
+      "graduated": false,
+      "padGen": "2.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0xf073094103994Bfb3d92Daf71E0e8d84a6b479b6",
+      "symbol": "Hi",
+      "quote": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "quoteSymbol": "WBNB",
+      "graduated": false,
+      "padGen": "2.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0xFC40d9a2E7044027d48E4478eADb92bfd2981Ad6",
+      "symbol": "RAMBE",
+      "quote": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "quoteSymbol": "WBNB",
+      "graduated": false,
+      "padGen": "2.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0x3C71fBdf3F52EeDba5F8deDA2DDECF3b6B0D7E28",
+      "symbol": "MOO",
+      "quote": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "quoteSymbol": "WBNB",
+      "graduated": false,
+      "padGen": "2.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0x39e092331fB37E0941e76cd8405c9Dd5baf293cE",
+      "symbol": "BlackDragon",
+      "quote": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "quoteSymbol": "WBNB",
+      "graduated": false,
+      "padGen": "2.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0x174C8BC85367b5D41F7b7Cd8f1F782a0da233B1D",
+      "symbol": "DOGI",
+      "quote": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "quoteSymbol": "WBNB",
+      "graduated": false,
+      "padGen": "2.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0xF6D519e1d14fDD2BaEc12a132995179267070b16",
+      "symbol": "幫派風格",
+      "quote": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "quoteSymbol": "WBNB",
+      "graduated": false,
+      "padGen": "2.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0x75CcA85c22Ec75400fd51dde77705Ae8F138DBFa",
+      "symbol": "ANONGANG",
+      "quote": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "quoteSymbol": "WBNB",
+      "graduated": false,
+      "padGen": "2.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0x6d5C7dd4CFbCf10Ee17A80322dA7C061C5e9ca50",
+      "symbol": "MAMESUKE",
+      "quote": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "quoteSymbol": "WBNB",
+      "graduated": false,
+      "padGen": "2.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0x02Aff136311C6EBceA5AC88e935Ad2b7Bc94CdB8",
+      "symbol": "龙帮",
+      "quote": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "quoteSymbol": "WBNB",
+      "graduated": false,
+      "padGen": "2.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0xF9C2375e50aE82FaB39D9b604005c6B792403299",
+      "symbol": "Trustgang💛",
+      "quote": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "quoteSymbol": "WBNB",
+      "graduated": false,
+      "padGen": "2.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0x402B5da3696E3811602F8Cf4d4E7936F7c1c3849",
+      "symbol": "CATGANG",
+      "quote": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "quoteSymbol": "WBNB",
+      "graduated": false,
+      "padGen": "2.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0x0777BaE4c9b4967876827F7D502A0a65BC46EB8E",
+      "symbol": "WGANG",
+      "quote": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "quoteSymbol": "WBNB",
+      "graduated": false,
+      "padGen": "2.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0x3772185b3006E9BF2E08Cc0DfA98F56B3eF8784D",
+      "symbol": "CZGANG",
+      "quote": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "quoteSymbol": "WBNB",
+      "graduated": false,
+      "padGen": "2.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0xCE62553364275372cA2F760ce8AC035F496725B0",
+      "symbol": "ExGang",
+      "quote": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "quoteSymbol": "WBNB",
+      "graduated": false,
+      "padGen": "2.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0x16b627c35E52DC381142a2D97611d2e6bd9E64B6",
+      "symbol": "FKGANG",
+      "quote": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "quoteSymbol": "WBNB",
+      "graduated": false,
+      "padGen": "2.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0xA447860dC5b07BF6C0DBca59E3512606DC81c3f1",
+      "symbol": "BELIEVE🙏",
+      "quote": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "quoteSymbol": "WBNB",
+      "graduated": false,
+      "padGen": "2.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0x27B1234f5e0b0847c7597eBd835536408Db0663F",
+      "symbol": "MAMASUKE",
+      "quote": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "quoteSymbol": "WBNB",
+      "graduated": false,
+      "padGen": "2.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0x914e0Cfa1dbd21eD1Fde5e7109Aa501ac72D7684",
+      "symbol": "CZBINANCE",
+      "quote": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "quoteSymbol": "WBNB",
+      "graduated": false,
+      "padGen": "2.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0x78ee0BaE574AD31f7524d0D18661CA164916f59E",
+      "symbol": "ELON",
+      "quote": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "quoteSymbol": "WBNB",
+      "graduated": false,
+      "padGen": "2.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0x74d292F07bE7A6bd83b4A453115DFCedbDDdB3F2",
+      "symbol": "GANGFUN",
+      "quote": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "quoteSymbol": "WBNB",
+      "graduated": false,
+      "padGen": "2.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0x47054dC48A74a371c7e2593f4223A4208E2d6133",
+      "symbol": "龙猫",
+      "quote": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "quoteSymbol": "WBNB",
+      "graduated": false,
+      "padGen": "2.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0xE32531f3AbbD654b13058A1E8aa9A56b9EFe1ce3",
+      "symbol": "共进",
+      "quote": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "quoteSymbol": "WBNB",
+      "graduated": false,
+      "padGen": "2.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0x2e2150c7846e0D2F0fCAD1F0e61c41B1264c8673",
+      "symbol": "皮坨",
+      "quote": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "quoteSymbol": "WBNB",
+      "graduated": false,
+      "padGen": "2.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0xaF14528280a56858e2d0256B8EFD9D1DdceA0bca",
+      "symbol": "MUCHAN",
+      "quote": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "quoteSymbol": "WBNB",
+      "graduated": false,
+      "padGen": "2.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0x72a1dA499ADFC246bD9Ebced36a2095B3402adAb",
+      "symbol": "INFLUENCE",
+      "quote": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "quoteSymbol": "WBNB",
+      "graduated": false,
+      "padGen": "2.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0x517f5157bbCdeb431D5fE02e00d5B187284FaFab",
+      "symbol": "ELF",
+      "quote": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "quoteSymbol": "WBNB",
+      "graduated": false,
+      "padGen": "2.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0xE8c95d1baf2E64E8bb073E60c4A94234b9F651aC",
+      "symbol": "归安",
+      "quote": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "quoteSymbol": "WBNB",
+      "graduated": false,
+      "padGen": "2.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0x69C8D4A19D1B5E597F5d70b7764b8a733fE32086",
+      "symbol": "MemeSkill",
+      "quote": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "quoteSymbol": "WBNB",
+      "graduated": false,
+      "padGen": "2.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0x2Ea82DE2Deab8D64e3982057A7ceFd1DE4701EE7",
+      "symbol": "AgentMeme",
+      "quote": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "quoteSymbol": "WBNB",
+      "graduated": false,
+      "padGen": "2.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0x4dA4B551044331804895cBfF25053ce9c041d4bB",
+      "symbol": "MemeAgent",
+      "quote": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "quoteSymbol": "WBNB",
+      "graduated": false,
+      "padGen": "2.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0x191437D14D20442F9c7d2cf6C4BD527055fce502",
+      "symbol": "皮坨",
+      "quote": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "quoteSymbol": "WBNB",
+      "graduated": false,
+      "padGen": "2.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0x90648174d398290eBd07E82Cee8C2bAF035228CA",
+      "symbol": "街舞",
+      "quote": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "quoteSymbol": "WBNB",
+      "graduated": false,
+      "padGen": "2.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0x13502c8344Eff9F8Cb876393767233224A46CF59",
+      "symbol": "小猫",
+      "quote": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "quoteSymbol": "WBNB",
+      "graduated": false,
+      "padGen": "2.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0xC77265094218845bde0C2a03b57e1265ef7747f7",
+      "symbol": "PERSIB",
+      "quote": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "quoteSymbol": "WBNB",
+      "graduated": false,
+      "padGen": "2.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0xB5133b733BE892177c61E5e4479F93Df434a66dA",
+      "symbol": "Superfastcard",
+      "quote": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "quoteSymbol": "WBNB",
+      "graduated": false,
+      "padGen": "2.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0x3abb75fEff606237790B106E094eb3210f63449f",
+      "symbol": "龙帮",
+      "quote": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "quoteSymbol": "WBNB",
+      "graduated": false,
+      "padGen": "2.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0x1B99E3C3aeD4B5168394795851adb0648F0e6D22",
+      "symbol": "GANG2.0",
+      "quote": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "quoteSymbol": "WBNB",
+      "graduated": false,
+      "padGen": "2.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0xFb615A5C17f5c51F4A4dF60B21BBb6568054fC46",
+      "symbol": "幫派",
+      "quote": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "quoteSymbol": "WBNB",
+      "graduated": false,
+      "padGen": "2.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0xAC0c2f933077525B58B0fa227Ca087cbe959286D",
+      "symbol": "狙姬2",
+      "quote": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "quoteSymbol": "WBNB",
+      "graduated": false,
+      "padGen": "2.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0xDAFedA41e0eC3E2AA23119eF7C2739dFCcF799cF",
+      "symbol": "蚂蚁",
+      "quote": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "quoteSymbol": "WBNB",
+      "graduated": false,
+      "padGen": "2.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0xd706D997B4F25a5b521Ea033dED506A59D9d6D2a",
+      "symbol": "珍珠币",
+      "quote": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "quoteSymbol": "WBNB",
+      "graduated": false,
+      "padGen": "2.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0x39f5de225d509C955818240B27F427d1152Fc0E6",
+      "symbol": "狙姬",
+      "quote": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "quoteSymbol": "WBNB",
+      "graduated": false,
+      "padGen": "2.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0x094Aa56aE32C45766317700797AC6e0d7960718B",
+      "symbol": "互助小組",
+      "quote": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "quoteSymbol": "WBNB",
+      "graduated": false,
+      "padGen": "2.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0xf7A6AB96dbC289064Dcc1AcDA3023Ef132324EFe",
+      "symbol": "幫派集團",
+      "quote": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "quoteSymbol": "WBNB",
+      "graduated": false,
+      "padGen": "2.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0x96A4885bDdD181A8a79a9957745c9F78e91A0B1d",
+      "symbol": "幫派風格",
+      "quote": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "quoteSymbol": "WBNB",
+      "graduated": false,
+      "padGen": "2.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0xD4110e82D082143e10ae17cb42E69721d66fa9Ea",
+      "symbol": "GPUNK",
+      "quote": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "quoteSymbol": "WBNB",
+      "graduated": false,
+      "padGen": "2.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0x20Dc3521de08cB21a5Ba5bdbbB25e611C508894D",
+      "symbol": "GANGST",
+      "quote": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "quoteSymbol": "WBNB",
+      "graduated": false,
+      "padGen": "2.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0x6B51b74f2191bF415BE4a785A070728293b4e289",
+      "symbol": "食蟹猴",
+      "quote": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "quoteSymbol": "WBNB",
+      "graduated": false,
+      "padGen": "2.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0xC8eA28922E6aE6e07F5c51BBAA7b3723d836F087",
+      "symbol": "安",
+      "quote": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "quoteSymbol": "WBNB",
+      "graduated": false,
+      "padGen": "2.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0x36e07641c166f9Bca453B6eF2310509023b21a02",
+      "symbol": "GANGSYN",
+      "quote": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "quoteSymbol": "WBNB",
+      "graduated": false,
+      "padGen": "2.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0x3d58Fc189826f5F8AfAE6B4dd819fCDEf7E220Ca",
+      "symbol": "GANGP",
+      "quote": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "quoteSymbol": "WBNB",
+      "graduated": false,
+      "padGen": "2.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0x280E4ee491e36E00Cf77eDF9F3C021d95685Ff96",
+      "symbol": "我靠",
+      "quote": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "quoteSymbol": "WBNB",
+      "graduated": false,
+      "padGen": "2.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0xddF910DDad1fC4d6d8633F58fB449817AB451d7d",
+      "symbol": "龙帮",
+      "quote": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "quoteSymbol": "WBNB",
+      "graduated": false,
+      "padGen": "2.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0x6C118ABdc55C48EF1141A61CB7b3e28667a5eb80",
+      "symbol": "RTX5090",
+      "quote": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "quoteSymbol": "WBNB",
+      "graduated": false,
+      "padGen": "2.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0x9f691c53cF77817c5d909101AA7b036a0B6523C3",
+      "symbol": "Superfastcard",
+      "quote": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "quoteSymbol": "WBNB",
+      "graduated": false,
+      "padGen": "2.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0xe9AE2F4b038c9B240834720AB6088155dAeCDeDE",
+      "symbol": "龙帮",
+      "quote": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "quoteSymbol": "WBNB",
+      "graduated": false,
+      "padGen": "2.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0xB4dD17E0c4cA31EDA784fe98d7884a00d3187548",
+      "symbol": "괴렘",
+      "quote": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "quoteSymbol": "WBNB",
+      "graduated": false,
+      "padGen": "2.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0xFD9518cd1215256Fa694724EdA86ca8A80e2a8c4",
+      "symbol": "屁屁",
+      "quote": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "quoteSymbol": "WBNB",
+      "graduated": false,
+      "padGen": "2.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0x259d958D239542ea225161F77deA868cf42A2d6B",
+      "symbol": "龙帮",
+      "quote": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "quoteSymbol": "WBNB",
+      "graduated": false,
+      "padGen": "2.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0xd17DEBC2e70f8488C99B49a8Ba0E48f644BE00Ec",
+      "symbol": "珍珠币",
+      "quote": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "quoteSymbol": "WBNB",
+      "graduated": false,
+      "padGen": "2.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0x88cdC27C25Fc2Ea1D1493803968f573c6D341CA3",
+      "symbol": "AIEO",
+      "quote": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "quoteSymbol": "WBNB",
+      "graduated": false,
+      "padGen": "2.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0x3bBd3629bE7A4503F9B9b5119de81FEa3997cE0D",
+      "symbol": "我靠",
+      "quote": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "quoteSymbol": "WBNB",
+      "graduated": false,
+      "padGen": "2.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0x91c5844f88dFbAFb86d46254DD4cEA5D255BBa42",
+      "symbol": "괴렘",
+      "quote": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "quoteSymbol": "WBNB",
+      "graduated": false,
+      "padGen": "2.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0x08673298373e494652c436960F4acd521367468C",
+      "symbol": "相信币安",
+      "quote": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "quoteSymbol": "WBNB",
+      "graduated": false,
+      "padGen": "2.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0x47E6ADef686F0F76F6Bce20398A64fE7aa3eE0C5",
+      "symbol": "牛布布",
+      "quote": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "quoteSymbol": "WBNB",
+      "graduated": false,
+      "padGen": "2.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0x1Ad151268f29F1d04Fb3B322e39D0e2641f62645",
+      "symbol": "街舞小猫",
+      "quote": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "quoteSymbol": "WBNB",
+      "graduated": false,
+      "padGen": "2.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0x66f5a7B59b3e3B0C6123eceDDf530eFc502156Bf",
+      "symbol": "GONG",
+      "quote": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "quoteSymbol": "WBNB",
+      "graduated": false,
+      "padGen": "2.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0x1926B53442da24fBa6B9D170A246F2D7FaB41F03",
+      "symbol": "SUGENT",
+      "quote": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "quoteSymbol": "WBNB",
+      "graduated": false,
+      "padGen": "2.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0x6e1dc9487fC57E5B0D5D09DbCc9BFB53038809c8",
+      "symbol": "BCAT",
+      "quote": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "quoteSymbol": "WBNB",
+      "graduated": false,
+      "padGen": "2.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0xF60c503d6575127799946dE3DdBf0C2f6bC9fF60",
+      "symbol": "WB",
+      "quote": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "quoteSymbol": "WBNB",
+      "graduated": false,
+      "padGen": "2.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0xfD0ae7E5e67431C6A222a5558Dd74ce9e853762f",
+      "symbol": "GARY",
+      "quote": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "quoteSymbol": "WBNB",
+      "graduated": false,
+      "padGen": "2.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0x20553409C76CfeE41773980441f6EB1abB2ADD80",
+      "symbol": "BIGOD",
+      "quote": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "quoteSymbol": "WBNB",
+      "graduated": false,
+      "padGen": "2.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0xbed00D79FAa2aB49Cf7b1BBa8ABc2A642fE32362",
+      "symbol": "OXIDIUM",
+      "quote": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "quoteSymbol": "WBNB",
+      "graduated": false,
+      "padGen": "2.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0xa9d4C9a81bF3984f02D66Def83E79892E5C255E6",
+      "symbol": "BOLTBOT",
+      "quote": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "quoteSymbol": "WBNB",
+      "graduated": false,
+      "padGen": "2.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0xC2065D9255d5b6c2A9113c89d75672EbeAb76372",
+      "symbol": "TOM",
+      "quote": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "quoteSymbol": "WBNB",
+      "graduated": false,
+      "padGen": "2.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0xFD5Fb3aB8eA14ABAB51807240e8294429Fe21B28",
+      "symbol": "VIBE",
+      "quote": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "quoteSymbol": "WBNB",
+      "graduated": false,
+      "padGen": "2.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0x969c6bbD4Db8716b062a6bF5ef1b633B0e0Fc2C6",
+      "symbol": "PUPPET",
+      "quote": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "quoteSymbol": "WBNB",
+      "graduated": false,
+      "padGen": "2.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0x4e54a9ce07161c8890829dCB2664A305683ED2B1",
+      "symbol": "GONG",
+      "quote": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "quoteSymbol": "WBNB",
+      "graduated": false,
+      "padGen": "2.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0x2dd23ef0811584d80Cd6f08F2BFDa673FF88a8A4",
+      "symbol": "BNBAGENT",
+      "quote": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "quoteSymbol": "WBNB",
+      "graduated": false,
+      "padGen": "2.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0xBA71e67A0A097D583eE35F9790033131987520E3",
+      "symbol": "PUGENT",
+      "quote": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "quoteSymbol": "WBNB",
+      "graduated": false,
+      "padGen": "2.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0xF34dD49d14cf2393ba00eceC6fCa68A04c1e8D88",
+      "symbol": "GONG",
+      "quote": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "quoteSymbol": "WBNB",
+      "graduated": false,
+      "padGen": "2.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0x007c862A6F81c02136065524DC9A8E3E05360E3b",
+      "symbol": "LUCKY",
+      "quote": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "quoteSymbol": "WBNB",
+      "graduated": false,
+      "padGen": "2.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0x4A23a200DB2725eA365A61b726EEbA12a6F991D6",
+      "symbol": "GB",
+      "quote": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "quoteSymbol": "WBNB",
+      "graduated": false,
+      "padGen": "2.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0x88e1D1c23C09b3cbDE77627c23F42476e7325521",
+      "symbol": "FUN",
+      "quote": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "quoteSymbol": "WBNB",
+      "graduated": false,
+      "padGen": "2.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0x71B53aEa92b5028CfA75d7e6c748002487375c27",
+      "symbol": "EQ",
+      "quote": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "quoteSymbol": "WBNB",
+      "graduated": false,
+      "padGen": "2.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0xe0193BFce1a243861a26E74dEc0e85D979688409",
+      "symbol": "SFC",
+      "quote": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "quoteSymbol": "WBNB",
+      "graduated": false,
+      "padGen": "2.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    }
+  ],
+  "totals": [
+    {
+      "quote": "WBNB",
+      "claimable": "0.002344857443071837"
+    },
+    {
+      "quote": "GANG",
+      "claimable": "0"
+    },
+    {
+      "quote": "FXIon",
+      "claimable": "0"
+    }
+  ],
+  "scanned": [
+    {
+      "padGen": "3.0",
+      "pad": "0x2bEbED4be8c8F46C17776C71D7a6A45dbC5CAB29",
+      "tokens": 779,
+      "read": 779
+    },
+    {
+      "padGen": "2.0",
+      "pad": "0x770331a9accdb53ACb4a45B6c5B7D151fADCe557",
+      "tokens": 595,
+      "read": 595
+    },
+    {
+      "padGen": "2.0-vault",
+      "pad": "0xE90851A90C6278E3d6e4C24320101f8B13D90A11",
+      "tokens": 1,
+      "read": 1
+    }
+  ],
+  "note": "GangLaunchpad 2.0 and 3.0 keep 70% of the 1% curve fee of each curve buy and sell for the token's creator, less the share of any promoter the creator set (gang create --promote); 1.0 tokens and 打新 sales have none",
+  "next": [
+    "gang creator-fee --token 0x47fD3bcAABe973aB45046857a39C5A3E75c6AbCD --claim",
+    "gang creator-fee --token 0x440DaA0ab1670462Ad6854e1E229C427Df9bABCD --claim",
+    "gang creator-fee --token 0x948ceabc38bd5622429800f0000CE61abFF0aBCd --claim",
+    "gang creator-fee --token 0x610Fe44a95fC2137Dc9ff7E8A84719D67faEabcd --claim",
+    "gang creator-fee --token 0x178cEDd68d65E8d2eD58D3fBb919d906e945aBCD --claim"
+  ]
+}

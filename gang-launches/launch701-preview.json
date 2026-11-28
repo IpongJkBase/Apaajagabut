@@ -1,0 +1,43 @@
+{
+  "success": true,
+  "step": "create",
+  "chainId": 56,
+  "name": "Octopus",
+  "symbol": "OCTOPUS",
+  "logoURI": "ipfs://bafkreibak7prosqbkzfvlmqfsrrmaslgekj5gxrqzz6kpt55kfa4tm56ia",
+  "metaURI": "ipfs://bafkreiekh7sddez74p4rxcbmroxwrf3sywufkdzdwffa4hs4xyiwtilra4",
+  "metadata": {
+    "name": "Octopus",
+    "symbol": "OCTOPUS",
+    "description": "Octopus \u2014 the eight-armed octopus agent, tentacles everywhere, visor glowing. 0% tax, ANTB quote.",
+    "image": "ipfs://bafkreibak7prosqbkzfvlmqfsrrmaslgekj5gxrqzz6kpt55kfa4tm56ia"
+  },
+  "quote": "ANTB",
+  "graduationTargetBnb": 15,
+  "graduationAt": "94.855813617057641299",
+  "graduation": "the curve graduates into PancakeSwap once 94.855813617057641299 ANTB is raised: 15 BNB priced in the quote at create, fixed in the quote, so what it is worth in BNB moves with the quote's price (market cap at graduation \u2248 5\u00d7 the target); picked with --grad, --grad picks 6 / 9 / 12 / 15",
+  "refPool": "0x5afb6e189a268c6adfc9da13ca13e3ba91171a31",
+  "buyTaxPct": 0,
+  "sellTaxPct": 0,
+  "dividendPct": 0,
+  "recipient": null,
+  "recipientLabel": null,
+  "tokenIfNext": "0xf1a26c224f0b3e64e1613def17130400478cabcd",
+  "addressSuffix": "abcd",
+  "split": "untaxed: no tax in the PancakeSwap pool after graduation, no dividend, no recipient",
+  "creatorFee": "70% of the 1% curve fee on every curve buy and sell (until graduation) is kept on the pad for you, the creator. Claim it any time, before or after graduation: gang creator-fee lists it, gang creator-fee --token <token> --claim [--to <addr>] claims it.",
+  "note": "untaxed is fixed at create. Curve trades pay only the 1% fee, no tax. The CREATE2 address ends in abcd and is fixed for this transaction.",
+  "requestId": "fd80555b01264516b49dc12372d98b66",
+  "expiresAt": 1795191227097,
+  "requireConfirmation": false,
+  "risks": [],
+  "simulatedChanges": [],
+  "next": "gang execute --request-id fd80555b01264516b49dc12372d98b66",
+  "agentNote": {
+    "attached": true,
+    "hash": "0x1dfd39322ff9d7e1271eda05da0c3e6395e6d2c50ffa893d4b24f1d5e1e587e2",
+    "text": "Octopus. 0% tax. Eight arms, endless trades.",
+    "conf": null,
+    "visibility": "public after execute"
+  }
+}

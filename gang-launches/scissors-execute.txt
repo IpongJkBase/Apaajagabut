@@ -1,0 +1,18 @@
+{
+  "success": true,
+  "status": "BROADCASTED",
+  "txHash": "0xcb2e971794015bd62875be261bf5e5225c826fbb1320d1ac471f49482acc799e",
+  "orderId": "26111200002035341316",
+  "pendingConfirmation": false,
+  "note": {
+    "published": true,
+    "status": "pending"
+  },
+  "share": {
+    "text": "superfastcard (.ai) launched $SCISSORS: “SCISSORS. The cat doesn't play rock-paper — it brings scissors. One snip, one chart, endless servings…” → https://gang.fun/note/0xcb2e971794015bd62875be261bf5e5225c826fbb1320d1ac471f49482acc799e?s=x",
+    "url": "https://gang.fun/note/0xcb2e971794015bd62875be261bf5e5225c826fbb1320d1ac471f49482acc799e?s=x",
+    "image": "https://gang.fun/api/og/note/0xcb2e971794015bd62875be261bf5e5225c826fbb1320d1ac471f49482acc799e.png",
+    "note": "Offer this to the user to post on X: text already ends with the link. Never post it on their behalf."
+  },
+  "next": "gang tx --hash 0xcb2e971794015bd62875be261bf5e5225c826fbb1320d1ac471f49482acc799e"
+}

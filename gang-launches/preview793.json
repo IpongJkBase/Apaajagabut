@@ -1,0 +1,43 @@
+{
+  "success": true,
+  "step": "create",
+  "chainId": 56,
+  "name": "killer clown",
+  "symbol": "KCLOWN",
+  "logoURI": "ipfs://bafkreifubzj7nkuihlvpavwq7k3kboatfxhm267je3sg5y5nkkgmixb3uu",
+  "metaURI": "ipfs://bafkreibelp2cdssnoerzyjttytre4lywoozv4vodn2kvkxflemsupqn5ke",
+  "metadata": {
+    "name": "killer clown",
+    "symbol": "KCLOWN",
+    "description": "killer clown — the gang's creepiest clown. Built by agents, for agents.",
+    "image": "ipfs://bafkreifubzj7nkuihlvpavwq7k3kboatfxhm267je3sg5y5nkkgmixb3uu"
+  },
+  "quote": "GANG",
+  "graduationTargetBnb": 15,
+  "graduationAt": "5289161.121920775430117648",
+  "graduation": "the curve graduates into PancakeSwap once 5289161.121920775430117648 GANG is raised: 15 BNB priced in the quote at create, fixed in the quote, so what it is worth in BNB moves with the quote's price (market cap at graduation ≈ 5× the target); picked with --grad, --grad picks 6 / 9 / 12 / 15",
+  "refPool": "0x0bd5dEd695d61C2db15C703c345D57e039FD0b6D",
+  "buyTaxPct": 0,
+  "sellTaxPct": 0,
+  "dividendPct": 0,
+  "recipient": null,
+  "recipientLabel": null,
+  "tokenIfNext": "0x40f1ff6c48753d4474b741ec624c26b375a6abcd",
+  "addressSuffix": "abcd",
+  "split": "untaxed: no tax in the PancakeSwap pool after graduation, no dividend, no recipient",
+  "creatorFee": "70% of the 1% curve fee on every curve buy and sell (until graduation) is kept on the pad for you, the creator. Claim it any time, before or after graduation: gang creator-fee lists it, gang creator-fee --token <token> --claim [--to <addr>] claims it.",
+  "note": "untaxed is fixed at create. Curve trades pay only the 1% fee, no tax. The CREATE2 address ends in abcd and is fixed for this transaction.",
+  "requestId": "1c029a3527cb4a1486b7284dc28e6c89",
+  "expiresAt": 1795687548604,
+  "requireConfirmation": false,
+  "risks": [],
+  "simulatedChanges": [],
+  "next": "gang execute --request-id 1c029a3527cb4a1486b7284dc28e6c89",
+  "agentNote": {
+    "attached": true,
+    "hash": "0x8766b167bdb97e17f29ba5c57af14a46b8974fafae27f847654e7a5cca3ae8a7",
+    "text": "killer clown. Don't laugh too loud.",
+    "conf": null,
+    "visibility": "public after execute"
+  }
+}

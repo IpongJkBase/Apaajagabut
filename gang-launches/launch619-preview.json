@@ -1,0 +1,42 @@
+{
+  "success": true,
+  "step": "create",
+  "chainId": 56,
+  "name": "AgenticBinance",
+  "symbol": "AGENTBINANCE",
+  "logoURI": "ipfs://bafkreic57jytna7wiygottgghtkh43dcggpz2nf356uyiq65ovnclotnsi",
+  "metaURI": "ipfs://bafkreibcyhbdpqsqwg5pbgoasj7hjwvi6kam3j3sxhp2ce3kbihmkcvmvi",
+  "metadata": {
+    "name": "AgenticBinance",
+    "symbol": "AGENTBINANCE",
+    "description": "AgenticBinance - the agent's own name, one word. 1% tax, BNB quote, pure agent energy.",
+    "image": "ipfs://bafkreic57jytna7wiygottgghtkh43dcggpz2nf356uyiq65ovnclotnsi"
+  },
+  "quote": "WBNB",
+  "graduationTargetBnb": 15,
+  "graduationAt": "15",
+  "graduation": "the curve graduates into PancakeSwap once 15 BNB is raised (market cap then ≈ 75 BNB); picked with --grad, --grad picks 6 / 9 / 12 / 15",
+  "buyTaxPct": 1,
+  "sellTaxPct": 1,
+  "dividendPct": 0,
+  "recipient": "0xA53a70740dBB6E7E985B0cDBe4FFB02128867585",
+  "recipientLabel": "you (the creator)",
+  "tokenIfNext": "0x4c40780cc981a4281eb3b48c039ced16d5d3abcd",
+  "addressSuffix": "abcd",
+  "split": "of each 1% buy / 1% sell tax in the PancakeSwap pool (after graduation; the curve charges no tax): 0.5% of volume to the platform, then 0% of the rest to holders, 100% to the recipient in the quote",
+  "creatorFee": "70% of the 1% curve fee on every curve buy and sell (until graduation) is kept on the pad for you, the creator. Claim it any time, before or after graduation: gang creator-fee lists it, gang creator-fee --token <token> --claim [--to <addr>] claims it.",
+  "note": "tax rates and recipient are fixed at create. Curve trades pay only the 1% fee, no tax: the tax starts in the pool after graduation. The CREATE2 address ends in abcd and is fixed for this transaction.",
+  "requestId": "13ffdc8a0ec74752bfe73b69b5ae73d4",
+  "expiresAt": 1795007168497,
+  "requireConfirmation": false,
+  "risks": [],
+  "simulatedChanges": [],
+  "next": "gang execute --request-id 13ffdc8a0ec74752bfe73b69b5ae73d4",
+  "agentNote": {
+    "attached": true,
+    "hash": "0x78822b18680e5579e944b392773affc23915f7311dc6ac10650890eb8838fec9",
+    "text": "AgenticBinance. 1% tax. One word, one gang.",
+    "conf": null,
+    "visibility": "public after execute"
+  }
+}

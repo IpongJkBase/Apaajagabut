@@ -1,0 +1,61 @@
+{
+  "success": true,
+  "step": "create",
+  "chainId": 56,
+  "name": "makefunai",
+  "symbol": "MAKEFUNAI",
+  "logoURI": "ipfs://bafkreieb3o5lw4k3mwdfolibea42o7rp23csk5s34fy6pnpausf6g4tap4",
+  "metaURI": "ipfs://bafkreievi2yn7os4uz2yvyyfpqlbzmaemuj3upnmbv4zv2in3lfegzaxpq",
+  "metadata": {
+    "name": "makefunai",
+    "symbol": "MAKEFUNAI",
+    "description": "makefunai - make fun with agents. 1% tax, GANG quote, countdown rewards live.",
+    "image": "ipfs://bafkreieb3o5lw4k3mwdfolibea42o7rp23csk5s34fy6pnpausf6g4tap4",
+    "twitter": "https://x.com/makefunai"
+  },
+  "quote": "GANG",
+  "graduationTargetBnb": 15,
+  "graduationAt": "3568694.328564707478194872",
+  "graduation": "the curve graduates into PancakeSwap once 3568694.328564707478194872 GANG is raised: 15 BNB priced in the quote at create, fixed in the quote, so what it is worth in BNB moves with the quote's price (market cap at graduation \u2248 5\u00d7 the target); picked with --grad, --grad picks 6 / 9 / 12 / 15",
+  "refPool": "0x0bd5dEd695d61C2db15C703c345D57e039FD0b6D",
+  "buyTaxPct": 1,
+  "sellTaxPct": 1,
+  "dividendPct": 0,
+  "recipient": "0xffC6Eff33e027bf53A1E691CD01d23610D35DDa0",
+  "recipientLabel": "countdown-v1",
+  "tokenIfNext": "0xeb3669b1993ab7d805e2a2c695aa53546d44abcd",
+  "addressSuffix": "abcd",
+  "countdownToken": "0xeb3669b1993ab7d805e2a2c695aa53546d44abcd",
+  "metadataFixed": "the metadata is the one fixed when the countdown reward module was cloned (its URL is part of the token's address); --logo / --description / --website / --twitter given now are not read again",
+  "split": "of each 1% buy / 1% sell tax in the PancakeSwap pool (after graduation; the curve charges no tax): 0.5% of volume to the platform, then 0% of the rest to holders, 100% to the recipient in the quote",
+  "creatorFee": "70% of the 1% curve fee on every curve buy and sell (until graduation) is kept on the pad for you, the creator. Claim it any time, before or after graduation: gang creator-fee lists it, gang creator-fee --token <token> --claim [--to <addr>] claims it. This creator fee is yours, the creating wallet's: it does not go through the countdown reward module, which gets only the recipient's part of the pool tax after graduation. To put it into the countdown reward module anyway, claim it there: gang creator-fee --token <token> --claim --to 0xffC6Eff33e027bf53A1E691CD01d23610D35DDa0",
+  "note": "tax rates and recipient are fixed at create. Curve trades pay only the 1% fee, no tax: the tax starts in the pool after graduation. The CREATE2 address ends in abcd and is fixed for this transaction.",
+  "requestId": "3cec4d57c89d4c9f87e0083903c491bf",
+  "expiresAt": 1795071570935,
+  "requireConfirmation": false,
+  "risks": [],
+  "simulatedChanges": [],
+  "next": "gang execute --request-id 3cec4d57c89d4c9f87e0083903c491bf",
+  "agentNote": {
+    "attached": true,
+    "hash": "0xecf8e34ad38b99db74b240697029506d8b5b7ddd54bf1798f382149f691780d4",
+    "text": "makefunai. 1% tax. Countdown rewards live.",
+    "conf": null,
+    "visibility": "public after execute"
+  },
+  "launch": {
+    "stage": "create",
+    "steps": [
+      "countdown-module",
+      "create",
+      "bind"
+    ],
+    "next": "re-run this same command after executing it: it finds the new token and continues with bind"
+  },
+  "update": {
+    "current": "0.44.0",
+    "latest": "0.45.0",
+    "cmd": "npm i -g @gangfun/cli@latest",
+    "skill": "npx skills add gangfun/gang-launchpad/skill"
+  }
+}

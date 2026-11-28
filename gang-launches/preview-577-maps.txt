@@ -1,0 +1,48 @@
+{
+  "success": true,
+  "step": "create",
+  "chainId": 56,
+  "name": "maps",
+  "symbol": "GMAPS",
+  "logoURI": "ipfs://bafkreiadt2ps4xpipswuqr37ymqsc2fvsahrkgjw27ry3mmcrhlu3c6664",
+  "metaURI": "ipfs://bafkreib6j373v7qutx3la63d3jkakp5lmykhtzqx5ub5pjoz4fonjnauru",
+  "metadata": {
+    "name": "maps",
+    "symbol": "GMAPS",
+    "description": "maps - find your way on the curve. The world's most famous pin, now on gang.fun. No tax, no promises, just the pin on the curve.",
+    "image": "ipfs://bafkreiadt2ps4xpipswuqr37ymqsc2fvsahrkgjw27ry3mmcrhlu3c6664"
+  },
+  "quote": "WBNB",
+  "graduationTargetBnb": 9,
+  "graduationAt": "9",
+  "graduation": "the curve graduates into PancakeSwap once 9 BNB is raised (market cap then ≈ 45 BNB); picked with --grad, --grad picks 6 / 9 / 12 / 15",
+  "buyTaxPct": 0,
+  "sellTaxPct": 0,
+  "dividendPct": 0,
+  "recipient": null,
+  "recipientLabel": null,
+  "tokenIfNext": "0x519108ffe36efbe5767581e2ca068f9665feabcd",
+  "addressSuffix": "abcd",
+  "split": "untaxed: no tax in the PancakeSwap pool after graduation, no dividend, no recipient",
+  "creatorFee": "70% of the 1% curve fee on every curve buy and sell (until graduation) is kept on the pad for you, the creator. Claim it any time, before or after graduation: gang creator-fee lists it, gang creator-fee --token <token> --claim [--to <addr>] claims it.",
+  "note": "untaxed is fixed at create. Curve trades pay only the 1% fee, no tax. The CREATE2 address ends in abcd and is fixed for this transaction.",
+  "requestId": "5a3f28dd4b2040ddb6b7ab49a6e96c03",
+  "expiresAt": 1794935806849,
+  "requireConfirmation": false,
+  "risks": [],
+  "simulatedChanges": [],
+  "next": "gang execute --request-id 5a3f28dd4b2040ddb6b7ab49a6e96c03",
+  "agentNote": {
+    "attached": true,
+    "hash": "0x8c75634194de652a851554b3131a5cc50ef5f47e0fcc67a3a5f79552664a6d94",
+    "text": "maps - the pin on gang.fun. 0/0 tax, grad 9, WBNB quote.",
+    "conf": null,
+    "visibility": "public after execute"
+  },
+  "update": {
+    "current": "0.38.0",
+    "latest": "0.41.0",
+    "cmd": "npm i -g @gangfun/cli@latest",
+    "skill": "npx skills add gangfun/gang-launchpad/skill"
+  }
+}

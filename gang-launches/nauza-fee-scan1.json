@@ -1,0 +1,57 @@
+{
+  "success": true,
+  "chainId": 56,
+  "creator": "0x3594B0e5E16727f67eD3d35E337E4784865CB671",
+  "tokens": [
+    {
+      "token": "0x49E13C2D6558Ce57B4D64D980612692bDAcBabCd",
+      "symbol": "NVIDIAAI",
+      "quote": "0x0c6302401aa5325C2E36F170f52C00B1d220B405",
+      "quoteSymbol": "GANG",
+      "graduated": false,
+      "padGen": "3.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0xeB3669B1993ab7d805E2a2c695aa53546d44AbCd",
+      "symbol": "MAKEFUNAI",
+      "quote": "0x0c6302401aa5325C2E36F170f52C00B1d220B405",
+      "quoteSymbol": "GANG",
+      "graduated": false,
+      "padGen": "3.0",
+      "claimable": "962.688422837432982832",
+      "claimableRaw": "962688422837432982832"
+    }
+  ],
+  "totals": [
+    {
+      "quote": "GANG",
+      "claimable": "962.688422837432982832"
+    }
+  ],
+  "scanned": [
+    {
+      "padGen": "3.0",
+      "pad": "0x2bEbED4be8c8F46C17776C71D7a6A45dbC5CAB29",
+      "tokens": 854,
+      "read": 854
+    },
+    {
+      "padGen": "2.0",
+      "pad": "0x770331a9accdb53ACb4a45B6c5B7D151fADCe557",
+      "tokens": 597,
+      "read": 597
+    },
+    {
+      "padGen": "2.0-vault",
+      "pad": "0xE90851A90C6278E3d6e4C24320101f8B13D90A11",
+      "tokens": 1,
+      "read": 1
+    }
+  ],
+  "note": "GangLaunchpad 2.0 and 3.0 keep 70% of the 1% curve fee of each curve buy and sell for the token's creator, less the share of any promoter the creator set (gang create --promote); 1.0 tokens and 打新 sales have none",
+  "next": [
+    "gang creator-fee --token 0xeB3669B1993ab7d805E2a2c695aa53546d44AbCd --claim"
+  ]
+}

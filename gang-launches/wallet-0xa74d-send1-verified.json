@@ -1,0 +1,9 @@
+{
+  "txHash": "0x34be9cbbc5a2e38c511c4653f573290c0eaad9baaefb242a22be434ff244796c",
+  "block": 134735547,
+  "status": 1,
+  "gasUsed": 21067,
+  "gasPrice_gwei": 0.060437031,
+  "value_bnb": 0.00011,
+  "bnb_after": 1.2194944802774e-05
+}

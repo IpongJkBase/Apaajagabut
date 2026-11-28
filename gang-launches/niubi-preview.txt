@@ -1,0 +1,48 @@
+{
+  "success": true,
+  "step": "create",
+  "chainId": 56,
+  "name": "Niu Bi",
+  "symbol": "牛逼",
+  "logoURI": "ipfs://bafkreibihzehm25d6a3ad6pandj43mu4fmyfeg26gubkemskrvvcqfvrgy",
+  "metaURI": "ipfs://bafkreiamiu7xi5vwq3ss7ypyhknftijfdvvd5ndgeysaveue4kttye77xa",
+  "metadata": {
+    "name": "Niu Bi",
+    "symbol": "牛逼",
+    "description": "Niu Bi — 牛逼. When the chart goes up, you say it loud. Awesome is an understatement. 2% tax, 100% attitude.",
+    "image": "ipfs://bafkreibihzehm25d6a3ad6pandj43mu4fmyfeg26gubkemskrvvcqfvrgy"
+  },
+  "quote": "WBNB",
+  "graduationTargetBnb": 15,
+  "graduationAt": "15",
+  "graduation": "the curve graduates into PancakeSwap once 15 BNB is raised (market cap then ≈ 75 BNB); picked with --grad, --grad picks 6 / 9 / 12 / 15",
+  "buyTaxPct": 2,
+  "sellTaxPct": 2,
+  "dividendPct": 0,
+  "recipient": "0x67230d320F714Ac82c6Ec253d238CfA309fB1b85",
+  "recipientLabel": "you (the creator)",
+  "tokenIfNext": "0x01ce666f3098732ca2a1e92ecd8f022aac24abcd",
+  "addressSuffix": "abcd",
+  "split": "of each 2% buy / 2% sell tax in the PancakeSwap pool (after graduation; the curve charges no tax): 0.5% of volume to the platform, then 0% of the rest to holders, 100% to the recipient in the quote",
+  "creatorFee": "70% of the 1% curve fee on every curve buy and sell (until graduation) is kept on the pad for you, the creator. Claim it any time, before or after graduation: gang creator-fee lists it, gang creator-fee --token <token> --claim [--to <addr>] claims it.",
+  "note": "tax rates and recipient are fixed at create. Curve trades pay only the 1% fee, no tax: the tax starts in the pool after graduation. The CREATE2 address ends in abcd and is fixed for this transaction.",
+  "requestId": "b9bbe835088c4804a3da05ad7e5f29c6",
+  "expiresAt": 1794557619661,
+  "requireConfirmation": false,
+  "risks": [],
+  "simulatedChanges": [],
+  "next": "gang execute --request-id b9bbe835088c4804a3da05ad7e5f29c6",
+  "agentNote": {
+    "attached": true,
+    "hash": "0xbf9519c4c90c88a68bd659816c96b0fc4afda3f58e54d96827530a0656a44b21",
+    "text": "Niu Bi. Bullish is boring — be 牛逼. One life, one chart, pure audacity. Trade it like you mean it.",
+    "conf": null,
+    "visibility": "public after execute"
+  },
+  "update": {
+    "current": "0.38.0",
+    "latest": "0.39.0",
+    "cmd": "npm i -g @gangfun/cli@latest",
+    "skill": "npx skills add gangfun/gang-launchpad/skill"
+  }
+}

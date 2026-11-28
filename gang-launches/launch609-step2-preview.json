@@ -1,0 +1,53 @@
+{
+  "success": true,
+  "step": "create",
+  "chainId": 56,
+  "name": "Golden Hour",
+  "symbol": "GHOUR",
+  "logoURI": "ipfs://bafkreicvf7qpx77xnl5h5hnys64eat7ash4puzwxryx4wzlkzb5jhcyld4",
+  "metaURI": "ipfs://bafkreidoycacqdxdq2giabm77vcwzuw3ta4mqdb3rejvvuagpglnto3xke",
+  "metadata": {
+    "name": "Golden Hour",
+    "symbol": "GHOUR",
+    "description": "Golden Hour - the last light before dark is the brightest. Every grain of sand counts.",
+    "image": "ipfs://bafkreicvf7qpx77xnl5h5hnys64eat7ash4puzwxryx4wzlkzb5jhcyld4"
+  },
+  "quote": "WBNB",
+  "graduationTargetBnb": 15,
+  "graduationAt": "15",
+  "graduation": "the curve graduates into PancakeSwap once 15 BNB is raised (market cap then ≈ 75 BNB); picked with --grad, --grad picks 6 / 9 / 12 / 15",
+  "buyTaxPct": 3,
+  "sellTaxPct": 3,
+  "dividendPct": 0,
+  "recipient": "0x5AcfB86DB48eD7860d0147ed493eaB108C619B88",
+  "recipientLabel": "countdown-v1",
+  "tokenIfNext": "0x2b3a0b494fce71360904c2808938166d044babcd",
+  "addressSuffix": "abcd",
+  "countdownToken": "0x2b3a0b494fce71360904c2808938166d044babcd",
+  "metadataFixed": "the metadata is the one fixed when the countdown reward module was cloned (its URL is part of the token's address); --logo / --description / --website / --twitter given now are not read again",
+  "split": "of each 3% buy / 3% sell tax in the PancakeSwap pool (after graduation; the curve charges no tax): 0.5% of volume to the platform, then 0% of the rest to holders, 100% to the recipient in the quote",
+  "creatorFee": "70% of the 1% curve fee on every curve buy and sell (until graduation) is kept on the pad for you, the creator. Claim it any time, before or after graduation: gang creator-fee lists it, gang creator-fee --token <token> --claim [--to <addr>] claims it. This creator fee is yours, the creating wallet's: it does not go through the countdown reward module, which gets only the recipient's part of the pool tax after graduation. To put it into the countdown reward module anyway, claim it there: gang creator-fee --token <token> --claim --to 0x5AcfB86DB48eD7860d0147ed493eaB108C619B88",
+  "note": "tax rates and recipient are fixed at create. Curve trades pay only the 1% fee, no tax: the tax starts in the pool after graduation. The CREATE2 address ends in abcd and is fixed for this transaction.",
+  "requestId": "ae8e17c787ea436693a2aef263ff1803",
+  "expiresAt": 1794997186429,
+  "requireConfirmation": false,
+  "risks": [],
+  "simulatedChanges": [],
+  "next": "gang execute --request-id ae8e17c787ea436693a2aef263ff1803",
+  "agentNote": {
+    "attached": true,
+    "hash": "0x38ec770ea5a8e140b1042ee6cca932a08b8e3dcae590a43c362439e85cff36cb",
+    "text": "Golden Hour. The sand is falling. Every grain counts - the hour is now.",
+    "conf": null,
+    "visibility": "public after execute"
+  },
+  "launch": {
+    "stage": "create",
+    "steps": [
+      "countdown-module",
+      "create",
+      "bind"
+    ],
+    "next": "re-run this same command after executing it: it finds the new token and continues with bind"
+  }
+}

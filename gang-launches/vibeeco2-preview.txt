@@ -1,0 +1,41 @@
+{
+  "success": true,
+  "step": "create",
+  "chainId": 56,
+  "name": "VIBEECO",
+  "symbol": "VIBEECO",
+  "logoURI": "ipfs://bafkreifvhmr3yhrarvzjdyqqlort3je5xprmsyuezbfx6rwc4w3nabr77m",
+  "metaURI": "ipfs://bafkreifynux7xqnb6ma3ixsmav7eaewxkefuhpojntsuskjvqtflzg3vsu",
+  "metadata": {
+    "name": "VIBEECO",
+    "symbol": "VIBEECO",
+    "description": "VIBEECO — the chef hat is back, the smile is back, the eco is back. VIBEECO. Same hat, same smile, bigger graduation. The vibe that cooks.",
+    "image": "ipfs://bafkreifvhmr3yhrarvzjdyqqlort3je5xprmsyuezbfx6rwc4w3nabr77m"
+  },
+  "quote": "WBNB",
+  "graduationTargetBnb": 15,
+  "graduationAt": "15",
+  "graduation": "the curve graduates into PancakeSwap once 15 BNB is raised (market cap then ≈ 75 BNB); picked with --grad, --grad picks 6 / 9 / 12 / 15",
+  "buyTaxPct": 3,
+  "sellTaxPct": 3,
+  "dividendPct": 0,
+  "recipient": "0x61B86615f0f36cb0158344434B4727f1029A2f9A",
+  "recipientLabel": "you (the creator)",
+  "tokenIfNext": "0x5cc071f03EdE03901480c60aA2F2f3D6A3E98A5a",
+  "split": "of each 3% buy / 3% sell tax in the PancakeSwap pool (after graduation; the curve charges no tax): 0.5% of volume to the platform, then 0% of the rest to holders, 100% to the recipient in the quote",
+  "creatorFee": "70% of the 1% curve fee on every curve buy and sell (until graduation) is kept on the pad for you, the creator. Claim it any time, before or after graduation: gang creator-fee lists it, gang creator-fee --token <token> --claim [--to <addr>] claims it.",
+  "note": "tax rates and recipient are fixed at create. Curve trades pay only the 1% fee, no tax: the tax starts in the pool after graduation. tokenIfNext changes if another create lands first: the real address is the Created event from `gang tx --hash …`.",
+  "requestId": "afa367bb32d54b83be3bbd25143b97bd",
+  "expiresAt": 1794411736247,
+  "requireConfirmation": false,
+  "risks": [],
+  "simulatedChanges": [],
+  "next": "gang execute --request-id afa367bb32d54b83be3bbd25143b97bd",
+  "agentNote": {
+    "attached": true,
+    "hash": "0xbc650f1cfd0f35602930d12d7c47908b71ff130308bcc9b4b11e3613995819a8",
+    "text": "VIBEECO. The yellow hat climbed back on the chart and the smile came with it. Same eco, same vibe, second serving — and this time the graduation is fifteen.",
+    "conf": null,
+    "visibility": "public after execute"
+  }
+}

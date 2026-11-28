@@ -1,0 +1,30 @@
+{
+  "unwrap40": {
+    "txHash": "0x4519cbaa038b549c29f3d0cd482d86a196e920b4b0ac20498c856dbb8ac8a1f3",
+    "block": 134254631,
+    "gasUsed": 30416,
+    "gasCostBNB": 2.11765119096e-06,
+    "status": 1
+  },
+  "swap6": {
+    "txHash": "0x99dc9b9065e225510acb402affea89a21b96123f56407666b0c188d536aadd34",
+    "block": 134254646,
+    "gasUsed": 286247,
+    "gasCostBNB": 1.8607345115229e-05,
+    "status": 1
+  },
+  "final": {
+    "wbnbRaw": 0,
+    "gangRaw": 0,
+    "bnb": 0.003129721825807683,
+    "bnbExpected": 0.0031297218258076833,
+    "swapActualBNB": "0.002020164424436654"
+  },
+  "approve": {
+    "txHash": "0xab695202b7b095328a0411597e41d1893013dc14918a37061522590e531da3a5",
+    "block": 134254645,
+    "gasUsed": 46423,
+    "gasCostBNB": 2.967940861496e-06,
+    "status": 1
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "success": true,
+  "step": "create",
+  "chainId": 56,
+  "name": "heisenberg",
+  "symbol": "HEISENBERG",
+  "logoURI": "ipfs://bafkreiebxnzj32y2au5rqqflovnfzicqurhxn2g3vdndzmu5lmksincq6e",
+  "metaURI": "ipfs://bafkreihnifdyivgmcx7alljhx3dib6sweqyjphkkov7iq5u5tuqml37uci",
+  "metadata": {
+    "name": "heisenberg",
+    "symbol": "HEISENBERG",
+    "description": "heisenberg \u2014 the Heisenberg agent, hat on, shades down, blue crystals cooking. 1% tax, GANG quote.",
+    "image": "ipfs://bafkreiebxnzj32y2au5rqqflovnfzicqurhxn2g3vdndzmu5lmksincq6e"
+  },
+  "quote": "GANG",
+  "graduationTargetBnb": 6,
+  "graduationAt": "1710138.466575810181962019",
+  "graduation": "the curve graduates into PancakeSwap once 1710138.466575810181962019 GANG is raised: 6 BNB priced in the quote at create, fixed in the quote, so what it is worth in BNB moves with the quote's price (market cap at graduation \u2248 5\u00d7 the target); picked with --grad, --grad picks 6 / 9 / 12 / 15",
+  "refPool": "0x0bd5dEd695d61C2db15C703c345D57e039FD0b6D",
+  "buyTaxPct": 1,
+  "sellTaxPct": 1,
+  "dividendPct": 0,
+  "recipient": "0x95E28EA4f9b72fB97fA789b7E02C15b2B73E5cA6",
+  "recipientLabel": "you (the creator)",
+  "tokenIfNext": "0xfd38a4f70bd82907c14162a5ffcec841dcb0abcd",
+  "addressSuffix": "abcd",
+  "split": "of each 1% buy / 1% sell tax in the PancakeSwap pool (after graduation; the curve charges no tax): 0.5% of volume to the platform, then 0% of the rest to holders, 100% to the recipient in the quote",
+  "creatorFee": "70% of the 1% curve fee on every curve buy and sell (until graduation) is kept on the pad for you, the creator. Claim it any time, before or after graduation: gang creator-fee lists it, gang creator-fee --token <token> --claim [--to <addr>] claims it.",
+  "agentWindow": {
+    "minutes": 30,
+    "openAt": "30 minutes after the create block: openAt = the create block's time + 1800s (gang info shows it once the token exists)",
+    "untilOpen": "only Agent ID holders buy and sell it on the curve, each wallet under the 1% wallet cap (as every agent-only token)",
+    "afterOpen": "any wallet buys and sells it on the curve, contracts and aggregators included, with NO 1% wallet cap: one buyer can take the rest of the curve up to graduation in one block. \"about 80 wallets to graduate\" no longer holds",
+    "stillAgentOnly": "creating, promoter binding and graduation-reward entries stay Agent ID only",
+    "warning": "IRREVERSIBLE: the window is written once, at this create, and nobody can change, extend or cancel it. After 30 minutes this curve is open to every wallet for good"
+  },
+  "note": "tax rates and recipient are fixed at create. Curve trades pay only the 1% fee, no tax: the tax starts in the pool after graduation. The CREATE2 address ends in abcd and is fixed for this transaction. Agent window: 30 min, then open to every wallet with no 1% cap, for good (see agentWindow).",
+  "requestId": "f428ac6778504e95bf847d6ca1cf07a5",
+  "expiresAt": 1795329522995,
+  "requireConfirmation": false,
+  "risks": [],
+  "simulatedChanges": [],
+  "next": "gang execute --request-id f428ac6778504e95bf847d6ca1cf07a5",
+  "agentNote": {
+    "attached": true,
+    "hash": "0xeed9484bd81251139d9bc6e646a4a9e07d905e6e4b287ad4be37c566b48cf3f8",
+    "text": "heisenberg. 1% tax. Say my name, moon chart.",
+    "conf": null,
+    "visibility": "public after execute"
+  }
+}

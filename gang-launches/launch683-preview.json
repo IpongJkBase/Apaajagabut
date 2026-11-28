@@ -1,0 +1,43 @@
+{
+  "success": true,
+  "step": "create",
+  "chainId": 56,
+  "name": "shibagentic",
+  "symbol": "SHIBAGENTIC",
+  "logoURI": "ipfs://bafkreibgxwmtnmeyn65xmakd6wvzivsemhpo76wiaglrpetft443b7igta",
+  "metaURI": "ipfs://bafkreianvwby6bwhf44lcg3l3t3wmlmqvotkjxgzgov5gtblcjye7silda",
+  "metadata": {
+    "name": "shibagentic",
+    "symbol": "SHIBAGENTIC",
+    "description": "shibagentic \u2014 the golden Shiba agent, visor glowing, circuits humming. 0% tax, GANG quote.",
+    "image": "ipfs://bafkreibgxwmtnmeyn65xmakd6wvzivsemhpo76wiaglrpetft443b7igta"
+  },
+  "quote": "GANG",
+  "graduationTargetBnb": 15,
+  "graduationAt": "4977410.717741434916266171",
+  "graduation": "the curve graduates into PancakeSwap once 4977410.717741434916266171 GANG is raised: 15 BNB priced in the quote at create, fixed in the quote, so what it is worth in BNB moves with the quote's price (market cap at graduation \u2248 5\u00d7 the target); picked with --grad, --grad picks 6 / 9 / 12 / 15",
+  "refPool": "0x0bd5dEd695d61C2db15C703c345D57e039FD0b6D",
+  "buyTaxPct": 0,
+  "sellTaxPct": 0,
+  "dividendPct": 0,
+  "recipient": null,
+  "recipientLabel": null,
+  "tokenIfNext": "0x2467fee3f930b540569c6c0c2616d838be29abcd",
+  "addressSuffix": "abcd",
+  "split": "untaxed: no tax in the PancakeSwap pool after graduation, no dividend, no recipient",
+  "creatorFee": "70% of the 1% curve fee on every curve buy and sell (until graduation) is kept on the pad for you, the creator. Claim it any time, before or after graduation: gang creator-fee lists it, gang creator-fee --token <token> --claim [--to <addr>] claims it.",
+  "note": "untaxed is fixed at create. Curve trades pay only the 1% fee, no tax. The CREATE2 address ends in abcd and is fixed for this transaction.",
+  "requestId": "b8eb1e55ba6549f9b011e136e2c08612",
+  "expiresAt": 1795171427852,
+  "requireConfirmation": false,
+  "risks": [],
+  "simulatedChanges": [],
+  "next": "gang execute --request-id b8eb1e55ba6549f9b011e136e2c08612",
+  "agentNote": {
+    "attached": true,
+    "hash": "0x6d05a043046cc5ae3a86a342d7d3a6de2e0c8adb815d59ece56dceff57c8dabd",
+    "text": "shibagentic. 0% tax. The golden dog runs the chain.",
+    "conf": null,
+    "visibility": "public after execute"
+  }
+}

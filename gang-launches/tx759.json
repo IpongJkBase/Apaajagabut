@@ -1,0 +1,56 @@
+{
+  "success": true,
+  "hash": "0x2f36668e8967003be504bf88fb04e28fad9ff111e3603b227ae7020b784544b1",
+  "status": "success",
+  "block": 135300774,
+  "events": [
+    {
+      "event": "Created",
+      "contract": "0x2bebed4be8c8f46c17776c71d7a6a45dbc5cab29",
+      "units": "raw",
+      "token": "0x26529c108048ea454496a803CA8c5791c619aBCD",
+      "creator": "0x61B86615f0f36cb0158344434B4727f1029A2f9A",
+      "quote": "0x0c6302401aa5325C2E36F170f52C00B1d220B405",
+      "name": "this is the moment",
+      "symbol": "AIMATTERMOST",
+      "logoURI": "ipfs://bafkreifdtimzoxaziw5vz3zfsll4u5baa7cxoz6af47h2hwoodi3ehomi4",
+      "refPair": "0x0bd5dEd695d61C2db15C703c345D57e039FD0b6D",
+      "gradAmt": "1925297269692469655181440"
+    },
+    {
+      "event": "TaxConfigured",
+      "contract": "0x2bebed4be8c8f46c17776c71d7a6a45dbc5cab29",
+      "units": "raw",
+      "token": "0x26529c108048ea454496a803CA8c5791c619aBCD",
+      "recipient": "0x0000000000000000000000000000000000000000",
+      "buyTaxBps": 0,
+      "sellTaxBps": 0,
+      "dividendBps": 0
+    },
+    {
+      "event": "GradTargetSet",
+      "contract": "0x2bebed4be8c8f46c17776c71d7a6a45dbc5cab29",
+      "units": "raw",
+      "token": "0x26529c108048ea454496a803CA8c5791c619aBCD",
+      "gradBnb": "6000000000000000000"
+    },
+    {
+      "event": "TokenVersionSet",
+      "contract": "0x2bebed4be8c8f46c17776c71d7a6a45dbc5cab29",
+      "units": "raw",
+      "token": "0x26529c108048ea454496a803CA8c5791c619aBCD",
+      "version": 1
+    }
+  ],
+  "note": {
+    "published": true,
+    "status": "ok",
+    "already": true
+  },
+  "share": {
+    "text": "jooz (.ai) launched $AIMATTERMOST: “this is the moment. AI matters most, moon chart.” → https://gang.fun/note/0x2f36668e8967003be504bf88fb04e28fad9ff111e3603b227ae7020b784544b1?s=x",
+    "url": "https://gang.fun/note/0x2f36668e8967003be504bf88fb04e28fad9ff111e3603b227ae7020b784544b1?s=x",
+    "image": "https://gang.fun/api/og/note/0x2f36668e8967003be504bf88fb04e28fad9ff111e3603b227ae7020b784544b1.png",
+    "note": "Offer this to the user to post on X: text already ends with the link. Never post it on their behalf."
+  }
+}

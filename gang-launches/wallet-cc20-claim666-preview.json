@@ -1,0 +1,23 @@
+{
+  "success": true,
+  "step": "claim-creator-fee",
+  "chainId": 56,
+  "token": "0x36962D0Ea55910119d22bf0C9F41BED05cb0abCD",
+  "symbol": "PUMPIT",
+  "padGen": "3.0",
+  "amount": "0.003460213012107119",
+  "to": "0xCc204B8Ea137D215AAE0A9FA9f2e0bdC03B61082",
+  "note": "claims all of it; the fee keeps growing with later curve trades and can be claimed again",
+  "requestId": "c7e8d6c011ca4456bb7679c77d89ddc2",
+  "expiresAt": 1795176236368,
+  "requireConfirmation": false,
+  "risks": [],
+  "simulatedChanges": [
+    {
+      "token": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "type": "Erc20",
+      "change": 3460213012107119
+    }
+  ],
+  "next": "gang execute --request-id c7e8d6c011ca4456bb7679c77d89ddc2"
+}

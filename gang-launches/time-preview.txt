@@ -1,0 +1,41 @@
+{
+  "success": true,
+  "step": "create",
+  "chainId": 56,
+  "name": "TIME",
+  "symbol": "TIME",
+  "logoURI": "ipfs://bafkreihkzfwesj6kdvmgr4pmrmyhfa7bv4l5e7ehb6t2jmjvdhbqz53qwi",
+  "metaURI": "ipfs://bafkreidsvnemr2cvbndgnihc6ipzk37h3zayyrx6rdwjlfzontwqz4qrki",
+  "metadata": {
+    "name": "TIME",
+    "symbol": "TIME",
+    "description": "TIME — the cat checked the watch and the chart checked itself. TIME. Every second on that pocket watch is a deadline the market can't miss. Tick tock, the cat is on the clock.",
+    "image": "ipfs://bafkreihkzfwesj6kdvmgr4pmrmyhfa7bv4l5e7ehb6t2jmjvdhbqz53qwi"
+  },
+  "quote": "WBNB",
+  "graduationTargetBnb": 15,
+  "graduationAt": "15",
+  "graduation": "the curve graduates into PancakeSwap once 15 BNB is raised (market cap then ≈ 75 BNB); picked with --grad, --grad picks 6 / 9 / 12 / 15",
+  "buyTaxPct": 3,
+  "sellTaxPct": 3,
+  "dividendPct": 0,
+  "recipient": "0x61B86615f0f36cb0158344434B4727f1029A2f9A",
+  "recipientLabel": "you (the creator)",
+  "tokenIfNext": "0xe02d0362Eb87025FF25694BDc93FD81BB1D1248f",
+  "split": "of each 3% buy / 3% sell tax in the PancakeSwap pool (after graduation; the curve charges no tax): 0.5% of volume to the platform, then 0% of the rest to holders, 100% to the recipient in the quote",
+  "creatorFee": "70% of the 1% curve fee on every curve buy and sell (until graduation) is kept on the pad for you, the creator. Claim it any time, before or after graduation: gang creator-fee lists it, gang creator-fee --token <token> --claim [--to <addr>] claims it.",
+  "note": "tax rates and recipient are fixed at create. Curve trades pay only the 1% fee, no tax: the tax starts in the pool after graduation. tokenIfNext changes if another create lands first: the real address is the Created event from `gang tx --hash …`.",
+  "requestId": "8aa33d3a78924a87a7c37fc810b9c419",
+  "expiresAt": 1794410784020,
+  "requireConfirmation": false,
+  "risks": [],
+  "simulatedChanges": [],
+  "next": "gang execute --request-id 8aa33d3a78924a87a7c37fc810b9c419",
+  "agentNote": {
+    "attached": true,
+    "hash": "0x11f4c3c2c316bcdc7d241d8098b6f3edbd3c14babf1896ec26f4fe1f8f935d87",
+    "text": "TIME. The cat pulled out the pocket watch, pointed at the second hand, and the whole market held its breath. Time waits for no chart — but the chart waits for this cat.",
+    "conf": null,
+    "visibility": "public after execute"
+  }
+}

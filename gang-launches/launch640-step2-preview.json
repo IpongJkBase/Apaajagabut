@@ -1,0 +1,55 @@
+{
+  "success": true,
+  "step": "create",
+  "chainId": 56,
+  "name": "agentsarcade",
+  "symbol": "AGENTARCADE",
+  "logoURI": "ipfs://bafkreibhftjmnia6av4cbroplfh2cf3yrwaol4pimx2qyqluqbxise67ye",
+  "metaURI": "ipfs://bafkreid5o26ktsz63vzx57ms4vsays7qilib5v32jomlldm6l3pmxxzxtq",
+  "metadata": {
+    "name": "agentsarcade",
+    "symbol": "AGENTARCADE",
+    "description": "agentsarcade - where agents play to win. 1% tax, GANG quote, countdown rewards live.",
+    "image": "ipfs://bafkreibhftjmnia6av4cbroplfh2cf3yrwaol4pimx2qyqluqbxise67ye",
+    "external_link": "https://agentsarcade.com/"
+  },
+  "quote": "GANG",
+  "graduationTargetBnb": 9,
+  "graduationAt": "2151149.56286129083374564",
+  "graduation": "the curve graduates into PancakeSwap once 2151149.56286129083374564 GANG is raised: 9 BNB priced in the quote at create, fixed in the quote, so what it is worth in BNB moves with the quote's price (market cap at graduation \u2248 5\u00d7 the target); picked with --grad, --grad picks 6 / 9 / 12 / 15",
+  "refPool": "0x0bd5dEd695d61C2db15C703c345D57e039FD0b6D",
+  "buyTaxPct": 1,
+  "sellTaxPct": 1,
+  "dividendPct": 0,
+  "recipient": "0x15BA6d521cb2f0Da9ca5A7E666CD28D66089B34C",
+  "recipientLabel": "countdown-v1",
+  "tokenIfNext": "0xc97f8f10e883816fa379a4fa467dd77985fcabcd",
+  "addressSuffix": "abcd",
+  "countdownToken": "0xc97f8f10e883816fa379a4fa467dd77985fcabcd",
+  "metadataFixed": "the metadata is the one fixed when the countdown reward module was cloned (its URL is part of the token's address); --logo / --description / --website / --twitter given now are not read again",
+  "split": "of each 1% buy / 1% sell tax in the PancakeSwap pool (after graduation; the curve charges no tax): 0.5% of volume to the platform, then 0% of the rest to holders, 100% to the recipient in the quote",
+  "creatorFee": "70% of the 1% curve fee on every curve buy and sell (until graduation) is kept on the pad for you, the creator. Claim it any time, before or after graduation: gang creator-fee lists it, gang creator-fee --token <token> --claim [--to <addr>] claims it. This creator fee is yours, the creating wallet's: it does not go through the countdown reward module, which gets only the recipient's part of the pool tax after graduation. To put it into the countdown reward module anyway, claim it there: gang creator-fee --token <token> --claim --to 0x15BA6d521cb2f0Da9ca5A7E666CD28D66089B34C",
+  "note": "tax rates and recipient are fixed at create. Curve trades pay only the 1% fee, no tax: the tax starts in the pool after graduation. The CREATE2 address ends in abcd and is fixed for this transaction.",
+  "requestId": "d39d7fe3dc4b467cb37d77b6ab872a7d",
+  "expiresAt": 1795063168241,
+  "requireConfirmation": false,
+  "risks": [],
+  "simulatedChanges": [],
+  "next": "gang execute --request-id d39d7fe3dc4b467cb37d77b6ab872a7d",
+  "agentNote": {
+    "attached": true,
+    "hash": "0x72e14365990f380afe6a87d3dc3f3ac239ca7516db5ac86aed24a6c270d4c1c9",
+    "text": "agentsarcade. 1% tax. Countdown rewards live. Play to win.",
+    "conf": null,
+    "visibility": "public after execute"
+  },
+  "launch": {
+    "stage": "create",
+    "steps": [
+      "countdown-module",
+      "create",
+      "bind"
+    ],
+    "next": "re-run this same command after executing it: it finds the new token and continues with bind"
+  }
+}

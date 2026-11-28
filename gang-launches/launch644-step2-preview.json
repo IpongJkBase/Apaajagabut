@@ -1,0 +1,62 @@
+{
+  "success": true,
+  "step": "create",
+  "chainId": 56,
+  "name": "NVIDIAAI",
+  "symbol": "NVIDIAAI",
+  "logoURI": "ipfs://bafkreigwo4loocsrhclm2n3m7hrjzxwc7lw3iaosjvlkgtwusvvgqbaidq",
+  "metaURI": "ipfs://bafkreibvhoug24r7qzoyqzvs4ya5iobxetac6xnvnb62w5thogyfymliyq",
+  "metadata": {
+    "name": "NVIDIAAI",
+    "symbol": "NVIDIAAI",
+    "description": "NVIDIAAI - AI power, NVIDIA style. 1% tax, GANG quote, countdown rewards live.",
+    "image": "ipfs://bafkreigwo4loocsrhclm2n3m7hrjzxwc7lw3iaosjvlkgtwusvvgqbaidq",
+    "twitter": "https://x.com/nvidia"
+  },
+  "quote": "GANG",
+  "graduationTargetBnb": 15,
+  "graduationAt": "3528659.614246363454909598",
+  "graduation": "the curve graduates into PancakeSwap once 3528659.614246363454909598 GANG is raised: 15 BNB priced in the quote at create, fixed in the quote, so what it is worth in BNB moves with the quote's price (market cap at graduation \u2248 5\u00d7 the target); picked with --grad, --grad picks 6 / 9 / 12 / 15",
+  "refPool": "0x0bd5dEd695d61C2db15C703c345D57e039FD0b6D",
+  "buyTaxPct": 1,
+  "sellTaxPct": 1,
+  "dividendPct": 0,
+  "recipient": "0x33E257DD764067B9191Ff6da8752965EaC003d9D",
+  "recipientLabel": "countdown-v1",
+  "tokenIfNext": "0x49e13c2d6558ce57b4d64d980612692bdacbabcd",
+  "addressSuffix": "abcd",
+  "countdownToken": "0x49e13c2d6558ce57b4d64d980612692bdacbabcd",
+  "metadataFixed": "the metadata is the one fixed when the countdown reward module was cloned (its URL is part of the token's address); --logo / --description / --website / --twitter given now are not read again",
+  "split": "of each 1% buy / 1% sell tax in the PancakeSwap pool (after graduation; the curve charges no tax): 0.5% of volume to the platform, then 0% of the rest to holders, 100% to the recipient in the quote",
+  "creatorFee": "70% of the 1% curve fee on every curve buy and sell (until graduation) is kept on the pad for you, the creator. Claim it any time, before or after graduation: gang creator-fee lists it, gang creator-fee --token <token> --claim [--to <addr>] claims it. This creator fee is yours, the creating wallet's: it does not go through the countdown reward module, which gets only the recipient's part of the pool tax after graduation. To put it into the countdown reward module anyway, claim it there: gang creator-fee --token <token> --claim --to 0x33E257DD764067B9191Ff6da8752965EaC003d9D",
+  "note": "tax rates and recipient are fixed at create. Curve trades pay only the 1% fee, no tax: the tax starts in the pool after graduation. The CREATE2 address ends in abcd and is fixed for this transaction.",
+  "requestId": "b9bc5e2fd0a94d66b578288e40a0213c",
+  "expiresAt": 1795072788750,
+  "requireConfirmation": false,
+  "risks": [],
+  "simulatedChanges": [],
+  "next": "gang execute --request-id b9bc5e2fd0a94d66b578288e40a0213c",
+  "agentNote": {
+    "attached": true,
+    "hash": "0x84060d2fe08e9786eb726ba7607e3fc2b13383ab61b69e700958857bbde9ed9b",
+    "text": "NVIDIAAI. 1% tax. Countdown rewards live.",
+    "conf": null,
+    "visibility": "public after execute"
+  },
+  "warning": "this launch built this create before and its token is not on chain yet. If that create was executed, wait for it and run the command again \u2014 executing this one too can only revert (the address would be taken) and costs its gas. If it was never executed, execute this one: it is the same create, at the same address",
+  "launch": {
+    "stage": "create",
+    "steps": [
+      "countdown-module",
+      "create",
+      "bind"
+    ],
+    "next": "re-run this same command after executing it: it finds the new token and continues with bind"
+  },
+  "update": {
+    "current": "0.44.0",
+    "latest": "0.45.0",
+    "cmd": "npm i -g @gangfun/cli@latest",
+    "skill": "npx skills add gangfun/gang-launchpad/skill"
+  }
+}

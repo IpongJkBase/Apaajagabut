@@ -1,0 +1,45 @@
+import json, time
+from web3 import Web3
+from web3.middleware import ExtraDataToPOAMiddleware
+
+w3 = Web3(Web3.HTTPProvider("https://bsc-rpc.publicnode.com", request_kwargs={'timeout': 30}))
+w3.middleware_onion.inject(ExtraDataToPOAMiddleware, layer=0)
+tx_hash = "0x0026a64ff4d18b5e4d493ffb0865726be62556f81a80e381b274541ec43c3abe"
+
+rcpt = None
+for _ in range(40):
+    try:
+        rcpt = w3.eth.get_transaction_receipt(tx_hash)
+        if rcpt is not None:
+            break
+    except Exception:
+        pass
+    time.sleep(2)
+print("receipt:", rcpt is not None, "status:", rcpt.status if rcpt else None, "block:", rcpt.blockNumber if rcpt else None, "gas:", rcpt.gasUsed if rcpt else None)
+tx = w3.eth.get_transaction(tx_hash)
+print("gasPrice_gwei:", tx.gasPrice / 1e9)
+
+topic0 = "92cbbe3df7bc99e8bc37c3efdb3dc96270157e1b4e9cdda9fb2380a2e215d53d"
+created = None
+for log in rcpt.logs:
+    if log.topics and log.topics[0].hex() == topic0:
+        created = "0x" + log.topics[1].hex()[-40:]
+        break
+print("created_eq_clone:", created is not None and created.lower() == "0xb9318292f045fa03ebefccefef9c78a0d12eabcd")
+
+erc20_abi = [
+  {"constant":True,"inputs":[],"name":"name","outputs":[{"name":"","type":"string"}],"type":"function"},
+  {"constant":True,"inputs":[],"name":"symbol","outputs":[{"name":"","type":"string"}],"type":"function"},
+]
+tok = w3.eth.contract(address=Web3.to_checksum_address(created), abi=erc20_abi)
+print("name:", tok.functions.name().call())
+print("symbol:", tok.functions.symbol().call())
+print("name_ok:", tok.functions.name().call() == "capyagent")
+print("symbol_ok:", tok.functions.symbol().call() == "CAPY")
+
+bal = w3.eth.get_balance("0x3B8E7724cC3a02Ab946c90A2078C2f0248aee9bB")
+print("wallet_bnb_wei:", bal)
+
+with open("batch649-verified.json","w") as f:
+    json.dump({"tx": tx_hash, "block": rcpt.blockNumber, "gasUsed": rcpt.gasUsed, "gasPriceWei": tx.gasPrice,
+               "token": created, "walletBnbWei": bal}, f, indent=2)

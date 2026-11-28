@@ -1,0 +1,82 @@
+{
+  "success": true,
+  "chainId": 56,
+  "creator": "0xd8A0D2a454ab645Eb83D46089c223855Aa6E0794",
+  "tokens": [
+    {
+      "token": "0x5d600a9610F7b096E82e415B1f838eF81a39Abcd",
+      "symbol": "420",
+      "quote": "0x0c6302401aa5325C2E36F170f52C00B1d220B405",
+      "quoteSymbol": "GANG",
+      "graduated": false,
+      "padGen": "3.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0xD686476eaA36471F3c11Bea40909EBb31625aBCD",
+      "symbol": "PEPE420",
+      "quote": "0x0c6302401aa5325C2E36F170f52C00B1d220B405",
+      "quoteSymbol": "GANG",
+      "graduated": false,
+      "padGen": "3.0",
+      "claimable": "91.472700691373016078",
+      "claimableRaw": "91472700691373016078"
+    },
+    {
+      "token": "0x59a4907369208cdA384da8d4616f7E3E8A4BABCd",
+      "symbol": "RAREPEPE",
+      "quote": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "quoteSymbol": "WBNB",
+      "graduated": false,
+      "padGen": "3.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0x7389c0A19c2145437D780414d1F557C475aDABCD",
+      "symbol": "PEPE420",
+      "quote": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "quoteSymbol": "WBNB",
+      "graduated": false,
+      "padGen": "3.0",
+      "claimable": "0.005773051574286322",
+      "claimableRaw": "5773051574286322"
+    }
+  ],
+  "totals": [
+    {
+      "quote": "GANG",
+      "claimable": "91.472700691373016078"
+    },
+    {
+      "quote": "WBNB",
+      "claimable": "0.005773051574286322"
+    }
+  ],
+  "scanned": [
+    {
+      "padGen": "3.0",
+      "pad": "0x2bEbED4be8c8F46C17776C71D7a6A45dbC5CAB29",
+      "tokens": 889,
+      "read": 889
+    },
+    {
+      "padGen": "2.0",
+      "pad": "0x770331a9accdb53ACb4a45B6c5B7D151fADCe557",
+      "tokens": 597,
+      "read": 597
+    },
+    {
+      "padGen": "2.0-vault",
+      "pad": "0xE90851A90C6278E3d6e4C24320101f8B13D90A11",
+      "tokens": 1,
+      "read": 1
+    }
+  ],
+  "note": "GangLaunchpad 2.0 and 3.0 keep 70% of the 1% curve fee of each curve buy and sell for the token's creator, less the share of any promoter the creator set (gang create --promote); 1.0 tokens and 打新 sales have none",
+  "next": [
+    "gang creator-fee --token 0xD686476eaA36471F3c11Bea40909EBb31625aBCD --claim",
+    "gang creator-fee --token 0x7389c0A19c2145437D780414d1F557C475aDABCD --claim"
+  ]
+}

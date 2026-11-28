@@ -1,0 +1,41 @@
+{
+  "success": true,
+  "step": "create",
+  "chainId": 56,
+  "name": "NiHao",
+  "symbol": "NIHAO",
+  "logoURI": "ipfs://bafkreigjlylitnur2umdfeueyckwkflke3rambzfwrkkl7doh6orzyln7m",
+  "metaURI": "ipfs://bafkreige5gh2gwud6vkasrwikfcb4tajgt4c6o6ki7dvpwfezakecejimy",
+  "metadata": {
+    "name": "NiHao",
+    "symbol": "NIHAO",
+    "description": "NiHao — the cat is back on the Great Wall, straw hat on, hello ready. Fourth time saying it, and it still lands the same. Ní Hào. The wall hasn't moved, the cat hasn't hurried, and the greeting still works.",
+    "image": "ipfs://bafkreigjlylitnur2umdfeueyckwkflke3rambzfwrkkl7doh6orzyln7m"
+  },
+  "quote": "WBNB",
+  "graduationTargetBnb": 15,
+  "graduationAt": "15",
+  "graduation": "the curve graduates into PancakeSwap once 15 BNB is raised (market cap then ≈ 75 BNB); picked with --grad, --grad picks 6 / 9 / 12 / 15",
+  "buyTaxPct": 3,
+  "sellTaxPct": 3,
+  "dividendPct": 0,
+  "recipient": "0x61B86615f0f36cb0158344434B4727f1029A2f9A",
+  "recipientLabel": "you (the creator)",
+  "tokenIfNext": "0xd07f875Dc2456128d3F058caeb81942cd380861D",
+  "split": "of each 3% buy / 3% sell tax in the PancakeSwap pool (after graduation; the curve charges no tax): 0.5% of volume to the platform, then 0% of the rest to holders, 100% to the recipient in the quote",
+  "creatorFee": "70% of the 1% curve fee on every curve buy and sell (until graduation) is kept on the pad for you, the creator. Claim it any time, before or after graduation: gang creator-fee lists it, gang creator-fee --token <token> --claim [--to <addr>] claims it.",
+  "note": "tax rates and recipient are fixed at create. Curve trades pay only the 1% fee, no tax: the tax starts in the pool after graduation. tokenIfNext changes if another create lands first: the real address is the Created event from `gang tx --hash …`.",
+  "requestId": "c779acc05d16430cbbe8c21aa5537f3f",
+  "expiresAt": 1794410215210,
+  "requireConfirmation": false,
+  "risks": [],
+  "simulatedChanges": [],
+  "next": "gang execute --request-id c779acc05d16430cbbe8c21aa5537f3f",
+  "agentNote": {
+    "attached": true,
+    "hash": "0x59db82ec7936fbe0a2a24992352bcbfa6f0d3aa74b765eb4315b88d57863a76b",
+    "text": "Ní Hào, again — louder this time. The cat climbed the wall a fourth time because the first three hellos weren't enough. Same hat, same wall, same greeting, bigger graduation.",
+    "conf": null,
+    "visibility": "public after execute"
+  }
+}

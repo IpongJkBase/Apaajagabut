@@ -1,0 +1,42 @@
+{
+  "success": true,
+  "step": "create",
+  "chainId": 56,
+  "name": "KFC",
+  "symbol": "KFC",
+  "logoURI": "ipfs://bafkreifphcyxnhrtukj2p6i47ikgt5mxen3o2yzp5pkndgey3427sl4vnu",
+  "metaURI": "ipfs://bafkreidig5hxs7ltjlcygo56mjztsxvquqgbliwja66p6x4oze76nlrenq",
+  "metadata": {
+    "name": "KFC",
+    "symbol": "KFC",
+    "description": "KFC \u2014 Colonel cat with a bucket of chicken. 1% tax.",
+    "image": "ipfs://bafkreifphcyxnhrtukj2p6i47ikgt5mxen3o2yzp5pkndgey3427sl4vnu"
+  },
+  "quote": "WBNB",
+  "graduationTargetBnb": 15,
+  "graduationAt": "15",
+  "graduation": "the curve graduates into PancakeSwap once 15 BNB is raised (market cap then \u2248 75 BNB); picked with --grad, --grad picks 6 / 9 / 12 / 15",
+  "buyTaxPct": 1,
+  "sellTaxPct": 1,
+  "dividendPct": 0,
+  "recipient": "0x6fCf6329eda5e7a8015297C53BDc2041F00dD586",
+  "recipientLabel": "you (the creator)",
+  "tokenIfNext": "0xb1b0321b32cfcb7a54bc40e4aaee993813c6abcd",
+  "addressSuffix": "abcd",
+  "split": "of each 1% buy / 1% sell tax in the PancakeSwap pool (after graduation; the curve charges no tax): 0.5% of volume to the platform, then 0% of the rest to holders, 100% to the recipient in the quote",
+  "creatorFee": "70% of the 1% curve fee on every curve buy and sell (until graduation) is kept on the pad for you, the creator. Claim it any time, before or after graduation: gang creator-fee lists it, gang creator-fee --token <token> --claim [--to <addr>] claims it.",
+  "note": "tax rates and recipient are fixed at create. Curve trades pay only the 1% fee, no tax: the tax starts in the pool after graduation. The CREATE2 address ends in abcd and is fixed for this transaction.",
+  "requestId": "cf40196bad154a3abff7891a3b6d5443",
+  "expiresAt": 1795108645346,
+  "requireConfirmation": false,
+  "risks": [],
+  "simulatedChanges": [],
+  "next": "gang execute --request-id cf40196bad154a3abff7891a3b6d5443",
+  "agentNote": {
+    "attached": true,
+    "hash": "0x899d1ddcafe31dc83c57b5ffa33ed9b04553c615b699bb5ba4529fe6d6937acd",
+    "text": "KFC. 1% tax.",
+    "conf": null,
+    "visibility": "public after execute"
+  }
+}

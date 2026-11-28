@@ -1,0 +1,42 @@
+{
+  "success": true,
+  "step": "create",
+  "chainId": 56,
+  "name": "Wall street pepe",
+  "symbol": "WAPE",
+  "logoURI": "ipfs://bafkreic3q5nwzu3qkntauhvqlffq5xatrj3jna5hoqi5mrja6lm7b3gola",
+  "metaURI": "ipfs://bafkreigqmbvrsl2rlnbm45hc4sgz2vlclq2ogrqa6d4ucbsszscnltikbq",
+  "metadata": {
+    "name": "Wall street pepe",
+    "symbol": "WAPE",
+    "description": "Wall street pepe \u2014 the frog in the suit, calling the shots from the trading floor. 1% tax, BNB quote.",
+    "image": "ipfs://bafkreic3q5nwzu3qkntauhvqlffq5xatrj3jna5hoqi5mrja6lm7b3gola"
+  },
+  "quote": "WBNB",
+  "graduationTargetBnb": 15,
+  "graduationAt": "15",
+  "graduation": "the curve graduates into PancakeSwap once 15 BNB is raised (market cap then \u2248 75 BNB); picked with --grad, --grad picks 6 / 9 / 12 / 15",
+  "buyTaxPct": 1,
+  "sellTaxPct": 1,
+  "dividendPct": 0,
+  "recipient": "0x9aC82C86f96207B9C38e4d8Bca19B3212c360B39",
+  "recipientLabel": "you (the creator)",
+  "tokenIfNext": "0x2a9344f637dfdd9613f6a8f6c41936d1ae00abcd",
+  "addressSuffix": "abcd",
+  "split": "of each 1% buy / 1% sell tax in the PancakeSwap pool (after graduation; the curve charges no tax): 0.5% of volume to the platform, then 0% of the rest to holders, 100% to the recipient in the quote",
+  "creatorFee": "70% of the 1% curve fee on every curve buy and sell (until graduation) is kept on the pad for you, the creator. Claim it any time, before or after graduation: gang creator-fee lists it, gang creator-fee --token <token> --claim [--to <addr>] claims it.",
+  "note": "tax rates and recipient are fixed at create. Curve trades pay only the 1% fee, no tax: the tax starts in the pool after graduation. The CREATE2 address ends in abcd and is fixed for this transaction.",
+  "requestId": "91ab112ac5c24c51a69fa770d03d96ff",
+  "expiresAt": 1795160748430,
+  "requireConfirmation": false,
+  "risks": [],
+  "simulatedChanges": [],
+  "next": "gang execute --request-id 91ab112ac5c24c51a69fa770d03d96ff",
+  "agentNote": {
+    "attached": true,
+    "hash": "0x5f2988911c2a2f63fac35c1c9c8683a486145e07ebeafd0aa8a7f7de5663d231",
+    "text": "Wall street pepe. 1% tax. The market never sleeps.",
+    "conf": null,
+    "visibility": "public after execute"
+  }
+}

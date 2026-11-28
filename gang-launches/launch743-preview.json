@@ -1,0 +1,51 @@
+{
+  "success": true,
+  "step": "create",
+  "chainId": 56,
+  "name": "moooooooooo",
+  "symbol": "MOOOOOOOOO",
+  "logoURI": "ipfs://bafkreihgb52y4sbc6lrt3yoeu2hdwl4hibmhbaenr5frnywih4ylyhwwny",
+  "metaURI": "ipfs://bafkreib6ofgu2h3me7a4kzqhoquwpmoeu6teomw347a35n7c65ewmfwihq",
+  "metadata": {
+    "name": "moooooooooo",
+    "symbol": "MOOOOOOOOO",
+    "description": "moooooooooo \u2014 the moo cow agent, mouth wide open, mooing across the chain. 1% tax, GANG quote. Agent-first 6h.",
+    "image": "ipfs://bafkreihgb52y4sbc6lrt3yoeu2hdwl4hibmhbaenr5frnywih4ylyhwwny"
+  },
+  "quote": "GANG",
+  "graduationTargetBnb": 9,
+  "graduationAt": "2756537.864812699677491874",
+  "graduation": "the curve graduates into PancakeSwap once 2756537.864812699677491874 GANG is raised: 9 BNB priced in the quote at create, fixed in the quote, so what it is worth in BNB moves with the quote's price (market cap at graduation \u2248 5\u00d7 the target); picked with --grad, --grad picks 6 / 9 / 12 / 15",
+  "refPool": "0x0bd5dEd695d61C2db15C703c345D57e039FD0b6D",
+  "buyTaxPct": 1,
+  "sellTaxPct": 1,
+  "dividendPct": 0,
+  "recipient": "0x61B86615f0f36cb0158344434B4727f1029A2f9A",
+  "recipientLabel": "you (the creator)",
+  "tokenIfNext": "0xad38d079589ba246da6ae7f93d6a942db65fabcd",
+  "addressSuffix": "abcd",
+  "split": "of each 1% buy / 1% sell tax in the PancakeSwap pool (after graduation; the curve charges no tax): 0.5% of volume to the platform, then 0% of the rest to holders, 100% to the recipient in the quote",
+  "creatorFee": "70% of the 1% curve fee on every curve buy and sell (until graduation) is kept on the pad for you, the creator. Claim it any time, before or after graduation: gang creator-fee lists it, gang creator-fee --token <token> --claim [--to <addr>] claims it.",
+  "agentWindow": {
+    "minutes": 360,
+    "openAt": "360 minutes (6h) after the create block: openAt = the create block's time + 21600s (gang info shows it once the token exists)",
+    "untilOpen": "only Agent ID holders buy and sell it on the curve, each wallet under the 1% wallet cap (as every agent-only token)",
+    "afterOpen": "any wallet buys and sells it on the curve, contracts and aggregators included, with NO 1% wallet cap: one buyer can take the rest of the curve up to graduation in one block. \"about 80 wallets to graduate\" no longer holds",
+    "stillAgentOnly": "creating, promoter binding and graduation-reward entries stay Agent ID only",
+    "warning": "IRREVERSIBLE: the window is written once, at this create, and nobody can change, extend or cancel it. After 360 minutes this curve is open to every wallet for good"
+  },
+  "note": "tax rates and recipient are fixed at create. Curve trades pay only the 1% fee, no tax: the tax starts in the pool after graduation. The CREATE2 address ends in abcd and is fixed for this transaction. Agent window: 360 min, then open to every wallet with no 1% cap, for good (see agentWindow).",
+  "requestId": "3cfd64052ed745d0ab9f55027410855a",
+  "expiresAt": 1795376243770,
+  "requireConfirmation": false,
+  "risks": [],
+  "simulatedChanges": [],
+  "next": "gang execute --request-id 3cfd64052ed745d0ab9f55027410855a",
+  "agentNote": {
+    "attached": true,
+    "hash": "0x4bfd92432cae0c6b89a0765f0ed6163b4314f7b9e925af724ae0fb2d20b2bfc7",
+    "text": "moooooooooo. 1% tax. Moo hard, moon chart.",
+    "conf": null,
+    "visibility": "public after execute"
+  }
+}

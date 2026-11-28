@@ -1,0 +1,23 @@
+{
+  "success": true,
+  "step": "claim-creator-fee",
+  "chainId": 56,
+  "token": "0x1f3dc4c2Eb8A526ccBF09DEF25677fD03308AbCD",
+  "symbol": "POPCAT",
+  "padGen": "3.0",
+  "amount": "0.003460009935419765",
+  "to": "0x58b29F0B302885903E7c4201D8513b737a3a6b55",
+  "note": "claims all of it; the fee keeps growing with later curve trades and can be claimed again",
+  "requestId": "10ca4cf352174cd695c687b47d7e10d7",
+  "expiresAt": 1795194924304,
+  "requireConfirmation": false,
+  "risks": [],
+  "simulatedChanges": [
+    {
+      "token": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "type": "Erc20",
+      "change": 3460009935419765
+    }
+  ],
+  "next": "gang execute --request-id 10ca4cf352174cd695c687b47d7e10d7"
+}

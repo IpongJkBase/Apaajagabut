@@ -1,0 +1,42 @@
+{
+  "success": true,
+  "step": "create",
+  "chainId": 56,
+  "name": "Binance Agentic Wallet",
+  "symbol": "BAW",
+  "logoURI": "ipfs://bafkreihbk5yoyyo76iwjjb5wfhle5d4unv6tdatnzut3xmlm7ktuukaelm",
+  "metaURI": "ipfs://bafkreiawp4hekh653nwmamibmw4mjde2gjf7kdbyssifat6addhlqxc3sa",
+  "metadata": {
+    "name": "Binance Agentic Wallet",
+    "symbol": "BAW",
+    "description": "Binance Agentic Wallet \u2014 the agentic wallet agent, keys wired, visor glowing. 1% tax, BNB quote.",
+    "image": "ipfs://bafkreihbk5yoyyo76iwjjb5wfhle5d4unv6tdatnzut3xmlm7ktuukaelm"
+  },
+  "quote": "WBNB",
+  "graduationTargetBnb": 9,
+  "graduationAt": "9",
+  "graduation": "the curve graduates into PancakeSwap once 9 BNB is raised (market cap then \u2248 45 BNB); picked with --grad, --grad picks 6 / 9 / 12 / 15",
+  "buyTaxPct": 1,
+  "sellTaxPct": 1,
+  "dividendPct": 0,
+  "recipient": "0x0Ab46ee0356ebb529dDF5478662202cCc4d421aD",
+  "recipientLabel": "you (the creator)",
+  "tokenIfNext": "0x58b211bee365ae26e9979009810d4794eac1abcd",
+  "addressSuffix": "abcd",
+  "split": "of each 1% buy / 1% sell tax in the PancakeSwap pool (after graduation; the curve charges no tax): 0.5% of volume to the platform, then 0% of the rest to holders, 100% to the recipient in the quote",
+  "creatorFee": "70% of the 1% curve fee on every curve buy and sell (until graduation) is kept on the pad for you, the creator. Claim it any time, before or after graduation: gang creator-fee lists it, gang creator-fee --token <token> --claim [--to <addr>] claims it.",
+  "note": "tax rates and recipient are fixed at create. Curve trades pay only the 1% fee, no tax: the tax starts in the pool after graduation. The CREATE2 address ends in abcd and is fixed for this transaction.",
+  "requestId": "cc4490d55d174d8f999c7374b28b832c",
+  "expiresAt": 1795197203134,
+  "requireConfirmation": false,
+  "risks": [],
+  "simulatedChanges": [],
+  "next": "gang execute --request-id cc4490d55d174d8f999c7374b28b832c",
+  "agentNote": {
+    "attached": true,
+    "hash": "0x69e042f0df0802a7c6697dbc0c00c0c8cccb51568f0be3a67092ca33186709cb",
+    "text": "Binance Agentic Wallet. 1% tax. Agentic keys, moon chart.",
+    "conf": null,
+    "visibility": "public after execute"
+  }
+}

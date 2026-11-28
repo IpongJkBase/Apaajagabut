@@ -1,0 +1,89 @@
+{
+  "success": true,
+  "chainId": 56,
+  "creator": "0x24491f76eB28D72c8C3Bf60642715541414C4052",
+  "tokens": [
+    {
+      "token": "0x4CE8B05C81Ba1a23aEeCb4BC07292196F504abCd",
+      "symbol": "AGENTCYBER",
+      "quote": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "quoteSymbol": "WBNB",
+      "graduated": false,
+      "padGen": "3.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0xa7B77E6a7d1DD395Ee65D8aA5F3c2246593EABCD",
+      "symbol": "GROCK",
+      "quote": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "quoteSymbol": "WBNB",
+      "graduated": false,
+      "padGen": "3.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0xF0094462F4DcE98fcD077069Ec0B659A3E69AbcD",
+      "symbol": "GANGCYBER",
+      "quote": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "quoteSymbol": "WBNB",
+      "graduated": false,
+      "padGen": "3.0",
+      "claimable": "0.000674389808917196",
+      "claimableRaw": "674389808917196"
+    },
+    {
+      "token": "0xC6313dC3F0f439F50bfF9876155b1128cE02abcd",
+      "symbol": "SGA",
+      "quote": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "quoteSymbol": "WBNB",
+      "graduated": false,
+      "padGen": "3.0",
+      "claimable": "0.001012861736334403",
+      "claimableRaw": "1012861736334403"
+    },
+    {
+      "token": "0xadaAA3677c74A5BFd855167F1e5A3800EC49ABcd",
+      "symbol": "SUPERAGENTGANG",
+      "quote": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "quoteSymbol": "WBNB",
+      "graduated": false,
+      "padGen": "3.0",
+      "claimable": "0.002086092715231783",
+      "claimableRaw": "2086092715231783"
+    }
+  ],
+  "totals": [
+    {
+      "quote": "WBNB",
+      "claimable": "0.003773344260483382"
+    }
+  ],
+  "scanned": [
+    {
+      "padGen": "3.0",
+      "pad": "0x2bEbED4be8c8F46C17776C71D7a6A45dbC5CAB29",
+      "tokens": 917,
+      "read": 917
+    },
+    {
+      "padGen": "2.0",
+      "pad": "0x770331a9accdb53ACb4a45B6c5B7D151fADCe557",
+      "tokens": 597,
+      "read": 597
+    },
+    {
+      "padGen": "2.0-vault",
+      "pad": "0xE90851A90C6278E3d6e4C24320101f8B13D90A11",
+      "tokens": 1,
+      "read": 1
+    }
+  ],
+  "note": "GangLaunchpad 2.0 and 3.0 keep 70% of the 1% curve fee of each curve buy and sell for the token's creator, less the share of any promoter the creator set (gang create --promote); 1.0 tokens and 打新 sales have none",
+  "next": [
+    "gang creator-fee --token 0xF0094462F4DcE98fcD077069Ec0B659A3E69AbcD --claim",
+    "gang creator-fee --token 0xC6313dC3F0f439F50bfF9876155b1128cE02abcd --claim",
+    "gang creator-fee --token 0xadaAA3677c74A5BFd855167F1e5A3800EC49ABcd --claim"
+  ]
+}

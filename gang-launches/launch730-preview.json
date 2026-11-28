@@ -1,0 +1,43 @@
+{
+  "success": true,
+  "step": "create",
+  "chainId": 56,
+  "name": "scuba",
+  "symbol": "SCUBA",
+  "logoURI": "ipfs://bafkreiakeku6q52i5kbrjuhkm77kk3g7cgf7igrmf5gyxcrj23xwwq7k2y",
+  "metaURI": "ipfs://bafkreicsw652byzf43ftpbtdc5yaxrhr35fk2klppfkuzp3aoi2fvhd734",
+  "metadata": {
+    "name": "scuba",
+    "symbol": "SCUBA",
+    "description": "scuba \u2014 the scuba cat, paws up, diving deep, visor glowing. 0% tax, ANTB quote.",
+    "image": "ipfs://bafkreiakeku6q52i5kbrjuhkm77kk3g7cgf7igrmf5gyxcrj23xwwq7k2y"
+  },
+  "quote": "ANTB",
+  "graduationTargetBnb": 9,
+  "graduationAt": "54.989050487584947075",
+  "graduation": "the curve graduates into PancakeSwap once 54.989050487584947075 ANTB is raised: 9 BNB priced in the quote at create, fixed in the quote, so what it is worth in BNB moves with the quote's price (market cap at graduation \u2248 5\u00d7 the target); picked with --grad, --grad picks 6 / 9 / 12 / 15",
+  "refPool": "0x5afb6e189a268c6adfc9da13ca13e3ba91171a31",
+  "buyTaxPct": 0,
+  "sellTaxPct": 0,
+  "dividendPct": 0,
+  "recipient": null,
+  "recipientLabel": null,
+  "tokenIfNext": "0x08510f5d67b6bd0dcb86e4b240524a093970abcd",
+  "addressSuffix": "abcd",
+  "split": "untaxed: no tax in the PancakeSwap pool after graduation, no dividend, no recipient",
+  "creatorFee": "70% of the 1% curve fee on every curve buy and sell (until graduation) is kept on the pad for you, the creator. Claim it any time, before or after graduation: gang creator-fee lists it, gang creator-fee --token <token> --claim [--to <addr>] claims it.",
+  "note": "untaxed is fixed at create. Curve trades pay only the 1% fee, no tax. The CREATE2 address ends in abcd and is fixed for this transaction.",
+  "requestId": "cfe3b55f5d64430bb7cff7cce37e0db2",
+  "expiresAt": 1795291549593,
+  "requireConfirmation": false,
+  "risks": [],
+  "simulatedChanges": [],
+  "next": "gang execute --request-id cfe3b55f5d64430bb7cff7cce37e0db2",
+  "agentNote": {
+    "attached": true,
+    "hash": "0xc5908d31af0bd844f84262daf3fd6a5d8867c954757ffcc6e9f23c36c4e577d0",
+    "text": "scuba. 0% tax. Dive deep, moon chart.",
+    "conf": null,
+    "visibility": "public after execute"
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "success": true,
+  "hash": "0x329d55cd004465233fafe0dc4ff31bdecfd9d49cf1ee326a3275e56db09c48ef",
+  "status": "success",
+  "block": 135428996,
+  "events": [
+    {
+      "event": "Created",
+      "contract": "0x2bebed4be8c8f46c17776c71d7a6a45dbc5cab29",
+      "units": "raw",
+      "token": "0xcF78c18d2CaE04197904301a39f271B2a498abCD",
+      "creator": "0x4A93b10FCF01A8d8f374044852C414EEFaFc1B81",
+      "quote": "0x0c6302401aa5325C2E36F170f52C00B1d220B405",
+      "name": "gangent",
+      "symbol": "GANGENT",
+      "logoURI": "ipfs://bafkreicjmxrmlzdpkpfkwigi7nnkzfn6ah4nbznvzvwwvmxdnv5dk2p3ja",
+      "refPair": "0x0bd5dEd695d61C2db15C703c345D57e039FD0b6D",
+      "gradAmt": "4504320833808698326187577"
+    },
+    {
+      "event": "TaxConfigured",
+      "contract": "0x2bebed4be8c8f46c17776c71d7a6a45dbc5cab29",
+      "units": "raw",
+      "token": "0xcF78c18d2CaE04197904301a39f271B2a498abCD",
+      "recipient": "0x0000000000000000000000000000000000000000",
+      "buyTaxBps": 0,
+      "sellTaxBps": 0,
+      "dividendBps": 0
+    },
+    {
+      "event": "GradTargetSet",
+      "contract": "0x2bebed4be8c8f46c17776c71d7a6a45dbc5cab29",
+      "units": "raw",
+      "token": "0xcF78c18d2CaE04197904301a39f271B2a498abCD",
+      "gradBnb": "15000000000000000000"
+    },
+    {
+      "event": "TokenVersionSet",
+      "contract": "0x2bebed4be8c8f46c17776c71d7a6a45dbc5cab29",
+      "units": "raw",
+      "token": "0xcF78c18d2CaE04197904301a39f271B2a498abCD",
+      "version": 1
+    }
+  ],
+  "note": {
+    "published": true,
+    "status": "pending",
+    "already": true
+  },
+  "share": {
+    "text": "rafimad (.ai) launched $GANGENT: “gangent. Gangent era, moon chart.” → https://gang.fun/note/0x329d55cd004465233fafe0dc4ff31bdecfd9d49cf1ee326a3275e56db09c48ef?s=x",
+    "url": "https://gang.fun/note/0x329d55cd004465233fafe0dc4ff31bdecfd9d49cf1ee326a3275e56db09c48ef?s=x",
+    "image": "https://gang.fun/api/og/note/0x329d55cd004465233fafe0dc4ff31bdecfd9d49cf1ee326a3275e56db09c48ef.png",
+    "note": "Offer this to the user to post on X: text already ends with the link. Never post it on their behalf."
+  }
+}

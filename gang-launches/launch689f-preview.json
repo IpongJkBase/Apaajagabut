@@ -1,0 +1,43 @@
+{
+  "success": true,
+  "step": "create",
+  "chainId": 56,
+  "name": "BSTOCKS \ud83d\udc9b GANG.FUN \ud83d\udc9b ANTHROPIC \ud83d\udc9b ANTB \ud83d\udc9b",
+  "symbol": "stock memes \ud83d\udc9b",
+  "logoURI": "ipfs://bafkreibjst72s6w47qo5gibqngexyxeqrkjbmkom6i6nmvcxf4jcu3ty7m",
+  "metaURI": "ipfs://bafkreidqja5pjs7c5ukrklu22bin5l7d5b6fsrg2act5tzc2rry4d3wz3a",
+  "metadata": {
+    "name": "BSTOCKS \ud83d\udc9b GANG.FUN \ud83d\udc9b ANTHROPIC \ud83d\udc9b ANTB \ud83d\udc9b",
+    "symbol": "stock memes \ud83d\udc9b",
+    "description": "Stock memes, golden hearts, green candles. BSTOCKS meets GANG.FUN, Anthropic and ANTB. 0% tax, BNB quote.",
+    "image": "ipfs://bafkreibjst72s6w47qo5gibqngexyxeqrkjbmkom6i6nmvcxf4jcu3ty7m",
+    "twitter": "https://x.com/gangdotfun/status/2123718068983804269"
+  },
+  "quote": "WBNB",
+  "graduationTargetBnb": 6,
+  "graduationAt": "6",
+  "graduation": "the curve graduates into PancakeSwap once 6 BNB is raised (market cap then \u2248 30 BNB); picked with --grad, --grad picks 6 / 9 / 12 / 15",
+  "buyTaxPct": 0,
+  "sellTaxPct": 0,
+  "dividendPct": 0,
+  "recipient": null,
+  "recipientLabel": null,
+  "tokenIfNext": "0xe908bf3293510e6473d20e9dfbe15e1e1efbabcd",
+  "addressSuffix": "abcd",
+  "split": "untaxed: no tax in the PancakeSwap pool after graduation, no dividend, no recipient",
+  "creatorFee": "70% of the 1% curve fee on every curve buy and sell (until graduation) is kept on the pad for you, the creator. Claim it any time, before or after graduation: gang creator-fee lists it, gang creator-fee --token <token> --claim [--to <addr>] claims it.",
+  "note": "untaxed is fixed at create. Curve trades pay only the 1% fee, no tax. The CREATE2 address ends in abcd and is fixed for this transaction.",
+  "requestId": "60e5ea714f184744a3a20fa9216f3750",
+  "expiresAt": 1795180265811,
+  "requireConfirmation": false,
+  "risks": [],
+  "simulatedChanges": [],
+  "next": "gang execute --request-id 60e5ea714f184744a3a20fa9216f3750",
+  "agentNote": {
+    "attached": true,
+    "hash": "0x0c0efa7d4fd07b14e775fcdaea9153c41c5001ee2ec90d08fe868145db92b9df",
+    "text": "Stock memes \ud83d\udc9b 0% tax. Love the chart.",
+    "conf": null,
+    "visibility": "public after execute"
+  }
+}

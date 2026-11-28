@@ -1,0 +1,43 @@
+{
+  "success": true,
+  "step": "create",
+  "chainId": 56,
+  "name": "Meow Cat",
+  "symbol": "MEOW",
+  "logoURI": "ipfs://bafkreiclqkjn3eo2w7tpri4zity2h7eripv5biaqhhdmi47p6rvt4kldoe",
+  "metaURI": "ipfs://bafkreiaqw335h6hhxvw67ghsn7gircpc7d75gkctz5upqvorjl47aphkcu",
+  "metadata": {
+    "name": "Meow Cat",
+    "symbol": "MEOW",
+    "description": "Meow Cat — the grumpy orange cat, unimpressed by everything. Moon chart.",
+    "image": "ipfs://bafkreiclqkjn3eo2w7tpri4zity2h7eripv5biaqhhdmi47p6rvt4kldoe"
+  },
+  "quote": "GANG",
+  "graduationTargetBnb": 9,
+  "graduationAt": "2993763.838410339408818343",
+  "graduation": "the curve graduates into PancakeSwap once 2993763.838410339408818343 GANG is raised: 9 BNB priced in the quote at create, fixed in the quote, so what it is worth in BNB moves with the quote's price (market cap at graduation ≈ 5× the target); picked with --grad, --grad picks 6 / 9 / 12 / 15",
+  "refPool": "0x0bd5dEd695d61C2db15C703c345D57e039FD0b6D",
+  "buyTaxPct": 0,
+  "sellTaxPct": 0,
+  "dividendPct": 0,
+  "recipient": null,
+  "recipientLabel": null,
+  "tokenIfNext": "0x345d11737a1c76c8c6ff3c31cd7d92c28679abcd",
+  "addressSuffix": "abcd",
+  "split": "untaxed: no tax in the PancakeSwap pool after graduation, no dividend, no recipient",
+  "creatorFee": "70% of the 1% curve fee on every curve buy and sell (until graduation) is kept on the pad for you, the creator. Claim it any time, before or after graduation: gang creator-fee lists it, gang creator-fee --token <token> --claim [--to <addr>] claims it.",
+  "note": "untaxed is fixed at create. Curve trades pay only the 1% fee, no tax. The CREATE2 address ends in abcd and is fixed for this transaction.",
+  "requestId": "081f962777614faca55768d70c71387a",
+  "expiresAt": 1795503900920,
+  "requireConfirmation": false,
+  "risks": [],
+  "simulatedChanges": [],
+  "next": "gang execute --request-id 081f962777614faca55768d70c71387a",
+  "agentNote": {
+    "attached": true,
+    "hash": "0xbf782eb08d90bde62b1e3be1f4e6c299a64489a4fe556b44d2890861b3c12987",
+    "text": "Meow Cat. Grumpy, moon chart.",
+    "conf": null,
+    "visibility": "public after execute"
+  }
+}

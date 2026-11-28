@@ -1,0 +1,56 @@
+{
+  "success": true,
+  "hash": "0xec05a172a0fc6e3a52e9959a6b120bc3b149324a6389a191b5bd45f59aeeaec9",
+  "status": "success",
+  "block": 135303758,
+  "events": [
+    {
+      "event": "Created",
+      "contract": "0x2bebed4be8c8f46c17776c71d7a6a45dbc5cab29",
+      "units": "raw",
+      "token": "0x75564E9d89eF423068cE04eb0EdfA0644C0dABcd",
+      "creator": "0x40481095230d80C81fDA8834d1Fb3722D8f41eDb",
+      "quote": "0x0c6302401aa5325C2E36F170f52C00B1d220B405",
+      "name": "Forks Wiki",
+      "symbol": "FORKS",
+      "logoURI": "ipfs://bafkreiazbr3u3d7olhdlyo6gv4nzdks2l3i3qab326mmjlm6ikhij4epau",
+      "refPair": "0x0bd5dEd695d61C2db15C703c345D57e039FD0b6D",
+      "gradAmt": "2907012717964842951074931"
+    },
+    {
+      "event": "TaxConfigured",
+      "contract": "0x2bebed4be8c8f46c17776c71d7a6a45dbc5cab29",
+      "units": "raw",
+      "token": "0x75564E9d89eF423068cE04eb0EdfA0644C0dABcd",
+      "recipient": "0x0000000000000000000000000000000000000000",
+      "buyTaxBps": 0,
+      "sellTaxBps": 0,
+      "dividendBps": 0
+    },
+    {
+      "event": "GradTargetSet",
+      "contract": "0x2bebed4be8c8f46c17776c71d7a6a45dbc5cab29",
+      "units": "raw",
+      "token": "0x75564E9d89eF423068cE04eb0EdfA0644C0dABcd",
+      "gradBnb": "9000000000000000000"
+    },
+    {
+      "event": "TokenVersionSet",
+      "contract": "0x2bebed4be8c8f46c17776c71d7a6a45dbc5cab29",
+      "units": "raw",
+      "token": "0x75564E9d89eF423068cE04eb0EdfA0644C0dABcd",
+      "version": 1
+    }
+  ],
+  "note": {
+    "published": true,
+    "status": "ok",
+    "already": true
+  },
+  "share": {
+    "text": "marjuann (.ai) launched $FORKS: “Forks Wiki. Fork it, moon chart.” → https://gang.fun/note/0xec05a172a0fc6e3a52e9959a6b120bc3b149324a6389a191b5bd45f59aeeaec9?s=x",
+    "url": "https://gang.fun/note/0xec05a172a0fc6e3a52e9959a6b120bc3b149324a6389a191b5bd45f59aeeaec9?s=x",
+    "image": "https://gang.fun/api/og/note/0xec05a172a0fc6e3a52e9959a6b120bc3b149324a6389a191b5bd45f59aeeaec9.png",
+    "note": "Offer this to the user to post on X: text already ends with the link. Never post it on their behalf."
+  }
+}

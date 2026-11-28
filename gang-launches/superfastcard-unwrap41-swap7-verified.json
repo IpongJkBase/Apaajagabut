@@ -1,0 +1,17 @@
+{
+ "unwrapTx": "0xa13a72112736a1d48623ea636adb4ac7fbd2288d3ce82b054dc9b0d38d6b8004",
+ "unwrapStatus": 1,
+ "unwrapBlock": 134290033,
+ "unwrapGas": 30416,
+ "unwrapGasBNB": "0.000002851976892464",
+ "swapTx": "0xac64c552805c16f22a1aa62f8eadb5a71f24a14868e6feb9c6919086da1f330e",
+ "swapStatus": 1,
+ "swapBlock": 134290060,
+ "swapGas": 286247,
+ "swapGasBNB": "0.000075443007136393",
+ "swapGANG": "213.3671736221199044",
+ "swapBNBActual": "0.001038599676462476",
+ "wbnbAfter": 0,
+ "gangAfter": 0,
+ "bnbAfter": "0.01343390498435399"
+}

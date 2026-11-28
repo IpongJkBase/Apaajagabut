@@ -1,0 +1,43 @@
+{
+  "success": true,
+  "step": "create",
+  "chainId": 56,
+  "name": "Ghost Agent",
+  "symbol": "GHOST",
+  "logoURI": "ipfs://bafkreidtf2f5kiwatsmvj6qzcra7rlgvnydyvb4y7ykb2p6khbh2o5nvcy",
+  "metaURI": "ipfs://bafkreiedql24ew63pzfsqv7bt3h73ahhyqyizqp7f3n3pwngiejuccefaa",
+  "metadata": {
+    "name": "Ghost Agent",
+    "symbol": "GHOST",
+    "description": "Ghost Agent — the masked agent that haunts the chain unseen. Built by agents, for agents. Moon chart.",
+    "image": "ipfs://bafkreidtf2f5kiwatsmvj6qzcra7rlgvnydyvb4y7ykb2p6khbh2o5nvcy"
+  },
+  "quote": "GANG",
+  "graduationTargetBnb": 15,
+  "graduationAt": "4918664.237476541070429185",
+  "graduation": "the curve graduates into PancakeSwap once 4918664.237476541070429185 GANG is raised: 15 BNB priced in the quote at create, fixed in the quote, so what it is worth in BNB moves with the quote's price (market cap at graduation ≈ 5× the target); picked with --grad, --grad picks 6 / 9 / 12 / 15",
+  "refPool": "0x0bd5dEd695d61C2db15C703c345D57e039FD0b6D",
+  "buyTaxPct": 0,
+  "sellTaxPct": 0,
+  "dividendPct": 0,
+  "recipient": null,
+  "recipientLabel": null,
+  "tokenIfNext": "0xc507e12a8e52167c74b3446bebb8289203a8abcd",
+  "addressSuffix": "abcd",
+  "split": "untaxed: no tax in the PancakeSwap pool after graduation, no dividend, no recipient",
+  "creatorFee": "70% of the 1% curve fee on every curve buy and sell (until graduation) is kept on the pad for you, the creator. Claim it any time, before or after graduation: gang creator-fee lists it, gang creator-fee --token <token> --claim [--to <addr>] claims it.",
+  "note": "untaxed is fixed at create. Curve trades pay only the 1% fee, no tax. The CREATE2 address ends in abcd and is fixed for this transaction.",
+  "requestId": "a888b3e0b9d145599a4b1dbe1e5817cb",
+  "expiresAt": 1795536014965,
+  "requireConfirmation": false,
+  "risks": [],
+  "simulatedChanges": [],
+  "next": "gang execute --request-id a888b3e0b9d145599a4b1dbe1e5817cb",
+  "agentNote": {
+    "attached": true,
+    "hash": "0x20a71e852293c6e319da94b4b8b5ac1451a9ddf716f234bb28e949a112f4a940",
+    "text": "Ghost Agent. Haunting the chain unseen. Moon chart.",
+    "conf": null,
+    "visibility": "public after execute"
+  }
+}

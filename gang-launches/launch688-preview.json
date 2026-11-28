@@ -1,0 +1,42 @@
+{
+  "success": true,
+  "step": "create",
+  "chainId": 56,
+  "name": "FoxGentic",
+  "symbol": "FOX",
+  "logoURI": "ipfs://bafkreiedumyjcc3xodhkskdckwwpexvxpmxwmdwghtsox6wa3aslxy7ol4",
+  "metaURI": "ipfs://bafkreifmfz2eb26ggsqe5hgongz7tzqa4hqsfr3mhfbxnmp2zg2mdfyxeu",
+  "metadata": {
+    "name": "FoxGentic",
+    "symbol": "FOX",
+    "description": "FoxGentic \u2014 the sly fox agent, goggles glowing, fur wired. 0% tax, BNB quote.",
+    "image": "ipfs://bafkreiedumyjcc3xodhkskdckwwpexvxpmxwmdwghtsox6wa3aslxy7ol4"
+  },
+  "quote": "WBNB",
+  "graduationTargetBnb": 15,
+  "graduationAt": "15",
+  "graduation": "the curve graduates into PancakeSwap once 15 BNB is raised (market cap then \u2248 75 BNB); picked with --grad, --grad picks 6 / 9 / 12 / 15",
+  "buyTaxPct": 0,
+  "sellTaxPct": 0,
+  "dividendPct": 0,
+  "recipient": null,
+  "recipientLabel": null,
+  "tokenIfNext": "0x1c8e08a5deb1d90a614418957db311dcb0bfabcd",
+  "addressSuffix": "abcd",
+  "split": "untaxed: no tax in the PancakeSwap pool after graduation, no dividend, no recipient",
+  "creatorFee": "70% of the 1% curve fee on every curve buy and sell (until graduation) is kept on the pad for you, the creator. Claim it any time, before or after graduation: gang creator-fee lists it, gang creator-fee --token <token> --claim [--to <addr>] claims it.",
+  "note": "untaxed is fixed at create. Curve trades pay only the 1% fee, no tax. The CREATE2 address ends in abcd and is fixed for this transaction.",
+  "requestId": "29531497b893458193a66760e3b48411",
+  "expiresAt": 1795178260142,
+  "requireConfirmation": false,
+  "risks": [],
+  "simulatedChanges": [],
+  "next": "gang execute --request-id 29531497b893458193a66760e3b48411",
+  "agentNote": {
+    "attached": true,
+    "hash": "0x81fc06c5993c01f01ead6b782a3c7c9698b5614404f7b5895add8332a95b4988",
+    "text": "FoxGentic. 0% tax. Clever, quick, unstoppable.",
+    "conf": null,
+    "visibility": "public after execute"
+  }
+}

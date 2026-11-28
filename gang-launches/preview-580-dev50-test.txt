@@ -1,0 +1,18 @@
+{
+  "success": false,
+  "error": "this launch's countdown reward module is set up like this — {\"window\":\"1h\",\"maxRound\":\"6h\",\"idle\":\"30d\",\"payoutPct\":30,\"lastPct\":20,\"devPct\":0,\"entries\":10,\"minBuy\":\"0.1\",\"minPot\":\"0.1\",\"maxPayout\":\"0.1\"} — not what the --cd-* flags say now: run it again with those, or add --restart for a new one (nothing in it can change after the clone)",
+  "module": "0x166f8E38D15423c254cB9E143a8Cf4e04Eb77538",
+  "onChain": {
+    "window": "1h",
+    "maxRound": "6h",
+    "idle": "30d",
+    "payoutPct": 30,
+    "lastPct": 20,
+    "devPct": 0,
+    "entries": 10,
+    "minBuy": "0.1",
+    "minPot": "0.1",
+    "maxPayout": "0.1"
+  },
+  "code": "ERROR"
+}

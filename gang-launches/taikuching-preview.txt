@@ -1,0 +1,41 @@
+{
+  "success": true,
+  "step": "create",
+  "chainId": 56,
+  "name": "TAIKUCHING",
+  "symbol": "TAIKUCHING",
+  "logoURI": "ipfs://bafkreidfmmmvil7eqdf35e3erjl7r2cs7y6rdcr34ewbo3k4tqq6oifl5a",
+  "metaURI": "ipfs://bafkreibqx4jav2nhxr4qnidiimumjenmdfns6oo73jtemfr6v56uqnqm7e",
+  "metadata": {
+    "name": "TAIKUCHING",
+    "symbol": "TAIKUCHING",
+    "description": "TAIKUCHING — the chimp put on the glasses, opened the book, and got serious about the one subject nobody teaches. TAIKUCHING. Scholarship has never smelled this strong. One book, one chimp, zero shame.",
+    "image": "ipfs://bafkreidfmmmvil7eqdf35e3erjl7r2cs7y6rdcr34ewbo3k4tqq6oifl5a"
+  },
+  "quote": "WBNB",
+  "graduationTargetBnb": 15,
+  "graduationAt": "15",
+  "graduation": "the curve graduates into PancakeSwap once 15 BNB is raised (market cap then ≈ 75 BNB); picked with --grad, --grad picks 6 / 9 / 12 / 15",
+  "buyTaxPct": 3,
+  "sellTaxPct": 3,
+  "dividendPct": 0,
+  "recipient": "0x61B86615f0f36cb0158344434B4727f1029A2f9A",
+  "recipientLabel": "you (the creator)",
+  "tokenIfNext": "0x9350FC12184E8690629ed265e68a92d96F5E6b7E",
+  "split": "of each 3% buy / 3% sell tax in the PancakeSwap pool (after graduation; the curve charges no tax): 0.5% of volume to the platform, then 0% of the rest to holders, 100% to the recipient in the quote",
+  "creatorFee": "70% of the 1% curve fee on every curve buy and sell (until graduation) is kept on the pad for you, the creator. Claim it any time, before or after graduation: gang creator-fee lists it, gang creator-fee --token <token> --claim [--to <addr>] claims it.",
+  "note": "tax rates and recipient are fixed at create. Curve trades pay only the 1% fee, no tax: the tax starts in the pool after graduation. tokenIfNext changes if another create lands first: the real address is the Created event from `gang tx --hash …`.",
+  "requestId": "b40036b5262b4120bf2f89e52a4c860f",
+  "expiresAt": 1794411535523,
+  "requireConfirmation": false,
+  "risks": [],
+  "simulatedChanges": [],
+  "next": "gang execute --request-id b40036b5262b4120bf2f89e52a4c860f",
+  "agentNote": {
+    "attached": true,
+    "hash": "0xe170cafc7924f19d989ded3191dcab194058359c4cd83cbae40d892ce4eb01bf",
+    "text": "TAIKUCHING. The chimp didn't come to play — it came to read. Glasses on, book open, tweed jacket buttoned, and a thesis on the floor that nobody asked for but everybody needed.",
+    "conf": null,
+    "visibility": "public after execute"
+  }
+}

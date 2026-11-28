@@ -1,0 +1,17 @@
+{
+  "success": true,
+  "logoUrl": "ipfs://bafkreihztzltyfxc7gka4cec6yva7u6bfqscfos7aaeai3myeuj5zfd2te",
+  "url": "https://cdn.gang.fun/ipfs/bafkreihztzltyfxc7gka4cec6yva7u6bfqscfos7aaeai3myeuj5zfd2te",
+  "cid": "bafkreihztzltyfxc7gka4cec6yva7u6bfqscfos7aaeai3myeuj5zfd2te",
+  "id": "bafkreihztzltyfxc7gka4cec6yva7u6bfqscfos7aaeai3myeuj5zfd2te",
+  "bytes": 285428,
+  "api": "https://gang.fun/api/logos",
+  "ui": "https://gang.fun/dev/logo",
+  "next": "gang create --name … --symbol … --logo-uri ipfs://bafkreihztzltyfxc7gka4cec6yva7u6bfqscfos7aaeai3myeuj5zfd2te",
+  "update": {
+    "current": "0.38.0",
+    "latest": "0.39.0",
+    "cmd": "npm i -g @gangfun/cli@latest",
+    "skill": "npx skills add gangfun/gang-launchpad/skill"
+  }
+}

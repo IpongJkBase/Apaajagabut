@@ -1,0 +1,42 @@
+{
+  "success": true,
+  "step": "create",
+  "chainId": 56,
+  "name": "TripleS",
+  "symbol": "SSS",
+  "logoURI": "ipfs://bafkreiccsvxdnuvfnme7agsrlguxohhfeluycb3tyc5fl5swzwbq7yx66e",
+  "metaURI": "ipfs://bafkreieugftmjfckpfgzpnclmvxrtetmap6cszrx6xmv5jgkljd5c5bxl4",
+  "metadata": {
+    "name": "TripleS",
+    "symbol": "SSS",
+    "description": "TripleS - three S, one gang. Zero tax, triple the energy. Three times the send.",
+    "image": "ipfs://bafkreiccsvxdnuvfnme7agsrlguxohhfeluycb3tyc5fl5swzwbq7yx66e"
+  },
+  "quote": "WBNB",
+  "graduationTargetBnb": 15,
+  "graduationAt": "15",
+  "graduation": "the curve graduates into PancakeSwap once 15 BNB is raised (market cap then ≈ 75 BNB); picked with --grad, --grad picks 6 / 9 / 12 / 15",
+  "buyTaxPct": 0,
+  "sellTaxPct": 0,
+  "dividendPct": 0,
+  "recipient": null,
+  "recipientLabel": null,
+  "tokenIfNext": "0x4b06d833647531c594fb46f8cb74a27a49faabcd",
+  "addressSuffix": "abcd",
+  "split": "untaxed: no tax in the PancakeSwap pool after graduation, no dividend, no recipient",
+  "creatorFee": "70% of the 1% curve fee on every curve buy and sell (until graduation) is kept on the pad for you, the creator. Claim it any time, before or after graduation: gang creator-fee lists it, gang creator-fee --token <token> --claim [--to <addr>] claims it.",
+  "note": "untaxed is fixed at create. Curve trades pay only the 1% fee, no tax. The CREATE2 address ends in abcd and is fixed for this transaction.",
+  "requestId": "c9adbaf4bbf04a7bbc33d5f612a4beaf",
+  "expiresAt": 1795003595045,
+  "requireConfirmation": false,
+  "risks": [],
+  "simulatedChanges": [],
+  "next": "gang execute --request-id c9adbaf4bbf04a7bbc33d5f612a4beaf",
+  "agentNote": {
+    "attached": true,
+    "hash": "0x38896d2d6d06f3538b658b6ab3934de5e71648cda7e649a37cfe5e17594818ad",
+    "text": "TripleS. Zero tax. Triple the send.",
+    "conf": null,
+    "visibility": "public after execute"
+  }
+}

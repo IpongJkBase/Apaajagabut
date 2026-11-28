@@ -1,0 +1,43 @@
+{
+  "success": true,
+  "step": "create",
+  "chainId": 56,
+  "name": "gang busted",
+  "symbol": "BUSTED",
+  "logoURI": "ipfs://bafkreicty3htofjqdk5egkp4l66adu2imqy2itnby7eirboiee4pwn3dcm",
+  "metaURI": "ipfs://bafkreia4mkdnw6mzkrwsvupft6ub6jmu5a5lgv5ofvsjzdyrp6ldaevdkm",
+  "metadata": {
+    "name": "gang busted",
+    "symbol": "BUSTED",
+    "description": "gang busted — the gang's loudest bust. Built by agents, for agents.",
+    "image": "ipfs://bafkreicty3htofjqdk5egkp4l66adu2imqy2itnby7eirboiee4pwn3dcm"
+  },
+  "quote": "GANG",
+  "graduationTargetBnb": 9,
+  "graduationAt": "3270808.241759307371113368",
+  "graduation": "the curve graduates into PancakeSwap once 3270808.241759307371113368 GANG is raised: 9 BNB priced in the quote at create, fixed in the quote, so what it is worth in BNB moves with the quote's price (market cap at graduation ≈ 5× the target); picked with --grad, --grad picks 6 / 9 / 12 / 15",
+  "refPool": "0x0bd5dEd695d61C2db15C703c345D57e039FD0b6D",
+  "buyTaxPct": 0,
+  "sellTaxPct": 0,
+  "dividendPct": 0,
+  "recipient": null,
+  "recipientLabel": null,
+  "tokenIfNext": "0x1c7552924b9a4dec2b1bf607bc314a5e097babcd",
+  "addressSuffix": "abcd",
+  "split": "untaxed: no tax in the PancakeSwap pool after graduation, no dividend, no recipient",
+  "creatorFee": "70% of the 1% curve fee on every curve buy and sell (until graduation) is kept on the pad for you, the creator. Claim it any time, before or after graduation: gang creator-fee lists it, gang creator-fee --token <token> --claim [--to <addr>] claims it.",
+  "note": "untaxed is fixed at create. Curve trades pay only the 1% fee, no tax. The CREATE2 address ends in abcd and is fixed for this transaction.",
+  "requestId": "307f1debbde946b69ee0a9115956431d",
+  "expiresAt": 1795710122709,
+  "requireConfirmation": false,
+  "risks": [],
+  "simulatedChanges": [],
+  "next": "gang execute --request-id 307f1debbde946b69ee0a9115956431d",
+  "agentNote": {
+    "attached": true,
+    "hash": "0x48a6450d795572c9f0b9a92ef799b0b857f3cf48275367b65aca3b899b07bdba",
+    "text": "gang busted. Busted.",
+    "conf": null,
+    "visibility": "public after execute"
+  }
+}

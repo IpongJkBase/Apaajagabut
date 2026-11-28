@@ -1,0 +1,61 @@
+{
+  "success": true,
+  "data": {
+    "requestId": "aff72197229940378e734ca186115653",
+    "parsedTx": {
+      "transactionType": "withdraw",
+      "action": "0x2e1a7d4d",
+      "contractAddress": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "contractAddressList": null,
+      "transactionTypeTranslationKey": "wmp-transaction-type-withdraw"
+    },
+    "simulationResult": {
+      "gasTokenFromData": 0,
+      "balanceChanges": [
+        {
+          "contractAddress": "0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+          "change": 670444178856649,
+          "owner": "0x61b86615f0f36cb0158344434b4727f1029a2f9a",
+          "tokenType": "Native",
+          "tokenId": null
+        },
+        {
+          "contractAddress": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+          "change": -670444178856649,
+          "owner": "0x61b86615f0f36cb0158344434b4727f1029a2f9a",
+          "tokenType": "Erc20",
+          "tokenId": null
+        }
+      ],
+      "simulationErrorDetail": null,
+      "simulationCode": "000000000",
+      "preCheckCode": "",
+      "authorityChanges": [],
+      "allowanceChanges": []
+    },
+    "risks": {
+      "addresses": {},
+      "riskDetails": [],
+      "riskBehaviors": []
+    },
+    "tokenInfos": {
+      "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c": {
+        "name": "Wrapped BNB",
+        "symbol": "WBNB",
+        "decimals": 18,
+        "icon": "/images/web3-data/public/token/logos/2C086DF443DC7FAA5E0C265A31505FF8.png",
+        "price": "572.601289216023895065808016642493681968"
+      },
+      "0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee": {
+        "name": "BNB Chain Native Token",
+        "symbol": "BNB",
+        "decimals": 18,
+        "icon": "/images/web3-data/public/token/logos/8281427b22444c8881ffcc3c4c56c2d3.png",
+        "price": "572.601289216023895065808016642493681968"
+      }
+    },
+    "requireConfirmation": false,
+    "expiresAt": 1794704891093,
+    "gasLimit": null
+  }
+}

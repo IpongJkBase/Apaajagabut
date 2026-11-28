@@ -1,0 +1,10 @@
+{
+  "success": true,
+  "data": {
+    "fromCoinSymbol": "USDT",
+    "fromCoinAmount": "0.020163",
+    "toCoinSymbol": "BNB",
+    "toCoinAmount": "0.000030706172769089",
+    "slippage": 0.005
+  }
+}

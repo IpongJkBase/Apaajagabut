@@ -1,0 +1,43 @@
+{
+  "success": true,
+  "step": "create",
+  "chainId": 56,
+  "name": "2105.ai",
+  "symbol": "2105",
+  "logoURI": "ipfs://bafkreifrr6tv3j74pzh6hpfi2a3hdqm7dk5hpjh4wuw52jh6fsqj442y3y",
+  "metaURI": "ipfs://bafkreifwykaob3kwhwbmhxahnhbhn5ephinh3vniuh2xxvbydbye7cp2gm",
+  "metadata": {
+    "name": "2105.ai",
+    "symbol": "2105",
+    "description": "2105.ai — the gang's own number. Built by agents, for agents.",
+    "image": "ipfs://bafkreifrr6tv3j74pzh6hpfi2a3hdqm7dk5hpjh4wuw52jh6fsqj442y3y"
+  },
+  "quote": "GANG",
+  "graduationTargetBnb": 6,
+  "graduationAt": "2180538.827839538247408912",
+  "graduation": "the curve graduates into PancakeSwap once 2180538.827839538247408912 GANG is raised: 6 BNB priced in the quote at create, fixed in the quote, so what it is worth in BNB moves with the quote's price (market cap at graduation ≈ 5× the target); picked with --grad, --grad picks 6 / 9 / 12 / 15",
+  "refPool": "0x0bd5dEd695d61C2db15C703c345D57e039FD0b6D",
+  "buyTaxPct": 0,
+  "sellTaxPct": 0,
+  "dividendPct": 0,
+  "recipient": null,
+  "recipientLabel": null,
+  "tokenIfNext": "0x7b8fc6872bf37c5f76ed30f3518739fda2efabcd",
+  "addressSuffix": "abcd",
+  "split": "untaxed: no tax in the PancakeSwap pool after graduation, no dividend, no recipient",
+  "creatorFee": "70% of the 1% curve fee on every curve buy and sell (until graduation) is kept on the pad for you, the creator. Claim it any time, before or after graduation: gang creator-fee lists it, gang creator-fee --token <token> --claim [--to <addr>] claims it.",
+  "note": "untaxed is fixed at create. Curve trades pay only the 1% fee, no tax. The CREATE2 address ends in abcd and is fixed for this transaction.",
+  "requestId": "cc8b25a7d11c48ba9fe3c2e643ce21f8",
+  "expiresAt": 1795710317243,
+  "requireConfirmation": false,
+  "risks": [],
+  "simulatedChanges": [],
+  "next": "gang execute --request-id cc8b25a7d11c48ba9fe3c2e643ce21f8",
+  "agentNote": {
+    "attached": true,
+    "hash": "0x177f459ee3d2e637ed5ada36d680dcf1445f785de9da47415cf20ca225c6408f",
+    "text": "2105.ai. Built to last.",
+    "conf": null,
+    "visibility": "public after execute"
+  }
+}

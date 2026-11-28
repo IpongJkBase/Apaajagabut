@@ -1,0 +1,50 @@
+{
+  "success": true,
+  "hash": "0x4f03c740bdee2f7c5b4ff95d564d8a78d5810600676a28a7bb6e8ac96e79b986",
+  "status": "success",
+  "block": 135259548,
+  "events": [
+    {
+      "event": "Created",
+      "contract": "0x2bebed4be8c8f46c17776c71d7a6a45dbc5cab29",
+      "units": "raw",
+      "token": "0xb34fE45c4e9268A05A07c0325c54D57F03b3AbcD",
+      "creator": "0x04cF9e1E6b5DaA4c3804f5a300c1aa1cd2c2D570",
+      "quote": "0x0c6302401aa5325C2E36F170f52C00B1d220B405",
+      "name": "UseAgentOs",
+      "symbol": "AGENTOS",
+      "logoURI": "ipfs://bafkreig3gtvvmict3c7pjjunnl4vsozksug6tonwcty6zh7cn5xttxzw2i",
+      "refPair": "0x0bd5dEd695d61C2db15C703c345D57e039FD0b6D",
+      "gradAmt": "4849615355615160219494608"
+    },
+    {
+      "event": "TaxConfigured",
+      "contract": "0x2bebed4be8c8f46c17776c71d7a6a45dbc5cab29",
+      "units": "raw",
+      "token": "0xb34fE45c4e9268A05A07c0325c54D57F03b3AbcD",
+      "recipient": "0x0000000000000000000000000000000000000000",
+      "buyTaxBps": 0,
+      "sellTaxBps": 0,
+      "dividendBps": 0
+    },
+    {
+      "event": "GradTargetSet",
+      "contract": "0x2bebed4be8c8f46c17776c71d7a6a45dbc5cab29",
+      "units": "raw",
+      "token": "0xb34fE45c4e9268A05A07c0325c54D57F03b3AbcD",
+      "gradBnb": "15000000000000000000"
+    },
+    {
+      "event": "TokenVersionSet",
+      "contract": "0x2bebed4be8c8f46c17776c71d7a6a45dbc5cab29",
+      "units": "raw",
+      "token": "0xb34fE45c4e9268A05A07c0325c54D57F03b3AbcD",
+      "version": 1
+    }
+  ],
+  "note": {
+    "published": true,
+    "status": "pending",
+    "already": true
+  }
+}

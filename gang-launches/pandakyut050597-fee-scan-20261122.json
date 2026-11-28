@@ -1,0 +1,72 @@
+{
+  "success": true,
+  "chainId": 56,
+  "creator": "0x95E28EA4f9b72fB97fA789b7E02C15b2B73E5cA6",
+  "tokens": [
+    {
+      "token": "0xFd38A4f70bD82907c14162A5FfceC841DcB0AbCd",
+      "symbol": "HEISENBERG",
+      "quote": "0x0c6302401aa5325C2E36F170f52C00B1d220B405",
+      "quoteSymbol": "GANG",
+      "graduated": false,
+      "padGen": "3.0",
+      "claimable": "77.352425261432191851",
+      "claimableRaw": "77352425261432191851"
+    },
+    {
+      "token": "0x12A1f2FA53471c45C0753c1ABeE36dE9de39Abcd",
+      "symbol": "CC",
+      "quote": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "quoteSymbol": "WBNB",
+      "graduated": false,
+      "padGen": "3.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0x0eB22cf1fA1a1dD00ef52e1F6001918bc349aBcD",
+      "symbol": "COOK",
+      "quote": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "quoteSymbol": "WBNB",
+      "graduated": false,
+      "padGen": "3.0",
+      "claimable": "0.002076005961251855",
+      "claimableRaw": "2076005961251855"
+    }
+  ],
+  "totals": [
+    {
+      "quote": "GANG",
+      "claimable": "77.352425261432191851"
+    },
+    {
+      "quote": "WBNB",
+      "claimable": "0.002076005961251855"
+    }
+  ],
+  "scanned": [
+    {
+      "padGen": "3.0",
+      "pad": "0x2bEbED4be8c8F46C17776C71D7a6A45dbC5CAB29",
+      "tokens": 977,
+      "read": 977
+    },
+    {
+      "padGen": "2.0",
+      "pad": "0x770331a9accdb53ACb4a45B6c5B7D151fADCe557",
+      "tokens": 597,
+      "read": 597
+    },
+    {
+      "padGen": "2.0-vault",
+      "pad": "0xE90851A90C6278E3d6e4C24320101f8B13D90A11",
+      "tokens": 1,
+      "read": 1
+    }
+  ],
+  "note": "GangLaunchpad 2.0 and 3.0 keep 70% of the 1% curve fee of each curve buy and sell for the token's creator, less the share of any promoter the creator set (gang create --promote); 1.0 tokens and 打新 sales have none",
+  "next": [
+    "gang creator-fee --token 0xFd38A4f70bD82907c14162A5FfceC841DcB0AbCd --claim",
+    "gang creator-fee --token 0x0eB22cf1fA1a1dD00ef52e1F6001918bc349aBcD --claim"
+  ]
+}

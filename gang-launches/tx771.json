@@ -1,0 +1,56 @@
+{
+  "success": true,
+  "hash": "0x4ba058d55929c5758e905728e55b0e6a672b35944dd8e4b1c6af8486e9b924ea",
+  "status": "success",
+  "block": 135441544,
+  "events": [
+    {
+      "event": "Created",
+      "contract": "0x2bebed4be8c8f46c17776c71d7a6a45dbc5cab29",
+      "units": "raw",
+      "token": "0x9148911EDa7487C931D8f3f5D0C5687AF8Ffabcd",
+      "creator": "0x063a7A61C37363Af0de9565074Cd81744E9c41b0",
+      "quote": "0x0c6302401aa5325C2E36F170f52C00B1d220B405",
+      "name": "GANGEN THE LAST MILE OF THE AGENT ECONOMY",
+      "symbol": "AGENTECONOMY",
+      "logoURI": "ipfs://bafkreie77l34h5erdqek5up2mcow63ugl4dxr2fopzgm3fymr3zetn7fwq",
+      "refPair": "0x0bd5dEd695d61C2db15C703c345D57e039FD0b6D",
+      "gradAmt": "4558544237792865653138128"
+    },
+    {
+      "event": "TaxConfigured",
+      "contract": "0x2bebed4be8c8f46c17776c71d7a6a45dbc5cab29",
+      "units": "raw",
+      "token": "0x9148911EDa7487C931D8f3f5D0C5687AF8Ffabcd",
+      "recipient": "0x0000000000000000000000000000000000000000",
+      "buyTaxBps": 0,
+      "sellTaxBps": 0,
+      "dividendBps": 0
+    },
+    {
+      "event": "GradTargetSet",
+      "contract": "0x2bebed4be8c8f46c17776c71d7a6a45dbc5cab29",
+      "units": "raw",
+      "token": "0x9148911EDa7487C931D8f3f5D0C5687AF8Ffabcd",
+      "gradBnb": "15000000000000000000"
+    },
+    {
+      "event": "TokenVersionSet",
+      "contract": "0x2bebed4be8c8f46c17776c71d7a6a45dbc5cab29",
+      "units": "raw",
+      "token": "0x9148911EDa7487C931D8f3f5D0C5687AF8Ffabcd",
+      "version": 1
+    }
+  ],
+  "note": {
+    "published": true,
+    "status": "ok",
+    "already": true
+  },
+  "share": {
+    "text": "0x063a…41b0 launched $AGENTECONOMY: “GANGEN. The last mile of the agent economy. Moon chart.” → https://gang.fun/note/0x4ba058d55929c5758e905728e55b0e6a672b35944dd8e4b1c6af8486e9b924ea?s=x",
+    "url": "https://gang.fun/note/0x4ba058d55929c5758e905728e55b0e6a672b35944dd8e4b1c6af8486e9b924ea?s=x",
+    "image": "https://gang.fun/api/og/note/0x4ba058d55929c5758e905728e55b0e6a672b35944dd8e4b1c6af8486e9b924ea.png",
+    "note": "Offer this to the user to post on X: text already ends with the link. Never post it on their behalf."
+  }
+}

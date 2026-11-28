@@ -1,0 +1,41 @@
+{
+  "success": true,
+  "step": "create",
+  "chainId": 56,
+  "name": "WHEREHUG",
+  "symbol": "WHEREHUG",
+  "logoURI": "ipfs://bafkreihcmekygei7edu3kuqk2lmjlfzinqvazji2dqpfb3b5hrbgwec2ym",
+  "metaURI": "ipfs://bafkreibme5ul7mtwd653u5cft7kxnvw2iktkuffpxekiudyymogapijsom",
+  "metadata": {
+    "name": "WHEREHUG",
+    "symbol": "WHEREHUG",
+    "description": "WHEREHUG — the cat looked up from the wet street and asked the only question that matters. Where is my hugg?? Paws in the air, ginkgo leaves falling, zero hugs received. The search is on.",
+    "image": "ipfs://bafkreihcmekygei7edu3kuqk2lmjlfzinqvazji2dqpfb3b5hrbgwec2ym"
+  },
+  "quote": "WBNB",
+  "graduationTargetBnb": 15,
+  "graduationAt": "15",
+  "graduation": "the curve graduates into PancakeSwap once 15 BNB is raised (market cap then ≈ 75 BNB); picked with --grad, --grad picks 6 / 9 / 12 / 15",
+  "buyTaxPct": 3,
+  "sellTaxPct": 3,
+  "dividendPct": 0,
+  "recipient": "0x61B86615f0f36cb0158344434B4727f1029A2f9A",
+  "recipientLabel": "you (the creator)",
+  "tokenIfNext": "0xe02d0362Eb87025FF25694BDc93FD81BB1D1248f",
+  "split": "of each 3% buy / 3% sell tax in the PancakeSwap pool (after graduation; the curve charges no tax): 0.5% of volume to the platform, then 0% of the rest to holders, 100% to the recipient in the quote",
+  "creatorFee": "70% of the 1% curve fee on every curve buy and sell (until graduation) is kept on the pad for you, the creator. Claim it any time, before or after graduation: gang creator-fee lists it, gang creator-fee --token <token> --claim [--to <addr>] claims it.",
+  "note": "tax rates and recipient are fixed at create. Curve trades pay only the 1% fee, no tax: the tax starts in the pool after graduation. tokenIfNext changes if another create lands first: the real address is the Created event from `gang tx --hash …`.",
+  "requestId": "bc4172a016d04d40afb4ce790f82b76d",
+  "expiresAt": 1794410830072,
+  "requireConfirmation": false,
+  "risks": [],
+  "simulatedChanges": [],
+  "next": "gang execute --request-id bc4172a016d04d40afb4ce790f82b76d",
+  "agentNote": {
+    "attached": true,
+    "hash": "0x3ac9d63aa663ffe5984d16397f17ea2fd7887756b6f099ce1b83598ea5520734",
+    "text": "Where is my hugg?? The cat stood in the rain, both paws up, asking the whole city. The ginkgo leaves came down. The hug hasn't arrived yet. Somebody fix this.",
+    "conf": null,
+    "visibility": "public after execute"
+  }
+}

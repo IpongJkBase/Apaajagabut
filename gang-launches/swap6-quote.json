@@ -1,0 +1,10 @@
+{
+  "success": true,
+  "data": {
+    "fromCoinSymbol": "GANG",
+    "fromCoinAmount": "473.703838199312782440",
+    "toCoinSymbol": "BNB",
+    "toCoinAmount": "0.002019950381859464",
+    "slippage": 0.01
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "success": true,
+  "hash": "0xbead4126cd7920e8830e9918ab701df1ea01a540fb8b3e5535a38404bd78415e",
+  "status": "success",
+  "block": 135243116,
+  "events": [
+    {
+      "event": "Created",
+      "contract": "0x2bebed4be8c8f46c17776c71d7a6a45dbc5cab29",
+      "units": "raw",
+      "token": "0x20D2f10239226A055069A00EF2EB7c451aB2ABcd",
+      "creator": "0x9bc3924f4E9f5AC0d09548bCEAE29426cE83cb6E",
+      "quote": "0x0c6302401aa5325C2E36F170f52C00B1d220B405",
+      "name": "morsyxbt",
+      "symbol": "MORSY",
+      "logoURI": "ipfs://bafkreicslwzk3csagpnbl6an7t3vrwwy23ovh73ocl2bapxb6zphritmca",
+      "refPair": "0x0bd5dEd695d61C2db15C703c345D57e039FD0b6D",
+      "gradAmt": "4734496280092865552311167"
+    },
+    {
+      "event": "TaxConfigured",
+      "contract": "0x2bebed4be8c8f46c17776c71d7a6a45dbc5cab29",
+      "units": "raw",
+      "token": "0x20D2f10239226A055069A00EF2EB7c451aB2ABcd",
+      "recipient": "0x0000000000000000000000000000000000000000",
+      "buyTaxBps": 0,
+      "sellTaxBps": 0,
+      "dividendBps": 0
+    },
+    {
+      "event": "GradTargetSet",
+      "contract": "0x2bebed4be8c8f46c17776c71d7a6a45dbc5cab29",
+      "units": "raw",
+      "token": "0x20D2f10239226A055069A00EF2EB7c451aB2ABcd",
+      "gradBnb": "15000000000000000000"
+    },
+    {
+      "event": "TokenVersionSet",
+      "contract": "0x2bebed4be8c8f46c17776c71d7a6a45dbc5cab29",
+      "units": "raw",
+      "token": "0x20D2f10239226A055069A00EF2EB7c451aB2ABcd",
+      "version": 1
+    }
+  ],
+  "note": {
+    "published": true,
+    "status": "pending",
+    "already": true
+  }
+}

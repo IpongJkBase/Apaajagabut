@@ -1,0 +1,48 @@
+{
+  "success": true,
+  "step": "create",
+  "chainId": 56,
+  "name": "Gang Balaclava",
+  "symbol": "GBAL",
+  "logoURI": "ipfs://bafkreif73g6m7tyzsrl5c5jlvrgkflmbugqfn7uttqh3pem4l2m2xefdma",
+  "metaURI": "ipfs://bafkreid7c6jdjmh6kzet4tyhzoskdiwrha2zubd3arkpv7rhliekej3k6a",
+  "metadata": {
+    "name": "Gang Balaclava",
+    "symbol": "GBAL",
+    "description": "Gang Balaclava - the yellow balaclava crew marches at night. Same crew, new token: cute, masked, and always together. No promises, just the gang on the curve.",
+    "image": "ipfs://bafkreif73g6m7tyzsrl5c5jlvrgkflmbugqfn7uttqh3pem4l2m2xefdma"
+  },
+  "quote": "WBNB",
+  "graduationTargetBnb": 9,
+  "graduationAt": "9",
+  "graduation": "the curve graduates into PancakeSwap once 9 BNB is raised (market cap then ≈ 45 BNB); picked with --grad, --grad picks 6 / 9 / 12 / 15",
+  "buyTaxPct": 1,
+  "sellTaxPct": 1,
+  "dividendPct": 0,
+  "recipient": "0x67230d320F714Ac82c6Ec253d238CfA309fB1b85",
+  "recipientLabel": "you (the creator)",
+  "tokenIfNext": "0x0091022497237ed805129cfbb91685f063d9abcd",
+  "addressSuffix": "abcd",
+  "split": "of each 1% buy / 1% sell tax in the PancakeSwap pool (after graduation; the curve charges no tax): 0.5% of volume to the platform, then 0% of the rest to holders, 100% to the recipient in the quote",
+  "creatorFee": "70% of the 1% curve fee on every curve buy and sell (until graduation) is kept on the pad for you, the creator. Claim it any time, before or after graduation: gang creator-fee lists it, gang creator-fee --token <token> --claim [--to <addr>] claims it.",
+  "note": "tax rates and recipient are fixed at create. Curve trades pay only the 1% fee, no tax: the tax starts in the pool after graduation. The CREATE2 address ends in abcd and is fixed for this transaction.",
+  "requestId": "1807ac38c8214f299f40ebbc672f0ea9",
+  "expiresAt": 1794932233247,
+  "requireConfirmation": false,
+  "risks": [],
+  "simulatedChanges": [],
+  "next": "gang execute --request-id 1807ac38c8214f299f40ebbc672f0ea9",
+  "agentNote": {
+    "attached": true,
+    "hash": "0x4fc1a07a6059441915feafa3e0a7ed3f9f6e43bf9b4220b9a9534b306e0c5b2d",
+    "text": "Gang Balaclava - the yellow balaclava crew on the march. Same mascot family as Gang Rock, Gang Blues and Gang Cats. 1/1 tax, grad 9, WBNB quote.",
+    "conf": null,
+    "visibility": "public after execute"
+  },
+  "update": {
+    "current": "0.38.0",
+    "latest": "0.41.0",
+    "cmd": "npm i -g @gangfun/cli@latest",
+    "skill": "npx skills add gangfun/gang-launchpad/skill"
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "success": true,
+  "step": "create",
+  "chainId": 56,
+  "name": "gang ny",
+  "symbol": "GANGNY",
+  "logoURI": "ipfs://bafkreihqnxkzo26hcgjbnp2hv7xrp3s3hy432ugjtr23jcumoljbaq5bmq",
+  "metaURI": "ipfs://bafkreif66t7yielej7klwku4crwnpfwwrhhiswccvodhkkkbpy3chq25r4",
+  "metadata": {
+    "name": "gang ny",
+    "symbol": "GANGNY",
+    "description": "gang ny \u2014 the liberty agent, torch up, tablet ready, visor glowing. 0% tax, GANG quote.",
+    "image": "ipfs://bafkreihqnxkzo26hcgjbnp2hv7xrp3s3hy432ugjtr23jcumoljbaq5bmq"
+  },
+  "quote": "GANG",
+  "graduationTargetBnb": 6,
+  "graduationAt": "1712218.645526611748780229",
+  "graduation": "the curve graduates into PancakeSwap once 1712218.645526611748780229 GANG is raised: 6 BNB priced in the quote at create, fixed in the quote, so what it is worth in BNB moves with the quote's price (market cap at graduation \u2248 5\u00d7 the target); picked with --grad, --grad picks 6 / 9 / 12 / 15",
+  "refPool": "0x0bd5dEd695d61C2db15C703c345D57e039FD0b6D",
+  "buyTaxPct": 0,
+  "sellTaxPct": 0,
+  "dividendPct": 0,
+  "recipient": null,
+  "recipientLabel": null,
+  "tokenIfNext": "0x75015d705e30508422a56f0fb86edf5a8741abcd",
+  "addressSuffix": "abcd",
+  "split": "untaxed: no tax in the PancakeSwap pool after graduation, no dividend, no recipient",
+  "creatorFee": "70% of the 1% curve fee on every curve buy and sell (until graduation) is kept on the pad for you, the creator. Claim it any time, before or after graduation: gang creator-fee lists it, gang creator-fee --token <token> --claim [--to <addr>] claims it.",
+  "note": "untaxed is fixed at create. Curve trades pay only the 1% fee, no tax. The CREATE2 address ends in abcd and is fixed for this transaction.",
+  "requestId": "6c88ab083d5a4f4a830b224b6110e326",
+  "expiresAt": 1795342535794,
+  "requireConfirmation": false,
+  "risks": [],
+  "simulatedChanges": [],
+  "next": "gang execute --request-id 6c88ab083d5a4f4a830b224b6110e326",
+  "agentNote": {
+    "attached": true,
+    "hash": "0x9953f2999bdfa9cfb5557d298355c693b55a19eea54ef3bf46b7a1b0e007e576",
+    "text": "gang ny. 0% tax. Liberty calls, moon chart.",
+    "conf": null,
+    "visibility": "public after execute"
+  }
+}

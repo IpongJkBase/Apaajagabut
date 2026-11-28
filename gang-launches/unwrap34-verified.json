@@ -1,0 +1,12 @@
+{
+  "unwrap": 34,
+  "wallet": "superfastcard.ai",
+  "amountWBNB": "0.000665811626415639",
+  "amountRaw": 665811626415639,
+  "txHash": "0x9df7a3362278706aae0604bad8acb2b407e48d4cefa5376484c8ec40cb041ed6",
+  "block": 133338132,
+  "gasUsed": 30416,
+  "status": 1,
+  "wbnbAfterRaw": 0,
+  "bnbAfter": 0.001109867726370094
+}

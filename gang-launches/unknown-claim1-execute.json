@@ -1,0 +1,6 @@
+{
+  "success": false,
+  "error": "insufficient funds for gas * price + value",
+  "code": 953112,
+  "errorName": "SERVICE_ERROR"
+}

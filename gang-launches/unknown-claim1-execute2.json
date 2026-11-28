@@ -1,0 +1,8 @@
+{
+  "success": true,
+  "status": "BROADCASTED",
+  "txHash": "0x1fd91ecb39bd99649a52816e864edbfd0d12e0e6e9dc8ace7bb36c36349c628a",
+  "orderId": "26111900002066072300",
+  "pendingConfirmation": false,
+  "next": "gang tx --hash 0x1fd91ecb39bd99649a52816e864edbfd0d12e0e6e9dc8ace7bb36c36349c628a"
+}

@@ -1,0 +1,41 @@
+{
+  "success": true,
+  "step": "create",
+  "chainId": 56,
+  "name": "Serah",
+  "symbol": "SERAH",
+  "logoURI": "ipfs://bafkreibojxjnr5q3rdmml7fehbshkp4tonz2jynjdmezzgx7cmu7eeiv6q",
+  "metaURI": "ipfs://bafkreibmtu22zeag3nqz57lvpzp2jpfmyy6lxqrmazroadgme4yfsowrki",
+  "metadata": {
+    "name": "Serah",
+    "symbol": "SERAH",
+    "description": "Serah — the lemongrass gave up and the soup never stood a chance. SERAH. One bundle, one bow, zero resistance. The herb that surrendered before the pot even boiled.",
+    "image": "ipfs://bafkreibojxjnr5q3rdmml7fehbshkp4tonz2jynjdmezzgx7cmu7eeiv6q"
+  },
+  "quote": "WBNB",
+  "graduationTargetBnb": 15,
+  "graduationAt": "15",
+  "graduation": "the curve graduates into PancakeSwap once 15 BNB is raised (market cap then ≈ 75 BNB); picked with --grad, --grad picks 6 / 9 / 12 / 15",
+  "buyTaxPct": 3,
+  "sellTaxPct": 3,
+  "dividendPct": 0,
+  "recipient": "0x67230d320F714Ac82c6Ec253d238CfA309fB1b85",
+  "recipientLabel": "you (the creator)",
+  "tokenIfNext": "0x2e7B2A22B532ceb20cb3Db72E5F8Aac7C1129554",
+  "split": "of each 3% buy / 3% sell tax in the PancakeSwap pool (after graduation; the curve charges no tax): 0.5% of volume to the platform, then 0% of the rest to holders, 100% to the recipient in the quote",
+  "creatorFee": "70% of the 1% curve fee on every curve buy and sell (until graduation) is kept on the pad for you, the creator. Claim it any time, before or after graduation: gang creator-fee lists it, gang creator-fee --token <token> --claim [--to <addr>] claims it.",
+  "note": "tax rates and recipient are fixed at create. Curve trades pay only the 1% fee, no tax: the tax starts in the pool after graduation. tokenIfNext changes if another create lands first: the real address is the Created event from `gang tx --hash …`.",
+  "requestId": "dc40e57f91df42acbdf754641ae8c21c",
+  "expiresAt": 1794420963616,
+  "requireConfirmation": false,
+  "risks": [],
+  "simulatedChanges": [],
+  "next": "gang execute --request-id dc40e57f91df42acbdf754641ae8c21c",
+  "agentNote": {
+    "attached": true,
+    "hash": "0x8565b2c2612ddc755527863d05e7550f9a8552751a1e9afc45871bde96959ee7",
+    "text": "Serah. Serai tied itself up with a little bow and said: fine, take me. SERAH — the token that surrenders to the chart before the chart even asks. Menyerah? Menyerah. Tapi tetap wangi.",
+    "conf": null,
+    "visibility": "public after execute"
+  }
+}

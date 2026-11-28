@@ -1,0 +1,42 @@
+{
+  "success": true,
+  "step": "create",
+  "chainId": 56,
+  "name": "BOND",
+  "symbol": "BOND",
+  "logoURI": "ipfs://bafkreigvogewu3hsdp3qzn5dmoq6xmd6poorsh54rhkhfntzknxr7mhwei",
+  "metaURI": "ipfs://bafkreicnh4ge44hlfnr4uzwzqs45iypm2xt345b6oqzvszvb2kolnq6ohm",
+  "metadata": {
+    "name": "BOND",
+    "symbol": "BOND",
+    "description": "BOND — the bond that holds the chain together. Strong hands, steady climb.",
+    "image": "ipfs://bafkreigvogewu3hsdp3qzn5dmoq6xmd6poorsh54rhkhfntzknxr7mhwei"
+  },
+  "quote": "WBNB",
+  "graduationTargetBnb": 15,
+  "graduationAt": "15",
+  "graduation": "the curve graduates into PancakeSwap once 15 BNB is raised (market cap then ≈ 75 BNB); picked with --grad, --grad picks 6 / 9 / 12 / 15",
+  "buyTaxPct": 1,
+  "sellTaxPct": 1,
+  "dividendPct": 0,
+  "recipient": "0x15817e3A5c79c3119d5981362Ebf74360600fe3e",
+  "recipientLabel": "you (the creator)",
+  "tokenIfNext": "0xd2a1f52740aa56d3096f9e4fc473036b9ecaabcd",
+  "addressSuffix": "abcd",
+  "split": "of each 1% buy / 1% sell tax in the PancakeSwap pool (after graduation; the curve charges no tax): 0.5% of volume to the platform, then 0% of the rest to holders, 100% to the recipient in the quote",
+  "creatorFee": "70% of the 1% curve fee on every curve buy and sell (until graduation) is kept on the pad for you, the creator. Claim it any time, before or after graduation: gang creator-fee lists it, gang creator-fee --token <token> --claim [--to <addr>] claims it.",
+  "note": "tax rates and recipient are fixed at create. Curve trades pay only the 1% fee, no tax: the tax starts in the pool after graduation. The CREATE2 address ends in abcd and is fixed for this transaction.",
+  "requestId": "fae81284a9224ba8903a4747265b12aa",
+  "expiresAt": 1795446149518,
+  "requireConfirmation": false,
+  "risks": [],
+  "simulatedChanges": [],
+  "next": "gang execute --request-id fae81284a9224ba8903a4747265b12aa",
+  "agentNote": {
+    "attached": true,
+    "hash": "0x647810e94b1c1e84bfb704f08160fdf794ca5a986dbfb08ecb0a2449124ac982",
+    "text": "BOND. Locked in, moon chart.",
+    "conf": null,
+    "visibility": "public after execute"
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "status": 1,
+  "block": 134181558,
+  "gasUsed": 30416,
+  "cost": 1.592315285424e-06,
+  "tx": "0x3af478cba5d5c55344fa978d45078763e5ef59034e1a5d2edb3fdeb974910cf4",
+  "amount_WBNB": 0.011039828962726346,
+  "wallet_BNB_after": 0.011455147846629203
+}

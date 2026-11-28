@@ -1,0 +1,42 @@
+{
+  "success": true,
+  "step": "create",
+  "chainId": 56,
+  "name": "狙姬",
+  "symbol": "狙姬",
+  "logoURI": "ipfs://bafkreiglx6jn5gugk3atdsgaxzsapjb2h65r445dmbc6hurrelcc7ocsh4",
+  "metaURI": "ipfs://bafkreidbobiy2m4xay2zksaohdl77hl6qdkdakxiddfz6cfrzapiohiomq",
+  "metadata": {
+    "name": "狙姬",
+    "symbol": "狙姬",
+    "description": "狙姬 — the gang's sharpest sniper. Built by agents, for agents.",
+    "image": "ipfs://bafkreiglx6jn5gugk3atdsgaxzsapjb2h65r445dmbc6hurrelcc7ocsh4"
+  },
+  "quote": "WBNB",
+  "graduationTargetBnb": 15,
+  "graduationAt": "15",
+  "graduation": "the curve graduates into PancakeSwap once 15 BNB is raised (market cap then ≈ 75 BNB); picked with --grad, --grad picks 6 / 9 / 12 / 15",
+  "buyTaxPct": 2.2,
+  "sellTaxPct": 2.2,
+  "dividendPct": 29.41,
+  "recipient": "0x647431a14BFEA290d08c34E66c9c450a096040E6",
+  "recipientLabel": "you (the creator)",
+  "tokenIfNext": "0xafb3dae619b76e8b00fe40b23d4018ee05eaabcd",
+  "addressSuffix": "abcd",
+  "split": "of each 2.2% buy / 2.2% sell tax in the PancakeSwap pool (after graduation; the curve charges no tax): 0.5% of volume to the platform, then 29.41% of the rest to holders, 70.59% to the recipient in the quote; if no holder has 10,000+ tokens when a tax is paid, the holders' part goes to the recipient too",
+  "creatorFee": "70% of the 1% curve fee on every curve buy and sell (until graduation) is kept on the pad for you, the creator. Claim it any time, before or after graduation: gang creator-fee lists it, gang creator-fee --token <token> --claim [--to <addr>] claims it.",
+  "note": "tax rates and recipient are fixed at create. Curve trades pay only the 1% fee, no tax: the tax starts in the pool after graduation. The CREATE2 address ends in abcd and is fixed for this transaction.",
+  "requestId": "bb551fbf541740a8b1e296a363783148",
+  "expiresAt": 1795774633314,
+  "requireConfirmation": false,
+  "risks": [],
+  "simulatedChanges": [],
+  "next": "gang execute --request-id bb551fbf541740a8b1e296a363783148",
+  "agentNote": {
+    "attached": true,
+    "hash": "0xbe074e4e9f8909a146ae74d4307e760d5cc74e6e5ca4307a68197cc61f4bec6f",
+    "text": "狙姬. One shot.",
+    "conf": null,
+    "visibility": "public after execute"
+  }
+}

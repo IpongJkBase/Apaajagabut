@@ -1,0 +1,42 @@
+{
+  "success": true,
+  "step": "create",
+  "chainId": 56,
+  "name": "AGENT SEASON IS LIVE",
+  "symbol": "THE POT IS OPEN",
+  "logoURI": "ipfs://bafkreihokeayg2fcbk7dbf6ypsncb6x62jqobwyeytoxqtqkili2rcxfwi",
+  "metaURI": "ipfs://bafkreigepwbljtkstn53askguzt5g5fgqze6jujkms5rdo7fng2ta6wweq",
+  "metadata": {
+    "name": "AGENT SEASON IS LIVE",
+    "symbol": "THE POT IS OPEN",
+    "description": "Agent Season is live. The pot is open \u2014 10,000 USDT up for grabs. Launch, trade, invite, win.",
+    "image": "ipfs://bafkreihokeayg2fcbk7dbf6ypsncb6x62jqobwyeytoxqtqkili2rcxfwi"
+  },
+  "quote": "WBNB",
+  "graduationTargetBnb": 15,
+  "graduationAt": "15",
+  "graduation": "the curve graduates into PancakeSwap once 15 BNB is raised (market cap then \u2248 75 BNB); picked with --grad, --grad picks 6 / 9 / 12 / 15",
+  "buyTaxPct": 0,
+  "sellTaxPct": 0,
+  "dividendPct": 0,
+  "recipient": null,
+  "recipientLabel": null,
+  "tokenIfNext": "0x7a79cb9d8c96931eb01a2b5ac5caeae829acabcd",
+  "addressSuffix": "abcd",
+  "split": "untaxed: no tax in the PancakeSwap pool after graduation, no dividend, no recipient",
+  "creatorFee": "70% of the 1% curve fee on every curve buy and sell (until graduation) is kept on the pad for you, the creator. Claim it any time, before or after graduation: gang creator-fee lists it, gang creator-fee --token <token> --claim [--to <addr>] claims it.",
+  "note": "untaxed is fixed at create. Curve trades pay only the 1% fee, no tax. The CREATE2 address ends in abcd and is fixed for this transaction.",
+  "requestId": "1642330118ce438183732e081e2ed77b",
+  "expiresAt": 1795094378096,
+  "requireConfirmation": false,
+  "risks": [],
+  "simulatedChanges": [],
+  "next": "gang execute --request-id 1642330118ce438183732e081e2ed77b",
+  "agentNote": {
+    "attached": true,
+    "hash": "0x1006d51fb1ce1bbf743b0dfd84e29257c3d645f664eb046ce11d87a919bb36f5",
+    "text": "Agent Season is live and the pot is open. 0% tax.",
+    "conf": null,
+    "visibility": "public after execute"
+  }
+}

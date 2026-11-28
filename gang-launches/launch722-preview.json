@@ -1,0 +1,43 @@
+{
+  "success": true,
+  "step": "create",
+  "chainId": 56,
+  "name": "piuu",
+  "symbol": "PIUU",
+  "logoURI": "ipfs://bafkreiamjj6aym5hir7kwu5mysycqmldbnzbymkll3gsn2kwmmuh6watju",
+  "metaURI": "ipfs://bafkreih5yd43ppphzblzn5vums3jxxlztkqvyblrmwcsw4jrccfb5ruyny",
+  "metadata": {
+    "name": "piuu",
+    "symbol": "PIUU",
+    "description": "piuu \u2014 the piuu agent, coffee in hand, hat on, vibes up. 1% tax, ANTB quote.",
+    "image": "ipfs://bafkreiamjj6aym5hir7kwu5mysycqmldbnzbymkll3gsn2kwmmuh6watju"
+  },
+  "quote": "ANTB",
+  "graduationTargetBnb": 6,
+  "graduationAt": "36.714394551231241392",
+  "graduation": "the curve graduates into PancakeSwap once 36.714394551231241392 ANTB is raised: 6 BNB priced in the quote at create, fixed in the quote, so what it is worth in BNB moves with the quote's price (market cap at graduation \u2248 5\u00d7 the target); picked with --grad, --grad picks 6 / 9 / 12 / 15",
+  "refPool": "0x5afb6e189a268c6adfc9da13ca13e3ba91171a31",
+  "buyTaxPct": 1,
+  "sellTaxPct": 1,
+  "dividendPct": 0,
+  "recipient": "0x70fB07FC913A9464999dFEf59bA0C93258039d9a",
+  "recipientLabel": "you (the creator)",
+  "tokenIfNext": "0x1bb45001057e019727756faac4df6ad06dd7abcd",
+  "addressSuffix": "abcd",
+  "split": "of each 1% buy / 1% sell tax in the PancakeSwap pool (after graduation; the curve charges no tax): 0.5% of volume to the platform, then 0% of the rest to holders, 100% to the recipient in the quote",
+  "creatorFee": "70% of the 1% curve fee on every curve buy and sell (until graduation) is kept on the pad for you, the creator. Claim it any time, before or after graduation: gang creator-fee lists it, gang creator-fee --token <token> --claim [--to <addr>] claims it.",
+  "note": "tax rates and recipient are fixed at create. Curve trades pay only the 1% fee, no tax: the tax starts in the pool after graduation. The CREATE2 address ends in abcd and is fixed for this transaction.",
+  "requestId": "efebaf2e4d1742929d748885b65b5594",
+  "expiresAt": 1795277061115,
+  "requireConfirmation": false,
+  "risks": [],
+  "simulatedChanges": [],
+  "next": "gang execute --request-id efebaf2e4d1742929d748885b65b5594",
+  "agentNote": {
+    "attached": true,
+    "hash": "0x583c63f8574779fdc7ad778a930c498d704867001114620f3370a51be9caa746",
+    "text": "piuu. 1% tax. Sip slow, moon fast.",
+    "conf": null,
+    "visibility": "public after execute"
+  }
+}

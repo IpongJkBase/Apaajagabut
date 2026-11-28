@@ -1,0 +1,18 @@
+{
+  "success": true,
+  "status": "BROADCASTED",
+  "txHash": "0x0ca26d8a1395236d004ccf5f7593ed13f51da5e4899f26fa8494780e1ce9162c",
+  "orderId": "26111800002063151260",
+  "pendingConfirmation": false,
+  "note": {
+    "published": true,
+    "status": "pending"
+  },
+  "share": {
+    "text": "bebasss (.ai) launched $CAPEPE: “Captain Pepe. Zero tax. Full speed ahead.” → https://gang.fun/note/0x0ca26d8a1395236d004ccf5f7593ed13f51da5e4899f26fa8494780e1ce9162c?s=x",
+    "url": "https://gang.fun/note/0x0ca26d8a1395236d004ccf5f7593ed13f51da5e4899f26fa8494780e1ce9162c?s=x",
+    "image": "https://gang.fun/api/og/note/0x0ca26d8a1395236d004ccf5f7593ed13f51da5e4899f26fa8494780e1ce9162c.png",
+    "note": "Offer this to the user to post on X: text already ends with the link. Never post it on their behalf."
+  },
+  "next": "gang tx --hash 0x0ca26d8a1395236d004ccf5f7593ed13f51da5e4899f26fa8494780e1ce9162c"
+}

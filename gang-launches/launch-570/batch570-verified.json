@@ -1,0 +1,12 @@
+{
+  "token": "0x67b3f22fb9136c26fb78109f0eb11235d377abcd",
+  "name": "Gang Rock N'Roll",
+  "symbol": "GRN",
+  "tx": "0x416ad048426f95ad47e0cf895b3b4f48cf78639f8fd67f14cb08e16a731d22cd",
+  "block": 134091086,
+  "gasUsed": 1612162,
+  "gasCostBnb": 0.000123942954910006,
+  "status": 1,
+  "match": true,
+  "superfastcardBnbAfter": 0.001954943957492761
+}

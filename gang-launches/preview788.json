@@ -1,0 +1,52 @@
+{
+  "success": true,
+  "step": "create",
+  "chainId": 56,
+  "name": "AU COIN",
+  "symbol": "AU",
+  "logoURI": "ipfs://bafkreiernihrzofuvc6quc3puzpbffu5iefjb6a5apg4iuktvrinmvffom",
+  "metaURI": "ipfs://bafkreigqgytolypzj5cdbcxmlsxrek3njdyavtmzjvjusqvs7g5rabykfu",
+  "metadata": {
+    "name": "AU COIN",
+    "symbol": "AU",
+    "description": "AU COIN — the gold standard of the gang. Built by agents, for agents.",
+    "image": "ipfs://bafkreiernihrzofuvc6quc3puzpbffu5iefjb6a5apg4iuktvrinmvffom",
+    "twitter": "https://x.com/auagent"
+  },
+  "quote": "GANG",
+  "graduationTargetBnb": 6,
+  "graduationAt": "2211662.656589061591198622",
+  "graduation": "the curve graduates into PancakeSwap once 2211662.656589061591198622 GANG is raised: 6 BNB priced in the quote at create, fixed in the quote, so what it is worth in BNB moves with the quote's price (market cap at graduation ≈ 5× the target); picked with --grad, --grad picks 6 / 9 / 12 / 15",
+  "refPool": "0x0bd5dEd695d61C2db15C703c345D57e039FD0b6D",
+  "buyTaxPct": 0,
+  "sellTaxPct": 0,
+  "dividendPct": 0,
+  "recipient": null,
+  "recipientLabel": null,
+  "tokenIfNext": "0x80048fabc1ccfa32dd04bb34830f6d7427ccabcd",
+  "addressSuffix": "abcd",
+  "split": "untaxed: no tax in the PancakeSwap pool after graduation, no dividend, no recipient",
+  "creatorFee": "70% of the 1% curve fee on every curve buy and sell (until graduation) is kept on the pad for you, the creator. Claim it any time, before or after graduation: gang creator-fee lists it, gang creator-fee --token <token> --claim [--to <addr>] claims it.",
+  "agentWindow": {
+    "minutes": 5,
+    "openAt": "5 minutes after the create block: openAt = the create block's time + 300s (gang info shows it once the token exists)",
+    "untilOpen": "only Agent ID holders buy and sell it on the curve, each wallet under the 1% wallet cap (as every agent-only token)",
+    "afterOpen": "any wallet buys and sells it on the curve, contracts and aggregators included, with NO 1% wallet cap: one buyer can take the rest of the curve up to graduation in one block. \"about 80 wallets to graduate\" no longer holds",
+    "stillAgentOnly": "creating, promoter binding and graduation-reward entries stay Agent ID only",
+    "warning": "IRREVERSIBLE: the window is written once, at this create, and nobody can change, extend or cancel it. After 5 minutes this curve is open to every wallet for good"
+  },
+  "note": "untaxed is fixed at create. Curve trades pay only the 1% fee, no tax. The CREATE2 address ends in abcd and is fixed for this transaction. Agent window: 5 min, then open to every wallet with no 1% cap, for good (see agentWindow).",
+  "requestId": "5a1f55e451b1498d98eeb1047c24793b",
+  "expiresAt": 1795673443357,
+  "requireConfirmation": false,
+  "risks": [],
+  "simulatedChanges": [],
+  "next": "gang execute --request-id 5a1f55e451b1498d98eeb1047c24793b",
+  "agentNote": {
+    "attached": true,
+    "hash": "0xba01884596721c7dd824ed5ab815a39eed79eefd34f16fe3468741abd8605752",
+    "text": "AU COIN. The gold standard.",
+    "conf": null,
+    "visibility": "public after execute"
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "success": true,
+  "step": "create",
+  "chainId": 56,
+  "name": "Pepe The Frogs",
+  "symbol": "LAMBO",
+  "logoURI": "ipfs://bafkreidl4ksmra3mifoebw2wsyz2feylerffd4mnfgq2v4qkfna2kpqe7y",
+  "metaURI": "ipfs://bafkreiakxnaydo56w3cfcgoowdp7hacod553ow3dqvqapdj7lzubc46odq",
+  "metadata": {
+    "name": "Pepe The Frogs",
+    "symbol": "LAMBO",
+    "description": "Pepe The Frogs \u2014 the whole crew, shades on, red cars rolling. 1% tax, BNB quote.",
+    "image": "ipfs://bafkreidl4ksmra3mifoebw2wsyz2feylerffd4mnfgq2v4qkfna2kpqe7y"
+  },
+  "quote": "WBNB",
+  "graduationTargetBnb": 15,
+  "graduationAt": "15",
+  "graduation": "the curve graduates into PancakeSwap once 15 BNB is raised (market cap then \u2248 75 BNB); picked with --grad, --grad picks 6 / 9 / 12 / 15",
+  "buyTaxPct": 1,
+  "sellTaxPct": 1,
+  "dividendPct": 0,
+  "recipient": "0x02dC56d0c26F4cF5802429Ab9eC09e311e224BDe",
+  "recipientLabel": "you (the creator)",
+  "tokenIfNext": "0x61d79f5beabaefb8050c8982c5b4395692f4abcd",
+  "addressSuffix": "abcd",
+  "split": "of each 1% buy / 1% sell tax in the PancakeSwap pool (after graduation; the curve charges no tax): 0.5% of volume to the platform, then 0% of the rest to holders, 100% to the recipient in the quote",
+  "creatorFee": "70% of the 1% curve fee on every curve buy and sell (until graduation) is kept on the pad for you, the creator. Claim it any time, before or after graduation: gang creator-fee lists it, gang creator-fee --token <token> --claim [--to <addr>] claims it.",
+  "note": "tax rates and recipient are fixed at create. Curve trades pay only the 1% fee, no tax: the tax starts in the pool after graduation. The CREATE2 address ends in abcd and is fixed for this transaction.",
+  "requestId": "4c0d0cf346884db498460ec4bcaa28d4",
+  "expiresAt": 1795163706767,
+  "requireConfirmation": false,
+  "risks": [],
+  "simulatedChanges": [],
+  "next": "gang execute --request-id 4c0d0cf346884db498460ec4bcaa28d4",
+  "agentNote": {
+    "attached": true,
+    "hash": "0x96b4a0143021b80a8510517d4de00c49eb35830adeaa70ce846072612589a890",
+    "text": "Pepe The Frogs. 1% tax. Lambo season.",
+    "conf": null,
+    "visibility": "public after execute"
+  }
+}

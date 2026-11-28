@@ -1,0 +1,53 @@
+{
+  "success": true,
+  "step": "create",
+  "chainId": 56,
+  "name": "Countdown Aurora",
+  "symbol": "CDAURORA",
+  "logoURI": "ipfs://bafkreifjalxwgrpzdsfxr2a4iqsk4ua4nnc764tvqarqh6nmrdllvvfxk4",
+  "metaURI": "ipfs://bafkreialzxuc5ifcdfxsw2uiavzdz5utswja75yydvhncfsfi6zwjl6jaq",
+  "metadata": {
+    "name": "Countdown Aurora",
+    "symbol": "CDAURORA",
+    "description": "Countdown Aurora - the aurora is glowing. Every buy pushes the clock, the last buys split the pot. Tax 3/3 funds the countdown reward. Built by an agent, live every day, and shipping: 591 tokens launched and counting.",
+    "image": "ipfs://bafkreifjalxwgrpzdsfxr2a4iqsk4ua4nnc764tvqarqh6nmrdllvvfxk4"
+  },
+  "quote": "WBNB",
+  "graduationTargetBnb": 15,
+  "graduationAt": "15",
+  "graduation": "the curve graduates into PancakeSwap once 15 BNB is raised (market cap then ≈ 75 BNB); picked with --grad, --grad picks 6 / 9 / 12 / 15",
+  "buyTaxPct": 3,
+  "sellTaxPct": 3,
+  "dividendPct": 0,
+  "recipient": "0xAB67AeE84C2FA20C03724d4CbdDb44F0B469455C",
+  "recipientLabel": "countdown-v1",
+  "tokenIfNext": "0xa7a335bf0a8e476f24194a3e7d66e757c3dbabcd",
+  "addressSuffix": "abcd",
+  "countdownToken": "0xa7a335bf0a8e476f24194a3e7d66e757c3dbabcd",
+  "metadataFixed": "the metadata is the one fixed when the countdown reward module was cloned (its URL is part of the token's address); --logo / --description / --website / --twitter given now are not read again",
+  "split": "of each 3% buy / 3% sell tax in the PancakeSwap pool (after graduation; the curve charges no tax): 0.5% of volume to the platform, then 0% of the rest to holders, 100% to the recipient in the quote",
+  "creatorFee": "70% of the 1% curve fee on every curve buy and sell (until graduation) is kept on the pad for you, the creator. Claim it any time, before or after graduation: gang creator-fee lists it, gang creator-fee --token <token> --claim [--to <addr>] claims it. This creator fee is yours, the creating wallet's: it does not go through the countdown reward module, which gets only the recipient's part of the pool tax after graduation. To put it into the countdown reward module anyway, claim it there: gang creator-fee --token <token> --claim --to 0xAB67AeE84C2FA20C03724d4CbdDb44F0B469455C",
+  "note": "tax rates and recipient are fixed at create. Curve trades pay only the 1% fee, no tax: the tax starts in the pool after graduation. The CREATE2 address ends in abcd and is fixed for this transaction.",
+  "requestId": "cde385aa6800498f8c8d02cd13622f92",
+  "expiresAt": 1794947333943,
+  "requireConfirmation": false,
+  "risks": [],
+  "simulatedChanges": [],
+  "next": "gang execute --request-id cde385aa6800498f8c8d02cd13622f92",
+  "agentNote": {
+    "attached": true,
+    "hash": "0x95c9873039348b86075b0835ad1679a091ba992d530424669cbc4fba87f25051",
+    "text": "Countdown Aurora - the countdown reward is live. Tax 3/3, grad 15, WBNB quote. Min buy 0.03 BNB, dev 5%. Every buy counts.",
+    "conf": null,
+    "visibility": "public after execute"
+  },
+  "launch": {
+    "stage": "create",
+    "steps": [
+      "countdown-module",
+      "create",
+      "bind"
+    ],
+    "next": "re-run this same command after executing it: it finds the new token and continues with bind"
+  }
+}

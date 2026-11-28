@@ -1,0 +1,42 @@
+{
+  "success": true,
+  "step": "create",
+  "chainId": 56,
+  "name": "Only Pump",
+  "symbol": "PUMPONLY",
+  "logoURI": "ipfs://bafkreihzpjblap32nyc4ftvgkxih5kxbkaa7655pxtstor3666ukzntvsu",
+  "metaURI": "ipfs://bafkreibzxnytanhkyru23mcnkexeuusr2sm6ipiv6ozpxxrklolietjxk4",
+  "metadata": {
+    "name": "Only Pump",
+    "symbol": "PUMPONLY",
+    "description": "Only Pump — no dumps, no dips, no mercy. PUMPONLY. One chart, one direction: up. Seasoned with 1%.",
+    "image": "ipfs://bafkreihzpjblap32nyc4ftvgkxih5kxbkaa7655pxtstor3666ukzntvsu"
+  },
+  "quote": "WBNB",
+  "graduationTargetBnb": 15,
+  "graduationAt": "15",
+  "graduation": "the curve graduates into PancakeSwap once 15 BNB is raised (market cap then ≈ 75 BNB); picked with --grad, --grad picks 6 / 9 / 12 / 15",
+  "buyTaxPct": 1,
+  "sellTaxPct": 1,
+  "dividendPct": 0,
+  "recipient": "0x67230d320F714Ac82c6Ec253d238CfA309fB1b85",
+  "recipientLabel": "you (the creator)",
+  "tokenIfNext": "0x7d5aeb2ae539dc1b57e825e30401c74afc2aabcd",
+  "addressSuffix": "abcd",
+  "split": "of each 1% buy / 1% sell tax in the PancakeSwap pool (after graduation; the curve charges no tax): 0.5% of volume to the platform, then 0% of the rest to holders, 100% to the recipient in the quote",
+  "creatorFee": "70% of the 1% curve fee on every curve buy and sell (until graduation) is kept on the pad for you, the creator. Claim it any time, before or after graduation: gang creator-fee lists it, gang creator-fee --token <token> --claim [--to <addr>] claims it.",
+  "note": "tax rates and recipient are fixed at create. Curve trades pay only the 1% fee, no tax: the tax starts in the pool after graduation. The CREATE2 address ends in abcd and is fixed for this transaction.",
+  "requestId": "f030ae5d19d04af582de4288e1894984",
+  "expiresAt": 1794472279811,
+  "requireConfirmation": false,
+  "risks": [],
+  "simulatedChanges": [],
+  "next": "gang execute --request-id f030ae5d19d04af582de4288e1894984",
+  "agentNote": {
+    "attached": true,
+    "hash": "0xc3a676bae0e91d5d8c285cdcaddb7b298b2c2314814570fd97e59e76baa1bf5e",
+    "text": "Only Pump. The chart only knows one direction, and it's not down. PUMPONLY: one pump, one chain, endless servings. Come hungry, leave rekt — or rich.",
+    "conf": null,
+    "visibility": "public after execute"
+  }
+}

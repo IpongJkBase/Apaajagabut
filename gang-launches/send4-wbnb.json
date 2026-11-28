@@ -1,0 +1,8 @@
+{
+  "success": false,
+  "error": {
+    "code": 351703,
+    "name": "SERVICE_ERROR",
+    "message": "This transfer was blocked because the recipient address is not in your address book. Add this address in your binance wallet app, then retry the transfer."
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "success": false,
+  "error": "not enough ANTB",
+  "have": "0",
+  "need": "0.003699265395261989",
+  "code": "NO_FUNDS",
+  "fund": "Top up: send the token this trade pays in (see need / have) on BNB Smart Chain (BEP-20) to the Agentic Wallet address (gang preflight shows it), plus about 0.002 BNB for gas; then run the same command again. Nothing was sent."
+}

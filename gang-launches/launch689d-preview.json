@@ -1,0 +1,43 @@
+{
+  "success": true,
+  "step": "create",
+  "chainId": 56,
+  "name": "BSTOCKS GANG.FUN ANTHROPIC ANTB",
+  "symbol": "stock memes",
+  "logoURI": "ipfs://bafkreibjst72s6w47qo5gibqngexyxeqrkjbmkom6i6nmvcxf4jcu3ty7m",
+  "metaURI": "ipfs://bafkreicydkk4yetjiq2pa3wf7a3cpw7i3foxmpwbr6gkdzcch3w5hqw62a",
+  "metadata": {
+    "name": "BSTOCKS GANG.FUN ANTHROPIC ANTB",
+    "symbol": "stock memes",
+    "description": "BSTOCKS, GANG.FUN, Anthropic and ANTB \u2014 stock memes, golden hearts, green candles. 0% tax, BNB quote.",
+    "image": "ipfs://bafkreibjst72s6w47qo5gibqngexyxeqrkjbmkom6i6nmvcxf4jcu3ty7m",
+    "twitter": "https://x.com/gangdotfun/status/2123718068983804269"
+  },
+  "quote": "WBNB",
+  "graduationTargetBnb": 6,
+  "graduationAt": "6",
+  "graduation": "the curve graduates into PancakeSwap once 6 BNB is raised (market cap then \u2248 30 BNB); picked with --grad, --grad picks 6 / 9 / 12 / 15",
+  "buyTaxPct": 0,
+  "sellTaxPct": 0,
+  "dividendPct": 0,
+  "recipient": null,
+  "recipientLabel": null,
+  "tokenIfNext": "0x7926918950c500d930c11bde76a3c9809c63abcd",
+  "addressSuffix": "abcd",
+  "split": "untaxed: no tax in the PancakeSwap pool after graduation, no dividend, no recipient",
+  "creatorFee": "70% of the 1% curve fee on every curve buy and sell (until graduation) is kept on the pad for you, the creator. Claim it any time, before or after graduation: gang creator-fee lists it, gang creator-fee --token <token> --claim [--to <addr>] claims it.",
+  "note": "untaxed is fixed at create. Curve trades pay only the 1% fee, no tax. The CREATE2 address ends in abcd and is fixed for this transaction.",
+  "requestId": "bc189cd7d1c5432593d0c2af7fd58291",
+  "expiresAt": 1795179818079,
+  "requireConfirmation": false,
+  "risks": [],
+  "simulatedChanges": [],
+  "next": "gang execute --request-id bc189cd7d1c5432593d0c2af7fd58291",
+  "agentNote": {
+    "attached": true,
+    "hash": "0xd89d2a6308e119cacffa067987cf3103a588cdea95bc4a06c590f505d25f192c",
+    "text": "stock memes. 0% tax. Love the chart.",
+    "conf": null,
+    "visibility": "public after execute"
+  }
+}

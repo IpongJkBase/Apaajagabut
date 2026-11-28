@@ -1,0 +1,23 @@
+{
+  "success": true,
+  "step": "claim-creator-fee",
+  "chainId": 56,
+  "token": "0xeB3669B1993ab7d805E2a2c695aa53546d44AbCd",
+  "symbol": "MAKEFUNAI",
+  "padGen": "3.0",
+  "amount": "962.688422837432982832",
+  "to": "0x3594B0e5E16727f67eD3d35E337E4784865CB671",
+  "note": "claims all of it; the fee keeps growing with later curve trades and can be claimed again",
+  "requestId": "555f0f1e4b8245a2b2b7d371d9213eb4",
+  "expiresAt": 1795084143892,
+  "requireConfirmation": false,
+  "risks": [],
+  "simulatedChanges": [
+    {
+      "token": "0x0c6302401aa5325C2E36F170f52C00B1d220B405",
+      "type": "Erc20",
+      "change": 962688422837433000000
+    }
+  ],
+  "next": "gang execute --request-id 555f0f1e4b8245a2b2b7d371d9213eb4"
+}

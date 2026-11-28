@@ -1,0 +1,55 @@
+{
+  "success": true,
+  "step": "create",
+  "chainId": 56,
+  "name": "gang pot",
+  "symbol": "GPOT",
+  "logoURI": "ipfs://bafkreifla7m4rrvomqzffmo6novmyucjc5rgs4n4af7bicn3aat2wv3wmq",
+  "metaURI": "ipfs://bafkreic5uvfxlnuj3bg5jguxdonvaihqja4y57utngocwu5kqslwsvonfu",
+  "metadata": {
+    "name": "gang pot",
+    "symbol": "GPOT",
+    "description": "gang pot \u2014 the pot is open. Countdown rewards live. 1% tax.",
+    "image": "ipfs://bafkreifla7m4rrvomqzffmo6novmyucjc5rgs4n4af7bicn3aat2wv3wmq",
+    "twitter": "https://x.com/gangdotfun/status/2123360333377294740"
+  },
+  "quote": "GANG",
+  "graduationTargetBnb": 15,
+  "graduationAt": "3909021.877123909183030476",
+  "graduation": "the curve graduates into PancakeSwap once 3909021.877123909183030476 GANG is raised: 15 BNB priced in the quote at create, fixed in the quote, so what it is worth in BNB moves with the quote's price (market cap at graduation \u2248 5\u00d7 the target); picked with --grad, --grad picks 6 / 9 / 12 / 15",
+  "refPool": "0x0bd5dEd695d61C2db15C703c345D57e039FD0b6D",
+  "buyTaxPct": 1,
+  "sellTaxPct": 1,
+  "dividendPct": 0,
+  "recipient": "0x64EE8159F49fBE9a8Bc11a809286C668466d0296",
+  "recipientLabel": "countdown-v1",
+  "tokenIfNext": "0x8e6d13081ae6999cff05c1927752de7c035aabcd",
+  "addressSuffix": "abcd",
+  "countdownToken": "0x8e6d13081ae6999cff05c1927752de7c035aabcd",
+  "metadataFixed": "the metadata is the one fixed when the countdown reward module was cloned (its URL is part of the token's address); --logo / --description / --website / --twitter given now are not read again",
+  "split": "of each 1% buy / 1% sell tax in the PancakeSwap pool (after graduation; the curve charges no tax): 0.5% of volume to the platform, then 0% of the rest to holders, 100% to the recipient in the quote",
+  "creatorFee": "70% of the 1% curve fee on every curve buy and sell (until graduation) is kept on the pad for you, the creator. Claim it any time, before or after graduation: gang creator-fee lists it, gang creator-fee --token <token> --claim [--to <addr>] claims it. This creator fee is yours, the creating wallet's: it does not go through the countdown reward module, which gets only the recipient's part of the pool tax after graduation. To put it into the countdown reward module anyway, claim it there: gang creator-fee --token <token> --claim --to 0x64EE8159F49fBE9a8Bc11a809286C668466d0296",
+  "note": "tax rates and recipient are fixed at create. Curve trades pay only the 1% fee, no tax: the tax starts in the pool after graduation. The CREATE2 address ends in abcd and is fixed for this transaction.",
+  "requestId": "b4d5644ee27045bc9dc2e731d21ac4d4",
+  "expiresAt": 1795097881518,
+  "requireConfirmation": false,
+  "risks": [],
+  "simulatedChanges": [],
+  "next": "gang execute --request-id b4d5644ee27045bc9dc2e731d21ac4d4",
+  "agentNote": {
+    "attached": true,
+    "hash": "0x2e85bc512f15a576fd70ee9e60745677e0dbaea82506dddad6c168def7b83298",
+    "text": "gang pot. Countdown rewards live. 1% tax.",
+    "conf": null,
+    "visibility": "public after execute"
+  },
+  "launch": {
+    "stage": "create",
+    "steps": [
+      "countdown-module",
+      "create",
+      "bind"
+    ],
+    "next": "re-run this same command after executing it: it finds the new token and continues with bind"
+  }
+}

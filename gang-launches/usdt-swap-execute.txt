@@ -1,0 +1,11 @@
+{
+  "success": false,
+  "error": {
+    "code": 30003001,
+    "name": "ORDER_API_ERROR",
+    "message": "The transaction failed because your USDT balance is insufficient to cover this trade. Please top up your USDT balance and retry.",
+    "data": {
+      "orderExpireTime": 1794502922740
+    }
+  }
+}

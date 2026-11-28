@@ -1,0 +1,18 @@
+{
+  "success": true,
+  "status": "BROADCASTED",
+  "txHash": "0xde5671ffc26ff3a842faf2e0e725a6c4b648ad50e1ca5d030593a3f7b7d6c5c2",
+  "orderId": "26111400002040800424",
+  "pendingConfirmation": false,
+  "note": {
+    "published": true,
+    "status": "pending"
+  },
+  "next": "gang tx --hash 0xde5671ffc26ff3a842faf2e0e725a6c4b648ad50e1ca5d030593a3f7b7d6c5c2",
+  "update": {
+    "current": "0.38.0",
+    "latest": "0.39.0",
+    "cmd": "npm i -g @gangfun/cli@latest",
+    "skill": "npx skills add gangfun/gang-launchpad/skill"
+  }
+}

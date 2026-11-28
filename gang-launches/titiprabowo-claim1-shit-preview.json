@@ -1,0 +1,23 @@
+{
+  "success": true,
+  "step": "claim-creator-fee",
+  "chainId": 56,
+  "token": "0xAF662aeDA3324a210a7E4dADD7429ADc9f1BAbcd",
+  "symbol": "SHIT",
+  "padGen": "3.0",
+  "amount": "0.003124162271044247",
+  "to": "0xDA9cEEDb22ADc849C2cfCbA95C8d285c19eb650D",
+  "note": "claims all of it; the fee keeps growing with later curve trades and can be claimed again",
+  "requestId": "118b6b6b764a4934a938be0d67a89e21",
+  "expiresAt": 1795119714032,
+  "requireConfirmation": false,
+  "risks": [],
+  "simulatedChanges": [
+    {
+      "token": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "type": "Erc20",
+      "change": 3124162271044247
+    }
+  ],
+  "next": "gang execute --request-id 118b6b6b764a4934a938be0d67a89e21"
+}

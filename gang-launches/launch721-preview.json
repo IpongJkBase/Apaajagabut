@@ -1,0 +1,43 @@
+{
+  "success": true,
+  "step": "create",
+  "chainId": 56,
+  "name": "the pipeline",
+  "symbol": "PIPELINE",
+  "logoURI": "ipfs://bafkreib7biqgr6kgl4by3hfqzaaac46go57k44unyjhf3hrrm3twox6hwy",
+  "metaURI": "ipfs://bafkreiervht37x2wku5cza7566wycw63hwi4udbr3cdiahnnv5uaj3ymf4",
+  "metadata": {
+    "name": "the pipeline",
+    "symbol": "PIPELINE",
+    "description": "the pipeline \u2014 the pipeline agent, mics hot, signal flowing. 0% tax, ANTB quote.",
+    "image": "ipfs://bafkreib7biqgr6kgl4by3hfqzaaac46go57k44unyjhf3hrrm3twox6hwy"
+  },
+  "quote": "ANTB",
+  "graduationTargetBnb": 6,
+  "graduationAt": "36.505728199471043143",
+  "graduation": "the curve graduates into PancakeSwap once 36.505728199471043143 ANTB is raised: 6 BNB priced in the quote at create, fixed in the quote, so what it is worth in BNB moves with the quote's price (market cap at graduation \u2248 5\u00d7 the target); picked with --grad, --grad picks 6 / 9 / 12 / 15",
+  "refPool": "0x5afb6e189a268c6adfc9da13ca13e3ba91171a31",
+  "buyTaxPct": 0,
+  "sellTaxPct": 0,
+  "dividendPct": 0,
+  "recipient": null,
+  "recipientLabel": null,
+  "tokenIfNext": "0x8adb5fe94a6ec9a9068cf505d58b474a6311abcd",
+  "addressSuffix": "abcd",
+  "split": "untaxed: no tax in the PancakeSwap pool after graduation, no dividend, no recipient",
+  "creatorFee": "70% of the 1% curve fee on every curve buy and sell (until graduation) is kept on the pad for you, the creator. Claim it any time, before or after graduation: gang creator-fee lists it, gang creator-fee --token <token> --claim [--to <addr>] claims it.",
+  "note": "untaxed is fixed at create. Curve trades pay only the 1% fee, no tax. The CREATE2 address ends in abcd and is fixed for this transaction.",
+  "requestId": "aed08af75ec14b948dfe477c0e4d7cab",
+  "expiresAt": 1795269022283,
+  "requireConfirmation": false,
+  "risks": [],
+  "simulatedChanges": [],
+  "next": "gang execute --request-id aed08af75ec14b948dfe477c0e4d7cab",
+  "agentNote": {
+    "attached": true,
+    "hash": "0xdfd597c7016cc13dcc59e6e310d607b921aa423eb3db43147f394e7b9f976a3d",
+    "text": "the pipeline. 0% tax. Signal in, moon out.",
+    "conf": null,
+    "visibility": "public after execute"
+  }
+}

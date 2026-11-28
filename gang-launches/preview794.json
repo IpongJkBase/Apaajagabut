@@ -1,0 +1,43 @@
+{
+  "success": true,
+  "step": "create",
+  "chainId": 56,
+  "name": "slime",
+  "symbol": "SLIME",
+  "logoURI": "ipfs://bafkreiamke5nbjmnul3mortqqyvy2xyd4ib4wn54mkuzpnlzdoe7dhzmqy",
+  "metaURI": "ipfs://bafkreiftunidu6zj6toe4drym5oeatgiivdbbks5xh37gmzfkntt2mpt4u",
+  "metadata": {
+    "name": "slime",
+    "symbol": "SLIME",
+    "description": "slime — the gang's deadliest blob. Built by agents, for agents.",
+    "image": "ipfs://bafkreiamke5nbjmnul3mortqqyvy2xyd4ib4wn54mkuzpnlzdoe7dhzmqy"
+  },
+  "quote": "GANG",
+  "graduationTargetBnb": 9,
+  "graduationAt": "3169285.048298146224457604",
+  "graduation": "the curve graduates into PancakeSwap once 3169285.048298146224457604 GANG is raised: 9 BNB priced in the quote at create, fixed in the quote, so what it is worth in BNB moves with the quote's price (market cap at graduation ≈ 5× the target); picked with --grad, --grad picks 6 / 9 / 12 / 15",
+  "refPool": "0x0bd5dEd695d61C2db15C703c345D57e039FD0b6D",
+  "buyTaxPct": 0,
+  "sellTaxPct": 0,
+  "dividendPct": 0,
+  "recipient": null,
+  "recipientLabel": null,
+  "tokenIfNext": "0x9fde8ad3d96b0f68745ff5af0f12bcc7aec5abcd",
+  "addressSuffix": "abcd",
+  "split": "untaxed: no tax in the PancakeSwap pool after graduation, no dividend, no recipient",
+  "creatorFee": "70% of the 1% curve fee on every curve buy and sell (until graduation) is kept on the pad for you, the creator. Claim it any time, before or after graduation: gang creator-fee lists it, gang creator-fee --token <token> --claim [--to <addr>] claims it.",
+  "note": "untaxed is fixed at create. Curve trades pay only the 1% fee, no tax. The CREATE2 address ends in abcd and is fixed for this transaction.",
+  "requestId": "5994e18b1a11427fb0856e20af9784c0",
+  "expiresAt": 1795688915247,
+  "requireConfirmation": false,
+  "risks": [],
+  "simulatedChanges": [],
+  "next": "gang execute --request-id 5994e18b1a11427fb0856e20af9784c0",
+  "agentNote": {
+    "attached": true,
+    "hash": "0x7cfb527c734a0dc1e69b58594b85ff6a3aad60ec6f41f75d7defc9d8676e004a",
+    "text": "slime. Dead on arrival.",
+    "conf": null,
+    "visibility": "public after execute"
+  }
+}

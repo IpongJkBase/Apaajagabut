@@ -1,0 +1,57 @@
+{
+  "success": true,
+  "chainId": 56,
+  "creator": "0x3f07B2471eD7a55Eb67D26b7ed29E62D4Fd65F16",
+  "tokens": [
+    {
+      "token": "0xDff44Da477B971FFBB0cc862896778D93D1aaBCD",
+      "symbol": "AgentSeason",
+      "quote": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "quoteSymbol": "WBNB",
+      "graduated": false,
+      "padGen": "3.0",
+      "claimable": "0",
+      "claimableRaw": "0"
+    },
+    {
+      "token": "0x56e8D74D7BA83Ab7E64D308f30c8Cf15D3D6aBcd",
+      "symbol": "AIXBT",
+      "quote": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "quoteSymbol": "WBNB",
+      "graduated": false,
+      "padGen": "3.0",
+      "claimable": "0.003450506607455916",
+      "claimableRaw": "3450506607455916"
+    }
+  ],
+  "totals": [
+    {
+      "quote": "WBNB",
+      "claimable": "0.003450506607455916"
+    }
+  ],
+  "scanned": [
+    {
+      "padGen": "3.0",
+      "pad": "0x2bEbED4be8c8F46C17776C71D7a6A45dbC5CAB29",
+      "tokens": 850,
+      "read": 850
+    },
+    {
+      "padGen": "2.0",
+      "pad": "0x770331a9accdb53ACb4a45B6c5B7D151fADCe557",
+      "tokens": 597,
+      "read": 597
+    },
+    {
+      "padGen": "2.0-vault",
+      "pad": "0xE90851A90C6278E3d6e4C24320101f8B13D90A11",
+      "tokens": 1,
+      "read": 1
+    }
+  ],
+  "note": "GangLaunchpad 2.0 and 3.0 keep 70% of the 1% curve fee of each curve buy and sell for the token's creator, less the share of any promoter the creator set (gang create --promote); 1.0 tokens and 打新 sales have none",
+  "next": [
+    "gang creator-fee --token 0x56e8D74D7BA83Ab7E64D308f30c8Cf15D3D6aBcd --claim"
+  ]
+}

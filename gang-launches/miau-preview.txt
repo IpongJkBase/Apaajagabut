@@ -1,0 +1,43 @@
+{
+  "success": true,
+  "step": "create",
+  "chainId": 56,
+  "name": "Miau",
+  "symbol": "MIAU",
+  "logoURI": "ipfs://bafkreiblkazoev7ec7wwe5ud26sgyzvrrf7s4igue3gb777pgd7bbjajfe",
+  "metaURI": "ipfs://bafkreif3ntzudfdwosc72kqhkbxcgaor6ym3jv4l7x2yzs63rrm6w63x5e",
+  "metadata": {
+    "name": "Miau",
+    "symbol": "MIAU",
+    "description": "Miau — the cat that asks the only question that matters. Miau? Miau. One meow, endless curiosity. The cat is confused, the chart is not.",
+    "image": "ipfs://bafkreiblkazoev7ec7wwe5ud26sgyzvrrf7s4igue3gb777pgd7bbjajfe",
+    "twitter": "https://x.com/0xldb/status/2120512709389398162"
+  },
+  "quote": "GANG",
+  "graduationTargetBnb": 9,
+  "graduationAt": "1375391.128350544672605904",
+  "graduation": "the curve graduates into PancakeSwap once 1375391.128350544672605904 GANG is raised: 9 BNB priced in the quote at create, fixed in the quote, so what it is worth in BNB moves with the quote's price (market cap at graduation ≈ 5× the target); picked with --grad, --grad picks 6 / 9 / 12 / 15",
+  "refPool": "0x0bd5dEd695d61C2db15C703c345D57e039FD0b6D",
+  "buyTaxPct": 1,
+  "sellTaxPct": 1,
+  "dividendPct": 0,
+  "recipient": "0x61B86615f0f36cb0158344434B4727f1029A2f9A",
+  "recipientLabel": "you (the creator)",
+  "tokenIfNext": "0xcB7D9BfE3b8DE4b88fc4eea43FBd26Aca3A4c073",
+  "split": "of each 1% buy / 1% sell tax in the PancakeSwap pool (after graduation; the curve charges no tax): 0.5% of volume to the platform, then 0% of the rest to holders, 100% to the recipient in the quote",
+  "creatorFee": "70% of the 1% curve fee on every curve buy and sell (until graduation) is kept on the pad for you, the creator. Claim it any time, before or after graduation: gang creator-fee lists it, gang creator-fee --token <token> --claim [--to <addr>] claims it.",
+  "note": "tax rates and recipient are fixed at create. Curve trades pay only the 1% fee, no tax: the tax starts in the pool after graduation. tokenIfNext changes if another create lands first: the real address is the Created event from `gang tx --hash …`.",
+  "requestId": "ef7efcb12a3c4dc0a2c83e14b4685a11",
+  "expiresAt": 1794407986287,
+  "requireConfirmation": false,
+  "risks": [],
+  "simulatedChanges": [],
+  "next": "gang execute --request-id ef7efcb12a3c4dc0a2c83e14b4685a11",
+  "agentNote": {
+    "attached": true,
+    "hash": "0xca300a05c86c1a2f4dc1e075d5bd765f0bc3e59777a2e82a8c8c8c49322c0d09",
+    "text": "Miau? The cat looked at the chart, tilted its head, and asked the only question worth asking. Miau is here to find out — one confused meow at a time.",
+    "conf": null,
+    "visibility": "public after execute"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "wallet": "0x67230d320F714Ac82c6Ec253d238CfA309fB1b85",
+  "handle": "superfastcard.ai",
+  "claimNumber": 185,
+  "sends": [
+    {
+      "token": "GANG",
+      "amount": "13.93",
+      "tx": "0x925f0301ae71a6c4cb483f1ab356084c68aab94d16eaca3d9d1db13568fd4887",
+      "block": 135059908,
+      "gas": 31904,
+      "gasPriceWei": "89695533",
+      "costBNB": "0.000002861646284832"
+    },
+    {
+      "token": "WBNB",
+      "amount": "0.000198738170347",
+      "tx": "0x9aa65955263d97d7cb20c63853bcee996161f355f1cb77338bf9537a23b7b8d7",
+      "block": 135059917,
+      "gas": 34494,
+      "gasPriceWei": "92372700",
+      "costBNB": "0.0000031863039138"
+    }
+  ],
+  "walletGANG": 0,
+  "walletWBNB": 3,
+  "walletBNB": "0.000313887122766701",
+  "ipongjkGANG": "91.282425268357537083",
+  "ipongjkWBNB": "0.000198742560992549",
+  "ipongjkBNB": "0.003040498177583702"
+}

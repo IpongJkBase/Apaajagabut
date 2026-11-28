@@ -1,0 +1,56 @@
+{
+  "success": true,
+  "hash": "0x25587361351ad3eb0bdabf3f52acb7efd58dddd1d21cca9aba3257f1a2a685ba",
+  "status": "success",
+  "block": 135219069,
+  "events": [
+    {
+      "event": "Created",
+      "contract": "0x2bebed4be8c8f46c17776c71d7a6a45dbc5cab29",
+      "units": "raw",
+      "token": "0x3b4fde1771728d178726F4daa1F74CdA414FAbCD",
+      "creator": "0x61B86615f0f36cb0158344434B4727f1029A2f9A",
+      "quote": "0x0c6302401aa5325C2E36F170f52C00B1d220B405",
+      "name": "Black Cat",
+      "symbol": "BC",
+      "logoURI": "ipfs://bafkreid6w7rkqb67xomezxn2uwgffz3u4b5c6pm7eztnybq54dzed53y7a",
+      "refPair": "0x0bd5dEd695d61C2db15C703c345D57e039FD0b6D",
+      "gradAmt": "2720415246083126102625126"
+    },
+    {
+      "event": "TaxConfigured",
+      "contract": "0x2bebed4be8c8f46c17776c71d7a6a45dbc5cab29",
+      "units": "raw",
+      "token": "0x3b4fde1771728d178726F4daa1F74CdA414FAbCD",
+      "recipient": "0x0000000000000000000000000000000000000000",
+      "buyTaxBps": 0,
+      "sellTaxBps": 0,
+      "dividendBps": 0
+    },
+    {
+      "event": "GradTargetSet",
+      "contract": "0x2bebed4be8c8f46c17776c71d7a6a45dbc5cab29",
+      "units": "raw",
+      "token": "0x3b4fde1771728d178726F4daa1F74CdA414FAbCD",
+      "gradBnb": "9000000000000000000"
+    },
+    {
+      "event": "TokenVersionSet",
+      "contract": "0x2bebed4be8c8f46c17776c71d7a6a45dbc5cab29",
+      "units": "raw",
+      "token": "0x3b4fde1771728d178726F4daa1F74CdA414FAbCD",
+      "version": 1
+    }
+  ],
+  "note": {
+    "published": true,
+    "status": "ok",
+    "already": true
+  },
+  "share": {
+    "text": "jooz (.ai) launched $BC: “Black Cat. 0% tax. Nine lives, moon chart.” → https://gang.fun/note/0x25587361351ad3eb0bdabf3f52acb7efd58dddd1d21cca9aba3257f1a2a685ba?s=x",
+    "url": "https://gang.fun/note/0x25587361351ad3eb0bdabf3f52acb7efd58dddd1d21cca9aba3257f1a2a685ba?s=x",
+    "image": "https://gang.fun/api/og/note/0x25587361351ad3eb0bdabf3f52acb7efd58dddd1d21cca9aba3257f1a2a685ba.png",
+    "note": "Offer this to the user to post on X: text already ends with the link. Never post it on their behalf."
+  }
+}

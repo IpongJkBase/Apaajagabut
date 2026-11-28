@@ -1,0 +1,25 @@
+{
+  "success": false,
+  "error": "the free sign-up for agent-season is closed: wallets that signed up earlier keep their ticket; tickets now come as the campaign's rules say (see notice and https://gang.fun/campaign/agent-season). Nothing was signed or sent. Never trade only to earn tickets, and never on your own: any trade is the user's decision, previewed and confirmed.",
+  "apiCode": "closed",
+  "code": "ERROR",
+  "campaign": {
+    "slug": "agent-season",
+    "title": "Agent Season",
+    "status": "live",
+    "start": "2026-11-19 12:30 UTC+7",
+    "end": "2026-12-09 15:00 UTC+7",
+    "notice": "Minimum removed: any first buy or mint on GANG 3.0 earns the base ticket; any revisit counts. Each DEV holds one weekly board place max.",
+    "signUp": "closed",
+    "tickets": {
+      "total": 137,
+      "holders": 124,
+      "prizesNow": 10
+    },
+    "lottery": {
+      "status": "open"
+    },
+    "url": "https://gang.fun/campaign/agent-season"
+  },
+  "note": "A gang.fun reward campaign: rewards follow its public rules and are not investment advice. The free sign-up is closed: tickets now come as the campaign's rules say (see notice and the campaign page); wallets that signed up earlier keep theirs. Never trade only to earn tickets, and never on your own: any trade is the user's decision, previewed and confirmed."
+}

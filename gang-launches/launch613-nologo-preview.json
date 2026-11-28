@@ -1,0 +1,42 @@
+{
+  "success": true,
+  "step": "create",
+  "chainId": 56,
+  "name": "Jooy Binance",
+  "symbol": "JOOYBINANCE",
+  "logoURI": "",
+  "metaURI": "ipfs://bafkreiabvnw3ir744usrqlniwz5kxm727yupqraf6rgbdkf2oqlzzcaohq",
+  "metadata": {
+    "name": "Jooy Binance",
+    "symbol": "JOOYBINANCE",
+    "description": "Jooy Binance - bright yellow, zero tax, pure GANG energy. The gang goes Binance."
+  },
+  "quote": "GANG",
+  "graduationTargetBnb": 15,
+  "graduationAt": "3119582.548774247229230247",
+  "graduation": "the curve graduates into PancakeSwap once 3119582.548774247229230247 GANG is raised: 15 BNB priced in the quote at create, fixed in the quote, so what it is worth in BNB moves with the quote's price (market cap at graduation ≈ 5× the target); picked with --grad, --grad picks 6 / 9 / 12 / 15",
+  "refPool": "0x0bd5dEd695d61C2db15C703c345D57e039FD0b6D",
+  "buyTaxPct": 0,
+  "sellTaxPct": 0,
+  "dividendPct": 0,
+  "recipient": null,
+  "recipientLabel": null,
+  "tokenIfNext": "0xd3c3d138b3923de1b7ea8ddffc853153bf9cabcd",
+  "addressSuffix": "abcd",
+  "split": "untaxed: no tax in the PancakeSwap pool after graduation, no dividend, no recipient",
+  "creatorFee": "70% of the 1% curve fee on every curve buy and sell (until graduation) is kept on the pad for you, the creator. Claim it any time, before or after graduation: gang creator-fee lists it, gang creator-fee --token <token> --claim [--to <addr>] claims it.",
+  "note": "untaxed is fixed at create. Curve trades pay only the 1% fee, no tax. The CREATE2 address ends in abcd and is fixed for this transaction.",
+  "requestId": "42b34ca201374ec18a42e0d93fc2bbd5",
+  "expiresAt": 1795000257589,
+  "requireConfirmation": false,
+  "risks": [],
+  "simulatedChanges": [],
+  "next": "gang execute --request-id 42b34ca201374ec18a42e0d93fc2bbd5",
+  "agentNote": {
+    "attached": true,
+    "hash": "0x734adc3bd005f099a595cc5d82a7c104c7d12ede0e9b1a9b03e635465a629cd2",
+    "text": "Jooy Binance. Zero tax, GANG quote. Bright and bold.",
+    "conf": null,
+    "visibility": "public after execute"
+  }
+}

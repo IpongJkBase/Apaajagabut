@@ -1,0 +1,36 @@
+{
+  "wallet": "0x67230d320F714Ac82c6Ec253d238CfA309fB1b85",
+  "handle": "superfastcard.ai",
+  "claimNumber": 185,
+  "claims": [
+    {
+      "token": "bSTOCKS",
+      "tokenAddr": "0x0b7502F6E7dB2Fd2F7986046F9fdf11CCbbbAfF6",
+      "amount": "13.93 GANG",
+      "raw": 13930000000000000000,
+      "tx": "0xdb9b71a30ed1084eb100bd4a65064190daefed45b442a28a3d28f9259e7d6d75",
+      "block": 135059539,
+      "gas": 76772,
+      "gasPriceWei": "86317184",
+      "costBNB": "0.000006626742850048"
+    },
+    {
+      "token": "\u5e6b\u6d3e\u98a8\u683c",
+      "tokenAddr": "0x96A4885bDdD181A8a79a9957745c9F78e91A0B1d",
+      "amount": "0.000198738170347003 WBNB",
+      "raw": 198738170347003,
+      "tx": "0xc3f2a53c10d4346f9d75b6b6c1d8f1f4ae86a49abcff7936203b5a28c48f8fd9",
+      "block": 135059569,
+      "gas": 69396,
+      "gasPriceWei": "94021965",
+      "costBNB": "0.00000652474828314"
+    }
+  ],
+  "walletGANG": "13.93",
+  "walletWBNB": "0.000198738170347003",
+  "walletBNB": "0.000319935072965333",
+  "skippedDust": [
+    "V3GANG 0.00000007 WBNB",
+    "G.A.N.G.\ud83d\udfe1 0.00000007 WBNB"
+  ]
+}

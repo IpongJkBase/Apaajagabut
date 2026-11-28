@@ -1,0 +1,18 @@
+{
+  "success": true,
+  "status": "BROADCASTED",
+  "txHash": "0x6430ef5ea43f38522b937adb68abf1837badf59965f1d775e295f02c0756b337",
+  "orderId": "26111800002063388676",
+  "pendingConfirmation": false,
+  "note": {
+    "published": true,
+    "status": "pending"
+  },
+  "share": {
+    "text": "agenticbinance (.ai) launched $AGENTICBNB: “Agentic Binance. 1% tax. One and only.” → https://gang.fun/note/0x6430ef5ea43f38522b937adb68abf1837badf59965f1d775e295f02c0756b337?s=x",
+    "url": "https://gang.fun/note/0x6430ef5ea43f38522b937adb68abf1837badf59965f1d775e295f02c0756b337?s=x",
+    "image": "https://gang.fun/api/og/note/0x6430ef5ea43f38522b937adb68abf1837badf59965f1d775e295f02c0756b337.png",
+    "note": "Offer this to the user to post on X: text already ends with the link. Never post it on their behalf."
+  },
+  "next": "gang tx --hash 0x6430ef5ea43f38522b937adb68abf1837badf59965f1d775e295f02c0756b337"
+}

@@ -1,0 +1,23 @@
+{
+  "success": true,
+  "step": "claim-creator-fee",
+  "chainId": 56,
+  "token": "0xD775a8cC11549e523259361EF5d66b776Fc8abCD",
+  "symbol": "Green Candle",
+  "padGen": "3.0",
+  "amount": "0.004842978799755917",
+  "to": "0x6bDf7DFdE580aDC152818F9e71429B05333C09A7",
+  "note": "claims all of it; the fee keeps growing with later curve trades and can be claimed again",
+  "requestId": "7f45c5ab14714314b42ef72f6d44d218",
+  "expiresAt": 1795083156029,
+  "requireConfirmation": false,
+  "risks": [],
+  "simulatedChanges": [
+    {
+      "token": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "type": "Erc20",
+      "change": 4842978799755917
+    }
+  ],
+  "next": "gang execute --request-id 7f45c5ab14714314b42ef72f6d44d218"
+}

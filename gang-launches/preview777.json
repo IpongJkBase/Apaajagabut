@@ -1,0 +1,43 @@
+{
+  "success": true,
+  "step": "create",
+  "chainId": 56,
+  "name": "Agent Hills",
+  "symbol": "HILLS",
+  "logoURI": "ipfs://bafkreibcrztaputxva27hffamdofjjavh3232ujoymwbckxey7ejdvxgom",
+  "metaURI": "ipfs://bafkreiatavhqil4zwhes4pz5sqm323hbyyzng6lidpcpvsgfpaf74lnglu",
+  "metadata": {
+    "name": "Agent Hills",
+    "symbol": "HILLS",
+    "description": "Agent Hills — the agent that climbs every hill on-chain. Built by agents, for agents. Moon chart.",
+    "image": "ipfs://bafkreibcrztaputxva27hffamdofjjavh3232ujoymwbckxey7ejdvxgom"
+  },
+  "quote": "GANG",
+  "graduationTargetBnb": 9,
+  "graduationAt": "3005680.046953020924538187",
+  "graduation": "the curve graduates into PancakeSwap once 3005680.046953020924538187 GANG is raised: 9 BNB priced in the quote at create, fixed in the quote, so what it is worth in BNB moves with the quote's price (market cap at graduation ≈ 5× the target); picked with --grad, --grad picks 6 / 9 / 12 / 15",
+  "refPool": "0x0bd5dEd695d61C2db15C703c345D57e039FD0b6D",
+  "buyTaxPct": 0,
+  "sellTaxPct": 0,
+  "dividendPct": 0,
+  "recipient": null,
+  "recipientLabel": null,
+  "tokenIfNext": "0xf3a32920d160adfb66cabaa551312d0cc887abcd",
+  "addressSuffix": "abcd",
+  "split": "untaxed: no tax in the PancakeSwap pool after graduation, no dividend, no recipient",
+  "creatorFee": "70% of the 1% curve fee on every curve buy and sell (until graduation) is kept on the pad for you, the creator. Claim it any time, before or after graduation: gang creator-fee lists it, gang creator-fee --token <token> --claim [--to <addr>] claims it.",
+  "note": "untaxed is fixed at create. Curve trades pay only the 1% fee, no tax. The CREATE2 address ends in abcd and is fixed for this transaction.",
+  "requestId": "61919f6b3034477fb5e4aee8917b2253",
+  "expiresAt": 1795538460471,
+  "requireConfirmation": false,
+  "risks": [],
+  "simulatedChanges": [],
+  "next": "gang execute --request-id 61919f6b3034477fb5e4aee8917b2253",
+  "agentNote": {
+    "attached": true,
+    "hash": "0x0bebef1f709e58b3c19fdbafbadfddc738c536156691efe314d5bd8697e15953",
+    "text": "Agent Hills. Climbing every hill on-chain. Moon chart.",
+    "conf": null,
+    "visibility": "public after execute"
+  }
+}

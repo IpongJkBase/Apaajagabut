@@ -1,0 +1,23 @@
+{
+  "wallet": "0x95E28EA4f9b72fB97fA789b7E02C15b2B73E5cA6",
+  "handle": "pandakyut050597.ai",
+  "claims": [
+    {
+      "token": "HEISENBERG",
+      "addr": "0xFd38A4f70bD82907c14162A5FfceC841DcB0AbCd",
+      "amount": "77.352425261432191851",
+      "quote": "GANG",
+      "tx": "0xeddbd3f82b7d59d428d5e5bf5137cdcb3f29c1dae12259797ecb99451c825081"
+    },
+    {
+      "token": "COOK",
+      "addr": "0x0eB22cf1fA1a1dD00ef52e1F6001918bc349aBcD",
+      "amount": "0.002076005961251855",
+      "quote": "WBNB",
+      "tx": "0x8e9ab7db68238b7313c83a2fb9429f07b84ca533025aa9f240cc9c95a438763c"
+    }
+  ],
+  "walletGANG": "77.352425261432191851",
+  "walletWBNB": "0.002076005961251855",
+  "walletBNB": "0.000140776189945756"
+}

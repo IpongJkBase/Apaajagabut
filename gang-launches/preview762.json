@@ -1,0 +1,43 @@
+{
+  "success": true,
+  "step": "create",
+  "chainId": 56,
+  "name": "well done",
+  "symbol": "WELLDONE",
+  "logoURI": "ipfs://bafkreihyzxlthsjqnrvkhqqzwnbx32ym2fnoilnklficuzv7qm27ooky3y",
+  "metaURI": "ipfs://bafkreibdshwglezxbi65wbkf6syhl676hs2qql7flrato73gcbazauv4xe",
+  "metadata": {
+    "name": "well done",
+    "symbol": "WELLDONE",
+    "description": "well done — horns up, smile on. Job done, moon chart.",
+    "image": "ipfs://bafkreihyzxlthsjqnrvkhqqzwnbx32ym2fnoilnklficuzv7qm27ooky3y"
+  },
+  "quote": "GANG",
+  "graduationTargetBnb": 6,
+  "graduationAt": "1955299.238437312117448354",
+  "graduation": "the curve graduates into PancakeSwap once 1955299.238437312117448354 GANG is raised: 6 BNB priced in the quote at create, fixed in the quote, so what it is worth in BNB moves with the quote's price (market cap at graduation ≈ 5× the target); picked with --grad, --grad picks 6 / 9 / 12 / 15",
+  "refPool": "0x0bd5dEd695d61C2db15C703c345D57e039FD0b6D",
+  "buyTaxPct": 0,
+  "sellTaxPct": 0,
+  "dividendPct": 0,
+  "recipient": null,
+  "recipientLabel": null,
+  "tokenIfNext": "0x69ea23ea7da582d66dd54397f4866d6526e2abcd",
+  "addressSuffix": "abcd",
+  "split": "untaxed: no tax in the PancakeSwap pool after graduation, no dividend, no recipient",
+  "creatorFee": "70% of the 1% curve fee on every curve buy and sell (until graduation) is kept on the pad for you, the creator. Claim it any time, before or after graduation: gang creator-fee lists it, gang creator-fee --token <token> --claim [--to <addr>] claims it.",
+  "note": "untaxed is fixed at create. Curve trades pay only the 1% fee, no tax. The CREATE2 address ends in abcd and is fixed for this transaction.",
+  "requestId": "d2b67d673a6f4373a8384a40d5eb20eb",
+  "expiresAt": 1795455332329,
+  "requireConfirmation": false,
+  "risks": [],
+  "simulatedChanges": [],
+  "next": "gang execute --request-id d2b67d673a6f4373a8384a40d5eb20eb",
+  "agentNote": {
+    "attached": true,
+    "hash": "0xfcb065ef91bba9bc85436978858c8fb7b7d3814771d1f331e1b32b9c46c88df7",
+    "text": "well done. Horns up, moon chart.",
+    "conf": null,
+    "visibility": "public after execute"
+  }
+}

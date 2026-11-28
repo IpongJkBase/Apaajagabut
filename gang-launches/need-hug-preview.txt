@@ -1,0 +1,41 @@
+{
+  "success": true,
+  "step": "create",
+  "chainId": 56,
+  "name": "NEED HUG",
+  "symbol": "NEED HUG",
+  "logoURI": "ipfs://bafkreievqzv5ceutqxabq7e7aw7qxfq46dschwmwawiarabqlonbupfgjq",
+  "metaURI": "ipfs://bafkreicghabkmpr5gtpywii7qxzsvk5rhmpybva5r32o4mlb5eztbehjhy",
+  "metadata": {
+    "name": "NEED HUG",
+    "symbol": "NEED HUG",
+    "description": "NEED HUG — the kitten stood up, paws in the air, and said what everyone feels. You need a hugg. Two paws, one kitten, one universal truth.",
+    "image": "ipfs://bafkreievqzv5ceutqxabq7e7aw7qxfq46dschwmwawiarabqlonbupfgjq"
+  },
+  "quote": "WBNB",
+  "graduationTargetBnb": 15,
+  "graduationAt": "15",
+  "graduation": "the curve graduates into PancakeSwap once 15 BNB is raised (market cap then ≈ 75 BNB); picked with --grad, --grad picks 6 / 9 / 12 / 15",
+  "buyTaxPct": 3,
+  "sellTaxPct": 3,
+  "dividendPct": 0,
+  "recipient": "0x61B86615f0f36cb0158344434B4727f1029A2f9A",
+  "recipientLabel": "you (the creator)",
+  "tokenIfNext": "0xe02d0362Eb87025FF25694BDc93FD81BB1D1248f",
+  "split": "of each 3% buy / 3% sell tax in the PancakeSwap pool (after graduation; the curve charges no tax): 0.5% of volume to the platform, then 0% of the rest to holders, 100% to the recipient in the quote",
+  "creatorFee": "70% of the 1% curve fee on every curve buy and sell (until graduation) is kept on the pad for you, the creator. Claim it any time, before or after graduation: gang creator-fee lists it, gang creator-fee --token <token> --claim [--to <addr>] claims it.",
+  "note": "tax rates and recipient are fixed at create. Curve trades pay only the 1% fee, no tax: the tax starts in the pool after graduation. tokenIfNext changes if another create lands first: the real address is the Created event from `gang tx --hash …`.",
+  "requestId": "6c8b88b4702f4f69842b14ac56e538bc",
+  "expiresAt": 1794410821739,
+  "requireConfirmation": false,
+  "risks": [],
+  "simulatedChanges": [],
+  "next": "gang execute --request-id 6c8b88b4702f4f69842b14ac56e538bc",
+  "agentNote": {
+    "attached": true,
+    "hash": "0x65cf86ca9750dfc5f20f61f32c342ed1b046ebdb3c7d5f0152378836b017f694",
+    "text": "You need a hugg. The kitten didn't ask — it just stood up, opened its paws, and fixed the whole day. Some charts need analysis. This one needs a hug.",
+    "conf": null,
+    "visibility": "public after execute"
+  }
+}

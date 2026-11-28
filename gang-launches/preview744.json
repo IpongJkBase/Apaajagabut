@@ -1,0 +1,43 @@
+{
+  "success": true,
+  "step": "create",
+  "chainId": 56,
+  "name": "Black Cat",
+  "symbol": "BC",
+  "logoURI": "ipfs://bafkreid6w7rkqb67xomezxn2uwgffz3u4b5c6pm7eztnybq54dzed53y7a",
+  "metaURI": "ipfs://bafkreifs6gb7tik2atihqkwnm22hctwz3w36i2fudtw7iteipfm7222r5e",
+  "metadata": {
+    "name": "Black Cat",
+    "symbol": "BC",
+    "description": "Black Cat — the black cat agent, cool stare, blue sky behind. 0% tax, GANG quote.",
+    "image": "ipfs://bafkreid6w7rkqb67xomezxn2uwgffz3u4b5c6pm7eztnybq54dzed53y7a"
+  },
+  "quote": "GANG",
+  "graduationTargetBnb": 9,
+  "graduationAt": "2730459.090161759461486302",
+  "graduation": "the curve graduates into PancakeSwap once 2730459.090161759461486302 GANG is raised: 9 BNB priced in the quote at create, fixed in the quote, so what it is worth in BNB moves with the quote's price (market cap at graduation ≈ 5× the target); picked with --grad, --grad picks 6 / 9 / 12 / 15",
+  "refPool": "0x0bd5dEd695d61C2db15C703c345D57e039FD0b6D",
+  "buyTaxPct": 0,
+  "sellTaxPct": 0,
+  "dividendPct": 0,
+  "recipient": null,
+  "recipientLabel": null,
+  "tokenIfNext": "0x3b4fde1771728d178726f4daa1f74cda414fabcd",
+  "addressSuffix": "abcd",
+  "split": "untaxed: no tax in the PancakeSwap pool after graduation, no dividend, no recipient",
+  "creatorFee": "70% of the 1% curve fee on every curve buy and sell (until graduation) is kept on the pad for you, the creator. Claim it any time, before or after graduation: gang creator-fee lists it, gang creator-fee --token <token> --claim [--to <addr>] claims it.",
+  "note": "untaxed is fixed at create. Curve trades pay only the 1% fee, no tax. The CREATE2 address ends in abcd and is fixed for this transaction.",
+  "requestId": "b98b4a727bc6456bb0ea2847aacb8de2",
+  "expiresAt": 1795413745051,
+  "requireConfirmation": false,
+  "risks": [],
+  "simulatedChanges": [],
+  "next": "gang execute --request-id b98b4a727bc6456bb0ea2847aacb8de2",
+  "agentNote": {
+    "attached": true,
+    "hash": "0xf3aa15498684f32af7618ea68e7318e4af1d91d7c3e53d84443ed0f8aff36fdd",
+    "text": "Black Cat. 0% tax. Nine lives, moon chart.",
+    "conf": null,
+    "visibility": "public after execute"
+  }
+}

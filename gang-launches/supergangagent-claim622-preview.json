@@ -1,0 +1,23 @@
+{
+  "success": true,
+  "step": "claim-creator-fee",
+  "chainId": 56,
+  "token": "0xadaAA3677c74A5BFd855167F1e5A3800EC49ABcd",
+  "symbol": "SUPERAGENTGANG",
+  "padGen": "3.0",
+  "amount": "0.002086092715231783",
+  "to": "0x24491f76eB28D72c8C3Bf60642715541414C4052",
+  "note": "claims all of it; the fee keeps growing with later curve trades and can be claimed again",
+  "requestId": "3b197dc61d8246a5bd27d704f97989dc",
+  "expiresAt": 1795184609272,
+  "requireConfirmation": false,
+  "risks": [],
+  "simulatedChanges": [
+    {
+      "token": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "type": "Erc20",
+      "change": 2086092715231783
+    }
+  ],
+  "next": "gang execute --request-id 3b197dc61d8246a5bd27d704f97989dc"
+}

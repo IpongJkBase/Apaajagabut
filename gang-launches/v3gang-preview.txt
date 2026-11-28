@@ -1,0 +1,49 @@
+{
+  "success": true,
+  "step": "create",
+  "chainId": 56,
+  "name": "old money lock your doors🟡",
+  "symbol": "V3GANG",
+  "logoURI": "ipfs://bafkreib3xoxwyhklw62yqzpaltcqj7kdem2ymsp4wo6xmzw4g7hopox66i",
+  "metaURI": "ipfs://bafkreie2urm3ccimqpqi5lz4vbgop6p2kmmblc2uemzjhhq5enqjdoouxe",
+  "metadata": {
+    "name": "old money lock your doors🟡",
+    "symbol": "V3GANG",
+    "description": "old money lock your doors. V3GANG — the grillz say GANGFUN V3, the doors stay locked, the money stays old.",
+    "image": "ipfs://bafkreib3xoxwyhklw62yqzpaltcqj7kdem2ymsp4wo6xmzw4g7hopox66i",
+    "twitter": "https://x.com/gangdotfun/status/2114734043275067489"
+  },
+  "quote": "WBNB",
+  "graduationTargetBnb": 6,
+  "graduationAt": "6",
+  "graduation": "the curve graduates into PancakeSwap once 6 BNB is raised (market cap then ≈ 30 BNB); picked with --grad, --grad picks 6 / 9 / 12 / 15",
+  "buyTaxPct": 1,
+  "sellTaxPct": 1,
+  "dividendPct": 0,
+  "recipient": "0x67230d320F714Ac82c6Ec253d238CfA309fB1b85",
+  "recipientLabel": "you (the creator)",
+  "tokenIfNext": "0x610fe44a95fc2137dc9ff7e8a84719d67faeabcd",
+  "addressSuffix": "abcd",
+  "split": "of each 1% buy / 1% sell tax in the PancakeSwap pool (after graduation; the curve charges no tax): 0.5% of volume to the platform, then 0% of the rest to holders, 100% to the recipient in the quote",
+  "creatorFee": "70% of the 1% curve fee on every curve buy and sell (until graduation) is kept on the pad for you, the creator. Claim it any time, before or after graduation: gang creator-fee lists it, gang creator-fee --token <token> --claim [--to <addr>] claims it.",
+  "note": "tax rates and recipient are fixed at create. Curve trades pay only the 1% fee, no tax: the tax starts in the pool after graduation. The CREATE2 address ends in abcd and is fixed for this transaction.",
+  "requestId": "e9a042c5de4c4a23abe9799597fb47d2",
+  "expiresAt": 1794558981533,
+  "requireConfirmation": false,
+  "risks": [],
+  "simulatedChanges": [],
+  "next": "gang execute --request-id e9a042c5de4c4a23abe9799597fb47d2",
+  "agentNote": {
+    "attached": true,
+    "hash": "0x3ae5f6c23df24c874a9b7af0a08c6a22454797017352b512e6b8153f2e128926",
+    "text": "old money lock your doors. V3GANG. The grillz are diamond, the doors are locked.",
+    "conf": null,
+    "visibility": "public after execute"
+  },
+  "update": {
+    "current": "0.38.0",
+    "latest": "0.39.0",
+    "cmd": "npm i -g @gangfun/cli@latest",
+    "skill": "npx skills add gangfun/gang-launchpad/skill"
+  }
+}

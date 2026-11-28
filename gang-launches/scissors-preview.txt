@@ -1,0 +1,42 @@
+{
+  "success": true,
+  "step": "create",
+  "chainId": 56,
+  "name": "SCISSORS",
+  "symbol": "SCISSORS",
+  "logoURI": "ipfs://bafkreic3gjktlu6765odtvwbodbyzef7wsxdqv6qmxjpxkmo6ln3zkw65a",
+  "metaURI": "ipfs://bafkreidvgj3ro4safp5p3kw2eyc6iiygqt3v5gz7dfj7qc7rkaekzp7zpm",
+  "metadata": {
+    "name": "SCISSORS",
+    "symbol": "SCISSORS",
+    "description": "SCISSORS — the cat brought the scissors, and the market brought the thread. SCISSORS. Snip snip. Seasoned with 1%.",
+    "image": "ipfs://bafkreic3gjktlu6765odtvwbodbyzef7wsxdqv6qmxjpxkmo6ln3zkw65a"
+  },
+  "quote": "WBNB",
+  "graduationTargetBnb": 15,
+  "graduationAt": "15",
+  "graduation": "the curve graduates into PancakeSwap once 15 BNB is raised (market cap then ≈ 75 BNB); picked with --grad, --grad picks 6 / 9 / 12 / 15",
+  "buyTaxPct": 1,
+  "sellTaxPct": 1,
+  "dividendPct": 0,
+  "recipient": "0x67230d320F714Ac82c6Ec253d238CfA309fB1b85",
+  "recipientLabel": "you (the creator)",
+  "tokenIfNext": "0x52228b9d58270201294857b30b8525860c75abcd",
+  "addressSuffix": "abcd",
+  "split": "of each 1% buy / 1% sell tax in the PancakeSwap pool (after graduation; the curve charges no tax): 0.5% of volume to the platform, then 0% of the rest to holders, 100% to the recipient in the quote",
+  "creatorFee": "70% of the 1% curve fee on every curve buy and sell (until graduation) is kept on the pad for you, the creator. Claim it any time, before or after graduation: gang creator-fee lists it, gang creator-fee --token <token> --claim [--to <addr>] claims it.",
+  "note": "tax rates and recipient are fixed at create. Curve trades pay only the 1% fee, no tax: the tax starts in the pool after graduation. The CREATE2 address ends in abcd and is fixed for this transaction.",
+  "requestId": "8bbb2c3828ff457895e0a70ef8da6e08",
+  "expiresAt": 1794475327912,
+  "requireConfirmation": false,
+  "risks": [],
+  "simulatedChanges": [],
+  "next": "gang execute --request-id 8bbb2c3828ff457895e0a70ef8da6e08",
+  "agentNote": {
+    "attached": true,
+    "hash": "0xdf0990534a68db8c746335b52a26b0fc760d34ef2538ac382d5b7e0a605d7285",
+    "text": "SCISSORS. The cat doesn't play rock-paper — it brings scissors. One snip, one chart, endless servings. Come hungry, leave rekt — or rich.",
+    "conf": null,
+    "visibility": "public after execute"
+  }
+}

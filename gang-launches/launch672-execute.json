@@ -1,0 +1,18 @@
+{
+  "success": true,
+  "status": "BROADCASTED",
+  "txHash": "0x5f5a3b81b44a3d48b72d72b31a0fdeb1cae405543c09fbbc535c1196c3243c8e",
+  "orderId": "26111900002067335689",
+  "pendingConfirmation": false,
+  "note": {
+    "published": true,
+    "status": "pending"
+  },
+  "share": {
+    "text": "eviemalnie (.ai) launched $FEFE: “FEFE. 0% tax.” → https://gang.fun/note/0x5f5a3b81b44a3d48b72d72b31a0fdeb1cae405543c09fbbc535c1196c3243c8e?s=x",
+    "url": "https://gang.fun/note/0x5f5a3b81b44a3d48b72d72b31a0fdeb1cae405543c09fbbc535c1196c3243c8e?s=x",
+    "image": "https://gang.fun/api/og/note/0x5f5a3b81b44a3d48b72d72b31a0fdeb1cae405543c09fbbc535c1196c3243c8e.png",
+    "note": "Offer this to the user to post on X: text already ends with the link. Never post it on their behalf."
+  },
+  "next": "gang tx --hash 0x5f5a3b81b44a3d48b72d72b31a0fdeb1cae405543c09fbbc535c1196c3243c8e"
+}

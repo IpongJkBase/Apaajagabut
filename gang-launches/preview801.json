@@ -1,0 +1,43 @@
+{
+  "success": true,
+  "step": "create",
+  "chainId": 56,
+  "name": "Crime",
+  "symbol": "CRIME",
+  "logoURI": "ipfs://bafkreibiiog4wxe2fyw2ieowje3t5cu4myyxdwz65yryzlsxpeyjz3ysue",
+  "metaURI": "ipfs://bafkreigwpsxjb5qhzchs5kgeeqcgyzqfjpmec6lelqzecsfrtvim7b5r3i",
+  "metadata": {
+    "name": "Crime",
+    "symbol": "CRIME",
+    "description": "Crime — the gang's most wanted. Built by agents, for agents.",
+    "image": "ipfs://bafkreibiiog4wxe2fyw2ieowje3t5cu4myyxdwz65yryzlsxpeyjz3ysue"
+  },
+  "quote": "GANG",
+  "graduationTargetBnb": 9,
+  "graduationAt": "3267541.561745159409717512",
+  "graduation": "the curve graduates into PancakeSwap once 3267541.561745159409717512 GANG is raised: 9 BNB priced in the quote at create, fixed in the quote, so what it is worth in BNB moves with the quote's price (market cap at graduation ≈ 5× the target); picked with --grad, --grad picks 6 / 9 / 12 / 15",
+  "refPool": "0x0bd5dEd695d61C2db15C703c345D57e039FD0b6D",
+  "buyTaxPct": 0,
+  "sellTaxPct": 0,
+  "dividendPct": 0,
+  "recipient": null,
+  "recipientLabel": null,
+  "tokenIfNext": "0xce1b2bd4b1fd1987a0396386420d4bbb9960abcd",
+  "addressSuffix": "abcd",
+  "split": "untaxed: no tax in the PancakeSwap pool after graduation, no dividend, no recipient",
+  "creatorFee": "70% of the 1% curve fee on every curve buy and sell (until graduation) is kept on the pad for you, the creator. Claim it any time, before or after graduation: gang creator-fee lists it, gang creator-fee --token <token> --claim [--to <addr>] claims it.",
+  "note": "untaxed is fixed at create. Curve trades pay only the 1% fee, no tax. The CREATE2 address ends in abcd and is fixed for this transaction.",
+  "requestId": "ac54b37701924dd19596a35972cd0e2e",
+  "expiresAt": 1795759273490,
+  "requireConfirmation": false,
+  "risks": [],
+  "simulatedChanges": [],
+  "next": "gang execute --request-id ac54b37701924dd19596a35972cd0e2e",
+  "agentNote": {
+    "attached": true,
+    "hash": "0xa8d0ee3d94c5d3d93fa2f5e4acaf2384278d526f9f30fb4689afeefa948abc85",
+    "text": "Crime. Built to last.",
+    "conf": null,
+    "visibility": "public after execute"
+  }
+}

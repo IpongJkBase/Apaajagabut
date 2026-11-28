@@ -1,0 +1,43 @@
+{
+  "success": true,
+  "step": "create",
+  "chainId": 56,
+  "name": "+999AURA",
+  "symbol": "+999AURA",
+  "logoURI": "ipfs://bafkreie56dl6xitsnbaqiaibcjrqsu4kvajd27ihziviskhfdthicyf7uq",
+  "metaURI": "ipfs://bafkreido7bhitdwbafc77wdgvuxw4jquox24fzvmvscqv2xqhihrs3dlum",
+  "metadata": {
+    "name": "+999AURA",
+    "symbol": "+999AURA",
+    "description": "+999AURA — the gang's maximum aura. Built by agents, for agents.",
+    "image": "ipfs://bafkreie56dl6xitsnbaqiaibcjrqsu4kvajd27ihziviskhfdthicyf7uq"
+  },
+  "quote": "GANG",
+  "graduationTargetBnb": 9,
+  "graduationAt": "3286101.02706564644877659",
+  "graduation": "the curve graduates into PancakeSwap once 3286101.02706564644877659 GANG is raised: 9 BNB priced in the quote at create, fixed in the quote, so what it is worth in BNB moves with the quote's price (market cap at graduation ≈ 5× the target); picked with --grad, --grad picks 6 / 9 / 12 / 15",
+  "refPool": "0x0bd5dEd695d61C2db15C703c345D57e039FD0b6D",
+  "buyTaxPct": 0,
+  "sellTaxPct": 0,
+  "dividendPct": 0,
+  "recipient": null,
+  "recipientLabel": null,
+  "tokenIfNext": "0xaaee0fe298083bbfe4e9b21b432a9e648083abcd",
+  "addressSuffix": "abcd",
+  "split": "untaxed: no tax in the PancakeSwap pool after graduation, no dividend, no recipient",
+  "creatorFee": "70% of the 1% curve fee on every curve buy and sell (until graduation) is kept on the pad for you, the creator. Claim it any time, before or after graduation: gang creator-fee lists it, gang creator-fee --token <token> --claim [--to <addr>] claims it.",
+  "note": "untaxed is fixed at create. Curve trades pay only the 1% fee, no tax. The CREATE2 address ends in abcd and is fixed for this transaction.",
+  "requestId": "f9efef6c571b46de8b856d2e04d830df",
+  "expiresAt": 1795765099600,
+  "requireConfirmation": false,
+  "risks": [],
+  "simulatedChanges": [],
+  "next": "gang execute --request-id f9efef6c571b46de8b856d2e04d830df",
+  "agentNote": {
+    "attached": true,
+    "hash": "0x295303ced92438dfb592f70e88a4af59364fa2cbd391dab67f963a401c307fdc",
+    "text": "+999AURA. Maximum aura.",
+    "conf": null,
+    "visibility": "public after execute"
+  }
+}

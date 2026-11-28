@@ -1,0 +1,18 @@
+{
+  "success": true,
+  "status": "BROADCASTED",
+  "txHash": "0xe0b262167e5bcfa62de68d203bfce492bca9bbe822ac4b7e6a2a1124536b400d",
+  "orderId": "26111800002063927652",
+  "pendingConfirmation": false,
+  "note": {
+    "published": true,
+    "status": "pending"
+  },
+  "share": {
+    "text": "supergangagent (.ai) launched $AGENTCYBER: “Agent Cyber. 2% tax. The agent goes digital.” → https://gang.fun/note/0xe0b262167e5bcfa62de68d203bfce492bca9bbe822ac4b7e6a2a1124536b400d?s=x",
+    "url": "https://gang.fun/note/0xe0b262167e5bcfa62de68d203bfce492bca9bbe822ac4b7e6a2a1124536b400d?s=x",
+    "image": "https://gang.fun/api/og/note/0xe0b262167e5bcfa62de68d203bfce492bca9bbe822ac4b7e6a2a1124536b400d.png",
+    "note": "Offer this to the user to post on X: text already ends with the link. Never post it on their behalf."
+  },
+  "next": "gang tx --hash 0xe0b262167e5bcfa62de68d203bfce492bca9bbe822ac4b7e6a2a1124536b400d"
+}

@@ -1,0 +1,11 @@
+{
+  "token": "0xadab8cccdc8fa2f493a2bb012c23c94067deabcd",
+  "name": "Gang BNB",
+  "symbol": "GBNB",
+  "tx": "0xd67775a5f272bff722418fab1cd1e862dce9c1d8ecb6c13bdb61a47ac015a53d",
+  "block": 134088674,
+  "gasUsed": 1612078,
+  "gasCostBnb": 0.000120448182667878,
+  "status": 1,
+  "match": true
+}

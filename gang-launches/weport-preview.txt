@@ -1,0 +1,41 @@
+{
+  "success": true,
+  "step": "create",
+  "chainId": 56,
+  "name": "Weport",
+  "symbol": "NONOROTI",
+  "logoURI": "ipfs://bafkreifsskipx7xmf2bhtsh7t5g2smejlzmuozjuomlas5bbdld4rreyma",
+  "metaURI": "ipfs://bafkreignd2omeplghs7cfiyzl5kye6zasyhr3jj5bgvv4ang5i6kusnvaa",
+  "metadata": {
+    "name": "Weport",
+    "symbol": "NONOROTI",
+    "description": "Weport — the frogs dressed as cookies and took over the sofa. Weport. Five Oreos, one cup, zero crumbs left. The snack that became a squad.",
+    "image": "ipfs://bafkreifsskipx7xmf2bhtsh7t5g2smejlzmuozjuomlas5bbdld4rreyma"
+  },
+  "quote": "WBNB",
+  "graduationTargetBnb": 15,
+  "graduationAt": "15",
+  "graduation": "the curve graduates into PancakeSwap once 15 BNB is raised (market cap then ≈ 75 BNB); picked with --grad, --grad picks 6 / 9 / 12 / 15",
+  "buyTaxPct": 3,
+  "sellTaxPct": 3,
+  "dividendPct": 0,
+  "recipient": "0x61B86615f0f36cb0158344434B4727f1029A2f9A",
+  "recipientLabel": "you (the creator)",
+  "tokenIfNext": "0x5cc071f03EdE03901480c60aA2F2f3D6A3E98A5a",
+  "split": "of each 3% buy / 3% sell tax in the PancakeSwap pool (after graduation; the curve charges no tax): 0.5% of volume to the platform, then 0% of the rest to holders, 100% to the recipient in the quote",
+  "creatorFee": "70% of the 1% curve fee on every curve buy and sell (until graduation) is kept on the pad for you, the creator. Claim it any time, before or after graduation: gang creator-fee lists it, gang creator-fee --token <token> --claim [--to <addr>] claims it.",
+  "note": "tax rates and recipient are fixed at create. Curve trades pay only the 1% fee, no tax: the tax starts in the pool after graduation. tokenIfNext changes if another create lands first: the real address is the Created event from `gang tx --hash …`.",
+  "requestId": "df3cb04580604a9ab4e1979dc29d03ac",
+  "expiresAt": 1794411697009,
+  "requireConfirmation": false,
+  "risks": [],
+  "simulatedChanges": [],
+  "next": "gang execute --request-id df3cb04580604a9ab4e1979dc29d03ac",
+  "agentNote": {
+    "attached": true,
+    "hash": "0x99de72c113a1de2a80036356112a17351e373bb49872a3e4f5f705a684224ef8",
+    "text": "Weport. The frogs didn't bring milk — they brought the whole pack. Five black-and-white cookies on the couch, one white one in the cup, and a living room that will never be the same.",
+    "conf": null,
+    "visibility": "public after execute"
+  }
+}

@@ -1,0 +1,74 @@
+{
+  "success": true,
+  "step": "countdown-module",
+  "chainId": 56,
+  "factory": "0xa1e3117a59104de7D97667cF22f9AB886a5f2957",
+  "module": "0x15BA6d521cb2f0Da9ca5A7E666CD28D66089B34C",
+  "tokenWillBe": "0xc97f8f10e883816fa379a4fa467dd77985fcabcd",
+  "addressSuffix": "abcd",
+  "metaURI": "ipfs://bafkreid5o26ktsz63vzx57ms4vsays7qilib5v32jomlldm6l3pmxxzxtq",
+  "metadata": {
+    "name": "agentsarcade",
+    "symbol": "AGENTARCADE",
+    "description": "agentsarcade - where agents play to win. 1% tax, GANG quote, countdown rewards live.",
+    "image": "ipfs://bafkreibhftjmnia6av4cbroplfh2cf3yrwaol4pimx2qyqluqbxise67ye",
+    "external_link": "https://agentsarcade.com/"
+  },
+  "logoURI": "ipfs://bafkreibhftjmnia6av4cbroplfh2cf3yrwaol4pimx2qyqluqbxise67ye",
+  "quote": "0x0c6302401aa5325C2E36F170f52C00B1d220B405",
+  "quoteSymbol": "GANG",
+  "countdown": {
+    "what": "the dev turned its own share of the pool tax into a reward for buyers: when the countdown runs out, the last counted buys share this round's reward by a fixed public rule. Buyers pay only the pool price and the usual buy tax, nothing extra, and keep the tokens they buy. Who gets what follows from the order of counted buys alone, by rules anyone can read on chain",
+    "rules": {
+      "window": "1h",
+      "maxRound": "6h",
+      "idle": "30d",
+      "payoutPct": 30,
+      "lastPct": 20,
+      "devPct": 0,
+      "entries": 10,
+      "minBuy": "47737.65432066615 GANG",
+      "minPot": "23882.107983781323 GANG",
+      "maxPayout": "23882.107983781323 GANG"
+    },
+    "how": "after graduation, each buy of at least 47737.65432066615 GANG through the module puts the countdown 1h ahead, but a round never runs past 6h from its first counted buy. When the countdown runs out, the round's last 10 counted buys share 30% of the pool (never more than 23882.107983781323 GANG): an equal share each, and the very last buy 20% of the round's payout on top. The rest of the pool carries over. No round starts while the pool is under 23882.107983781323 GANG. With no counted buy for 30d, anyone may pay the last round's slots once more (finalize), again at most 23882.107983781323 GANG",
+    "poolGets": {
+      "pctOfVolume": 0.5,
+      "how": "(tax \u2212 0.5% platform) \u00d7 (1 \u2212 0% dividend), of pool volume after graduation, as the held tax is sold. While no holder has 10,000+ tokens the holders' part falls back to the recipient, so a little more arrives"
+    },
+    "fromYourTax": "all of the tax that reaches the module goes to the buyers' pool: you keep none of it",
+    "roundPaysAtMost": "23882.107983781323 GANG",
+    "takingAllSlots": {
+      "buys": "10 counted buys of 47737.65432066615 GANG = 477376.5432066615 GANG spent on the token (the buyer keeps the tokens)",
+      "buyTax": "about 4773.765432066615 GANG in buy tax at 1%, plus price impact and the risk of holding the tokens; part of that tax comes back into the pool",
+      "versusPayout": "so one buyer (or several wallets of one) filling every slot could take up to 23882.107983781323 GANG in one round for roughly that cost. A higher --cd-min-buy, more --cd-entries or a lower --cd-max-payout makes that dearer"
+    },
+    "honest": [
+      "anyone, the dev included, can take several reward slots with several wallets: each slot only costs a counted buy (at least the minimum buy, paying the buy tax), and the same wallet may hold several slots",
+      "a round that keeps getting buys ends at its cap (its first counted buy + the max round time): that end time is public in advance, so its last slots favour whoever controls the order of the last block (block builders, private relays, bundles). For that reason a round that ends at its cap pays all its slots equally, with no extra for the last buy",
+      "only buys through the countdown module count, as the gang CLI and MCP send them (gang buy): a buy on PancakeSwap's own router, through an aggregator or through GangRouter is a normal buy and never counts",
+      "the pool grows only when the held tax is sold: on pool sells, or by the keeper in small chunks; with buys alone it grows slowly",
+      "sells never take out a buyer's slots and there is no holding check: a slot stays in its round whether or not the wallet still holds the tokens"
+    ],
+    "permanent": "PERMANENT: the token it serves, the quote and every setting (window, max round, idle, payout %, last-buy %, dev %, slots, minimum buy, minimum pool, max payout) are fixed for good \u2014 nobody (not you, not the platform) can change them or take the pool out. Credited rewards never expire"
+  },
+  "permanent": true,
+  "note": "clones your countdown reward module (countdown-v1, listed as a tax recipient in the same tx) for the token this launch will create at 0xc97f8f10e883816fa379a4fa467dd77985fcabcd: it can never serve another token. the dev turned its own share of the pool tax into a reward for buyers: when the countdown runs out, the last counted buys share this round's reward by a fixed public rule. Buyers pay only the pool price and the usual buy tax, nothing extra, and keep the tokens they buy. Who gets what follows from the order of counted buys alone, by rules anyone can read on chain. PERMANENT: the token it serves, the quote and every setting (window, max round, idle, payout %, last-buy %, dev %, slots, minimum buy, minimum pool, max payout) are fixed for good \u2014 nobody (not you, not the platform) can change them or take the pool out. Credited rewards never expire. The token's name, symbol, tax rates and metadata are fixed from here too (they decide its address): changing any of them later needs --restart",
+  "requestId": "f6194c2b32a642679340541f8cfef97f",
+  "expiresAt": 1795063125285,
+  "requireConfirmation": false,
+  "risks": [],
+  "simulatedChanges": [],
+  "next": "gang execute --request-id f6194c2b32a642679340541f8cfef97f",
+  "launch": {
+    "stage": "countdown-module",
+    "steps": [
+      "countdown-module",
+      "create",
+      "bind"
+    ],
+    "module": "0x15BA6d521cb2f0Da9ca5A7E666CD28D66089B34C",
+    "token": "0xc97f8f10e883816fa379a4fa467dd77985fcabcd",
+    "next": "re-run this same command after executing it: it then builds the create, at that address, with the countdown module as the recipient"
+  }
+}

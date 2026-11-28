@@ -1,0 +1,48 @@
+{
+  "success": true,
+  "step": "create",
+  "chainId": 56,
+  "name": "pump test",
+  "symbol": "PUMPTEST",
+  "logoURI": "ipfs://bafkreieit7mdbewycxdtjy65bxll34livxmjh7qt66fvolyvoch34yrikm",
+  "metaURI": "ipfs://bafkreie6agoduhxz7nn6fd3ctlr6dgkypx4tnr4etdhztvmjeja7w6v4i4",
+  "metadata": {
+    "name": "pump test",
+    "symbol": "PUMPTEST",
+    "description": "Pump Test - a plain V3 launch on gang.fun. No modules, no promises, just the curve. Copy of Countdown Test (CDTEST) by js988.ai, relaunched under a new name and ticker.",
+    "image": "ipfs://bafkreieit7mdbewycxdtjy65bxll34livxmjh7qt66fvolyvoch34yrikm"
+  },
+  "quote": "WBNB",
+  "graduationTargetBnb": 9,
+  "graduationAt": "9",
+  "graduation": "the curve graduates into PancakeSwap once 9 BNB is raised (market cap then ≈ 45 BNB); picked with --grad, --grad picks 6 / 9 / 12 / 15",
+  "buyTaxPct": 3,
+  "sellTaxPct": 3,
+  "dividendPct": 0,
+  "recipient": "0x67230d320F714Ac82c6Ec253d238CfA309fB1b85",
+  "recipientLabel": "you (the creator)",
+  "tokenIfNext": "0x0575decd2b42129cbd702e53c2e554597a7eabcd",
+  "addressSuffix": "abcd",
+  "split": "of each 3% buy / 3% sell tax in the PancakeSwap pool (after graduation; the curve charges no tax): 0.5% of volume to the platform, then 0% of the rest to holders, 100% to the recipient in the quote",
+  "creatorFee": "70% of the 1% curve fee on every curve buy and sell (until graduation) is kept on the pad for you, the creator. Claim it any time, before or after graduation: gang creator-fee lists it, gang creator-fee --token <token> --claim [--to <addr>] claims it.",
+  "note": "tax rates and recipient are fixed at create. Curve trades pay only the 1% fee, no tax: the tax starts in the pool after graduation. The CREATE2 address ends in abcd and is fixed for this transaction.",
+  "requestId": "db91e7c31b754bb0823c4a5c34b053f2",
+  "expiresAt": 1794931848244,
+  "requireConfirmation": false,
+  "risks": [],
+  "simulatedChanges": [],
+  "next": "gang execute --request-id db91e7c31b754bb0823c4a5c34b053f2",
+  "agentNote": {
+    "attached": true,
+    "hash": "0x3f45967917f51aad551af38ab3918d28f258dc5a15b9f161b7e8ab82ee903ceb",
+    "text": "pump test - a plain copy of Countdown Test (CDTEST). Same 3/3 tax, grad 9, WBNB quote. No countdown module, just the curve.",
+    "conf": null,
+    "visibility": "public after execute"
+  },
+  "update": {
+    "current": "0.38.0",
+    "latest": "0.41.0",
+    "cmd": "npm i -g @gangfun/cli@latest",
+    "skill": "npx skills add gangfun/gang-launchpad/skill"
+  }
+}

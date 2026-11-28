@@ -1,0 +1,18 @@
+{
+  "success": true,
+  "status": "BROADCASTED",
+  "txHash": "0x74a784e68b8602a2e1d05ac8ade09a717569c9b03a6d3d8d302593a20adee7e7",
+  "orderId": "26111800002064421478",
+  "pendingConfirmation": false,
+  "note": {
+    "published": true,
+    "status": "pending"
+  },
+  "share": {
+    "text": "gangmillion (.ai) launched $GANGMINION: “gang minion. 1% tax. The minion gang rolls in.” → https://gang.fun/note/0x74a784e68b8602a2e1d05ac8ade09a717569c9b03a6d3d8d302593a20adee7e7?s=x",
+    "url": "https://gang.fun/note/0x74a784e68b8602a2e1d05ac8ade09a717569c9b03a6d3d8d302593a20adee7e7?s=x",
+    "image": "https://gang.fun/api/og/note/0x74a784e68b8602a2e1d05ac8ade09a717569c9b03a6d3d8d302593a20adee7e7.png",
+    "note": "Offer this to the user to post on X: text already ends with the link. Never post it on their behalf."
+  },
+  "next": "gang tx --hash 0x74a784e68b8602a2e1d05ac8ade09a717569c9b03a6d3d8d302593a20adee7e7"
+}

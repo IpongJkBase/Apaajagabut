@@ -1,0 +1,56 @@
+{
+  "success": true,
+  "hash": "0x29d7c8b2066ed907ab43e325bfdca85e4a14db5f076a98bcf50a45d2cac36769",
+  "status": "success",
+  "block": 135288019,
+  "events": [
+    {
+      "event": "Created",
+      "contract": "0x2bebed4be8c8f46c17776c71d7a6a45dbc5cab29",
+      "units": "raw",
+      "token": "0x9b6b4FDBB621bC2847B4277cB7fae26228D5Abcd",
+      "creator": "0x4e1a09f929D80777aE1c83A0b4C34d147508D1b4",
+      "quote": "0x0c6302401aa5325C2E36F170f52C00B1d220B405",
+      "name": "xona agent",
+      "symbol": "XONA",
+      "logoURI": "ipfs://bafkreieiadwfam2nq67nocuj4ffwgldwb5ev3wrac6sb5bh63sm2oniszy",
+      "refPair": "0x0bd5dEd695d61C2db15C703c345D57e039FD0b6D",
+      "gradAmt": "1981307989102090766598185"
+    },
+    {
+      "event": "TaxConfigured",
+      "contract": "0x2bebed4be8c8f46c17776c71d7a6a45dbc5cab29",
+      "units": "raw",
+      "token": "0x9b6b4FDBB621bC2847B4277cB7fae26228D5Abcd",
+      "recipient": "0x0000000000000000000000000000000000000000",
+      "buyTaxBps": 0,
+      "sellTaxBps": 0,
+      "dividendBps": 0
+    },
+    {
+      "event": "GradTargetSet",
+      "contract": "0x2bebed4be8c8f46c17776c71d7a6a45dbc5cab29",
+      "units": "raw",
+      "token": "0x9b6b4FDBB621bC2847B4277cB7fae26228D5Abcd",
+      "gradBnb": "6000000000000000000"
+    },
+    {
+      "event": "TokenVersionSet",
+      "contract": "0x2bebed4be8c8f46c17776c71d7a6a45dbc5cab29",
+      "units": "raw",
+      "token": "0x9b6b4FDBB621bC2847B4277cB7fae26228D5Abcd",
+      "version": 1
+    }
+  ],
+  "note": {
+    "published": true,
+    "status": "ok",
+    "already": true
+  },
+  "share": {
+    "text": "weka (.ai) launched $XONA: “xona agent. Signal on, moon chart.” → https://gang.fun/note/0x29d7c8b2066ed907ab43e325bfdca85e4a14db5f076a98bcf50a45d2cac36769?s=x",
+    "url": "https://gang.fun/note/0x29d7c8b2066ed907ab43e325bfdca85e4a14db5f076a98bcf50a45d2cac36769?s=x",
+    "image": "https://gang.fun/api/og/note/0x29d7c8b2066ed907ab43e325bfdca85e4a14db5f076a98bcf50a45d2cac36769.png",
+    "note": "Offer this to the user to post on X: text already ends with the link. Never post it on their behalf."
+  }
+}

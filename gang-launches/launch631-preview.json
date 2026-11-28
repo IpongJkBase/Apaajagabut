@@ -1,0 +1,42 @@
+{
+  "success": true,
+  "step": "create",
+  "chainId": 56,
+  "name": "Jooz Binance",
+  "symbol": "JOOZBNB",
+  "logoURI": "ipfs://bafkreicwtjn52cefmcsn765guvshlmhusrwhq5i5q35gvkuvrppew7rzay",
+  "metaURI": "ipfs://bafkreibgyhvbytxhqgc46vhjfs4rcbee4wozyrehx4cnoyq37l44vtz7wa",
+  "metadata": {
+    "name": "Jooz Binance",
+    "symbol": "JOOZBNB",
+    "description": "Jooz Binance - the Jooz side of BNB. 1% tax, BNB quote.",
+    "image": "ipfs://bafkreicwtjn52cefmcsn765guvshlmhusrwhq5i5q35gvkuvrppew7rzay"
+  },
+  "quote": "WBNB",
+  "graduationTargetBnb": 15,
+  "graduationAt": "15",
+  "graduation": "the curve graduates into PancakeSwap once 15 BNB is raised (market cap then ≈ 75 BNB); picked with --grad, --grad picks 6 / 9 / 12 / 15",
+  "buyTaxPct": 1,
+  "sellTaxPct": 1,
+  "dividendPct": 0,
+  "recipient": "0xA53a70740dBB6E7E985B0cDBe4FFB02128867585",
+  "recipientLabel": "you (the creator)",
+  "tokenIfNext": "0xd9e81bce8c0ff8ce8004aaa977b1996e2e7cabcd",
+  "addressSuffix": "abcd",
+  "split": "of each 1% buy / 1% sell tax in the PancakeSwap pool (after graduation; the curve charges no tax): 0.5% of volume to the platform, then 0% of the rest to holders, 100% to the recipient in the quote",
+  "creatorFee": "70% of the 1% curve fee on every curve buy and sell (until graduation) is kept on the pad for you, the creator. Claim it any time, before or after graduation: gang creator-fee lists it, gang creator-fee --token <token> --claim [--to <addr>] claims it.",
+  "note": "tax rates and recipient are fixed at create. Curve trades pay only the 1% fee, no tax: the tax starts in the pool after graduation. The CREATE2 address ends in abcd and is fixed for this transaction.",
+  "requestId": "c9734c5c22e54143a4cb0569d7770ba5",
+  "expiresAt": 1795016865916,
+  "requireConfirmation": false,
+  "risks": [],
+  "simulatedChanges": [],
+  "next": "gang execute --request-id c9734c5c22e54143a4cb0569d7770ba5",
+  "agentNote": {
+    "attached": true,
+    "hash": "0xf599a266c16902e47eee40ed9353d7623adbade8fe0c08b42ad04a2b0ebcf457",
+    "text": "Jooz Binance. 1% tax. The Jooz side of BNB.",
+    "conf": null,
+    "visibility": "public after execute"
+  }
+}

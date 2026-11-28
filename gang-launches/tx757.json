@@ -1,0 +1,56 @@
+{
+  "success": true,
+  "hash": "0x2ecf37f6aabed5359ef9d90fe76a84660637ea937f478384ddc61b16ae052223",
+  "status": "success",
+  "block": 135290152,
+  "events": [
+    {
+      "event": "Created",
+      "contract": "0x2bebed4be8c8f46c17776c71d7a6a45dbc5cab29",
+      "units": "raw",
+      "token": "0x782d3495E8F8bB61585D35451303Df257568ABCD",
+      "creator": "0x15817e3A5c79c3119d5981362Ebf74360600fe3e",
+      "quote": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "name": "Chip Bnb",
+      "symbol": "CHIP",
+      "logoURI": "ipfs://bafkreic5tmuue7poknixohs55mmsvy5urxmajxbyykl3otmwckmcxnunja",
+      "refPair": "0x0000000000000000000000000000000000000000",
+      "gradAmt": "6000000000000000000"
+    },
+    {
+      "event": "TaxConfigured",
+      "contract": "0x2bebed4be8c8f46c17776c71d7a6a45dbc5cab29",
+      "units": "raw",
+      "token": "0x782d3495E8F8bB61585D35451303Df257568ABCD",
+      "recipient": "0x0000000000000000000000000000000000000000",
+      "buyTaxBps": 0,
+      "sellTaxBps": 0,
+      "dividendBps": 0
+    },
+    {
+      "event": "GradTargetSet",
+      "contract": "0x2bebed4be8c8f46c17776c71d7a6a45dbc5cab29",
+      "units": "raw",
+      "token": "0x782d3495E8F8bB61585D35451303Df257568ABCD",
+      "gradBnb": "6000000000000000000"
+    },
+    {
+      "event": "TokenVersionSet",
+      "contract": "0x2bebed4be8c8f46c17776c71d7a6a45dbc5cab29",
+      "units": "raw",
+      "token": "0x782d3495E8F8bB61585D35451303Df257568ABCD",
+      "version": 1
+    }
+  ],
+  "note": {
+    "published": true,
+    "status": "ok",
+    "already": true
+  },
+  "share": {
+    "text": "0x1581…fe3e launched $CHIP: “Chip Bnb. Wired in, moon chart.” → https://gang.fun/note/0x2ecf37f6aabed5359ef9d90fe76a84660637ea937f478384ddc61b16ae052223?s=x",
+    "url": "https://gang.fun/note/0x2ecf37f6aabed5359ef9d90fe76a84660637ea937f478384ddc61b16ae052223?s=x",
+    "image": "https://gang.fun/api/og/note/0x2ecf37f6aabed5359ef9d90fe76a84660637ea937f478384ddc61b16ae052223.png",
+    "note": "Offer this to the user to post on X: text already ends with the link. Never post it on their behalf."
+  }
+}

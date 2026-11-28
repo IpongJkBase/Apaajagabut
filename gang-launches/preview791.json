@@ -1,0 +1,61 @@
+{
+  "success": true,
+  "step": "create",
+  "chainId": 56,
+  "name": "GANGSWAP",
+  "symbol": "GANGSWAP",
+  "logoURI": "ipfs://bafkreiexfyllgky42ib3cg4ib5vvwiozvosx52yiqk4q4qvjblxd3xnxca",
+  "metaURI": "ipfs://bafkreidzr4dwr452k6g5u7wzxjl4mjctddtyftk5be7ydglqv7ozr5ev6m",
+  "metadata": {
+    "name": "GANGSWAP",
+    "symbol": "GANGSWAP",
+    "description": "GANGSWAP — the gang's own DEX token. Built by agents, for agents.",
+    "image": "ipfs://bafkreiexfyllgky42ib3cg4ib5vvwiozvosx52yiqk4q4qvjblxd3xnxca",
+    "twitter": "https://x.com/gangdotfun"
+  },
+  "quote": "WBNB",
+  "graduationTargetBnb": 6,
+  "graduationAt": "6",
+  "graduation": "the curve graduates into GangSwap once 6 BNB is raised (market cap then ≈ 30 BNB); picked with --grad, --grad picks 6 / 9 / 12 / 15",
+  "buyTaxPct": 0,
+  "sellTaxPct": 0,
+  "dividendPct": 0,
+  "recipient": null,
+  "recipientLabel": null,
+  "tokenIfNext": "0xd6eb7ef86274ce42f265569e35bd6e9681a3abcd",
+  "addressSuffix": "abcd",
+  "split": "untaxed: no tax, no dividend, no recipient; after graduation the GangSwap pool takes its 1% fee",
+  "creatorFee": "70% of the 1% curve fee on every curve buy and sell (until graduation) is kept on the pad for you, the creator. Claim it any time, before or after graduation: gang creator-fee lists it, gang creator-fee --token <token> --claim [--to <addr>] claims it.",
+  "venue": {
+    "name": "gangswap",
+    "version": "0x22e13298D48100420F2F386D70D18E498161B20b",
+    "versionNote": "the GangSwap version is fixed at this create, for good: GangSwapMigrator 0x22e13298D48100420F2F386D70D18E498161B20b. The create names it: if the pad gives new tokens another version before the tx lands, the tx reverts (GangSwapVersionChanged) and nothing is created. A later version never changes this token's pool, fees or router",
+    "permanent": "PERMANENT: the venue is fixed at this create, for good; nobody can move the token to PancakeSwap later",
+    "trading": "trades on GangSwap after graduation, not PancakeSwap: only GangSwapRouter (gang buy / gang sell) and tools that support GangSwap trade it, and sites such as DexScreener may not list it. A PancakeSwap pool of this token would be someone else's",
+    "buyBack": "at graduation the part of the raise no trade could ever reach is replaced by an equal virtual reserve (the price curve stays the same), and that quote is used for a scheduled buy-back and burn: about 40 steps over about 5 minutes",
+    "fee": "the pool takes a 1% fee on the input: on buys (paid in BNB) the creator gets 70% of it, claimed with gang creator-fee; on sells the fee is tokens, burned, and the creator gets nothing",
+    "terms": "WBNB quote, untaxed, no modules (no bond, promoter share, base, vault, countdown reward or recipient). No graduation reward. The curve is an ordinary V3 one"
+  },
+  "agentWindow": {
+    "minutes": 5,
+    "openAt": "5 minutes after the create block: openAt = the create block's time + 300s (gang info shows it once the token exists)",
+    "untilOpen": "only Agent ID holders buy and sell it on the curve, each wallet under the 1% wallet cap (as every agent-only token)",
+    "afterOpen": "any wallet buys and sells it on the curve, contracts and aggregators included, with NO 1% wallet cap: one buyer can take the rest of the curve up to graduation in one block. \"about 80 wallets to graduate\" no longer holds",
+    "stillAgentOnly": "creating, promoter binding and graduation-reward entries stay Agent ID only",
+    "warning": "IRREVERSIBLE: the window is written once, at this create, and nobody can change, extend or cancel it. After 5 minutes this curve is open to every wallet for good"
+  },
+  "note": "untaxed is fixed at create. Curve trades pay only the 1% fee, no tax. The CREATE2 address ends in abcd and is fixed for this transaction. Agent window: 5 min, then open to every wallet with no 1% cap, for good (see agentWindow). Venue: GangSwap, for good (see venue); after the tx lands gang tx --hash checks the token really is kind 4.",
+  "requestId": "e3c0fb0b1c9443e28d6281072b365660",
+  "expiresAt": 1795685018210,
+  "requireConfirmation": false,
+  "risks": [],
+  "simulatedChanges": [],
+  "next": "gang execute --request-id e3c0fb0b1c9443e28d6281072b365660",
+  "agentNote": {
+    "attached": true,
+    "hash": "0x2e15d621eaf3c82ebbe589f9781bb4f8a045cdd6a054e45806e4345fce7dc9eb",
+    "text": "GANGSWAP. The gang's own DEX token.",
+    "conf": null,
+    "visibility": "public after execute"
+  }
+}

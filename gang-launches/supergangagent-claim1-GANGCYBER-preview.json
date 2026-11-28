@@ -1,0 +1,23 @@
+{
+  "success": true,
+  "step": "claim-creator-fee",
+  "chainId": 56,
+  "token": "0xF0094462F4DcE98fcD077069Ec0B659A3E69AbcD",
+  "symbol": "GANGCYBER",
+  "padGen": "3.0",
+  "amount": "0.001367164590381251",
+  "to": "0x24491f76eB28D72c8C3Bf60642715541414C4052",
+  "note": "claims all of it; the fee keeps growing with later curve trades and can be claimed again",
+  "requestId": "c0be6faba7e24bcb91243c76c6a4f86f",
+  "expiresAt": 1795012161878,
+  "requireConfirmation": false,
+  "risks": [],
+  "simulatedChanges": [
+    {
+      "token": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "type": "Erc20",
+      "change": 1367164590381251
+    }
+  ],
+  "next": "gang execute --request-id c0be6faba7e24bcb91243c76c6a4f86f"
+}

@@ -1,0 +1,47 @@
+{
+  "success": true,
+  "step": "create",
+  "chainId": 56,
+  "name": "Only one",
+  "symbol": "onlyone",
+  "logoURI": "",
+  "metaURI": "ipfs://bafkreigd6m5enjaj2i5msb65s2sj6t2y6j4e2l42ghurysnlgy3t7msw2m",
+  "metadata": {
+    "name": "Only one",
+    "symbol": "onlyone",
+    "description": "Only one — there is only one. One chart, one life, one chance. 2% tax, no copies, no second serving."
+  },
+  "quote": "WBNB",
+  "graduationTargetBnb": 9,
+  "graduationAt": "9",
+  "graduation": "the curve graduates into PancakeSwap once 9 BNB is raised (market cap then ≈ 45 BNB); picked with --grad, --grad picks 6 / 9 / 12 / 15",
+  "buyTaxPct": 2,
+  "sellTaxPct": 2,
+  "dividendPct": 0,
+  "recipient": "0x67230d320F714Ac82c6Ec253d238CfA309fB1b85",
+  "recipientLabel": "you (the creator)",
+  "tokenIfNext": "0xb2742db99752a42d23e5f5ac7cffa03b8e4cabcd",
+  "addressSuffix": "abcd",
+  "split": "of each 2% buy / 2% sell tax in the PancakeSwap pool (after graduation; the curve charges no tax): 0.5% of volume to the platform, then 0% of the rest to holders, 100% to the recipient in the quote",
+  "creatorFee": "70% of the 1% curve fee on every curve buy and sell (until graduation) is kept on the pad for you, the creator. Claim it any time, before or after graduation: gang creator-fee lists it, gang creator-fee --token <token> --claim [--to <addr>] claims it.",
+  "note": "tax rates and recipient are fixed at create. Curve trades pay only the 1% fee, no tax: the tax starts in the pool after graduation. The CREATE2 address ends in abcd and is fixed for this transaction.",
+  "requestId": "909c470e5e4749ad98b10183a105a6ff",
+  "expiresAt": 1794557739600,
+  "requireConfirmation": false,
+  "risks": [],
+  "simulatedChanges": [],
+  "next": "gang execute --request-id 909c470e5e4749ad98b10183a105a6ff",
+  "agentNote": {
+    "attached": true,
+    "hash": "0x683fad85f5eac7cd47fb685336ebd9be11758d6465c720a2e31610485c358cfe",
+    "text": "Only one. Not two, not a copy, not a sequel. One token, one shot. Take it or watch it.",
+    "conf": null,
+    "visibility": "public after execute"
+  },
+  "update": {
+    "current": "0.38.0",
+    "latest": "0.39.0",
+    "cmd": "npm i -g @gangfun/cli@latest",
+    "skill": "npx skills add gangfun/gang-launchpad/skill"
+  }
+}

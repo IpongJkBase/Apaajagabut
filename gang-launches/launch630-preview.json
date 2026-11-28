@@ -1,0 +1,42 @@
+{
+  "success": true,
+  "step": "create",
+  "chainId": 56,
+  "name": "Super Binance",
+  "symbol": "SUPERBNB",
+  "logoURI": "ipfs://bafkreigl3c6gp2pzqwpkkr5ynxa6bfl3bevldp3yz4clzdlgpatzghsao4",
+  "metaURI": "ipfs://bafkreia73amfbujiwbu2xdthmjhx5qcnxmiyddsevlohvkxymni6zfn7eq",
+  "metadata": {
+    "name": "Super Binance",
+    "symbol": "SUPERBNB",
+    "description": "Super Binance - the super side of BNB. 1% tax, BNB quote.",
+    "image": "ipfs://bafkreigl3c6gp2pzqwpkkr5ynxa6bfl3bevldp3yz4clzdlgpatzghsao4"
+  },
+  "quote": "WBNB",
+  "graduationTargetBnb": 15,
+  "graduationAt": "15",
+  "graduation": "the curve graduates into PancakeSwap once 15 BNB is raised (market cap then ≈ 75 BNB); picked with --grad, --grad picks 6 / 9 / 12 / 15",
+  "buyTaxPct": 1,
+  "sellTaxPct": 1,
+  "dividendPct": 0,
+  "recipient": "0xF46c1bE681283B22678Af62Ff5E29B6aE287d860",
+  "recipientLabel": "you (the creator)",
+  "tokenIfNext": "0xc445838cc5329a3b377285046234075d1967abcd",
+  "addressSuffix": "abcd",
+  "split": "of each 1% buy / 1% sell tax in the PancakeSwap pool (after graduation; the curve charges no tax): 0.5% of volume to the platform, then 0% of the rest to holders, 100% to the recipient in the quote",
+  "creatorFee": "70% of the 1% curve fee on every curve buy and sell (until graduation) is kept on the pad for you, the creator. Claim it any time, before or after graduation: gang creator-fee lists it, gang creator-fee --token <token> --claim [--to <addr>] claims it.",
+  "note": "tax rates and recipient are fixed at create. Curve trades pay only the 1% fee, no tax: the tax starts in the pool after graduation. The CREATE2 address ends in abcd and is fixed for this transaction.",
+  "requestId": "00c2f94315b042a19a02568878386683",
+  "expiresAt": 1795015391880,
+  "requireConfirmation": false,
+  "risks": [],
+  "simulatedChanges": [],
+  "next": "gang execute --request-id 00c2f94315b042a19a02568878386683",
+  "agentNote": {
+    "attached": true,
+    "hash": "0x18b70ea0fcc677bef4b534b0dfdf1841b41069f1d71ac8fa05b68cf6d07bde30",
+    "text": "Super Binance. 1% tax. The super side of BNB.",
+    "conf": null,
+    "visibility": "public after execute"
+  }
+}

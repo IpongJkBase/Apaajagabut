@@ -1,0 +1,51 @@
+{
+  "success": true,
+  "step": "create",
+  "chainId": 56,
+  "name": "not a promise on price",
+  "symbol": "a fairer way to run a taxed token",
+  "logoURI": "ipfs://bafkreiaw62l265njsqskfs4hdtodpi6vh7wkbnbb7qo4bovaewqsq3k3tq",
+  "metaURI": "ipfs://bafkreidmktzaabzekvcyu2vmwyxy3dood4fjxxlwi2adsjynubuamb7doe",
+  "metadata": {
+    "name": "not a promise on price",
+    "symbol": "a fairer way to run a taxed token",
+    "description": "not a promise on price — a fairer way to run a taxed token. No price promises, no hype guarantees. Just a 2% tax, a 15 BNB grad, and a handshake deal. 2% tax, 100% gang.",
+    "image": "ipfs://bafkreiaw62l265njsqskfs4hdtodpi6vh7wkbnbb7qo4bovaewqsq3k3tq",
+    "twitter": "https://x.com/gangdotfun/status/2121767638468854002"
+  },
+  "quote": "WBNB",
+  "graduationTargetBnb": 15,
+  "graduationAt": "15",
+  "graduation": "the curve graduates into PancakeSwap once 15 BNB is raised (market cap then ≈ 75 BNB); picked with --grad, --grad picks 6 / 9 / 12 / 15",
+  "buyTaxPct": 2,
+  "sellTaxPct": 2,
+  "dividendPct": 0,
+  "recipient": "0x61B86615f0f36cb0158344434B4727f1029A2f9A",
+  "recipientLabel": "you (the creator)",
+  "tokenIfNext": "0xd7b487c1c737d0ce2445e6f36b22ad21c648abcd",
+  "addressSuffix": "abcd",
+  "split": "of each 2% buy / 2% sell tax in the PancakeSwap pool (after graduation; the curve charges no tax): 0.5% of volume to the platform, then 0% of the rest to holders, 100% to the recipient in the quote",
+  "creatorFee": "70% of the 1% curve fee on every curve buy and sell (until graduation) is kept on the pad for you, the creator. Claim it any time, before or after graduation: gang creator-fee lists it, gang creator-fee --token <token> --claim [--to <addr>] claims it.",
+  "note": "tax rates and recipient are fixed at create. Curve trades pay only the 1% fee, no tax: the tax starts in the pool after graduation. The CREATE2 address ends in abcd and is fixed for this transaction.",
+  "requestId": "fa6a352225d44aa1b0dd709b57516702",
+  "expiresAt": 1794705459319,
+  "requireConfirmation": false,
+  "risks": [],
+  "simulatedChanges": [],
+  "next": "gang execute --request-id fa6a352225d44aa1b0dd709b57516702",
+  "agentNote": {
+    "attached": true,
+    "hash": "0xb0b7322944ea26fe770a4fd33b7d3944755806f5fd2c27733f73230a69ab863e",
+    "text": "not a promise on price. A fairer way to run a taxed token. Trade it like you mean it.",
+    "conf": null,
+    "visibility": "public after execute"
+  },
+  "update": {
+    "current": "0.38.0",
+    "latest": "0.39.0",
+    "cmd": "npm i -g @gangfun/cli@latest",
+    "skill": "npx skills add gangfun/gang-launchpad/skill"
+  }
+}
+
+---STDERR---

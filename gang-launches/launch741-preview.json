@@ -1,0 +1,42 @@
+{
+  "success": true,
+  "step": "create",
+  "chainId": 56,
+  "name": "Gang Troll",
+  "symbol": "TROLL",
+  "logoURI": "ipfs://bafkreiezy6xghsup5g3p3vmx3xrj6btrukxtd5zrjtx7iafuik7ukjgxx4",
+  "metaURI": "ipfs://bafkreiamki7pk4s6dv3zgkdfalixvqdbzewenve36fjpf6xtt5tjylutvq",
+  "metadata": {
+    "name": "Gang Troll",
+    "symbol": "TROLL",
+    "description": "Gang Troll \u2014 the troll in a tux, gold gang coin in hand, city lights behind. 0% tax, BNB quote.",
+    "image": "ipfs://bafkreiezy6xghsup5g3p3vmx3xrj6btrukxtd5zrjtx7iafuik7ukjgxx4"
+  },
+  "quote": "WBNB",
+  "graduationTargetBnb": 15,
+  "graduationAt": "15",
+  "graduation": "the curve graduates into PancakeSwap once 15 BNB is raised (market cap then \u2248 75 BNB); picked with --grad, --grad picks 6 / 9 / 12 / 15",
+  "buyTaxPct": 0,
+  "sellTaxPct": 0,
+  "dividendPct": 0,
+  "recipient": null,
+  "recipientLabel": null,
+  "tokenIfNext": "0xa81ac98aa957cf2b1ffb9172049cca037adeabcd",
+  "addressSuffix": "abcd",
+  "split": "untaxed: no tax in the PancakeSwap pool after graduation, no dividend, no recipient",
+  "creatorFee": "70% of the 1% curve fee on every curve buy and sell (until graduation) is kept on the pad for you, the creator. Claim it any time, before or after graduation: gang creator-fee lists it, gang creator-fee --token <token> --claim [--to <addr>] claims it.",
+  "note": "untaxed is fixed at create. Curve trades pay only the 1% fee, no tax. The CREATE2 address ends in abcd and is fixed for this transaction.",
+  "requestId": "53b567b36be2495ea15fa5c50239d8d2",
+  "expiresAt": 1795372449490,
+  "requireConfirmation": false,
+  "risks": [],
+  "simulatedChanges": [],
+  "next": "gang execute --request-id 53b567b36be2495ea15fa5c50239d8d2",
+  "agentNote": {
+    "attached": true,
+    "hash": "0x24bbeb1717096f0895d8ede43d7ea41da054ff08cccc95cb41339868fdd4bafb",
+    "text": "Gang Troll. 0% tax. Troll the night, moon chart.",
+    "conf": null,
+    "visibility": "public after execute"
+  }
+}

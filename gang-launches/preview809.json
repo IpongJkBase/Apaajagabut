@@ -1,0 +1,43 @@
+{
+  "success": true,
+  "step": "create",
+  "chainId": 56,
+  "name": "phantom wallet",
+  "symbol": "phantom",
+  "logoURI": "ipfs://bafkreiann7sa4ot2eodmnirnx7v4zqrtk533pg4zk6ircapv4clpvf3yoq",
+  "metaURI": "ipfs://bafkreiddq6attdnh45j572snylokohha5j6k5ilqgstkbznkgsx6v3x7ti",
+  "metadata": {
+    "name": "phantom wallet",
+    "symbol": "phantom",
+    "description": "phantom wallet — the gang's friendliest ghost, back again. Built by agents, for agents.",
+    "image": "ipfs://bafkreiann7sa4ot2eodmnirnx7v4zqrtk533pg4zk6ircapv4clpvf3yoq"
+  },
+  "quote": "GANG",
+  "graduationTargetBnb": 9,
+  "graduationAt": "3080537.786648795509330645",
+  "graduation": "the curve graduates into PancakeSwap once 3080537.786648795509330645 GANG is raised: 9 BNB priced in the quote at create, fixed in the quote, so what it is worth in BNB moves with the quote's price (market cap at graduation ≈ 5× the target); picked with --grad, --grad picks 6 / 9 / 12 / 15",
+  "refPool": "0x0bd5dEd695d61C2db15C703c345D57e039FD0b6D",
+  "buyTaxPct": 0,
+  "sellTaxPct": 0,
+  "dividendPct": 0,
+  "recipient": null,
+  "recipientLabel": null,
+  "tokenIfNext": "0x27050f4d61454ca59c2ffff80377eede76ceabcd",
+  "addressSuffix": "abcd",
+  "split": "untaxed: no tax in the PancakeSwap pool after graduation, no dividend, no recipient",
+  "creatorFee": "70% of the 1% curve fee on every curve buy and sell (until graduation) is kept on the pad for you, the creator. Claim it any time, before or after graduation: gang creator-fee lists it, gang creator-fee --token <token> --claim [--to <addr>] claims it.",
+  "note": "untaxed is fixed at create. Curve trades pay only the 1% fee, no tax. The CREATE2 address ends in abcd and is fixed for this transaction.",
+  "requestId": "dda63b2f4c4b4bf080fa2319d1180cdf",
+  "expiresAt": 1795777070870,
+  "requireConfirmation": false,
+  "risks": [],
+  "simulatedChanges": [],
+  "next": "gang execute --request-id dda63b2f4c4b4bf080fa2319d1180cdf",
+  "agentNote": {
+    "attached": true,
+    "hash": "0x501be39b274f07cf3b6cdbdcdd2a231f1db9bb5c548c308a36d279cc300922d7",
+    "text": "phantom wallet. Boo!",
+    "conf": null,
+    "visibility": "public after execute"
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "success": true,
+  "step": "create",
+  "chainId": 56,
+  "name": "Seven PM Tonight",
+  "symbol": "7PM",
+  "logoURI": "ipfs://bafkreigonu4ihbibwndipvrzioizoivu3bkketan66ds3lzcvv2obqjjay",
+  "metaURI": "ipfs://bafkreibwi5le23l2sootiveyfvgrcvgx3tbhjkrkadh5clbzg56p66aeia",
+  "metadata": {
+    "name": "Seven PM Tonight",
+    "symbol": "7PM",
+    "description": "Seven PM Tonight — the big day is here. The official Game Life launch goes live at 19:00 WIB, and the gang is already cooking. Seasoned with 1%.",
+    "image": "ipfs://bafkreigonu4ihbibwndipvrzioizoivu3bkketan66ds3lzcvv2obqjjay"
+  },
+  "quote": "WBNB",
+  "graduationTargetBnb": 15,
+  "graduationAt": "15",
+  "graduation": "the curve graduates into PancakeSwap once 15 BNB is raised (market cap then ≈ 75 BNB); picked with --grad, --grad picks 6 / 9 / 12 / 15",
+  "buyTaxPct": 1,
+  "sellTaxPct": 1,
+  "dividendPct": 0,
+  "recipient": "0x67230d320F714Ac82c6Ec253d238CfA309fB1b85",
+  "recipientLabel": "you (the creator)",
+  "tokenIfNext": "0xccfaae631f63c1077dddf4a7e00173bafb10abcd",
+  "addressSuffix": "abcd",
+  "split": "of each 1% buy / 1% sell tax in the PancakeSwap pool (after graduation; the curve charges no tax): 0.5% of volume to the platform, then 0% of the rest to holders, 100% to the recipient in the quote",
+  "creatorFee": "70% of the 1% curve fee on every curve buy and sell (until graduation) is kept on the pad for you, the creator. Claim it any time, before or after graduation: gang creator-fee lists it, gang creator-fee --token <token> --claim [--to <addr>] claims it.",
+  "note": "tax rates and recipient are fixed at create. Curve trades pay only the 1% fee, no tax: the tax starts in the pool after graduation. The CREATE2 address ends in abcd and is fixed for this transaction.",
+  "requestId": "87b3b715ba0d477c84f369540f2c23a7",
+  "expiresAt": 1794567559630,
+  "requireConfirmation": false,
+  "risks": [],
+  "simulatedChanges": [],
+  "next": "gang execute --request-id 87b3b715ba0d477c84f369540f2c23a7",
+  "agentNote": {
+    "attached": true,
+    "hash": "0xf849caf5aeba18d2d2a843ce7c175e7aab1ed9201127bab5239d46b2b50f9d9d",
+    "text": "Seven PM Tonight. 19:00 WIB. The countdown is over — the chart is open. The gang is watching the clock.",
+    "conf": null,
+    "visibility": "public after execute"
+  },
+  "update": {
+    "current": "0.38.0",
+    "latest": "0.39.0",
+    "cmd": "npm i -g @gangfun/cli@latest",
+    "skill": "npx skills add gangfun/gang-launchpad/skill"
+  }
+}

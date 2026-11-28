@@ -1,0 +1,8 @@
+{
+  "success": false,
+  "error": {
+    "code": 10003002,
+    "name": "SESSION_EXPIRED",
+    "message": "Please log in first."
+  }
+}

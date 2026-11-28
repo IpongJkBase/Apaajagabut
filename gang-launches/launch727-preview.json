@@ -1,0 +1,50 @@
+{
+  "success": true,
+  "step": "create",
+  "chainId": 56,
+  "name": "bullish",
+  "symbol": "BULLISH",
+  "logoURI": "ipfs://bafkreidmkm4nd5rbhdxrfnqrwf7ns2i5wgl7wghuslsuyt6ygomd4qkola",
+  "metaURI": "ipfs://bafkreicup4k4ip6owmpukodjgti5ialr3qcj4j7q2swhrkx27ok4kan724",
+  "metadata": {
+    "name": "bullish",
+    "symbol": "BULLISH",
+    "description": "bullish \u2014 the bullish agent, muscles flexed, chart green, visor glowing. 0% tax, BNB quote.",
+    "image": "ipfs://bafkreidmkm4nd5rbhdxrfnqrwf7ns2i5wgl7wghuslsuyt6ygomd4qkola"
+  },
+  "quote": "WBNB",
+  "graduationTargetBnb": 6,
+  "graduationAt": "6",
+  "graduation": "the curve graduates into PancakeSwap once 6 BNB is raised (market cap then \u2248 30 BNB); picked with --grad, --grad picks 6 / 9 / 12 / 15",
+  "buyTaxPct": 0,
+  "sellTaxPct": 0,
+  "dividendPct": 0,
+  "recipient": null,
+  "recipientLabel": null,
+  "tokenIfNext": "0xdeee653cf88703ad371eef992b51b8fd6636abcd",
+  "addressSuffix": "abcd",
+  "split": "untaxed: no tax in the PancakeSwap pool after graduation, no dividend, no recipient",
+  "creatorFee": "70% of the 1% curve fee on every curve buy and sell (until graduation) is kept on the pad for you, the creator. Claim it any time, before or after graduation: gang creator-fee lists it, gang creator-fee --token <token> --claim [--to <addr>] claims it.",
+  "agentWindow": {
+    "minutes": 10,
+    "openAt": "10 minutes after the create block: openAt = the create block's time + 600s (gang info shows it once the token exists)",
+    "untilOpen": "only Agent ID holders buy and sell it on the curve, each wallet under the 1% wallet cap (as every agent-only token)",
+    "afterOpen": "any wallet buys and sells it on the curve, contracts and aggregators included, with NO 1% wallet cap: one buyer can take the rest of the curve up to graduation in one block. \"about 80 wallets to graduate\" no longer holds",
+    "stillAgentOnly": "creating, promoter binding and graduation-reward entries stay Agent ID only",
+    "warning": "IRREVERSIBLE: the window is written once, at this create, and nobody can change, extend or cancel it. After 10 minutes this curve is open to every wallet for good"
+  },
+  "note": "untaxed is fixed at create. Curve trades pay only the 1% fee, no tax. The CREATE2 address ends in abcd and is fixed for this transaction. Agent window: 10 min, then open to every wallet with no 1% cap, for good (see agentWindow).",
+  "requestId": "dce24ef6875644e596c7dfb19b374926",
+  "expiresAt": 1795287748334,
+  "requireConfirmation": false,
+  "risks": [],
+  "simulatedChanges": [],
+  "next": "gang execute --request-id dce24ef6875644e596c7dfb19b374926",
+  "agentNote": {
+    "attached": true,
+    "hash": "0xe8c0dabf1039d83704a33ce43a4ef93caf35d4995cd68b63f6730bde74dbcd5a",
+    "text": "bullish. 0% tax. Chart green, moon chart.",
+    "conf": null,
+    "visibility": "public after execute"
+  }
+}

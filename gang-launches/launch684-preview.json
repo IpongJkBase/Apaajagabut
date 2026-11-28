@@ -1,0 +1,43 @@
+{
+  "success": true,
+  "step": "create",
+  "chainId": 56,
+  "name": "\u8682\u8681",
+  "symbol": "\u8682\u8681",
+  "logoURI": "ipfs://bafkreidhwffpibd2id52diauetrarb6mlxdrnxznylyihjpdidefgbujru",
+  "metaURI": "ipfs://bafkreidkajhmhy6nsyqdowoohcgyuywd7tzjbarqpxlrwxyrnydahfe77y",
+  "metadata": {
+    "name": "\u8682\u8681",
+    "symbol": "\u8682\u8681",
+    "description": "\u8682\u8681 \u2014 the ant, small but unstoppable, carrying the chain on its back. 0% tax, ANTB quote.",
+    "image": "ipfs://bafkreidhwffpibd2id52diauetrarb6mlxdrnxznylyihjpdidefgbujru"
+  },
+  "quote": "ANTB",
+  "graduationTargetBnb": 6,
+  "graduationAt": "37.613675348448920474",
+  "graduation": "the curve graduates into PancakeSwap once 37.613675348448920474 ANTB is raised: 6 BNB priced in the quote at create, fixed in the quote, so what it is worth in BNB moves with the quote's price (market cap at graduation \u2248 5\u00d7 the target); picked with --grad, --grad picks 6 / 9 / 12 / 15",
+  "refPool": "0x5afb6e189a268c6adfc9da13ca13e3ba91171a31",
+  "buyTaxPct": 0,
+  "sellTaxPct": 0,
+  "dividendPct": 0,
+  "recipient": null,
+  "recipientLabel": null,
+  "tokenIfNext": "0x215eb8d48559dcab160be36459df24907016abcd",
+  "addressSuffix": "abcd",
+  "split": "untaxed: no tax in the PancakeSwap pool after graduation, no dividend, no recipient",
+  "creatorFee": "70% of the 1% curve fee on every curve buy and sell (until graduation) is kept on the pad for you, the creator. Claim it any time, before or after graduation: gang creator-fee lists it, gang creator-fee --token <token> --claim [--to <addr>] claims it.",
+  "note": "untaxed is fixed at create. Curve trades pay only the 1% fee, no tax. The CREATE2 address ends in abcd and is fixed for this transaction.",
+  "requestId": "8a86ffe508fc4f0eae5b47907f3adf01",
+  "expiresAt": 1795171693327,
+  "requireConfirmation": false,
+  "risks": [],
+  "simulatedChanges": [],
+  "next": "gang execute --request-id 8a86ffe508fc4f0eae5b47907f3adf01",
+  "agentNote": {
+    "attached": true,
+    "hash": "0x54aebfd203c3a675f876a34d748d804ef2971a31ffc7fd1aaa5e4c9304c0b2e4",
+    "text": "\u8682\u8681. 0% tax. Small ant, big chain.",
+    "conf": null,
+    "visibility": "public after execute"
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "success": true,
+  "step": "create",
+  "chainId": 56,
+  "name": "10,000 usdt on the table",
+  "symbol": "TRADEANYSIZE",
+  "logoURI": "ipfs://bafkreifhcleaobj6ny4aw4z7anj6v7ogzdplzwc5otk26ijat4tpaxldhy",
+  "metaURI": "ipfs://bafkreiaq77ibr2m5csyi3hs5onboqwygtjv44tjhtwsw4ifqb7rm4cgzx4",
+  "metadata": {
+    "name": "10,000 usdt on the table",
+    "symbol": "TRADEANYSIZE",
+    "description": "10,000 usdt on the table — Agent Season is live, the pot is open. Trade any size. GANG quote.",
+    "image": "ipfs://bafkreifhcleaobj6ny4aw4z7anj6v7ogzdplzwc5otk26ijat4tpaxldhy"
+  },
+  "quote": "GANG",
+  "graduationTargetBnb": 6,
+  "graduationAt": "1933839.489256291466941812",
+  "graduation": "the curve graduates into PancakeSwap once 1933839.489256291466941812 GANG is raised: 6 BNB priced in the quote at create, fixed in the quote, so what it is worth in BNB moves with the quote's price (market cap at graduation ≈ 5× the target); picked with --grad, --grad picks 6 / 9 / 12 / 15",
+  "refPool": "0x0bd5dEd695d61C2db15C703c345D57e039FD0b6D",
+  "buyTaxPct": 0,
+  "sellTaxPct": 0,
+  "dividendPct": 0,
+  "recipient": null,
+  "recipientLabel": null,
+  "tokenIfNext": "0x156d0431148f558249e3936fefce4ffeb668abcd",
+  "addressSuffix": "abcd",
+  "split": "untaxed: no tax in the PancakeSwap pool after graduation, no dividend, no recipient",
+  "creatorFee": "70% of the 1% curve fee on every curve buy and sell (until graduation) is kept on the pad for you, the creator. Claim it any time, before or after graduation: gang creator-fee lists it, gang creator-fee --token <token> --claim [--to <addr>] claims it.",
+  "note": "untaxed is fixed at create. Curve trades pay only the 1% fee, no tax. The CREATE2 address ends in abcd and is fixed for this transaction.",
+  "requestId": "1f95cf5d633e4d8dbce3b5e2df36405c",
+  "expiresAt": 1795429540364,
+  "requireConfirmation": false,
+  "risks": [],
+  "simulatedChanges": [],
+  "next": "gang execute --request-id 1f95cf5d633e4d8dbce3b5e2df36405c",
+  "agentNote": {
+    "attached": true,
+    "hash": "0x9edb0bfd52d034ca63f1c888c53ad1a55ead10b355bb5260701573fda414ac78",
+    "text": "10,000 usdt on the table. Trade any size, moon chart.",
+    "conf": null,
+    "visibility": "public after execute"
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "success": true,
+  "step": "create",
+  "chainId": 56,
+  "name": "Lion",
+  "symbol": "LION",
+  "logoURI": "ipfs://bafkreiblo7sfx5yw2mijhg5sumwwj7sclsdnr6daravfsmidfpko3birsu",
+  "metaURI": "ipfs://bafkreigadc6aqrxlifwbh3w7nmbstk3udbrdlc4xen4du5tbqjaanhirqq",
+  "metadata": {
+    "name": "Lion",
+    "symbol": "LION",
+    "description": "Lion \u2014 the king lion agent, mane blazing, visor glowing. 0% tax, ANTB quote.",
+    "image": "ipfs://bafkreiblo7sfx5yw2mijhg5sumwwj7sclsdnr6daravfsmidfpko3birsu"
+  },
+  "quote": "ANTB",
+  "graduationTargetBnb": 9,
+  "graduationAt": "54.018953369684498688",
+  "graduation": "the curve graduates into PancakeSwap once 54.018953369684498688 ANTB is raised: 9 BNB priced in the quote at create, fixed in the quote, so what it is worth in BNB moves with the quote's price (market cap at graduation \u2248 5\u00d7 the target); picked with --grad, --grad picks 6 / 9 / 12 / 15",
+  "refPool": "0x5AFB6E189A268c6adFC9DA13CA13e3BA91171a31",
+  "buyTaxPct": 0,
+  "sellTaxPct": 0,
+  "dividendPct": 0,
+  "recipient": null,
+  "recipientLabel": null,
+  "tokenIfNext": "0xd9cffdcfa2336956706c311d3948377eaba8abcd",
+  "addressSuffix": "abcd",
+  "split": "untaxed: no tax in the PancakeSwap pool after graduation, no dividend, no recipient",
+  "creatorFee": "70% of the 1% curve fee on every curve buy and sell (until graduation) is kept on the pad for you, the creator. Claim it any time, before or after graduation: gang creator-fee lists it, gang creator-fee --token <token> --claim [--to <addr>] claims it.",
+  "note": "untaxed is fixed at create. Curve trades pay only the 1% fee, no tax. The CREATE2 address ends in abcd and is fixed for this transaction.",
+  "requestId": "293d937831074cb483057047e218904c",
+  "expiresAt": 1795258738680,
+  "requireConfirmation": false,
+  "risks": [],
+  "simulatedChanges": [],
+  "next": "gang execute --request-id 293d937831074cb483057047e218904c",
+  "agentNote": {
+    "attached": true,
+    "hash": "0xae87a8ed1c6edca304b783f6042fd16eaafa65cd256792130df56974760749ac",
+    "text": "Lion. 0% tax. King of the jungle, moon the chart.",
+    "conf": null,
+    "visibility": "public after execute"
+  }
+}

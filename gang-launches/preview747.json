@@ -1,0 +1,43 @@
+{
+  "success": true,
+  "step": "create",
+  "chainId": 56,
+  "name": "boof",
+  "symbol": "BOOF",
+  "logoURI": "ipfs://bafkreih4m3vmwwds3wjagp2hvtsosustu5yei2o7zdzfocsh26yi6wqt2m",
+  "metaURI": "ipfs://bafkreiht7ppmoeereoz72ijtwgexumw6uffrgfmv3fr2rmbvbecy4wjnte",
+  "metadata": {
+    "name": "boof",
+    "symbol": "BOOF",
+    "description": "boof — the hand-drawn blob cat, wide eyes, boof energy. BNB quote.",
+    "image": "ipfs://bafkreih4m3vmwwds3wjagp2hvtsosustu5yei2o7zdzfocsh26yi6wqt2m",
+    "twitter": "https://x.com/BOOF"
+  },
+  "quote": "WBNB",
+  "graduationTargetBnb": 15,
+  "graduationAt": "15",
+  "graduation": "the curve graduates into PancakeSwap once 15 BNB is raised (market cap then ≈ 75 BNB); picked with --grad, --grad picks 6 / 9 / 12 / 15",
+  "buyTaxPct": 1,
+  "sellTaxPct": 1,
+  "dividendPct": 0,
+  "recipient": "0x5a259D755493c0E9a0FaB81ed6F811a4DBAF5BB3",
+  "recipientLabel": "you (the creator)",
+  "tokenIfNext": "0x24176d3fd86454389f80ee8139b0e920d8acabcd",
+  "addressSuffix": "abcd",
+  "split": "of each 1% buy / 1% sell tax in the PancakeSwap pool (after graduation; the curve charges no tax): 0.5% of volume to the platform, then 0% of the rest to holders, 100% to the recipient in the quote",
+  "creatorFee": "70% of the 1% curve fee on every curve buy and sell (until graduation) is kept on the pad for you, the creator. Claim it any time, before or after graduation: gang creator-fee lists it, gang creator-fee --token <token> --claim [--to <addr>] claims it.",
+  "note": "tax rates and recipient are fixed at create. Curve trades pay only the 1% fee, no tax: the tax starts in the pool after graduation. The CREATE2 address ends in abcd and is fixed for this transaction.",
+  "requestId": "dfbf6dfc1a584e6ea6098341771ba9ab",
+  "expiresAt": 1795421831105,
+  "requireConfirmation": false,
+  "risks": [],
+  "simulatedChanges": [],
+  "next": "gang execute --request-id dfbf6dfc1a584e6ea6098341771ba9ab",
+  "agentNote": {
+    "attached": true,
+    "hash": "0x20290ec9c587f50b49467894b6cf295ea3b185b451a1028034954c19f8ac67e7",
+    "text": "boof. Boof hard, moon chart.",
+    "conf": null,
+    "visibility": "public after execute"
+  }
+}

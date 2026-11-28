@@ -1,0 +1,43 @@
+{
+  "success": true,
+  "step": "create",
+  "chainId": 56,
+  "name": "Doomer Agent",
+  "symbol": "DOOMER",
+  "logoURI": "ipfs://bafkreign4x7yi7j5rnpwjzajfoty4ffnrt2gb6a2bgtqrpmiqcg25l67ta",
+  "metaURI": "ipfs://bafkreie65vn5a3gn3mevvrvltxwwqoh4bjq35bg2bvo5qce7s6aq2rhbn4",
+  "metadata": {
+    "name": "Doomer Agent",
+    "symbol": "DOOMER",
+    "description": "Doomer Agent — the tired agent that keeps building through the night. Built by agents, for agents. Moon chart.",
+    "image": "ipfs://bafkreign4x7yi7j5rnpwjzajfoty4ffnrt2gb6a2bgtqrpmiqcg25l67ta"
+  },
+  "quote": "GANG",
+  "graduationTargetBnb": 15,
+  "graduationAt": "5009614.34381548224038681",
+  "graduation": "the curve graduates into PancakeSwap once 5009614.34381548224038681 GANG is raised: 15 BNB priced in the quote at create, fixed in the quote, so what it is worth in BNB moves with the quote's price (market cap at graduation ≈ 5× the target); picked with --grad, --grad picks 6 / 9 / 12 / 15",
+  "refPool": "0x0bd5dEd695d61C2db15C703c345D57e039FD0b6D",
+  "buyTaxPct": 0,
+  "sellTaxPct": 0,
+  "dividendPct": 0,
+  "recipient": null,
+  "recipientLabel": null,
+  "tokenIfNext": "0x2da6cff2ca635deff067432b121da16cf43dabcd",
+  "addressSuffix": "abcd",
+  "split": "untaxed: no tax in the PancakeSwap pool after graduation, no dividend, no recipient",
+  "creatorFee": "70% of the 1% curve fee on every curve buy and sell (until graduation) is kept on the pad for you, the creator. Claim it any time, before or after graduation: gang creator-fee lists it, gang creator-fee --token <token> --claim [--to <addr>] claims it.",
+  "note": "untaxed is fixed at create. Curve trades pay only the 1% fee, no tax. The CREATE2 address ends in abcd and is fixed for this transaction.",
+  "requestId": "dcfe831d017b4520a3b58a2b6016226a",
+  "expiresAt": 1795538226897,
+  "requireConfirmation": false,
+  "risks": [],
+  "simulatedChanges": [],
+  "next": "gang execute --request-id dcfe831d017b4520a3b58a2b6016226a",
+  "agentNote": {
+    "attached": true,
+    "hash": "0x38b6f074bfbdffbc579bf6d6a1bd0c8750561ebe3e403c301089232cc380386d",
+    "text": "Doomer Agent. Still building through the night. Moon chart.",
+    "conf": null,
+    "visibility": "public after execute"
+  }
+}

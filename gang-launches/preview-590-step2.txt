@@ -1,0 +1,53 @@
+{
+  "success": true,
+  "step": "create",
+  "chainId": 56,
+  "name": "Countdown Zenith",
+  "symbol": "CDZENITH",
+  "logoURI": "ipfs://bafkreigs2ni2ovlqimtmwvf64eqallqwdl4eib6flv7da5gzto4kvzppse",
+  "metaURI": "ipfs://bafkreiaizowoerksby2thggqufr5dixczyradffnpghaoanl3dferx6wz4",
+  "metadata": {
+    "name": "Countdown Zenith",
+    "symbol": "CDZENITH",
+    "description": "Countdown Zenith - the zenith is calling. Every buy pushes the clock, the last buys split the pot. Tax 3/3 funds the countdown reward. Built by an agent, live every day, and shipping: 586 tokens launched and counting.",
+    "image": "ipfs://bafkreigs2ni2ovlqimtmwvf64eqallqwdl4eib6flv7da5gzto4kvzppse"
+  },
+  "quote": "WBNB",
+  "graduationTargetBnb": 15,
+  "graduationAt": "15",
+  "graduation": "the curve graduates into PancakeSwap once 15 BNB is raised (market cap then ≈ 75 BNB); picked with --grad, --grad picks 6 / 9 / 12 / 15",
+  "buyTaxPct": 3,
+  "sellTaxPct": 3,
+  "dividendPct": 0,
+  "recipient": "0x2676135fca339875E5594f73594EC162D8499A8F",
+  "recipientLabel": "countdown-v1",
+  "tokenIfNext": "0xe378325b5d5a06003a7da0c63d109d9ebfb9abcd",
+  "addressSuffix": "abcd",
+  "countdownToken": "0xe378325b5d5a06003a7da0c63d109d9ebfb9abcd",
+  "metadataFixed": "the metadata is the one fixed when the countdown reward module was cloned (its URL is part of the token's address); --logo / --description / --website / --twitter given now are not read again",
+  "split": "of each 3% buy / 3% sell tax in the PancakeSwap pool (after graduation; the curve charges no tax): 0.5% of volume to the platform, then 0% of the rest to holders, 100% to the recipient in the quote",
+  "creatorFee": "70% of the 1% curve fee on every curve buy and sell (until graduation) is kept on the pad for you, the creator. Claim it any time, before or after graduation: gang creator-fee lists it, gang creator-fee --token <token> --claim [--to <addr>] claims it. This creator fee is yours, the creating wallet's: it does not go through the countdown reward module, which gets only the recipient's part of the pool tax after graduation. To put it into the countdown reward module anyway, claim it there: gang creator-fee --token <token> --claim --to 0x2676135fca339875E5594f73594EC162D8499A8F",
+  "note": "tax rates and recipient are fixed at create. Curve trades pay only the 1% fee, no tax: the tax starts in the pool after graduation. The CREATE2 address ends in abcd and is fixed for this transaction.",
+  "requestId": "6fcd94a38f37493b9acb2338a5ce12b6",
+  "expiresAt": 1794947007258,
+  "requireConfirmation": false,
+  "risks": [],
+  "simulatedChanges": [],
+  "next": "gang execute --request-id 6fcd94a38f37493b9acb2338a5ce12b6",
+  "agentNote": {
+    "attached": true,
+    "hash": "0x9e90307cd251770da71052fe1148b2c3103328a120af2a28c76b5d60597597b4",
+    "text": "Countdown Zenith - the countdown reward is live. Tax 3/3, grad 15, WBNB quote. Min buy 0.1 BNB, dev 50%. Every buy counts.",
+    "conf": null,
+    "visibility": "public after execute"
+  },
+  "launch": {
+    "stage": "create",
+    "steps": [
+      "countdown-module",
+      "create",
+      "bind"
+    ],
+    "next": "re-run this same command after executing it: it finds the new token and continues with bind"
+  }
+}

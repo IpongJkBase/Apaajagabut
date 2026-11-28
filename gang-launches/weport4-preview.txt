@@ -1,0 +1,40 @@
+{
+  "success": true,
+  "step": "create",
+  "chainId": 56,
+  "name": "Weport",
+  "symbol": "NONOROTI",
+  "logoURI": "",
+  "metaURI": "ipfs://bafkreifel7bf2gf4wha7uhwvsiuvynwups4vqnrypw26fupxzetejdfycu",
+  "metadata": {
+    "name": "Weport",
+    "symbol": "NONOROTI",
+    "description": "Weport — the report came in and it was all snacks. Weport. No photo, no proof, just five frogs and a couch full of crumbs. The squad that never leaves the living room."
+  },
+  "quote": "WBNB",
+  "graduationTargetBnb": 15,
+  "graduationAt": "15",
+  "graduation": "the curve graduates into PancakeSwap once 15 BNB is raised (market cap then ≈ 75 BNB); picked with --grad, --grad picks 6 / 9 / 12 / 15",
+  "buyTaxPct": 3,
+  "sellTaxPct": 3,
+  "dividendPct": 0,
+  "recipient": "0x61B86615f0f36cb0158344434B4727f1029A2f9A",
+  "recipientLabel": "you (the creator)",
+  "tokenIfNext": "0x1881170733641473cd8409F4FCF55156144d7CAD",
+  "split": "of each 3% buy / 3% sell tax in the PancakeSwap pool (after graduation; the curve charges no tax): 0.5% of volume to the platform, then 0% of the rest to holders, 100% to the recipient in the quote",
+  "creatorFee": "70% of the 1% curve fee on every curve buy and sell (until graduation) is kept on the pad for you, the creator. Claim it any time, before or after graduation: gang creator-fee lists it, gang creator-fee --token <token> --claim [--to <addr>] claims it.",
+  "note": "tax rates and recipient are fixed at create. Curve trades pay only the 1% fee, no tax: the tax starts in the pool after graduation. tokenIfNext changes if another create lands first: the real address is the Created event from `gang tx --hash …`.",
+  "requestId": "1b4bb316467b428e9c61f95a75c94134",
+  "expiresAt": 1794415088636,
+  "requireConfirmation": false,
+  "risks": [],
+  "simulatedChanges": [],
+  "next": "gang execute --request-id 1b4bb316467b428e9c61f95a75c94134",
+  "agentNote": {
+    "attached": true,
+    "hash": "0x1083f090ea20e22d6098b257476a48ae91bea0c1155bf743ca06dc84ede483aa",
+    "text": "Weport. The frogs didn't bring milk — they brought the whole pack. No picture needed: the name alone smells like cookies and poor decisions.",
+    "conf": null,
+    "visibility": "public after execute"
+  }
+}

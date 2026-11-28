@@ -1,0 +1,12 @@
+{
+  "success": false,
+  "error": "insufficient funds for gas * price + value",
+  "code": 953112,
+  "errorName": "SERVICE_ERROR",
+  "update": {
+    "current": "0.38.0",
+    "latest": "0.39.0",
+    "cmd": "npm i -g @gangfun/cli@latest",
+    "skill": "npx skills add gangfun/gang-launchpad/skill"
+  }
+}

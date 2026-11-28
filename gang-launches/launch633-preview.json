@@ -1,0 +1,42 @@
+{
+  "success": true,
+  "step": "create",
+  "chainId": 56,
+  "name": "Grand Theft Auto VI",
+  "symbol": "GTA VI",
+  "logoURI": "ipfs://bafkreicjmzvvqv4qctnmquggguz3yw3esqt3phqhc5wz2x6cwhja45oq2u",
+  "metaURI": "ipfs://bafkreiedyablzv6jful4tnzoibonqkasi4hpiwbkdjffhk7o5jvpnbgqgm",
+  "metadata": {
+    "name": "Grand Theft Auto VI",
+    "symbol": "GTA VI",
+    "description": "Grand Theft Auto VI - welcome to Leonida. 0% tax, BNB quote.",
+    "image": "ipfs://bafkreicjmzvvqv4qctnmquggguz3yw3esqt3phqhc5wz2x6cwhja45oq2u"
+  },
+  "quote": "WBNB",
+  "graduationTargetBnb": 15,
+  "graduationAt": "15",
+  "graduation": "the curve graduates into PancakeSwap once 15 BNB is raised (market cap then \u2248 75 BNB); picked with --grad, --grad picks 6 / 9 / 12 / 15",
+  "buyTaxPct": 0,
+  "sellTaxPct": 0,
+  "dividendPct": 0,
+  "recipient": null,
+  "recipientLabel": null,
+  "tokenIfNext": "0xd0399c6e0b11be605eb1f02d1e5155949aeeabcd",
+  "addressSuffix": "abcd",
+  "split": "untaxed: no tax in the PancakeSwap pool after graduation, no dividend, no recipient",
+  "creatorFee": "70% of the 1% curve fee on every curve buy and sell (until graduation) is kept on the pad for you, the creator. Claim it any time, before or after graduation: gang creator-fee lists it, gang creator-fee --token <token> --claim [--to <addr>] claims it.",
+  "note": "untaxed is fixed at create. Curve trades pay only the 1% fee, no tax. The CREATE2 address ends in abcd and is fixed for this transaction.",
+  "requestId": "e5266b392a62411a86111214c25baf21",
+  "expiresAt": 1795033452376,
+  "requireConfirmation": false,
+  "risks": [],
+  "simulatedChanges": [],
+  "next": "gang execute --request-id e5266b392a62411a86111214c25baf21",
+  "agentNote": {
+    "attached": true,
+    "hash": "0x9672a9eacd2690c92dab054d12f381958696c73a35485da2da954d2e67ae1c64",
+    "text": "Grand Theft Auto VI. 0% tax. Welcome to Leonida.",
+    "conf": null,
+    "visibility": "public after execute"
+  }
+}

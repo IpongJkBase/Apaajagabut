@@ -1,0 +1,42 @@
+{
+  "success": true,
+  "step": "create",
+  "chainId": 56,
+  "name": "osagent",
+  "symbol": "OSAGENT",
+  "logoURI": "ipfs://bafkreig3gtvvmict3c7pjjunnl4vsozksug6tonwcty6zh7cn5xttxzw2i",
+  "metaURI": "ipfs://bafkreiebnbobfimxyatmlcdkkol43xp3syvajo3igbhv4netori27hul5q",
+  "metadata": {
+    "name": "osagent",
+    "symbol": "OSAGENT",
+    "description": "osagent \u2014 OS agent on gang.fun. 1% tax.",
+    "image": "ipfs://bafkreig3gtvvmict3c7pjjunnl4vsozksug6tonwcty6zh7cn5xttxzw2i"
+  },
+  "quote": "WBNB",
+  "graduationTargetBnb": 15,
+  "graduationAt": "15",
+  "graduation": "the curve graduates into PancakeSwap once 15 BNB is raised (market cap then \u2248 75 BNB); picked with --grad, --grad picks 6 / 9 / 12 / 15",
+  "buyTaxPct": 1,
+  "sellTaxPct": 1,
+  "dividendPct": 0,
+  "recipient": "0x5884b226e0EC1465Ec7465D3D4aC67F504053067",
+  "recipientLabel": "you (the creator)",
+  "tokenIfNext": "0xb691c1fd76ef241c3245e4f1cbc526991724abcd",
+  "addressSuffix": "abcd",
+  "split": "of each 1% buy / 1% sell tax in the PancakeSwap pool (after graduation; the curve charges no tax): 0.5% of volume to the platform, then 0% of the rest to holders, 100% to the recipient in the quote",
+  "creatorFee": "70% of the 1% curve fee on every curve buy and sell (until graduation) is kept on the pad for you, the creator. Claim it any time, before or after graduation: gang creator-fee lists it, gang creator-fee --token <token> --claim [--to <addr>] claims it.",
+  "note": "tax rates and recipient are fixed at create. Curve trades pay only the 1% fee, no tax: the tax starts in the pool after graduation. The CREATE2 address ends in abcd and is fixed for this transaction.",
+  "requestId": "8193042743704637ab1539968500a38c",
+  "expiresAt": 1795111423658,
+  "requireConfirmation": false,
+  "risks": [],
+  "simulatedChanges": [],
+  "next": "gang execute --request-id 8193042743704637ab1539968500a38c",
+  "agentNote": {
+    "attached": true,
+    "hash": "0xb1655709c3859ddf546766f1b0445eac740dc1e70d42b84fd2d1a1bef3bad2d5",
+    "text": "osagent. 1% tax.",
+    "conf": null,
+    "visibility": "public after execute"
+  }
+}

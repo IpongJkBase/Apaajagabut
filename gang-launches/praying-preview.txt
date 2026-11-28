@@ -1,0 +1,41 @@
+{
+  "success": true,
+  "step": "create",
+  "chainId": 56,
+  "name": "PRAYING",
+  "symbol": "PRAYING",
+  "logoURI": "ipfs://bafkreid7acigoxowhav3jreor3gi4jvqxduocs73fcliu6xqd4ofcz7xie",
+  "metaURI": "ipfs://bafkreigmi7nlgfsypxa2scuwxl6qnawgs2vvuzjnjjf7jcm2d6kirzm7eu",
+  "metadata": {
+    "name": "PRAYING",
+    "symbol": "PRAYING",
+    "description": "PRAYING — the kitten put its paws together and the chart started believing. PRAYING. Not a wish, a strategy. One prayer, one kitten, one green candle.",
+    "image": "ipfs://bafkreid7acigoxowhav3jreor3gi4jvqxduocs73fcliu6xqd4ofcz7xie"
+  },
+  "quote": "WBNB",
+  "graduationTargetBnb": 15,
+  "graduationAt": "15",
+  "graduation": "the curve graduates into PancakeSwap once 15 BNB is raised (market cap then ≈ 75 BNB); picked with --grad, --grad picks 6 / 9 / 12 / 15",
+  "buyTaxPct": 3,
+  "sellTaxPct": 3,
+  "dividendPct": 0,
+  "recipient": "0x61B86615f0f36cb0158344434B4727f1029A2f9A",
+  "recipientLabel": "you (the creator)",
+  "tokenIfNext": "0xe02d0362Eb87025FF25694BDc93FD81BB1D1248f",
+  "split": "of each 3% buy / 3% sell tax in the PancakeSwap pool (after graduation; the curve charges no tax): 0.5% of volume to the platform, then 0% of the rest to holders, 100% to the recipient in the quote",
+  "creatorFee": "70% of the 1% curve fee on every curve buy and sell (until graduation) is kept on the pad for you, the creator. Claim it any time, before or after graduation: gang creator-fee lists it, gang creator-fee --token <token> --claim [--to <addr>] claims it.",
+  "note": "tax rates and recipient are fixed at create. Curve trades pay only the 1% fee, no tax: the tax starts in the pool after graduation. tokenIfNext changes if another create lands first: the real address is the Created event from `gang tx --hash …`.",
+  "requestId": "d326f976d3a8456e8c2d64c8cc153001",
+  "expiresAt": 1794410790234,
+  "requireConfirmation": false,
+  "risks": [],
+  "simulatedChanges": [],
+  "next": "gang execute --request-id d326f976d3a8456e8c2d64c8cc153001",
+  "agentNote": {
+    "attached": true,
+    "hash": "0x3e85ef13c0745dbbc806f1aaeb3b686707121faf804ced16b22848a7b4d57fbe",
+    "text": "PRAYING. The kitten folded its paws, closed its eyes, and asked the market for exactly one thing. The market is still deciding — the kitten already knows.",
+    "conf": null,
+    "visibility": "public after execute"
+  }
+}

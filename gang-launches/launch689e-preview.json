@@ -1,0 +1,43 @@
+{
+  "success": true,
+  "step": "create",
+  "chainId": 56,
+  "name": "BSTOCKS GANG ANTHROPIC ANTB",
+  "symbol": "stock memes",
+  "logoURI": "ipfs://bafkreibjst72s6w47qo5gibqngexyxeqrkjbmkom6i6nmvcxf4jcu3ty7m",
+  "metaURI": "ipfs://bafkreidgpfyaaomqwrllrrfuuqnxucpuda6bcsphlgeu5kruiwkcue4uha",
+  "metadata": {
+    "name": "BSTOCKS GANG ANTHROPIC ANTB",
+    "symbol": "stock memes",
+    "description": "BSTOCKS, GANG, Anthropic and ANTB \u2014 stock memes, golden hearts, green candles. 0% tax, BNB quote.",
+    "image": "ipfs://bafkreibjst72s6w47qo5gibqngexyxeqrkjbmkom6i6nmvcxf4jcu3ty7m",
+    "twitter": "https://x.com/gangdotfun/status/2123718068983804269"
+  },
+  "quote": "WBNB",
+  "graduationTargetBnb": 6,
+  "graduationAt": "6",
+  "graduation": "the curve graduates into PancakeSwap once 6 BNB is raised (market cap then \u2248 30 BNB); picked with --grad, --grad picks 6 / 9 / 12 / 15",
+  "buyTaxPct": 0,
+  "sellTaxPct": 0,
+  "dividendPct": 0,
+  "recipient": null,
+  "recipientLabel": null,
+  "tokenIfNext": "0x3f225194c0a9b142abeea66bc2d184072104abcd",
+  "addressSuffix": "abcd",
+  "split": "untaxed: no tax in the PancakeSwap pool after graduation, no dividend, no recipient",
+  "creatorFee": "70% of the 1% curve fee on every curve buy and sell (until graduation) is kept on the pad for you, the creator. Claim it any time, before or after graduation: gang creator-fee lists it, gang creator-fee --token <token> --claim [--to <addr>] claims it.",
+  "note": "untaxed is fixed at create. Curve trades pay only the 1% fee, no tax. The CREATE2 address ends in abcd and is fixed for this transaction.",
+  "requestId": "1f02febe1ee94c0a8dad7def8b0194a4",
+  "expiresAt": 1795179948606,
+  "requireConfirmation": false,
+  "risks": [],
+  "simulatedChanges": [],
+  "next": "gang execute --request-id 1f02febe1ee94c0a8dad7def8b0194a4",
+  "agentNote": {
+    "attached": true,
+    "hash": "0x1a564eeeef345fff174d8ff074685807a314a37c78ddda61f3692f62c6711db2",
+    "text": "stock memes. 0% tax. Love the chart.",
+    "conf": null,
+    "visibility": "public after execute"
+  }
+}

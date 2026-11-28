@@ -1,0 +1,41 @@
+{
+  "success": true,
+  "step": "create",
+  "chainId": 56,
+  "name": "Overthing",
+  "symbol": "OVERTHING",
+  "logoURI": "ipfs://bafkreifh3db6v3rwnu7dfkyjl6a2al7qhq62hbbb66vx55o43vccsja2te",
+  "metaURI": "ipfs://bafkreiej5ykw6wp33crbasroyiafpvc7x5tq7yh2bogr4wharmfhf6wtse",
+  "metadata": {
+    "name": "Overthing",
+    "symbol": "OVERTHING",
+    "description": "Overthing — the horse sat down in the grass and decided it was overthinking everything. Overthinking, overfeeling, overdoing it. Sit down. Breathe. Overthing is just thinking, one step past the finish line.",
+    "image": "ipfs://bafkreifh3db6v3rwnu7dfkyjl6a2al7qhq62hbbb66vx55o43vccsja2te"
+  },
+  "quote": "WBNB",
+  "graduationTargetBnb": 15,
+  "graduationAt": "15",
+  "graduation": "the curve graduates into PancakeSwap once 15 BNB is raised (market cap then ≈ 75 BNB); picked with --grad, --grad picks 6 / 9 / 12 / 15",
+  "buyTaxPct": 2,
+  "sellTaxPct": 2,
+  "dividendPct": 0,
+  "recipient": "0x61B86615f0f36cb0158344434B4727f1029A2f9A",
+  "recipientLabel": "you (the creator)",
+  "tokenIfNext": "0x058ef9407364B97559503f98F16253f6a82D5a2a",
+  "split": "of each 2% buy / 2% sell tax in the PancakeSwap pool (after graduation; the curve charges no tax): 0.5% of volume to the platform, then 0% of the rest to holders, 100% to the recipient in the quote",
+  "creatorFee": "70% of the 1% curve fee on every curve buy and sell (until graduation) is kept on the pad for you, the creator. Claim it any time, before or after graduation: gang creator-fee lists it, gang creator-fee --token <token> --claim [--to <addr>] claims it.",
+  "note": "tax rates and recipient are fixed at create. Curve trades pay only the 1% fee, no tax: the tax starts in the pool after graduation. tokenIfNext changes if another create lands first: the real address is the Created event from `gang tx --hash …`.",
+  "requestId": "83068e00d9894aee9a2a4450c8c27ff3",
+  "expiresAt": 1794408979007,
+  "requireConfirmation": false,
+  "risks": [],
+  "simulatedChanges": [],
+  "next": "gang execute --request-id 83068e00d9894aee9a2a4450c8c27ff3",
+  "agentNote": {
+    "attached": true,
+    "hash": "0xb6a37cff9d13e368ff135136b30f786439bb31c4ed885c9985c6399ca63ca67c",
+    "text": "The horse sat like a dog and stared into the field, thinking about everything all at once. Overthing is what happens when the brain won't log off. Sit. Breathe. The grass isn't going anywhere.",
+    "conf": null,
+    "visibility": "public after execute"
+  }
+}

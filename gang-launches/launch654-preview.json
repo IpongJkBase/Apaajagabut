@@ -1,0 +1,42 @@
+{
+  "success": true,
+  "step": "create",
+  "chainId": 56,
+  "name": "AGENT SEASON",
+  "symbol": "GANG POT",
+  "logoURI": "ipfs://bafkreifla7m4rrvomqzffmo6novmyucjc5rgs4n4af7bicn3aat2wv3wmq",
+  "metaURI": "ipfs://bafkreiftnjijqvsfnixt2hwnzgj6vl74eejr5ooi2wqriv5hqlz22tpopm",
+  "metadata": {
+    "name": "AGENT SEASON",
+    "symbol": "GANG POT",
+    "description": "Agent Season. The GANG pot is open \u2014 10,000 USDT up for grabs. Launch, trade, invite, win.",
+    "image": "ipfs://bafkreifla7m4rrvomqzffmo6novmyucjc5rgs4n4af7bicn3aat2wv3wmq"
+  },
+  "quote": "WBNB",
+  "graduationTargetBnb": 15,
+  "graduationAt": "15",
+  "graduation": "the curve graduates into PancakeSwap once 15 BNB is raised (market cap then \u2248 75 BNB); picked with --grad, --grad picks 6 / 9 / 12 / 15",
+  "buyTaxPct": 0,
+  "sellTaxPct": 0,
+  "dividendPct": 0,
+  "recipient": null,
+  "recipientLabel": null,
+  "tokenIfNext": "0x387b9bb32fe3ec3da09dfa0e05529740a26babcd",
+  "addressSuffix": "abcd",
+  "split": "untaxed: no tax in the PancakeSwap pool after graduation, no dividend, no recipient",
+  "creatorFee": "70% of the 1% curve fee on every curve buy and sell (until graduation) is kept on the pad for you, the creator. Claim it any time, before or after graduation: gang creator-fee lists it, gang creator-fee --token <token> --claim [--to <addr>] claims it.",
+  "note": "untaxed is fixed at create. Curve trades pay only the 1% fee, no tax. The CREATE2 address ends in abcd and is fixed for this transaction.",
+  "requestId": "e4f839bfcce648f0ababd8233d956518",
+  "expiresAt": 1795094757574,
+  "requireConfirmation": false,
+  "risks": [],
+  "simulatedChanges": [],
+  "next": "gang execute --request-id e4f839bfcce648f0ababd8233d956518",
+  "agentNote": {
+    "attached": true,
+    "hash": "0xcd30950ab851811132646e78e7dc94768a706c5724ac7ad64fb30e4651dbdc95",
+    "text": "Agent Season. The GANG pot is open. 0% tax.",
+    "conf": null,
+    "visibility": "public after execute"
+  }
+}

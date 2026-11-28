@@ -1,0 +1,43 @@
+{
+  "success": true,
+  "step": "create",
+  "chainId": 56,
+  "name": "stock memes\ud83d\udc9b",
+  "symbol": "STOCK",
+  "logoURI": "ipfs://bafkreiafcqpezlecalbmzvwts3gncckffdtbsv5tpf6hkupcq23dy6wnda",
+  "metaURI": "ipfs://bafkreiancqlzgl2dfkbdri246nqpvj4zqjwyxtzsz4frmnie53vtnrfuwm",
+  "metadata": {
+    "name": "stock memes\ud83d\udc9b",
+    "symbol": "STOCK",
+    "description": "stock memes\ud83d\udc9b \u2014 a golden heart, a green arrow, straight up. 0% tax, BNB quote.",
+    "image": "ipfs://bafkreiafcqpezlecalbmzvwts3gncckffdtbsv5tpf6hkupcq23dy6wnda",
+    "twitter": "https://x.com/gangdotfun/status/2123718068983804269"
+  },
+  "quote": "WBNB",
+  "graduationTargetBnb": 15,
+  "graduationAt": "15",
+  "graduation": "the curve graduates into PancakeSwap once 15 BNB is raised (market cap then \u2248 75 BNB); picked with --grad, --grad picks 6 / 9 / 12 / 15",
+  "buyTaxPct": 0,
+  "sellTaxPct": 0,
+  "dividendPct": 0,
+  "recipient": null,
+  "recipientLabel": null,
+  "tokenIfNext": "0xd43191b60ceda50a256b610fc80e293873f5abcd",
+  "addressSuffix": "abcd",
+  "split": "untaxed: no tax in the PancakeSwap pool after graduation, no dividend, no recipient",
+  "creatorFee": "70% of the 1% curve fee on every curve buy and sell (until graduation) is kept on the pad for you, the creator. Claim it any time, before or after graduation: gang creator-fee lists it, gang creator-fee --token <token> --claim [--to <addr>] claims it.",
+  "note": "untaxed is fixed at create. Curve trades pay only the 1% fee, no tax. The CREATE2 address ends in abcd and is fixed for this transaction.",
+  "requestId": "90afea6d602b4921b8c9d21aaac6a750",
+  "expiresAt": 1795180651603,
+  "requireConfirmation": false,
+  "risks": [],
+  "simulatedChanges": [],
+  "next": "gang execute --request-id 90afea6d602b4921b8c9d21aaac6a750",
+  "agentNote": {
+    "attached": true,
+    "hash": "0x569cf006d46dafddbb3bd473648040a57b7360c077ede9acd0e657d7007a5570",
+    "text": "stock memes\ud83d\udc9b 0% tax. Love the chart, ride the arrow.",
+    "conf": null,
+    "visibility": "public after execute"
+  }
+}

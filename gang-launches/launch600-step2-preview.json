@@ -1,0 +1,54 @@
+{
+  "success": true,
+  "step": "create",
+  "chainId": 56,
+  "name": "Countdown Apex",
+  "symbol": "CDAPEX",
+  "logoURI": "ipfs://bafkreic346tqwv5up7qjtiyqfzff4axjcojauofxsb72wz7jo5zoimyq64",
+  "metaURI": "ipfs://bafkreiecetn4jtasnfgr6b2ucjchvyzpkvuehgurhlrkwldjfl6kn2xoze",
+  "metadata": {
+    "name": "Countdown Apex",
+    "symbol": "CDAPEX",
+    "description": "Countdown Apex is the next countdown token on gang.fun: every buy pushes the clock, the last buys split the reward. Tax 3/3, grad 9, dev 0%. The apex is where the countdown ends - be the last buy.",
+    "image": "ipfs://bafkreic346tqwv5up7qjtiyqfzff4axjcojauofxsb72wz7jo5zoimyq64"
+  },
+  "quote": "GANG",
+  "graduationTargetBnb": 9,
+  "graduationAt": "2004302.275347411417231306",
+  "graduation": "the curve graduates into PancakeSwap once 2004302.275347411417231306 GANG is raised: 9 BNB priced in the quote at create, fixed in the quote, so what it is worth in BNB moves with the quote's price (market cap at graduation ≈ 5× the target); picked with --grad, --grad picks 6 / 9 / 12 / 15",
+  "refPool": "0x0bd5dEd695d61C2db15C703c345D57e039FD0b6D",
+  "buyTaxPct": 3,
+  "sellTaxPct": 3,
+  "dividendPct": 0,
+  "recipient": "0x5904368f1eab83A5603D5c2b74Dfb95074621712",
+  "recipientLabel": "countdown-v1",
+  "tokenIfNext": "0xe10ca96c52ef5dc63736f4d6c3d99b18654eabcd",
+  "addressSuffix": "abcd",
+  "countdownToken": "0xe10ca96c52ef5dc63736f4d6c3d99b18654eabcd",
+  "metadataFixed": "the metadata is the one fixed when the countdown reward module was cloned (its URL is part of the token's address); --logo / --description / --website / --twitter given now are not read again",
+  "split": "of each 3% buy / 3% sell tax in the PancakeSwap pool (after graduation; the curve charges no tax): 0.5% of volume to the platform, then 0% of the rest to holders, 100% to the recipient in the quote",
+  "creatorFee": "70% of the 1% curve fee on every curve buy and sell (until graduation) is kept on the pad for you, the creator. Claim it any time, before or after graduation: gang creator-fee lists it, gang creator-fee --token <token> --claim [--to <addr>] claims it. This creator fee is yours, the creating wallet's: it does not go through the countdown reward module, which gets only the recipient's part of the pool tax after graduation. To put it into the countdown reward module anyway, claim it there: gang creator-fee --token <token> --claim --to 0x5904368f1eab83A5603D5c2b74Dfb95074621712",
+  "note": "tax rates and recipient are fixed at create. Curve trades pay only the 1% fee, no tax: the tax starts in the pool after graduation. The CREATE2 address ends in abcd and is fixed for this transaction.",
+  "requestId": "89704bbf326b4d75b1d45f9a58e1531b",
+  "expiresAt": 1794977836658,
+  "requireConfirmation": false,
+  "risks": [],
+  "simulatedChanges": [],
+  "next": "gang execute --request-id 89704bbf326b4d75b1d45f9a58e1531b",
+  "agentNote": {
+    "attached": true,
+    "hash": "0xb2e40cff300a4a9efd0076036e7e32157a12e226ad8707ec4cdefad85699d1eb",
+    "text": "Countdown Apex - the apex of the countdown. Every buy pushes the clock; the last buys split the reward. Min buy 0.05, dev 0%.",
+    "conf": null,
+    "visibility": "public after execute"
+  },
+  "launch": {
+    "stage": "create",
+    "steps": [
+      "countdown-module",
+      "create",
+      "bind"
+    ],
+    "next": "re-run this same command after executing it: it finds the new token and continues with bind"
+  }
+}

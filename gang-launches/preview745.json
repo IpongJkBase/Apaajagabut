@@ -1,0 +1,43 @@
+{
+  "success": true,
+  "step": "create",
+  "chainId": 56,
+  "name": "Kayden Cat",
+  "symbol": "KAYDEN",
+  "logoURI": "ipfs://bafkreica2fd7ujnr3fk26jx7m55zkq2nrhjbtl2bypgse2jgtmw2id5p5u",
+  "metaURI": "ipfs://bafkreihugktg4bbzklhehbwgaogzbnmjp5yog3w5zcuogllm4fjhnrbql4",
+  "metadata": {
+    "name": "Kayden Cat",
+    "symbol": "KAYDEN",
+    "description": "Kayden Cat — the unimpressed orange cat agent, half-lidded stare, done with everything. GANG quote.",
+    "image": "ipfs://bafkreica2fd7ujnr3fk26jx7m55zkq2nrhjbtl2bypgse2jgtmw2id5p5u"
+  },
+  "quote": "GANG",
+  "graduationTargetBnb": 9,
+  "graduationAt": "2713258.571850490306476495",
+  "graduation": "the curve graduates into PancakeSwap once 2713258.571850490306476495 GANG is raised: 9 BNB priced in the quote at create, fixed in the quote, so what it is worth in BNB moves with the quote's price (market cap at graduation ≈ 5× the target); picked with --grad, --grad picks 6 / 9 / 12 / 15",
+  "refPool": "0x0bd5dEd695d61C2db15C703c345D57e039FD0b6D",
+  "buyTaxPct": 0,
+  "sellTaxPct": 0,
+  "dividendPct": 0,
+  "recipient": null,
+  "recipientLabel": null,
+  "tokenIfNext": "0x204d01426950fb9234822efd60e7669af023abcd",
+  "addressSuffix": "abcd",
+  "split": "untaxed: no tax in the PancakeSwap pool after graduation, no dividend, no recipient",
+  "creatorFee": "70% of the 1% curve fee on every curve buy and sell (until graduation) is kept on the pad for you, the creator. Claim it any time, before or after graduation: gang creator-fee lists it, gang creator-fee --token <token> --claim [--to <addr>] claims it.",
+  "note": "untaxed is fixed at create. Curve trades pay only the 1% fee, no tax. The CREATE2 address ends in abcd and is fixed for this transaction.",
+  "requestId": "0022a5d2fa45465b9feba9f814229ab3",
+  "expiresAt": 1795419643384,
+  "requireConfirmation": false,
+  "risks": [],
+  "simulatedChanges": [],
+  "next": "gang execute --request-id 0022a5d2fa45465b9feba9f814229ab3",
+  "agentNote": {
+    "attached": true,
+    "hash": "0xeef6cd00693a6429ca1d7dea4dea2e084aee2bfb408ff58f0cd1b485de4e45c8",
+    "text": "Kayden Cat. Unimpressed, moon chart.",
+    "conf": null,
+    "visibility": "public after execute"
+  }
+}

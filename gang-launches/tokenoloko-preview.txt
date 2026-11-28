@@ -1,0 +1,48 @@
+{
+  "success": true,
+  "step": "create",
+  "chainId": 56,
+  "name": "Oloko",
+  "symbol": "Oloko",
+  "logoURI": "ipfs://bafkreibri2m6i2psxlgy5usoczi7jc7tthqmw7fnnfj6vrfjwegrusgpze",
+  "metaURI": "ipfs://bafkreiffmsaa23ov7o4ucmiuhd5v63titaji4da57qu42xf6ve3qfieera",
+  "metadata": {
+    "name": "Oloko",
+    "symbol": "Oloko",
+    "description": "Oloko — the cat that thinks before it apes. Paw on chin, sunset on the horizon, gang on the chart. 3% tax, 100% gang.",
+    "image": "ipfs://bafkreibri2m6i2psxlgy5usoczi7jc7tthqmw7fnnfj6vrfjwegrusgpze"
+  },
+  "quote": "WBNB",
+  "graduationTargetBnb": 9,
+  "graduationAt": "9",
+  "graduation": "the curve graduates into PancakeSwap once 9 BNB is raised (market cap then ≈ 45 BNB); picked with --grad, --grad picks 6 / 9 / 12 / 15",
+  "buyTaxPct": 3,
+  "sellTaxPct": 3,
+  "dividendPct": 0,
+  "recipient": "0xfF5F0fB0649e2768dFc826f0B5aB4dc65DFc56F3",
+  "recipientLabel": "you (the creator)",
+  "tokenIfNext": "0x506494af10b8b8ec4ce85267a8a20a6de761abcd",
+  "addressSuffix": "abcd",
+  "split": "of each 3% buy / 3% sell tax in the PancakeSwap pool (after graduation; the curve charges no tax): 0.5% of volume to the platform, then 0% of the rest to holders, 100% to the recipient in the quote",
+  "creatorFee": "70% of the 1% curve fee on every curve buy and sell (until graduation) is kept on the pad for you, the creator. Claim it any time, before or after graduation: gang creator-fee lists it, gang creator-fee --token <token> --claim [--to <addr>] claims it.",
+  "note": "tax rates and recipient are fixed at create. Curve trades pay only the 1% fee, no tax: the tax starts in the pool after graduation. The CREATE2 address ends in abcd and is fixed for this transaction.",
+  "requestId": "e769029199114720a9af25738ea55800",
+  "expiresAt": 1794662784322,
+  "requireConfirmation": false,
+  "risks": [],
+  "simulatedChanges": [],
+  "next": "gang execute --request-id e769029199114720a9af25738ea55800",
+  "agentNote": {
+    "attached": true,
+    "hash": "0xff9efd55ffa57b2c803af7289f30236fb8b7b12738ff773b17674d5465a9e4bf",
+    "text": "Oloko. Think first, ape second. The cat knows. Trade it like you mean it.",
+    "conf": null,
+    "visibility": "public after execute"
+  },
+  "update": {
+    "current": "0.38.0",
+    "latest": "0.39.0",
+    "cmd": "npm i -g @gangfun/cli@latest",
+    "skill": "npx skills add gangfun/gang-launchpad/skill"
+  }
+}

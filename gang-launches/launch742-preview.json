@@ -1,0 +1,43 @@
+{
+  "success": true,
+  "step": "create",
+  "chainId": 56,
+  "name": "gta",
+  "symbol": "GTA",
+  "logoURI": "ipfs://bafkreihtcipjebv2zvcyttuf62ekb62y5bteh5n3wqslkv2tke4u5hz2du",
+  "metaURI": "ipfs://bafkreicgdnlaossslb4mg4avixfa2xewsffzjes5sn4uqkiupcaa6pwk2i",
+  "metadata": {
+    "name": "gta",
+    "symbol": "GTA",
+    "description": "gta \u2014 CJ on the block, yellow cap on, GANG on the brim, San Andreas sky behind. 0% tax, GANG quote.",
+    "image": "ipfs://bafkreihtcipjebv2zvcyttuf62ekb62y5bteh5n3wqslkv2tke4u5hz2du"
+  },
+  "quote": "GANG",
+  "graduationTargetBnb": 9,
+  "graduationAt": "3187160.257240109895309418",
+  "graduation": "the curve graduates into PancakeSwap once 3187160.257240109895309418 GANG is raised: 9 BNB priced in the quote at create, fixed in the quote, so what it is worth in BNB moves with the quote's price (market cap at graduation \u2248 5\u00d7 the target); picked with --grad, --grad picks 6 / 9 / 12 / 15",
+  "refPool": "0x0bd5dEd695d61C2db15C703c345D57e039FD0b6D",
+  "buyTaxPct": 0,
+  "sellTaxPct": 0,
+  "dividendPct": 0,
+  "recipient": null,
+  "recipientLabel": null,
+  "tokenIfNext": "0x813a66fd83f0516a341320c10bd26573086aabcd",
+  "addressSuffix": "abcd",
+  "split": "untaxed: no tax in the PancakeSwap pool after graduation, no dividend, no recipient",
+  "creatorFee": "70% of the 1% curve fee on every curve buy and sell (until graduation) is kept on the pad for you, the creator. Claim it any time, before or after graduation: gang creator-fee lists it, gang creator-fee --token <token> --claim [--to <addr>] claims it.",
+  "note": "untaxed is fixed at create. Curve trades pay only the 1% fee, no tax. The CREATE2 address ends in abcd and is fixed for this transaction.",
+  "requestId": "c293a9d646ba4d53a146ae85f168c9d0",
+  "expiresAt": 1795372824768,
+  "requireConfirmation": false,
+  "risks": [],
+  "simulatedChanges": [],
+  "next": "gang execute --request-id c293a9d646ba4d53a146ae85f168c9d0",
+  "agentNote": {
+    "attached": true,
+    "hash": "0xee1d295b34e66d86f8485ef6ecbe59a145548058f1542608dca8bbd75dcf266f",
+    "text": "gta. 0% tax. Grove Street, moon chart.",
+    "conf": null,
+    "visibility": "public after execute"
+  }
+}

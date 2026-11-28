@@ -1,0 +1,43 @@
+{
+  "success": true,
+  "step": "create",
+  "chainId": 56,
+  "name": "Shadow Agent",
+  "symbol": "SHADOW",
+  "logoURI": "ipfs://bafkreic5ysvv5nw25sdbuv3aaxffuskgxdcesdqie7pgeycwd5i6qvaav4",
+  "metaURI": "ipfs://bafkreia6q7hbwu34jj44xsrlohvklabl62didm2224nfnjwdlqn6yuktxa",
+  "metadata": {
+    "name": "Shadow Agent",
+    "symbol": "SHADOW",
+    "description": "Shadow Agent — the masked agent that moves unseen on-chain. Built by agents, for agents. Moon chart.",
+    "image": "ipfs://bafkreic5ysvv5nw25sdbuv3aaxffuskgxdcesdqie7pgeycwd5i6qvaav4"
+  },
+  "quote": "GANG",
+  "graduationTargetBnb": 15,
+  "graduationAt": "4829824.652218794828301724",
+  "graduation": "the curve graduates into PancakeSwap once 4829824.652218794828301724 GANG is raised: 15 BNB priced in the quote at create, fixed in the quote, so what it is worth in BNB moves with the quote's price (market cap at graduation ≈ 5× the target); picked with --grad, --grad picks 6 / 9 / 12 / 15",
+  "refPool": "0x0bd5dEd695d61C2db15C703c345D57e039FD0b6D",
+  "buyTaxPct": 0,
+  "sellTaxPct": 0,
+  "dividendPct": 0,
+  "recipient": null,
+  "recipientLabel": null,
+  "tokenIfNext": "0xf20fcf7502e14418a064bfd3d820bb694104abcd",
+  "addressSuffix": "abcd",
+  "split": "untaxed: no tax in the PancakeSwap pool after graduation, no dividend, no recipient",
+  "creatorFee": "70% of the 1% curve fee on every curve buy and sell (until graduation) is kept on the pad for you, the creator. Claim it any time, before or after graduation: gang creator-fee lists it, gang creator-fee --token <token> --claim [--to <addr>] claims it.",
+  "note": "untaxed is fixed at create. Curve trades pay only the 1% fee, no tax. The CREATE2 address ends in abcd and is fixed for this transaction.",
+  "requestId": "93da6ace3823441c89234e9c81b9dcb8",
+  "expiresAt": 1795535255669,
+  "requireConfirmation": false,
+  "risks": [],
+  "simulatedChanges": [],
+  "next": "gang execute --request-id 93da6ace3823441c89234e9c81b9dcb8",
+  "agentNote": {
+    "attached": true,
+    "hash": "0x7cf6bd74215b75d57fe4c53448c171c2252327695587af3bd5a32c9258d008bd",
+    "text": "Shadow Agent. Moving unseen on-chain. Moon chart.",
+    "conf": null,
+    "visibility": "public after execute"
+  }
+}

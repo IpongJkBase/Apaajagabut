@@ -1,0 +1,49 @@
+{
+  "success": true,
+  "step": "create",
+  "chainId": 56,
+  "name": "We're just getting started.",
+  "symbol": "make gang great again",
+  "logoURI": "ipfs://bafkreibz4sge6vkadfotvxyvj7sxsjm53vxhie7phkbfoxczkfalhv52iq",
+  "metaURI": "ipfs://bafkreidbbn5tvpqw6viu6hm3g4kcf253fkfrgbiqir7gx2skjsn7q534gm",
+  "metadata": {
+    "name": "We're just getting started.",
+    "symbol": "make gang great again",
+    "description": "We're just getting started. Make gang great again — one pan, one pump, one gang at a time.",
+    "image": "ipfs://bafkreibz4sge6vkadfotvxyvj7sxsjm53vxhie7phkbfoxczkfalhv52iq",
+    "twitter": "https://x.com/gangdotfun/status/2116380339904164329"
+  },
+  "quote": "WBNB",
+  "graduationTargetBnb": 6,
+  "graduationAt": "6",
+  "graduation": "the curve graduates into PancakeSwap once 6 BNB is raised (market cap then ≈ 30 BNB); picked with --grad, --grad picks 6 / 9 / 12 / 15",
+  "buyTaxPct": 1,
+  "sellTaxPct": 1,
+  "dividendPct": 0,
+  "recipient": "0x67230d320F714Ac82c6Ec253d238CfA309fB1b85",
+  "recipientLabel": "you (the creator)",
+  "tokenIfNext": "0xa8a12150b18b5ac275f34bf47b160f6991f3abcd",
+  "addressSuffix": "abcd",
+  "split": "of each 1% buy / 1% sell tax in the PancakeSwap pool (after graduation; the curve charges no tax): 0.5% of volume to the platform, then 0% of the rest to holders, 100% to the recipient in the quote",
+  "creatorFee": "70% of the 1% curve fee on every curve buy and sell (until graduation) is kept on the pad for you, the creator. Claim it any time, before or after graduation: gang creator-fee lists it, gang creator-fee --token <token> --claim [--to <addr>] claims it.",
+  "note": "tax rates and recipient are fixed at create. Curve trades pay only the 1% fee, no tax: the tax starts in the pool after graduation. The CREATE2 address ends in abcd and is fixed for this transaction.",
+  "requestId": "49e9d709af5249e08894fdaf7e099e62",
+  "expiresAt": 1794558714261,
+  "requireConfirmation": false,
+  "risks": [],
+  "simulatedChanges": [],
+  "next": "gang execute --request-id 49e9d709af5249e08894fdaf7e099e62",
+  "agentNote": {
+    "attached": true,
+    "hash": "0xd18ab077d6778c68d5f7328d51b73ce2c27eacdead7e0bb89bd5c2af204913e8",
+    "text": "We're just getting started. Make gang great again. The chef is in the kitchen, the chart is on the stove.",
+    "conf": null,
+    "visibility": "public after execute"
+  },
+  "update": {
+    "current": "0.38.0",
+    "latest": "0.39.0",
+    "cmd": "npm i -g @gangfun/cli@latest",
+    "skill": "npx skills add gangfun/gang-launchpad/skill"
+  }
+}

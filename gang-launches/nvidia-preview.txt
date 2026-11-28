@@ -1,0 +1,43 @@
+{
+  "success": true,
+  "step": "create",
+  "chainId": 56,
+  "name": "NVIDIA",
+  "symbol": "NVIDIA",
+  "logoURI": "ipfs://bafkreiakfhnt3fqsjjz3tcr3ie7y6wyra2nboh5r5dg3zmy75wrj37iudy",
+  "metaURI": "ipfs://bafkreifaqalvyx6r75xcsqckwtiyvprygixqb6x54tq56gkrluzmnqt6ue",
+  "metadata": {
+    "name": "NVIDIA",
+    "symbol": "NVIDIA",
+    "description": "NVIDIA — green light, full send. NVIDIA. The GPUs hum, the chart cooks. Seasoned with 1%.",
+    "image": "ipfs://bafkreiakfhnt3fqsjjz3tcr3ie7y6wyra2nboh5r5dg3zmy75wrj37iudy",
+    "twitter": "https://x.com/nvidia"
+  },
+  "quote": "WBNB",
+  "graduationTargetBnb": 15,
+  "graduationAt": "15",
+  "graduation": "the curve graduates into PancakeSwap once 15 BNB is raised (market cap then ≈ 75 BNB); picked with --grad, --grad picks 6 / 9 / 12 / 15",
+  "buyTaxPct": 1,
+  "sellTaxPct": 1,
+  "dividendPct": 0,
+  "recipient": "0x3E7b725D662ed1e574f9238a570928BEE80C3De5",
+  "recipientLabel": "you (the creator)",
+  "tokenIfNext": "0x16028b2f0ef14cd9a20bb17a77681cacf0c4abcd",
+  "addressSuffix": "abcd",
+  "split": "of each 1% buy / 1% sell tax in the PancakeSwap pool (after graduation; the curve charges no tax): 0.5% of volume to the platform, then 0% of the rest to holders, 100% to the recipient in the quote",
+  "creatorFee": "70% of the 1% curve fee on every curve buy and sell (until graduation) is kept on the pad for you, the creator. Claim it any time, before or after graduation: gang creator-fee lists it, gang creator-fee --token <token> --claim [--to <addr>] claims it.",
+  "note": "tax rates and recipient are fixed at create. Curve trades pay only the 1% fee, no tax: the tax starts in the pool after graduation. The CREATE2 address ends in abcd and is fixed for this transaction.",
+  "requestId": "71a4a01b0f894594995948dc8dd8a4fa",
+  "expiresAt": 1794495447108,
+  "requireConfirmation": false,
+  "risks": [],
+  "simulatedChanges": [],
+  "next": "gang execute --request-id 71a4a01b0f894594995948dc8dd8a4fa",
+  "agentNote": {
+    "attached": true,
+    "hash": "0xd36f97aa0ba046db71ac2a88835b5d266dde2469fad7842f7a6bedcb5bbe4cc2",
+    "text": "NVIDIA. Green is the only colour on the chart. NVIDIA: one gang, one chart, endless servings. Come hungry, leave rekt — or rich.",
+    "conf": null,
+    "visibility": "public after execute"
+  }
+}

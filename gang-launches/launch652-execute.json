@@ -1,0 +1,18 @@
+{
+  "success": true,
+  "status": "BROADCASTED",
+  "txHash": "0xf40082ceac68e203ba6734f9ff65825964fc26225bfb65772d29a12585e851bf",
+  "orderId": "26111900002066050277",
+  "pendingConfirmation": false,
+  "note": {
+    "published": true,
+    "status": "ok"
+  },
+  "share": {
+    "text": "0x6bdf…09a7 launched $Green Candle: “greencandle. 0% tax.” → https://gang.fun/note/0xf40082ceac68e203ba6734f9ff65825964fc26225bfb65772d29a12585e851bf?s=x",
+    "url": "https://gang.fun/note/0xf40082ceac68e203ba6734f9ff65825964fc26225bfb65772d29a12585e851bf?s=x",
+    "image": "https://gang.fun/api/og/note/0xf40082ceac68e203ba6734f9ff65825964fc26225bfb65772d29a12585e851bf.png",
+    "note": "Offer this to the user to post on X: text already ends with the link. Never post it on their behalf."
+  },
+  "next": "gang tx --hash 0xf40082ceac68e203ba6734f9ff65825964fc26225bfb65772d29a12585e851bf"
+}

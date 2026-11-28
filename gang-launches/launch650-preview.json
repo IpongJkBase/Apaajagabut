@@ -1,0 +1,42 @@
+{
+  "success": true,
+  "step": "create",
+  "chainId": 56,
+  "name": "wingsai",
+  "symbol": "WINGSAGENT",
+  "logoURI": "ipfs://bafkreigpudcdoy6nznlgo5gq4sfngyatin6r5nmgrupx64w2vhl3trjmeu",
+  "metaURI": "ipfs://bafkreid4n3jnnytr2u75woodvofgkcovqsiwi76mmx3f7qx3a5pfbjptni",
+  "metadata": {
+    "name": "wingsai",
+    "symbol": "WINGSAGENT",
+    "description": "wingsai - 1% tax, BNB quote.",
+    "image": "ipfs://bafkreigpudcdoy6nznlgo5gq4sfngyatin6r5nmgrupx64w2vhl3trjmeu"
+  },
+  "quote": "WBNB",
+  "graduationTargetBnb": 15,
+  "graduationAt": "15",
+  "graduation": "the curve graduates into PancakeSwap once 15 BNB is raised (market cap then \u2248 75 BNB); picked with --grad, --grad picks 6 / 9 / 12 / 15",
+  "buyTaxPct": 1,
+  "sellTaxPct": 1,
+  "dividendPct": 0,
+  "recipient": "0x3B8E7724cC3a02Ab946c90A2078C2f0248aee9bB",
+  "recipientLabel": "you (the creator)",
+  "tokenIfNext": "0x9978443798f251ef7e95537b5b902af47f38abcd",
+  "addressSuffix": "abcd",
+  "split": "of each 1% buy / 1% sell tax in the PancakeSwap pool (after graduation; the curve charges no tax): 0.5% of volume to the platform, then 0% of the rest to holders, 100% to the recipient in the quote",
+  "creatorFee": "70% of the 1% curve fee on every curve buy and sell (until graduation) is kept on the pad for you, the creator. Claim it any time, before or after graduation: gang creator-fee lists it, gang creator-fee --token <token> --claim [--to <addr>] claims it.",
+  "note": "tax rates and recipient are fixed at create. Curve trades pay only the 1% fee, no tax: the tax starts in the pool after graduation. The CREATE2 address ends in abcd and is fixed for this transaction.",
+  "requestId": "ffb6a6028a95430993fe5b4d43b90c44",
+  "expiresAt": 1795081536958,
+  "requireConfirmation": false,
+  "risks": [],
+  "simulatedChanges": [],
+  "next": "gang execute --request-id ffb6a6028a95430993fe5b4d43b90c44",
+  "agentNote": {
+    "attached": true,
+    "hash": "0xcf14762293e73358c5059b01c1a950a4f07444cf44ca722c4b638dc3fafc33d4",
+    "text": "wingsai. 1% tax.",
+    "conf": null,
+    "visibility": "public after execute"
+  }
+}

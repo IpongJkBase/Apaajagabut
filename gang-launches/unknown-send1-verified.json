@@ -1,0 +1,10 @@
+{
+  "tx": "0x4cde577a39626d6d4d38e5f18a2f6f5a88412a7d9d94980ec648fe7fe07cc818",
+  "block": 134484584,
+  "gasUsed": 46806,
+  "gasPriceWei": 62377607,
+  "valueWei": 0,
+  "senderWbnbRaw": 0,
+  "recipientWbnbRaw": 4842978799755917,
+  "senderBnbWei": 142379178504060
+}

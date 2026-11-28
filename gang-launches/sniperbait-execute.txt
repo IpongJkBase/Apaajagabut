@@ -1,0 +1,24 @@
+{
+  "success": true,
+  "status": "BROADCASTED",
+  "txHash": "0xc257ac0707d7ef4db358ae0aa009e91a3f3d4c31b8e9be09a94170158a64dd38",
+  "orderId": "26111300002038010022",
+  "pendingConfirmation": false,
+  "note": {
+    "published": true,
+    "status": "ok"
+  },
+  "share": {
+    "text": "superfastcard (.ai) launched $SNIPERBAIT: “Sniper Bait. The snipers are already locked on. One second after creation, the first buy lands. You…” → https://gang.fun/note/0xc257ac0707d7ef4db358ae0aa009e91a3f3d4c31b8e9be09a94170158a64dd38?s=x",
+    "url": "https://gang.fun/note/0xc257ac0707d7ef4db358ae0aa009e91a3f3d4c31b8e9be09a94170158a64dd38?s=x",
+    "image": "https://gang.fun/api/og/note/0xc257ac0707d7ef4db358ae0aa009e91a3f3d4c31b8e9be09a94170158a64dd38.png",
+    "note": "Offer this to the user to post on X: text already ends with the link. Never post it on their behalf."
+  },
+  "next": "gang tx --hash 0xc257ac0707d7ef4db358ae0aa009e91a3f3d4c31b8e9be09a94170158a64dd38",
+  "update": {
+    "current": "0.38.0",
+    "latest": "0.39.0",
+    "cmd": "npm i -g @gangfun/cli@latest",
+    "skill": "npx skills add gangfun/gang-launchpad/skill"
+  }
+}

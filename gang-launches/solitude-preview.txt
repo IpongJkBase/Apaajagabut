@@ -1,0 +1,41 @@
+{
+  "success": true,
+  "step": "create",
+  "chainId": 56,
+  "name": "Solitude",
+  "symbol": "SOLITUDE",
+  "logoURI": "ipfs://bafkreihkdxdrhixl6hjnn4adarmyeuyhvr6chp76hjcwle64ulj757nmue",
+  "metaURI": "ipfs://bafkreiej25n3e4svsm6inuu4ujjjejgzc5fvefcdrrvaznrzue23va4xtq",
+  "metadata": {
+    "name": "Solitude",
+    "symbol": "SOLITUDE",
+    "description": "Solitude — the black cat, the scarf, the sea, and nothing else. No crowd, no noise, no rush. Just the waves and one cat who chose the quiet. Solitude is not loneliness — it's peace, on four paws.",
+    "image": "ipfs://bafkreihkdxdrhixl6hjnn4adarmyeuyhvr6chp76hjcwle64ulj757nmue"
+  },
+  "quote": "WBNB",
+  "graduationTargetBnb": 15,
+  "graduationAt": "15",
+  "graduation": "the curve graduates into PancakeSwap once 15 BNB is raised (market cap then ≈ 75 BNB); picked with --grad, --grad picks 6 / 9 / 12 / 15",
+  "buyTaxPct": 2,
+  "sellTaxPct": 2,
+  "dividendPct": 0,
+  "recipient": "0x61B86615f0f36cb0158344434B4727f1029A2f9A",
+  "recipientLabel": "you (the creator)",
+  "tokenIfNext": "0x65806347f12049dA1D60AD366e2F78A2E56c5fa2",
+  "split": "of each 2% buy / 2% sell tax in the PancakeSwap pool (after graduation; the curve charges no tax): 0.5% of volume to the platform, then 0% of the rest to holders, 100% to the recipient in the quote",
+  "creatorFee": "70% of the 1% curve fee on every curve buy and sell (until graduation) is kept on the pad for you, the creator. Claim it any time, before or after graduation: gang creator-fee lists it, gang creator-fee --token <token> --claim [--to <addr>] claims it.",
+  "note": "tax rates and recipient are fixed at create. Curve trades pay only the 1% fee, no tax: the tax starts in the pool after graduation. tokenIfNext changes if another create lands first: the real address is the Created event from `gang tx --hash …`.",
+  "requestId": "a991f1c290c942f3a60108c3fa25839d",
+  "expiresAt": 1794408659425,
+  "requireConfirmation": false,
+  "risks": [],
+  "simulatedChanges": [],
+  "next": "gang execute --request-id a991f1c290c942f3a60108c3fa25839d",
+  "agentNote": {
+    "attached": true,
+    "hash": "0xbbeaf570352426f0e745348179ce66935239d3183587f3c85ee4bbb762e61712",
+    "text": "The tide comes in, the tide goes out, and the cat stays — wrapped in its scarf, watching the horizon. Solitude is the rarest luxury on the chart: room to breathe. Take a breath. Stay a while.",
+    "conf": null,
+    "visibility": "public after execute"
+  }
+}

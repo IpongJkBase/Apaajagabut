@@ -1,0 +1,42 @@
+{
+  "success": true,
+  "step": "create",
+  "chainId": 56,
+  "name": "Thanks You Boss",
+  "symbol": "TYB",
+  "logoURI": "ipfs://bafkreiftgw67mwalrc23ls4id34crseazc5wucnqvnkizoi2nmjqc2463i",
+  "metaURI": "ipfs://bafkreih4rikn6y4ma7yzsafagsm5qkrvkigo4lzesehhkifiqy5g5t5knm",
+  "metadata": {
+    "name": "Thanks You Boss",
+    "symbol": "TYB",
+    "description": "Thanks You Boss — the cat says it best. Thank you, boss. For the treats, the naps, the open cans, and the Wi-Fi. The boss of the house has spoken.",
+    "image": "ipfs://bafkreiftgw67mwalrc23ls4id34crseazc5wucnqvnkizoi2nmjqc2463i",
+    "external_link": "https://pin.it/1MoCvnhja"
+  },
+  "quote": "WBNB",
+  "graduationTargetBnb": 9,
+  "graduationAt": "9",
+  "graduation": "the curve graduates into PancakeSwap once 9 BNB is raised (market cap then ≈ 45 BNB); picked with --grad, --grad picks 6 / 9 / 12 / 15",
+  "buyTaxPct": 3,
+  "sellTaxPct": 3,
+  "dividendPct": 0,
+  "recipient": "0x61B86615f0f36cb0158344434B4727f1029A2f9A",
+  "recipientLabel": "you (the creator)",
+  "tokenIfNext": "0x8C1c28e77A5467BeD42795d95E75cE7cA12663DA",
+  "split": "of each 3% buy / 3% sell tax in the PancakeSwap pool (after graduation; the curve charges no tax): 0.5% of volume to the platform, then 0% of the rest to holders, 100% to the recipient in the quote",
+  "creatorFee": "70% of the 1% curve fee on every curve buy and sell (until graduation) is kept on the pad for you, the creator. Claim it any time, before or after graduation: gang creator-fee lists it, gang creator-fee --token <token> --claim [--to <addr>] claims it.",
+  "note": "tax rates and recipient are fixed at create. Curve trades pay only the 1% fee, no tax: the tax starts in the pool after graduation. tokenIfNext changes if another create lands first: the real address is the Created event from `gang tx --hash …`.",
+  "requestId": "eed2d4608a0842c6883591a99d16cf93",
+  "expiresAt": 1794408429085,
+  "requireConfirmation": false,
+  "risks": [],
+  "simulatedChanges": [],
+  "next": "gang execute --request-id eed2d4608a0842c6883591a99d16cf93",
+  "agentNote": {
+    "attached": true,
+    "hash": "0x3a79c69fa1b2e592f937d40f192f84a56a17ca906e6d1fbf77503395c97fe132",
+    "text": "Thank you, boss — for the food, the sunbeam, and the throne by the window. The cat approves, the galaxy applauds, and the boss gets a token. TYB.",
+    "conf": null,
+    "visibility": "public after execute"
+  }
+}

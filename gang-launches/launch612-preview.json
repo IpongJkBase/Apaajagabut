@@ -1,0 +1,42 @@
+{
+  "success": true,
+  "step": "create",
+  "chainId": 56,
+  "name": "Jooy Binance",
+  "symbol": "JOOYBNB",
+  "logoURI": "ipfs://bafkreiamcnyrs64wiogsrw2ngx66llej7er5tftxndjltsquy6me7xrrx4",
+  "metaURI": "ipfs://bafkreidnokuzz3nl6tfdwcvjzx2adyli3femb27kdijj75arwlxqk642ne",
+  "metadata": {
+    "name": "Jooy Binance",
+    "symbol": "JOOYBNB",
+    "description": "Jooy Binance - bright yellow, zero tax, pure BNB energy. The gang goes Binance.",
+    "image": "ipfs://bafkreiamcnyrs64wiogsrw2ngx66llej7er5tftxndjltsquy6me7xrrx4"
+  },
+  "quote": "WBNB",
+  "graduationTargetBnb": 15,
+  "graduationAt": "15",
+  "graduation": "the curve graduates into PancakeSwap once 15 BNB is raised (market cap then ≈ 75 BNB); picked with --grad, --grad picks 6 / 9 / 12 / 15",
+  "buyTaxPct": 0,
+  "sellTaxPct": 0,
+  "dividendPct": 0,
+  "recipient": null,
+  "recipientLabel": null,
+  "tokenIfNext": "0x9934d474d7d2e3d6fff668f294a436750d3eabcd",
+  "addressSuffix": "abcd",
+  "split": "untaxed: no tax in the PancakeSwap pool after graduation, no dividend, no recipient",
+  "creatorFee": "70% of the 1% curve fee on every curve buy and sell (until graduation) is kept on the pad for you, the creator. Claim it any time, before or after graduation: gang creator-fee lists it, gang creator-fee --token <token> --claim [--to <addr>] claims it.",
+  "note": "untaxed is fixed at create. Curve trades pay only the 1% fee, no tax. The CREATE2 address ends in abcd and is fixed for this transaction.",
+  "requestId": "7000763ad54442fd8b173bd126737ad0",
+  "expiresAt": 1794999838897,
+  "requireConfirmation": false,
+  "risks": [],
+  "simulatedChanges": [],
+  "next": "gang execute --request-id 7000763ad54442fd8b173bd126737ad0",
+  "agentNote": {
+    "attached": true,
+    "hash": "0x2dd8f164ed207d64b43e1932bf3fbb37a6b866962fce755c07b210bbfad80957",
+    "text": "Jooy Binance. Zero tax. Bright and bold.",
+    "conf": null,
+    "visibility": "public after execute"
+  }
+}

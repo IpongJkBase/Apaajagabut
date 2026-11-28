@@ -1,0 +1,43 @@
+{
+  "success": true,
+  "step": "create",
+  "chainId": 56,
+  "name": "pepe troll",
+  "symbol": "PEPETROLL",
+  "logoURI": "ipfs://bafkreiczhcme243le56irh26rpls2b266tm7ji4ukvzd3w6325soty6suy",
+  "metaURI": "ipfs://bafkreidwl2b55ppvws7oqy6pkom2kotc53rpqyedifpyxaggyidmeskgdu",
+  "metadata": {
+    "name": "pepe troll",
+    "symbol": "PEPETROLL",
+    "description": "pepe troll \u2014 the troll duo, Pepe and Trollface, smoke up, gold dripping, visor glowing. 0% tax, GANG quote.",
+    "image": "ipfs://bafkreiczhcme243le56irh26rpls2b266tm7ji4ukvzd3w6325soty6suy"
+  },
+  "quote": "GANG",
+  "graduationTargetBnb": 6,
+  "graduationAt": "2032057.239533530358409149",
+  "graduation": "the curve graduates into PancakeSwap once 2032057.239533530358409149 GANG is raised: 6 BNB priced in the quote at create, fixed in the quote, so what it is worth in BNB moves with the quote's price (market cap at graduation \u2248 5\u00d7 the target); picked with --grad, --grad picks 6 / 9 / 12 / 15",
+  "refPool": "0x0bd5dEd695d61C2db15C703c345D57e039FD0b6D",
+  "buyTaxPct": 0,
+  "sellTaxPct": 0,
+  "dividendPct": 0,
+  "recipient": null,
+  "recipientLabel": null,
+  "tokenIfNext": "0xb58233ebcb6743a7dfe1d5d3f94e7a796cedabcd",
+  "addressSuffix": "abcd",
+  "split": "untaxed: no tax in the PancakeSwap pool after graduation, no dividend, no recipient",
+  "creatorFee": "70% of the 1% curve fee on every curve buy and sell (until graduation) is kept on the pad for you, the creator. Claim it any time, before or after graduation: gang creator-fee lists it, gang creator-fee --token <token> --claim [--to <addr>] claims it.",
+  "note": "untaxed is fixed at create. Curve trades pay only the 1% fee, no tax. The CREATE2 address ends in abcd and is fixed for this transaction.",
+  "requestId": "1c17781ae9cb4236ad4ab07f676c5fc4",
+  "expiresAt": 1795372149334,
+  "requireConfirmation": false,
+  "risks": [],
+  "simulatedChanges": [],
+  "next": "gang execute --request-id 1c17781ae9cb4236ad4ab07f676c5fc4",
+  "agentNote": {
+    "attached": true,
+    "hash": "0x159b9356f0d6cf914319ba3caaff72416f7c8afd032e3e34a43056c4852e1663",
+    "text": "pepe troll. 0% tax. Troll the chart, moon chart.",
+    "conf": null,
+    "visibility": "public after execute"
+  }
+}

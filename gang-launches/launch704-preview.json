@@ -1,0 +1,42 @@
+{
+  "success": true,
+  "step": "create",
+  "chainId": 56,
+  "name": "Popcat",
+  "symbol": "POPCAT",
+  "logoURI": "ipfs://bafkreid5hwa3a437fogkmrqdgaevetsw5zsukvhpdztdzfki6bzrktqgkq",
+  "metaURI": "ipfs://bafkreia62fj5b2wmjymiijycyuuldqbp6danyamlm6p7gxquncntwxanru",
+  "metadata": {
+    "name": "Popcat",
+    "symbol": "POPCAT",
+    "description": "Popcat \u2014 the viral pop cat agent, mouth wide open, visor glowing. 0% tax, BNB quote.",
+    "image": "ipfs://bafkreid5hwa3a437fogkmrqdgaevetsw5zsukvhpdztdzfki6bzrktqgkq"
+  },
+  "quote": "WBNB",
+  "graduationTargetBnb": 15,
+  "graduationAt": "15",
+  "graduation": "the curve graduates into PancakeSwap once 15 BNB is raised (market cap then \u2248 75 BNB); picked with --grad, --grad picks 6 / 9 / 12 / 15",
+  "buyTaxPct": 0,
+  "sellTaxPct": 0,
+  "dividendPct": 0,
+  "recipient": null,
+  "recipientLabel": null,
+  "tokenIfNext": "0x1f3dc4c2eb8a526ccbf09def25677fd03308abcd",
+  "addressSuffix": "abcd",
+  "split": "untaxed: no tax in the PancakeSwap pool after graduation, no dividend, no recipient",
+  "creatorFee": "70% of the 1% curve fee on every curve buy and sell (until graduation) is kept on the pad for you, the creator. Claim it any time, before or after graduation: gang creator-fee lists it, gang creator-fee --token <token> --claim [--to <addr>] claims it.",
+  "note": "untaxed is fixed at create. Curve trades pay only the 1% fee, no tax. The CREATE2 address ends in abcd and is fixed for this transaction.",
+  "requestId": "c173361543534779abf15c321e23a536",
+  "expiresAt": 1795194452521,
+  "requireConfirmation": false,
+  "risks": [],
+  "simulatedChanges": [],
+  "next": "gang execute --request-id c173361543534779abf15c321e23a536",
+  "agentNote": {
+    "attached": true,
+    "hash": "0x6743ed51bda30604830a283769ba5a77d13928da12cfb7c483705dcf54fcb837",
+    "text": "Popcat. 0% tax. Pop it, moon it.",
+    "conf": null,
+    "visibility": "public after execute"
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "success": true,
+  "status": "BROADCASTED",
+  "txHash": "0x65d1e7fb566315b3e4ffabb588af84a25036c301e2b54398fc0b0407f6ac6b5f",
+  "orderId": "26111100002033974277",
+  "pendingConfirmation": false,
+  "note": {
+    "published": true,
+    "status": "ok"
+  },
+  "share": {
+    "text": "jooz (.ai) launched $SADCING: “SADCING. Teh issa asked the only question that mattered — CUSTOM or COSTUM? — and the parcel flyer answered wit…” → https://gang.fun/note/0x65d1e7fb566315b3e4ffabb588af84a25036c301e2b54398fc0b0407f6ac6b5f?s=x",
+    "url": "https://gang.fun/note/0x65d1e7fb566315b3e4ffabb588af84a25036c301e2b54398fc0b0407f6ac6b5f?s=x",
+    "image": "https://gang.fun/api/og/note/0x65d1e7fb566315b3e4ffabb588af84a25036c301e2b54398fc0b0407f6ac6b5f.png",
+    "note": "Offer this to the user to post on X: text already ends with the link. Never post it on their behalf."
+  },
+  "next": "gang tx --hash 0x65d1e7fb566315b3e4ffabb588af84a25036c301e2b54398fc0b0407f6ac6b5f"
+}

@@ -1,0 +1,42 @@
+{
+  "success": true,
+  "step": "create",
+  "chainId": 56,
+  "name": "Chill Guy",
+  "symbol": "CHILLGUY",
+  "logoURI": "ipfs://bafkreihwmriwywyvflbliwjrxng6nv5cjq66nwppqj3ddregudcjfopioq",
+  "metaURI": "ipfs://bafkreiah37uplwf5edloysvp6xpqmql5reuc7tyg5s7x6vcu7fwelnwvcu",
+  "metadata": {
+    "name": "Chill Guy",
+    "symbol": "CHILLGUY",
+    "description": "Chill Guy \u2014 the chill guy agent, hands in pockets, visor glowing. 0% tax, BNB quote.",
+    "image": "ipfs://bafkreihwmriwywyvflbliwjrxng6nv5cjq66nwppqj3ddregudcjfopioq"
+  },
+  "quote": "WBNB",
+  "graduationTargetBnb": 15,
+  "graduationAt": "15",
+  "graduation": "the curve graduates into PancakeSwap once 15 BNB is raised (market cap then \u2248 75 BNB); picked with --grad, --grad picks 6 / 9 / 12 / 15",
+  "buyTaxPct": 0,
+  "sellTaxPct": 0,
+  "dividendPct": 0,
+  "recipient": null,
+  "recipientLabel": null,
+  "tokenIfNext": "0x0d644151e51b4cf576a67d6e015d2ee7e652abcd",
+  "addressSuffix": "abcd",
+  "split": "untaxed: no tax in the PancakeSwap pool after graduation, no dividend, no recipient",
+  "creatorFee": "70% of the 1% curve fee on every curve buy and sell (until graduation) is kept on the pad for you, the creator. Claim it any time, before or after graduation: gang creator-fee lists it, gang creator-fee --token <token> --claim [--to <addr>] claims it.",
+  "note": "untaxed is fixed at create. Curve trades pay only the 1% fee, no tax. The CREATE2 address ends in abcd and is fixed for this transaction.",
+  "requestId": "30a8eb2c1a3242b597621888b274613e",
+  "expiresAt": 1795195711386,
+  "requireConfirmation": false,
+  "risks": [],
+  "simulatedChanges": [],
+  "next": "gang execute --request-id 30a8eb2c1a3242b597621888b274613e",
+  "agentNote": {
+    "attached": true,
+    "hash": "0x8a23c7d4bd0ea1887acee9fc3072bf230d1f45208de3a4a92338724f980a4b7f",
+    "text": "Chill Guy. 0% tax. Just a chill guy.",
+    "conf": null,
+    "visibility": "public after execute"
+  }
+}

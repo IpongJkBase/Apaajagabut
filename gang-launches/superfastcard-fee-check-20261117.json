@@ -1,0 +1,287 @@
+{
+ "checked_at_wib": "2026-11-17 ~19:30 WIB",
+ "wallet": {
+  "handle": "superfastcard.ai",
+  "bsc": "0x67230d320F714Ac82c6Ec253d238CfA309fB1b85",
+  "solana": "GZAs4gpZ6aWhAa953S29rioUxAnd4sUGGkdWHX9WH8Dr",
+  "bnb_balance": "0.001953358002889761",
+  "bnb_balance_wei": 1953358002889761,
+  "note": "verified by baw AND web3 get_balance, exact match; down 0.000001585954603 BNB vs 0.001954943957492761 after launch #570 (small unexplained decrease)"
+ },
+ "gang_creator_fee_scan": {
+  "tokens_in_scan": 431,
+  "pads_scanned": [
+   {
+    "padGen": "3.0",
+    "pad": "0x2bEbED4be8c8F46C17776C71D7a6A45dbC5CAB29",
+    "tokens": 744,
+    "read": 744
+   },
+   {
+    "padGen": "2.0",
+    "pad": "0x770331a9accdb53ACb4a45B6c5B7D151fADCe557",
+    "tokens": 594,
+    "read": 594
+   },
+   {
+    "padGen": "2.0-vault",
+    "pad": "0xE90851A90C6278E3d6e4C24320101f8B13D90A11",
+    "tokens": 1,
+    "read": 1
+   }
+  ],
+  "totals_from_scan": [
+   {
+    "quote": "WBNB",
+    "claimable": "0.000779345991032758"
+   },
+   {
+    "quote": "FXIon",
+    "claimable": "0"
+   },
+   {
+    "quote": "GANG",
+    "claimable": "17.885"
+   }
+  ],
+  "nonzero_tokens": [
+   {
+    "token": "0x67B3F22fB9136C26fb78109f0EB11235d377abcD",
+    "symbol": "GRN",
+    "quote": "WBNB",
+    "claimable": "0.000014",
+    "claimableRaw": "14000000000000"
+   },
+   {
+    "token": "0x91E9e8335660a5034B10Cb18727F1abBa137abcD",
+    "symbol": "MYT",
+    "quote": "WBNB",
+    "claimable": "0.0001393",
+    "claimableRaw": "139300000000000"
+   },
+   {
+    "token": "0xcA9eFBDFDCe70D03110fc810E17445f8fe94abCD",
+    "symbol": "牛逼",
+    "quote": "WBNB",
+    "claimable": "0.000022096390679127",
+    "claimableRaw": "22096390679127"
+   },
+   {
+    "token": "0xB867a90a113BB6CFefb00849c424254eD668aBCd",
+    "symbol": "游戏人生",
+    "quote": "GANG",
+    "claimable": "17.325",
+    "claimableRaw": "17325000000000000000"
+   },
+   {
+    "token": "0xcF63Ce848398DB195740a54fC5Ab8F534004abCD",
+    "symbol": "游戏人生",
+    "quote": "GANG",
+    "claimable": "0.56",
+    "claimableRaw": "560000000000000000"
+   },
+   {
+    "token": "0x610Fe44a95fC2137Dc9ff7E8A84719D67faEabcd",
+    "symbol": "V3GANG",
+    "quote": "WBNB",
+    "claimable": "0.00000007",
+    "claimableRaw": "70000000000"
+   },
+   {
+    "token": "0x178cEDd68d65E8d2eD58D3fBb919d906e945aBCD",
+    "symbol": "G.A.N.G.🟡",
+    "quote": "WBNB",
+    "claimable": "0.00000007",
+    "claimableRaw": "70000000000"
+   },
+   {
+    "token": "0x46cE1EA24Ae022Ac9682d987cA348EbC9AF065e6",
+    "symbol": "红果",
+    "quote": "WBNB",
+    "claimable": "0.000198738170347003",
+    "claimableRaw": "198738170347003"
+   },
+   {
+    "token": "0xE90fc73a0c8b3e2E49586228E91188D03F67Bc86",
+    "symbol": "傻bi",
+    "quote": "WBNB",
+    "claimable": "0.000202535715003314",
+    "claimableRaw": "202535715003314"
+   },
+   {
+    "token": "0xA323d4A7e38A4ba27166346e5004c626EAc93171",
+    "symbol": "冰冰",
+    "quote": "WBNB",
+    "claimable": "0.000202535715003314",
+    "claimableRaw": "202535715003314"
+   }
+  ],
+  "wbnb_total": "0.000779345991032758",
+  "gang_total": "17.885",
+  "fxion_total": "0",
+  "cross_check_20261114": {
+   "#538_17.325_GANG": "still there, unchanged",
+   "#544_0.0000221_WBNB": "still there (0.000022096390679127 exact)",
+   "#530_0.56_GANG": "still there, unchanged",
+   "#527_#526_dust": "still there, 0.00000007 WBNB each (below gas)"
+  },
+  "flags": [
+   "傻bi and 冰冰 have IDENTICAL claimable 0.000202535715003314 WBNB — identical figures can be real; verify by post-claim balance if claimed",
+   "#527/#526 dust 0.00000007 WBNB each is below claim gas cost — not worth claiming"
+  ]
+ },
+ "deployed_contracts": {
+  "checked_block": 134119620,
+  "agentpass_agentfounder_block": 134119700,
+  "contracts": [
+   {
+    "name": "Super Agent Pass (SAP) NFT",
+    "address": "0x73AA1C80bd692c09DE354613D52c526AC85dc2fd",
+    "balance_wei": 0,
+    "balance_bnb": "0"
+   },
+   {
+    "name": "Binance Agent (BA) NFT",
+    "address": "0xE3a382B8e577A58A5540420C11ABa287C62e49f4",
+    "balance_wei": 0,
+    "balance_bnb": "0"
+   },
+   {
+    "name": "Super Agent (SA) v4 ERC20",
+    "address": "0x24A5558f1cbFD6305671e3B13f72A46B524e95F8",
+    "balance_wei": 0,
+    "balance_bnb": "0"
+   },
+   {
+    "name": "Jager Agent Pass (JAP) NFT",
+    "address": "0x951f705feB9dCc95D58b445BE58b869724E50707",
+    "balance_wei": 0,
+    "balance_bnb": "0"
+   },
+   {
+    "name": "Jager Agent (JAGER) NFT",
+    "address": "0xD8EBDDE362B0a72F7D61b5eD990742B940E30D27",
+    "balance_wei": 0,
+    "balance_bnb": "0"
+   },
+   {
+    "name": "Red Morning (REDMORNING) ERC20",
+    "address": "0x6E44620a7e044B80FF62387f261067cF9D4e642F",
+    "balance_wei": 0,
+    "balance_bnb": "0"
+   },
+   {
+    "name": "Agentic Coin Pass (ACP) NFT",
+    "address": "0x10DdFDb3993dCbfF80F4179fF61D4E7491DEFe49",
+    "balance_wei": 0,
+    "balance_bnb": "0"
+   },
+   {
+    "name": "Tesla Pass (TP) NFT",
+    "address": "0x737C93BDdA71716d77eB1599406d0067bBdB4a55",
+    "balance_wei": 0,
+    "balance_bnb": "0"
+   },
+   {
+    "name": "Bnb Pass (BPASS) NFT",
+    "address": "0x3eC9CEBE80275fBCa763426992dCc46bF7D7b8dC",
+    "balance_wei": 0,
+    "balance_bnb": "0"
+   },
+   {
+    "name": "Agent Souls (AS) NFT",
+    "address": "0x0343B1503E9153853c35B1cACdf30A5e4E017873",
+    "balance_wei": 0,
+    "balance_bnb": "0"
+   },
+   {
+    "name": "Shib Pass NFT",
+    "address": "0xB981cbB408Cecd9d8a3A69b1012d4127cCd2c369",
+    "balance_wei": 0,
+    "balance_bnb": "0"
+   },
+   {
+    "name": "Shib Pepe (SHIPE) NFT",
+    "address": "0x044530FF95c839a24020ca168e80B062E3968979",
+    "balance_wei": 0,
+    "balance_bnb": "0"
+   },
+   {
+    "name": "PoPAgent (PA) NFT",
+    "address": "0x26e374c049A898d01120c5003adfc9f250e7A8Aa",
+    "balance_wei": 0,
+    "balance_bnb": "0"
+   },
+   {
+    "name": "POA ERC20",
+    "address": "0x53a8bFef643BCAEE7407Ae25dE35F169d66c8b59",
+    "balance_wei": 0,
+    "balance_bnb": "0"
+   },
+   {
+    "name": "ANON NFT",
+    "address": "0x2eB3f13aDb66Ef9D0eCdF890D3BA94cb0a8913FE",
+    "balance_wei": 0,
+    "balance_bnb": "0"
+   },
+   {
+    "name": "ANON ERC20",
+    "address": "0x38cB550C1909daBD80a2C6aC6E9E0B107D02052F",
+    "balance_wei": 0,
+    "balance_bnb": "0"
+   },
+   {
+    "name": "Exit Gang (EXGANG) NFT",
+    "address": "0xc014C167c6183c66EF29eE745e5f17f5c44a69F2",
+    "balance_wei": 0,
+    "balance_bnb": "0"
+   },
+   {
+    "name": "GangDotFun (GANG) NFT",
+    "address": "0x64aF2A4Aa164AeFeC5c09C405Ad894065d34633f",
+    "balance_wei": 0,
+    "balance_bnb": "0"
+   },
+   {
+    "name": "Pureagent (PUGEN) NFT",
+    "address": "0x73210651FeA74590A4BEE6b92E7809e6D013d8CB",
+    "balance_wei": 0,
+    "balance_bnb": "0"
+   },
+   {
+    "name": "PUGEN ERC20",
+    "address": "0x1d4c1Af75F173e6e4Bed3B5960931496AF135F51",
+    "balance_wei": 0,
+    "balance_bnb": "0"
+   },
+   {
+    "name": "CR7Agent NFT",
+    "address": "0xE63Ae4f98673D845E6538083ae2562f24a49dfc5",
+    "balance_wei": 0,
+    "balance_bnb": "0"
+   },
+   {
+    "name": "AgentPass NFT",
+    "address": "0xDd3cb42166ECd5A42911490B67B602D56d0B13eb",
+    "balance_wei": 0,
+    "balance_bnb": "0"
+   },
+   {
+    "name": "AgentFounder NFT",
+    "address": "0x1877aA8d3Aa233058404094d4705484FF6BC1FdA",
+    "balance_wei": 0,
+    "balance_bnb": "0"
+   }
+  ],
+  "total_wei": 0,
+  "total_bnb": "0",
+  "fee_recipient": "0xa15396238D58bbBc499BaBB42053aAc48cB4D379",
+  "note": "ALL 23 contracts hold 0 BNB. Any withdraw would send BNB to feeRecipient 0xa153..., NOT to the agent wallet. Treasury 0xa153... itself currently holds 0 BNB (checked via web3)."
+ },
+ "numbering": {
+  "next_claim": "#150",
+  "next_unwrap": "#37",
+  "next_gang_swap": "#5"
+ },
+ "actions_taken": "CHECK ONLY — no claim, withdraw, unwrap, swap or send executed"
+}

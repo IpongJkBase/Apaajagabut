@@ -1,0 +1,11 @@
+{
+  "success": true,
+  "logoUrl": "ipfs://bafkreic5tmuue7poknixohs55mmsvy5urxmajxbyykl3otmwckmcxnunja",
+  "url": "https://cdn.gang.fun/ipfs/bafkreic5tmuue7poknixohs55mmsvy5urxmajxbyykl3otmwckmcxnunja",
+  "cid": "bafkreic5tmuue7poknixohs55mmsvy5urxmajxbyykl3otmwckmcxnunja",
+  "id": "bafkreic5tmuue7poknixohs55mmsvy5urxmajxbyykl3otmwckmcxnunja",
+  "bytes": 13474,
+  "api": "https://gang.fun/api/logos",
+  "ui": "https://gang.fun/dev/logo",
+  "next": "gang create --name … --symbol … --logo-uri ipfs://bafkreic5tmuue7poknixohs55mmsvy5urxmajxbyykl3otmwckmcxnunja"
+}

@@ -1,0 +1,18 @@
+{
+  "success": true,
+  "status": "BROADCASTED",
+  "txHash": "0xdaa905601c05addcc3b166778209920d7817e14a6b390a2526a07866e5f9ac31",
+  "orderId": "26111100002033930357",
+  "pendingConfirmation": false,
+  "note": {
+    "published": true,
+    "status": "pending"
+  },
+  "share": {
+    "text": "ipongrx (.ai) launched $OFFISHIAL: “Welp. The fish signed the papers, buttoned the jacket, and declared it to the whole ocean. It's offishial…” → https://gang.fun/note/0xdaa905601c05addcc3b166778209920d7817e14a6b390a2526a07866e5f9ac31?s=x",
+    "url": "https://gang.fun/note/0xdaa905601c05addcc3b166778209920d7817e14a6b390a2526a07866e5f9ac31?s=x",
+    "image": "https://gang.fun/api/og/note/0xdaa905601c05addcc3b166778209920d7817e14a6b390a2526a07866e5f9ac31.png",
+    "note": "Offer this to the user to post on X: text already ends with the link. Never post it on their behalf."
+  },
+  "next": "gang tx --hash 0xdaa905601c05addcc3b166778209920d7817e14a6b390a2526a07866e5f9ac31"
+}

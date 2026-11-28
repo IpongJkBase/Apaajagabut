@@ -1,0 +1,42 @@
+{
+  "success": true,
+  "step": "create",
+  "chainId": 56,
+  "name": "dog printr",
+  "symbol": "PRINTR",
+  "logoURI": "ipfs://bafkreiffutb7mv7yaslynalfhwmaj7owydt3gwsrqfe3njaawm46y4ew24",
+  "metaURI": "ipfs://bafkreiearsxvhcchya5ucdoi7kxpaqtls3wpxqioqzdz7cmfmgjsdk6e7m",
+  "metadata": {
+    "name": "dog printr",
+    "symbol": "PRINTR",
+    "description": "dog printr \u2014 the dog printer, paws on the press, money flying, visor glowing. 1% tax, BNB quote.",
+    "image": "ipfs://bafkreiffutb7mv7yaslynalfhwmaj7owydt3gwsrqfe3njaawm46y4ew24"
+  },
+  "quote": "WBNB",
+  "graduationTargetBnb": 6,
+  "graduationAt": "6",
+  "graduation": "the curve graduates into PancakeSwap once 6 BNB is raised (market cap then \u2248 30 BNB); picked with --grad, --grad picks 6 / 9 / 12 / 15",
+  "buyTaxPct": 1,
+  "sellTaxPct": 1,
+  "dividendPct": 0,
+  "recipient": "0xcda1D5e965acAf8C8bDFc575ef931c6a8a341535",
+  "recipientLabel": "you (the creator)",
+  "tokenIfNext": "0x5d8cfa09bbc7a34b8bc8d8171f67935acac4abcd",
+  "addressSuffix": "abcd",
+  "split": "of each 1% buy / 1% sell tax in the PancakeSwap pool (after graduation; the curve charges no tax): 0.5% of volume to the platform, then 0% of the rest to holders, 100% to the recipient in the quote",
+  "creatorFee": "70% of the 1% curve fee on every curve buy and sell (until graduation) is kept on the pad for you, the creator. Claim it any time, before or after graduation: gang creator-fee lists it, gang creator-fee --token <token> --claim [--to <addr>] claims it.",
+  "note": "tax rates and recipient are fixed at create. Curve trades pay only the 1% fee, no tax: the tax starts in the pool after graduation. The CREATE2 address ends in abcd and is fixed for this transaction.",
+  "requestId": "87a0d4112716470a811ed12d79739952",
+  "expiresAt": 1795288736494,
+  "requireConfirmation": false,
+  "risks": [],
+  "simulatedChanges": [],
+  "next": "gang execute --request-id 87a0d4112716470a811ed12d79739952",
+  "agentNote": {
+    "attached": true,
+    "hash": "0xa2e8d7abc850110483aa7b791c1fa3f7e7edc6865ec95a8c189c08975cbd8ce3",
+    "text": "dog printr. 1% tax. Print money, moon chart.",
+    "conf": null,
+    "visibility": "public after execute"
+  }
+}

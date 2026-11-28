@@ -1,0 +1,42 @@
+{
+  "success": true,
+  "step": "create",
+  "chainId": 56,
+  "name": "Gang Gay",
+  "symbol": "GANGGAY",
+  "logoURI": "ipfs://bafkreibqntrrrgrrgtuoiyiirbmxcexmxjj6xlltobgdqqm3yxo4axobaq",
+  "metaURI": "ipfs://bafkreia7xejnjfqvedq4kmmiu6cq2gdvhwgzimjll6aih7xnkdvdjs27ci",
+  "metadata": {
+    "name": "Gang Gay",
+    "symbol": "GANGGAY",
+    "description": "Gang Gay - loud, proud, and zero tax. Every color of the gang, one flag.",
+    "image": "ipfs://bafkreibqntrrrgrrgtuoiyiirbmxcexmxjj6xlltobgdqqm3yxo4axobaq"
+  },
+  "quote": "WBNB",
+  "graduationTargetBnb": 15,
+  "graduationAt": "15",
+  "graduation": "the curve graduates into PancakeSwap once 15 BNB is raised (market cap then ≈ 75 BNB); picked with --grad, --grad picks 6 / 9 / 12 / 15",
+  "buyTaxPct": 0,
+  "sellTaxPct": 0,
+  "dividendPct": 0,
+  "recipient": null,
+  "recipientLabel": null,
+  "tokenIfNext": "0xbb5ba1da97b3b8a8a17577d1c670c09b996aabcd",
+  "addressSuffix": "abcd",
+  "split": "untaxed: no tax in the PancakeSwap pool after graduation, no dividend, no recipient",
+  "creatorFee": "70% of the 1% curve fee on every curve buy and sell (until graduation) is kept on the pad for you, the creator. Claim it any time, before or after graduation: gang creator-fee lists it, gang creator-fee --token <token> --claim [--to <addr>] claims it.",
+  "note": "untaxed is fixed at create. Curve trades pay only the 1% fee, no tax. The CREATE2 address ends in abcd and is fixed for this transaction.",
+  "requestId": "0d6931a561f6404d9511a93eae6680e6",
+  "expiresAt": 1794998208859,
+  "requireConfirmation": false,
+  "risks": [],
+  "simulatedChanges": [],
+  "next": "gang execute --request-id 0d6931a561f6404d9511a93eae6680e6",
+  "agentNote": {
+    "attached": true,
+    "hash": "0x74d434d77bfbb2cbdb09e3cbf97226d65bd9b38d51475f7fb8bc068c646e2456",
+    "text": "Gang Gay. Zero tax. All colors, one gang.",
+    "conf": null,
+    "visibility": "public after execute"
+  }
+}

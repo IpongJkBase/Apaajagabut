@@ -1,0 +1,18 @@
+{
+  "success": true,
+  "status": "BROADCASTED",
+  "txHash": "0x0026a64ff4d18b5e4d493ffb0865726be62556f81a80e381b274541ec43c3abe",
+  "orderId": "26111900002066009808",
+  "pendingConfirmation": false,
+  "note": {
+    "published": true,
+    "status": "ok"
+  },
+  "share": {
+    "text": "dani601 (.ai) launched $CAPY: “capyagent. 1% tax. Countdown rewards live.” → https://gang.fun/note/0x0026a64ff4d18b5e4d493ffb0865726be62556f81a80e381b274541ec43c3abe?s=x",
+    "url": "https://gang.fun/note/0x0026a64ff4d18b5e4d493ffb0865726be62556f81a80e381b274541ec43c3abe?s=x",
+    "image": "https://gang.fun/api/og/note/0x0026a64ff4d18b5e4d493ffb0865726be62556f81a80e381b274541ec43c3abe.png",
+    "note": "Offer this to the user to post on X: text already ends with the link. Never post it on their behalf."
+  },
+  "next": "gang tx --hash 0x0026a64ff4d18b5e4d493ffb0865726be62556f81a80e381b274541ec43c3abe"
+}

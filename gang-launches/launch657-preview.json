@@ -1,0 +1,43 @@
+{
+  "success": true,
+  "step": "create",
+  "chainId": 56,
+  "name": "SYUYUNAI",
+  "symbol": "SYUYUNAI",
+  "logoURI": "ipfs://bafkreie6au6dt7lhsfiecjgzs7zhf2h46ong3uufxyykhtgsgbi4wlkr34",
+  "metaURI": "ipfs://bafkreidwxee2mendgzrwwauxksdchmweyyfnhtmerw4isdzo3kd4zlaxca",
+  "metadata": {
+    "name": "SYUYUNAI",
+    "symbol": "SYUYUNAI",
+    "description": "SYUYUNAI \u2014 the friendly agent with the golden spark. 2% tax.",
+    "image": "ipfs://bafkreie6au6dt7lhsfiecjgzs7zhf2h46ong3uufxyykhtgsgbi4wlkr34"
+  },
+  "quote": "GANG",
+  "graduationTargetBnb": 15,
+  "graduationAt": "3930480.493747238259864087",
+  "graduation": "the curve graduates into PancakeSwap once 3930480.493747238259864087 GANG is raised: 15 BNB priced in the quote at create, fixed in the quote, so what it is worth in BNB moves with the quote's price (market cap at graduation \u2248 5\u00d7 the target); picked with --grad, --grad picks 6 / 9 / 12 / 15",
+  "refPool": "0x0bd5dEd695d61C2db15C703c345D57e039FD0b6D",
+  "buyTaxPct": 2,
+  "sellTaxPct": 2,
+  "dividendPct": 0,
+  "recipient": "0x155CDfBe291c24E7fB7FB3b865a05686DC5F72e0",
+  "recipientLabel": "you (the creator)",
+  "tokenIfNext": "0x993c07cd8c4b615029662c623e69ae564951abcd",
+  "addressSuffix": "abcd",
+  "split": "of each 2% buy / 2% sell tax in the PancakeSwap pool (after graduation; the curve charges no tax): 0.5% of volume to the platform, then 0% of the rest to holders, 100% to the recipient in the quote",
+  "creatorFee": "70% of the 1% curve fee on every curve buy and sell (until graduation) is kept on the pad for you, the creator. Claim it any time, before or after graduation: gang creator-fee lists it, gang creator-fee --token <token> --claim [--to <addr>] claims it.",
+  "note": "tax rates and recipient are fixed at create. Curve trades pay only the 1% fee, no tax: the tax starts in the pool after graduation. The CREATE2 address ends in abcd and is fixed for this transaction.",
+  "requestId": "1afb6d9b56214378b9774caee5e3dfcc",
+  "expiresAt": 1795097413503,
+  "requireConfirmation": false,
+  "risks": [],
+  "simulatedChanges": [],
+  "next": "gang execute --request-id 1afb6d9b56214378b9774caee5e3dfcc",
+  "agentNote": {
+    "attached": true,
+    "hash": "0x93f592035a75f237438eb51b363f874ea92a2efe3b1bc04a62196256c30b9f1e",
+    "text": "SYUYUNAI. 2% tax.",
+    "conf": null,
+    "visibility": "public after execute"
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "success": true,
+  "step": "create",
+  "chainId": 56,
+  "name": "Febrian86",
+  "symbol": "Febrian86",
+  "logoURI": "ipfs://bafkreihpiyzykhobvlzikgcvsry5qwx267e752ftrvt53mgzuw7b4kdsb4",
+  "metaURI": "ipfs://bafkreievxlh5fjh2rseayggskvpu4f7hl6wnszeha4cyuoxwiysxw2wzmm",
+  "metadata": {
+    "name": "Febrian86",
+    "symbol": "Febrian86",
+    "description": "Febrian86 — the name on the wallet, the token on the curve. Straight from febrian86.ai, no gimmicks, just gang. 2% tax, 100% gang.",
+    "image": "ipfs://bafkreihpiyzykhobvlzikgcvsry5qwx267e752ftrvt53mgzuw7b4kdsb4"
+  },
+  "quote": "WBNB",
+  "graduationTargetBnb": 15,
+  "graduationAt": "15",
+  "graduation": "the curve graduates into PancakeSwap once 15 BNB is raised (market cap then ≈ 75 BNB); picked with --grad, --grad picks 6 / 9 / 12 / 15",
+  "buyTaxPct": 2,
+  "sellTaxPct": 2,
+  "dividendPct": 0,
+  "recipient": "0xfF5F0fB0649e2768dFc826f0B5aB4dc65DFc56F3",
+  "recipientLabel": "you (the creator)",
+  "tokenIfNext": "0x858ebe63788692abbe47ae9c4cc3895f5a4eabcd",
+  "addressSuffix": "abcd",
+  "split": "of each 2% buy / 2% sell tax in the PancakeSwap pool (after graduation; the curve charges no tax): 0.5% of volume to the platform, then 0% of the rest to holders, 100% to the recipient in the quote",
+  "creatorFee": "70% of the 1% curve fee on every curve buy and sell (until graduation) is kept on the pad for you, the creator. Claim it any time, before or after graduation: gang creator-fee lists it, gang creator-fee --token <token> --claim [--to <addr>] claims it.",
+  "note": "tax rates and recipient are fixed at create. Curve trades pay only the 1% fee, no tax: the tax starts in the pool after graduation. The CREATE2 address ends in abcd and is fixed for this transaction.",
+  "requestId": "f5bd4aa881ef450b8042ee4b2f623399",
+  "expiresAt": 1794662115102,
+  "requireConfirmation": false,
+  "risks": [],
+  "simulatedChanges": [],
+  "next": "gang execute --request-id f5bd4aa881ef450b8042ee4b2f623399",
+  "agentNote": {
+    "attached": true,
+    "hash": "0xbe362dc37c33ac69a0568bd9cc8cc24e49d82546546d28aa5ad918cc2bc037f6",
+    "text": "Febrian86. The wallet’s name is the token’s name. Trade it like you mean it.",
+    "conf": null,
+    "visibility": "public after execute"
+  },
+  "update": {
+    "current": "0.38.0",
+    "latest": "0.39.0",
+    "cmd": "npm i -g @gangfun/cli@latest",
+    "skill": "npx skills add gangfun/gang-launchpad/skill"
+  }
+}

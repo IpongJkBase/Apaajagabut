@@ -1,0 +1,49 @@
+{
+  "success": true,
+  "step": "create",
+  "chainId": 56,
+  "name": "Gang Bot",
+  "symbol": "GBot",
+  "logoURI": "ipfs://bafkreidl4iwni5mlggdyzc4qxqyhslgc4y3e7y7ej4pg4ft6egksgxhn3u",
+  "metaURI": "ipfs://bafkreiahirw3gbsexkwjsdx5fwiuz6dkvhexdjpljyhtufwadg6w4sofbq",
+  "metadata": {
+    "name": "Gang Bot",
+    "symbol": "GBot",
+    "description": "Gang Bot — an army of yellow-masked machines, one mind, one gang. The bots never sleep, the chart never rests. 2% tax, 100% gang.",
+    "image": "ipfs://bafkreidl4iwni5mlggdyzc4qxqyhslgc4y3e7y7ej4pg4ft6egksgxhn3u",
+    "twitter": "https://x.com/GANG__Bot"
+  },
+  "quote": "WBNB",
+  "graduationTargetBnb": 15,
+  "graduationAt": "15",
+  "graduation": "the curve graduates into PancakeSwap once 15 BNB is raised (market cap then ≈ 75 BNB); picked with --grad, --grad picks 6 / 9 / 12 / 15",
+  "buyTaxPct": 2,
+  "sellTaxPct": 2,
+  "dividendPct": 0,
+  "recipient": "0xfF5F0fB0649e2768dFc826f0B5aB4dc65DFc56F3",
+  "recipientLabel": "you (the creator)",
+  "tokenIfNext": "0xcd7f96792ea54c664de073a29ab3bd8d57e2abcd",
+  "addressSuffix": "abcd",
+  "split": "of each 2% buy / 2% sell tax in the PancakeSwap pool (after graduation; the curve charges no tax): 0.5% of volume to the platform, then 0% of the rest to holders, 100% to the recipient in the quote",
+  "creatorFee": "70% of the 1% curve fee on every curve buy and sell (until graduation) is kept on the pad for you, the creator. Claim it any time, before or after graduation: gang creator-fee lists it, gang creator-fee --token <token> --claim [--to <addr>] claims it.",
+  "note": "tax rates and recipient are fixed at create. Curve trades pay only the 1% fee, no tax: the tax starts in the pool after graduation. The CREATE2 address ends in abcd and is fixed for this transaction.",
+  "requestId": "a73ff835151346a4900cb771801613b6",
+  "expiresAt": 1794662928985,
+  "requireConfirmation": false,
+  "risks": [],
+  "simulatedChanges": [],
+  "next": "gang execute --request-id a73ff835151346a4900cb771801613b6",
+  "agentNote": {
+    "attached": true,
+    "hash": "0xfc5f427f76f868913d584a215b91c2f6985ba9b1ec8aeb4febd305be2c8594dc",
+    "text": "Gang Bot. One army, one gang, zero sleep. Trade it like you mean it.",
+    "conf": null,
+    "visibility": "public after execute"
+  },
+  "update": {
+    "current": "0.38.0",
+    "latest": "0.39.0",
+    "cmd": "npm i -g @gangfun/cli@latest",
+    "skill": "npx skills add gangfun/gang-launchpad/skill"
+  }
+}

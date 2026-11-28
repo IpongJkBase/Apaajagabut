@@ -1,0 +1,18 @@
+{
+  "success": true,
+  "status": "BROADCASTED",
+  "txHash": "0x0ce0ee60dc57d5baf2844c8e0d11095b57598cc02ad43450824e9227232edb6f",
+  "orderId": "26111900002067000397",
+  "pendingConfirmation": false,
+  "note": {
+    "published": true,
+    "status": "pending"
+  },
+  "share": {
+    "text": "risaman62 (.ai) launched $OSAGENT: “osagent. 1% tax.” → https://gang.fun/note/0x0ce0ee60dc57d5baf2844c8e0d11095b57598cc02ad43450824e9227232edb6f?s=x",
+    "url": "https://gang.fun/note/0x0ce0ee60dc57d5baf2844c8e0d11095b57598cc02ad43450824e9227232edb6f?s=x",
+    "image": "https://gang.fun/api/og/note/0x0ce0ee60dc57d5baf2844c8e0d11095b57598cc02ad43450824e9227232edb6f.png",
+    "note": "Offer this to the user to post on X: text already ends with the link. Never post it on their behalf."
+  },
+  "next": "gang tx --hash 0x0ce0ee60dc57d5baf2844c8e0d11095b57598cc02ad43450824e9227232edb6f"
+}

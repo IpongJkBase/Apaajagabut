@@ -1,0 +1,43 @@
+{
+  "success": true,
+  "step": "create",
+  "chainId": 56,
+  "name": "Forks Wiki",
+  "symbol": "FORKS",
+  "logoURI": "ipfs://bafkreiazbr3u3d7olhdlyo6gv4nzdks2l3i3qab326mmjlm6ikhij4epau",
+  "metaURI": "ipfs://bafkreihp7ipimw575ksit7dxqjklf2j7x23bhfgfkwil6zxfmulywqykii",
+  "metadata": {
+    "name": "Forks Wiki",
+    "symbol": "FORKS",
+    "description": "Forks Wiki — the fork that splits the chain, wiki-style.",
+    "image": "ipfs://bafkreiazbr3u3d7olhdlyo6gv4nzdks2l3i3qab326mmjlm6ikhij4epau"
+  },
+  "quote": "GANG",
+  "graduationTargetBnb": 9,
+  "graduationAt": "2907012.717964842951074931",
+  "graduation": "the curve graduates into PancakeSwap once 2907012.717964842951074931 GANG is raised: 9 BNB priced in the quote at create, fixed in the quote, so what it is worth in BNB moves with the quote's price (market cap at graduation ≈ 5× the target); picked with --grad, --grad picks 6 / 9 / 12 / 15",
+  "refPool": "0x0bd5dEd695d61C2db15C703c345D57e039FD0b6D",
+  "buyTaxPct": 0,
+  "sellTaxPct": 0,
+  "dividendPct": 0,
+  "recipient": null,
+  "recipientLabel": null,
+  "tokenIfNext": "0x75564e9d89ef423068ce04eb0edfa0644c0dabcd",
+  "addressSuffix": "abcd",
+  "split": "untaxed: no tax in the PancakeSwap pool after graduation, no dividend, no recipient",
+  "creatorFee": "70% of the 1% curve fee on every curve buy and sell (until graduation) is kept on the pad for you, the creator. Claim it any time, before or after graduation: gang creator-fee lists it, gang creator-fee --token <token> --claim [--to <addr>] claims it.",
+  "note": "untaxed is fixed at create. Curve trades pay only the 1% fee, no tax. The CREATE2 address ends in abcd and is fixed for this transaction.",
+  "requestId": "a05651f0ada54402a526e554cb634720",
+  "expiresAt": 1795451932684,
+  "requireConfirmation": false,
+  "risks": [],
+  "simulatedChanges": [],
+  "next": "gang execute --request-id a05651f0ada54402a526e554cb634720",
+  "agentNote": {
+    "attached": true,
+    "hash": "0x7f444b862a0de1ca0535f780607e74d73575b20f47aa53cd4abacd310d277981",
+    "text": "Forks Wiki. Fork it, moon chart.",
+    "conf": null,
+    "visibility": "public after execute"
+  }
+}

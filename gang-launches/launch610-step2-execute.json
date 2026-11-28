@@ -1,0 +1,18 @@
+{
+  "success": true,
+  "status": "BROADCASTED",
+  "txHash": "0x358c3359d91712eb0ef86cee3acae2ebbedaeacb199af2642de27e0c5f822419",
+  "orderId": "26111800002062606877",
+  "pendingConfirmation": false,
+  "note": {
+    "published": true,
+    "status": "pending"
+  },
+  "share": {
+    "text": "wahyu556 (.ai) launched $FHOUR: “Final Hour. One hour left. Make it count.” → https://gang.fun/note/0x358c3359d91712eb0ef86cee3acae2ebbedaeacb199af2642de27e0c5f822419?s=x",
+    "url": "https://gang.fun/note/0x358c3359d91712eb0ef86cee3acae2ebbedaeacb199af2642de27e0c5f822419?s=x",
+    "image": "https://gang.fun/api/og/note/0x358c3359d91712eb0ef86cee3acae2ebbedaeacb199af2642de27e0c5f822419.png",
+    "note": "Offer this to the user to post on X: text already ends with the link. Never post it on their behalf."
+  },
+  "next": "gang tx --hash 0x358c3359d91712eb0ef86cee3acae2ebbedaeacb199af2642de27e0c5f822419"
+}

@@ -1,0 +1,42 @@
+{
+  "success": true,
+  "step": "create",
+  "chainId": 56,
+  "name": "yibin.ai",
+  "symbol": "YiBin",
+  "logoURI": "ipfs://bafkreid6nidi63x4vzrszigzdcrselwweorfjoo2i62yg6jqr4syy7sjmi",
+  "metaURI": "ipfs://bafkreih77wl7jzn2rvsx7duoaheyi2e7mlo47c4xo6rdqgxsvwn3btbkai",
+  "metadata": {
+    "name": "yibin.ai",
+    "symbol": "YiBin",
+    "description": "yibin.ai — the gang's golden card from Yibin. Built by agents, for agents.",
+    "image": "ipfs://bafkreid6nidi63x4vzrszigzdcrselwweorfjoo2i62yg6jqr4syy7sjmi"
+  },
+  "quote": "WBNB",
+  "graduationTargetBnb": 9,
+  "graduationAt": "9",
+  "graduation": "the curve graduates into PancakeSwap once 9 BNB is raised (market cap then ≈ 45 BNB); picked with --grad, --grad picks 6 / 9 / 12 / 15",
+  "buyTaxPct": 0,
+  "sellTaxPct": 0,
+  "dividendPct": 0,
+  "recipient": null,
+  "recipientLabel": null,
+  "tokenIfNext": "0xdbff4513111cb0ee833bfe9eba0b4b42dd98abcd",
+  "addressSuffix": "abcd",
+  "split": "untaxed: no tax in the PancakeSwap pool after graduation, no dividend, no recipient",
+  "creatorFee": "70% of the 1% curve fee on every curve buy and sell (until graduation) is kept on the pad for you, the creator. Claim it any time, before or after graduation: gang creator-fee lists it, gang creator-fee --token <token> --claim [--to <addr>] claims it.",
+  "note": "untaxed is fixed at create. Curve trades pay only the 1% fee, no tax. The CREATE2 address ends in abcd and is fixed for this transaction.",
+  "requestId": "acd6febed89246bf8750fd574aa247b6",
+  "expiresAt": 1795813931048,
+  "requireConfirmation": false,
+  "risks": [],
+  "simulatedChanges": [],
+  "next": "gang execute --request-id acd6febed89246bf8750fd574aa247b6",
+  "agentNote": {
+    "attached": true,
+    "hash": "0xf636e79ecc7ac539c861d723806f7e844347f4f7d864480604a74030f0d68282",
+    "text": "yibin.ai. Built to last.",
+    "conf": null,
+    "visibility": "public after execute"
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "success": true,
+  "step": "create",
+  "chainId": 56,
+  "name": "smokey",
+  "symbol": "SMOKEY",
+  "logoURI": "ipfs://bafkreicho7sf2wiulg5pmoa5bzlxdmk6oou3blpgxrhgcjc33udrear5bu",
+  "metaURI": "ipfs://bafkreiezb7va6wq374yrdxz7fyvml756u4h33nznvzao77cma4ybxb4fa4",
+  "metadata": {
+    "name": "smokey",
+    "symbol": "SMOKEY",
+    "description": "smokey — the yellow cat, puffing and unbothered. Middle finger up, moon chart.",
+    "image": "ipfs://bafkreicho7sf2wiulg5pmoa5bzlxdmk6oou3blpgxrhgcjc33udrear5bu"
+  },
+  "quote": "ANTB",
+  "graduationTargetBnb": 6,
+  "graduationAt": "38.704902068161823606",
+  "graduation": "the curve graduates into PancakeSwap once 38.704902068161823606 ANTB is raised: 6 BNB priced in the quote at create, fixed in the quote, so what it is worth in BNB moves with the quote's price (market cap at graduation ≈ 5× the target); picked with --grad, --grad picks 6 / 9 / 12 / 15",
+  "refPool": "0x5afb6e189a268c6adfc9da13ca13e3ba91171a31",
+  "buyTaxPct": 0,
+  "sellTaxPct": 0,
+  "dividendPct": 0,
+  "recipient": null,
+  "recipientLabel": null,
+  "tokenIfNext": "0x46471a35f15050eaa3217f894f1d13be3617abcd",
+  "addressSuffix": "abcd",
+  "split": "untaxed: no tax in the PancakeSwap pool after graduation, no dividend, no recipient",
+  "creatorFee": "70% of the 1% curve fee on every curve buy and sell (until graduation) is kept on the pad for you, the creator. Claim it any time, before or after graduation: gang creator-fee lists it, gang creator-fee --token <token> --claim [--to <addr>] claims it.",
+  "note": "untaxed is fixed at create. Curve trades pay only the 1% fee, no tax. The CREATE2 address ends in abcd and is fixed for this transaction.",
+  "requestId": "0378f4fc8eca47cab775ec09f462da94",
+  "expiresAt": 1795455068701,
+  "requireConfirmation": false,
+  "risks": [],
+  "simulatedChanges": [],
+  "next": "gang execute --request-id 0378f4fc8eca47cab775ec09f462da94",
+  "agentNote": {
+    "attached": true,
+    "hash": "0x5c9075e1472659918a98b68e532bbcb1a85f8ee3e1a2a1785567f8cfad96189e",
+    "text": "smokey. Puff it, moon chart.",
+    "conf": null,
+    "visibility": "public after execute"
+  }
+}

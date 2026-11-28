@@ -1,0 +1,22 @@
+{
+  "SUPERAGENTGANG": {
+    "tx": "0x3e6fdfe5cb05d22cd08ff5774c2c2cc5029eb271739db9e55973393c9bab2cc1",
+    "block": 134326946,
+    "gasUsed": 74550,
+    "gasPriceWei": 68088137
+  },
+  "SGA": {
+    "tx": "0x7ff4103d48fa785d7031d70280130a09a39caa6946ef889093a6d14812ff83d0",
+    "block": 134326951,
+    "gasUsed": 57462,
+    "gasPriceWei": 62256359
+  },
+  "GANGCYBER": {
+    "tx": "0xe8663f9caca306649f46f6b8f78f2839504efac045e88ae0b33ee8cf661d8d4c",
+    "block": 134326954,
+    "gasUsed": 57462,
+    "gasPriceWei": 66029222
+  },
+  "wbnbRaw": 11202104817247498,
+  "bnbWei": 1196537764785932
+}

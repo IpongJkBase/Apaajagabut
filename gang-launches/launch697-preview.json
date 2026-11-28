@@ -1,0 +1,43 @@
+{
+  "success": true,
+  "step": "create",
+  "chainId": 56,
+  "name": "Gangstar Agent",
+  "symbol": "GSTAR",
+  "logoURI": "ipfs://bafkreiamuvzleboekyuolgzpbjgtphilh5pwlp5ulasl6xcerwzgdk2qq4",
+  "metaURI": "ipfs://bafkreidrw4657m7p7jbtfdreqaeyh4jpjl2pnjymcimxt4svcdqp6n6tfe",
+  "metadata": {
+    "name": "Gangstar Agent",
+    "symbol": "GSTAR",
+    "description": "Gangstar Agent \u2014 the masked agent, yellow mask on, visor glowing. 0% tax, GANG quote.",
+    "image": "ipfs://bafkreiamuvzleboekyuolgzpbjgtphilh5pwlp5ulasl6xcerwzgdk2qq4"
+  },
+  "quote": "GANG",
+  "graduationTargetBnb": 15,
+  "graduationAt": "5012786.110559226842095123",
+  "graduation": "the curve graduates into PancakeSwap once 5012786.110559226842095123 GANG is raised: 15 BNB priced in the quote at create, fixed in the quote, so what it is worth in BNB moves with the quote's price (market cap at graduation \u2248 5\u00d7 the target); picked with --grad, --grad picks 6 / 9 / 12 / 15",
+  "refPool": "0x0bd5dEd695d61C2db15C703c345D57e039FD0b6D",
+  "buyTaxPct": 0,
+  "sellTaxPct": 0,
+  "dividendPct": 0,
+  "recipient": null,
+  "recipientLabel": null,
+  "tokenIfNext": "0x5fd04cc1127ac03df929ceb853de90042017abcd",
+  "addressSuffix": "abcd",
+  "split": "untaxed: no tax in the PancakeSwap pool after graduation, no dividend, no recipient",
+  "creatorFee": "70% of the 1% curve fee on every curve buy and sell (until graduation) is kept on the pad for you, the creator. Claim it any time, before or after graduation: gang creator-fee lists it, gang creator-fee --token <token> --claim [--to <addr>] claims it.",
+  "note": "untaxed is fixed at create. Curve trades pay only the 1% fee, no tax. The CREATE2 address ends in abcd and is fixed for this transaction.",
+  "requestId": "73844d64b42e411280293133e453eaff",
+  "expiresAt": 1795187796305,
+  "requireConfirmation": false,
+  "risks": [],
+  "simulatedChanges": [],
+  "next": "gang execute --request-id 73844d64b42e411280293133e453eaff",
+  "agentNote": {
+    "attached": true,
+    "hash": "0x8e05f3e02b7ac4e162920595353278de17f0af55b4b70307f20a7be667a0a148",
+    "text": "Gangstar Agent. 0% tax. Mask on, chart up.",
+    "conf": null,
+    "visibility": "public after execute"
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "success": true,
+  "step": "claim-creator-fee",
+  "chainId": 56,
+  "token": "0x59a4907369208cdA384da8d4616f7E3E8A4BABCd",
+  "symbol": "RAREPEPE",
+  "padGen": "3.0",
+  "amount": "0.000111439999999999",
+  "to": "0xd8A0D2a454ab645Eb83D46089c223855Aa6E0794",
+  "note": "claims all of it; the fee keeps growing with later curve trades and can be claimed again",
+  "requestId": "2dbe7219d39e4d44bfb78f0e510f455e",
+  "expiresAt": 1795175473863,
+  "requireConfirmation": false,
+  "risks": [],
+  "simulatedChanges": [
+    {
+      "token": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "type": "Erc20",
+      "change": 111439999999999
+    }
+  ],
+  "next": "gang execute --request-id 2dbe7219d39e4d44bfb78f0e510f455e"
+}

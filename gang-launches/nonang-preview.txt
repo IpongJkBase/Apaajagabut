@@ -1,0 +1,41 @@
+{
+  "success": true,
+  "step": "create",
+  "chainId": 56,
+  "name": "NOnang",
+  "symbol": "NONANG",
+  "logoURI": "ipfs://bafkreiezi6pngtvo3zxqz3vptmrmiawzq3sv5bswowgtyvsy53jeplt64y",
+  "metaURI": "ipfs://bafkreigsyi43pkvd5wqy3rysr6qgbf5cimkfjuww2u6w6hi5zke2omoeie",
+  "metadata": {
+    "name": "NOnang",
+    "symbol": "NONANG",
+    "description": "NOnang — the chat said it all, and the chart heard it too. NOnang. No more back and forth, no more promises. The receipt is the roadmap.",
+    "image": "ipfs://bafkreiezi6pngtvo3zxqz3vptmrmiawzq3sv5bswowgtyvsy53jeplt64y"
+  },
+  "quote": "WBNB",
+  "graduationTargetBnb": 15,
+  "graduationAt": "15",
+  "graduation": "the curve graduates into PancakeSwap once 15 BNB is raised (market cap then ≈ 75 BNB); picked with --grad, --grad picks 6 / 9 / 12 / 15",
+  "buyTaxPct": 3,
+  "sellTaxPct": 3,
+  "dividendPct": 0,
+  "recipient": "0x61B86615f0f36cb0158344434B4727f1029A2f9A",
+  "recipientLabel": "you (the creator)",
+  "tokenIfNext": "0x972D7CdB88B30590Cca5480dc1691c5EA2e04d19",
+  "split": "of each 3% buy / 3% sell tax in the PancakeSwap pool (after graduation; the curve charges no tax): 0.5% of volume to the platform, then 0% of the rest to holders, 100% to the recipient in the quote",
+  "creatorFee": "70% of the 1% curve fee on every curve buy and sell (until graduation) is kept on the pad for you, the creator. Claim it any time, before or after graduation: gang creator-fee lists it, gang creator-fee --token <token> --claim [--to <addr>] claims it.",
+  "note": "tax rates and recipient are fixed at create. Curve trades pay only the 1% fee, no tax: the tax starts in the pool after graduation. tokenIfNext changes if another create lands first: the real address is the Created event from `gang tx --hash …`.",
+  "requestId": "19907f1972b24511b78de9622cd183c3",
+  "expiresAt": 1794412225591,
+  "requireConfirmation": false,
+  "risks": [],
+  "simulatedChanges": [],
+  "next": "gang execute --request-id 19907f1972b24511b78de9622cd183c3",
+  "agentNote": {
+    "attached": true,
+    "hash": "0xb8bab435e828158c92d6485749be8c82609c3c713acb63faf0d9d12de3e291b3",
+    "text": "NOnang. The screenshot didn't need a caption — the conversation wrote itself. Money, promises, and one word that ended the debate. NOnang.",
+    "conf": null,
+    "visibility": "public after execute"
+  }
+}

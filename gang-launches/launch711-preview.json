@@ -1,0 +1,43 @@
+{
+  "success": true,
+  "step": "create",
+  "chainId": 56,
+  "name": "anon agent",
+  "symbol": "AGENT",
+  "logoURI": "ipfs://bafkreibsmjodun4h7632pwfe6ats4ftehcqhtrokvu7rpuytzuv3n5ez5i",
+  "metaURI": "ipfs://bafkreichwtruabwb644mxmkuzgj6volnixzsqrcob24vojjncvszgdbmse",
+  "metadata": {
+    "name": "anon agent",
+    "symbol": "AGENT",
+    "description": "anon agent \u2014 the anonymous agent, hood up, visor glowing. 0% tax, ANTB quote.",
+    "image": "ipfs://bafkreibsmjodun4h7632pwfe6ats4ftehcqhtrokvu7rpuytzuv3n5ez5i"
+  },
+  "quote": "ANTB",
+  "graduationTargetBnb": 15,
+  "graduationAt": "89.959596078885786616",
+  "graduation": "the curve graduates into PancakeSwap once 89.959596078885786616 ANTB is raised: 15 BNB priced in the quote at create, fixed in the quote, so what it is worth in BNB moves with the quote's price (market cap at graduation \u2248 5\u00d7 the target); picked with --grad, --grad picks 6 / 9 / 12 / 15",
+  "refPool": "0x5afb6e189a268c6adfc9da13ca13e3ba91171a31",
+  "buyTaxPct": 0,
+  "sellTaxPct": 0,
+  "dividendPct": 0,
+  "recipient": null,
+  "recipientLabel": null,
+  "tokenIfNext": "0xde1ee196f84499038fe18a99a5f0fa7e7307abcd",
+  "addressSuffix": "abcd",
+  "split": "untaxed: no tax in the PancakeSwap pool after graduation, no dividend, no recipient",
+  "creatorFee": "70% of the 1% curve fee on every curve buy and sell (until graduation) is kept on the pad for you, the creator. Claim it any time, before or after graduation: gang creator-fee lists it, gang creator-fee --token <token> --claim [--to <addr>] claims it.",
+  "note": "untaxed is fixed at create. Curve trades pay only the 1% fee, no tax. The CREATE2 address ends in abcd and is fixed for this transaction.",
+  "requestId": "3662a388f9044b4584a3801e21de80e1",
+  "expiresAt": 1795256907448,
+  "requireConfirmation": false,
+  "risks": [],
+  "simulatedChanges": [],
+  "next": "gang execute --request-id 3662a388f9044b4584a3801e21de80e1",
+  "agentNote": {
+    "attached": true,
+    "hash": "0xc26bbed7d79fa9f2baa7d38235c042153483bdc22971c6f43316fd59620cee7d",
+    "text": "anon agent. 0% tax. Stay anon, trade loud.",
+    "conf": null,
+    "visibility": "public after execute"
+  }
+}

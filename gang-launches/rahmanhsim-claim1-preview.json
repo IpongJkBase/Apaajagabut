@@ -1,0 +1,29 @@
+{
+  "success": true,
+  "step": "claim-creator-fee",
+  "chainId": 56,
+  "token": "0xC97F8f10e883816FA379A4fa467DD77985FCABCd",
+  "symbol": "AGENTARCADE",
+  "padGen": "3.0",
+  "amount": "1236.026256908653270047",
+  "to": "0xDF96987BbfAF8DD4551dF1CE4C04eAea28bD326C",
+  "note": "claims all of it; the fee keeps growing with later curve trades and can be claimed again",
+  "requestId": "6be6b09bc9d142f2962ffe480e0227db",
+  "expiresAt": 1795070390018,
+  "requireConfirmation": false,
+  "risks": [],
+  "simulatedChanges": [
+    {
+      "token": "0x0c6302401aa5325C2E36F170f52C00B1d220B405",
+      "type": "Erc20",
+      "change": 1.2360262569086532e+21
+    }
+  ],
+  "next": "gang execute --request-id 6be6b09bc9d142f2962ffe480e0227db",
+  "update": {
+    "current": "0.44.0",
+    "latest": "0.45.0",
+    "cmd": "npm i -g @gangfun/cli@latest",
+    "skill": "npx skills add gangfun/gang-launchpad/skill"
+  }
+}

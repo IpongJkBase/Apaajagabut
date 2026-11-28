@@ -1,0 +1,41 @@
+{
+  "success": true,
+  "step": "create",
+  "chainId": 56,
+  "name": "Tikus",
+  "symbol": "TIKUS",
+  "logoURI": "ipfs://bafkreiem2s5mzsr2mxiv24awar6smkfqyr4udctnmholi7ubg3qo6f4srm",
+  "metaURI": "ipfs://bafkreibvpezsrfsguw4i7c6dbjb7a4catf454uod5q47nsnxwsa3z6tsti",
+  "metadata": {
+    "name": "Tikus",
+    "symbol": "TIKUS",
+    "description": "Tikus — straw hat on, shades up, rod in paw, bucket ready. No rush, no worry, just the beach and the bait. Tikus fishes for the big one, and the big one is the chart.",
+    "image": "ipfs://bafkreiem2s5mzsr2mxiv24awar6smkfqyr4udctnmholi7ubg3qo6f4srm"
+  },
+  "quote": "WBNB",
+  "graduationTargetBnb": 15,
+  "graduationAt": "15",
+  "graduation": "the curve graduates into PancakeSwap once 15 BNB is raised (market cap then ≈ 75 BNB); picked with --grad, --grad picks 6 / 9 / 12 / 15",
+  "buyTaxPct": 3,
+  "sellTaxPct": 3,
+  "dividendPct": 0,
+  "recipient": "0xaAd43D2144912CF2457b23035cb054c864be0223",
+  "recipientLabel": "you (the creator)",
+  "tokenIfNext": "0xB8180EdADa361d4831f17DE08F473768781f128c",
+  "split": "of each 3% buy / 3% sell tax in the PancakeSwap pool (after graduation; the curve charges no tax): 0.5% of volume to the platform, then 0% of the rest to holders, 100% to the recipient in the quote",
+  "creatorFee": "70% of the 1% curve fee on every curve buy and sell (until graduation) is kept on the pad for you, the creator. Claim it any time, before or after graduation: gang creator-fee lists it, gang creator-fee --token <token> --claim [--to <addr>] claims it.",
+  "note": "tax rates and recipient are fixed at create. Curve trades pay only the 1% fee, no tax: the tax starts in the pool after graduation. tokenIfNext changes if another create lands first: the real address is the Created event from `gang tx --hash …`.",
+  "requestId": "80f802393ed0420292dc584289b2b0e4",
+  "expiresAt": 1794413566010,
+  "requireConfirmation": false,
+  "risks": [],
+  "simulatedChanges": [],
+  "next": "gang execute --request-id 80f802393ed0420292dc584289b2b0e4",
+  "agentNote": {
+    "attached": true,
+    "hash": "0xd197f54f4209339fdcc83fdbb0d85c1aa7bbf99f424785245b082b7bf0ba0608",
+    "text": "Hat on, rod in paw, bucket ready. Tikus doesn't chase the fish — the fish come to Tikus. Cast the line, wait for the bite, and let the tide do the work.",
+    "conf": null,
+    "visibility": "public after execute"
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "success": true,
+  "step": "create",
+  "chainId": 56,
+  "name": "Gang Terminal Agent",
+  "symbol": "GTA",
+  "logoURI": "ipfs://bafkreigdtv5xd34lmuxzptalblcsazp7iy7plkc6qroivyl7ukn7bk2yqi",
+  "metaURI": "ipfs://bafkreibegqndnaonf5ioepao642ajjzogqsy6lwwbc2jciiz4tc3au63ku",
+  "metadata": {
+    "name": "Gang Terminal Agent",
+    "symbol": "GTA",
+    "description": "Gang Terminal Agent \u2014 the terminal agent, keys wired, green light on, visor glowing. 1% tax, GANG quote.",
+    "image": "ipfs://bafkreigdtv5xd34lmuxzptalblcsazp7iy7plkc6qroivyl7ukn7bk2yqi"
+  },
+  "quote": "GANG",
+  "graduationTargetBnb": 6,
+  "graduationAt": "2123964.004068862808290293",
+  "graduation": "the curve graduates into PancakeSwap once 2123964.004068862808290293 GANG is raised: 6 BNB priced in the quote at create, fixed in the quote, so what it is worth in BNB moves with the quote's price (market cap at graduation \u2248 5\u00d7 the target); picked with --grad, --grad picks 6 / 9 / 12 / 15",
+  "refPool": "0x0bd5dEd695d61C2db15C703c345D57e039FD0b6D",
+  "buyTaxPct": 1,
+  "sellTaxPct": 1,
+  "dividendPct": 0,
+  "recipient": "0x67230d320F714Ac82c6Ec253d238CfA309fB1b85",
+  "recipientLabel": "you (the creator)",
+  "tokenIfNext": "0x44768270a4849987786a96a6e3b54cb2f8baabcd",
+  "addressSuffix": "abcd",
+  "split": "of each 1% buy / 1% sell tax in the PancakeSwap pool (after graduation; the curve charges no tax): 0.5% of volume to the platform, then 0% of the rest to holders, 100% to the recipient in the quote",
+  "creatorFee": "70% of the 1% curve fee on every curve buy and sell (until graduation) is kept on the pad for you, the creator. Claim it any time, before or after graduation: gang creator-fee lists it, gang creator-fee --token <token> --claim [--to <addr>] claims it.",
+  "note": "tax rates and recipient are fixed at create. Curve trades pay only the 1% fee, no tax: the tax starts in the pool after graduation. The CREATE2 address ends in abcd and is fixed for this transaction.",
+  "requestId": "12df7c51d9214017b3429b2b75933fb4",
+  "expiresAt": 1795286861648,
+  "requireConfirmation": false,
+  "risks": [],
+  "simulatedChanges": [],
+  "next": "gang execute --request-id 12df7c51d9214017b3429b2b75933fb4",
+  "agentNote": {
+    "attached": true,
+    "hash": "0xb3039fc3e385e46cd7acaf98f40a5ecb279fe051151acddf87a71a8180a7c45a",
+    "text": "Gang Terminal Agent. 1% tax. Terminal open, moon chart.",
+    "conf": null,
+    "visibility": "public after execute"
+  }
+}

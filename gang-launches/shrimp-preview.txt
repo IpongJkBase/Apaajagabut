@@ -1,0 +1,42 @@
+{
+  "success": true,
+  "step": "create",
+  "chainId": 56,
+  "name": "That is shrimposible",
+  "symbol": "SHRIMPOSIBLE",
+  "logoURI": "ipfs://bafkreiaffdok5a732xp4xi5j5stg44upreiu2xcizpgnzaks34m22ljlg4",
+  "metaURI": "ipfs://bafkreih3tvlka2lb734elgz2eqwuz2w3lh3y2lvsy7z6w2bacg4fr56ghm",
+  "metadata": {
+    "name": "That is shrimposible",
+    "symbol": "SHRIMPOSIBLE",
+    "description": "That is shrimposible — the shrimp said it best. SHRIMPOSIBLE. One tiny shrimp, one impossible mission, one BNB chain. Seasoned with 1%.",
+    "image": "ipfs://bafkreiaffdok5a732xp4xi5j5stg44upreiu2xcizpgnzaks34m22ljlg4"
+  },
+  "quote": "WBNB",
+  "graduationTargetBnb": 15,
+  "graduationAt": "15",
+  "graduation": "the curve graduates into PancakeSwap once 15 BNB is raised (market cap then ≈ 75 BNB); picked with --grad, --grad picks 6 / 9 / 12 / 15",
+  "buyTaxPct": 1,
+  "sellTaxPct": 1,
+  "dividendPct": 0,
+  "recipient": "0x3E7b725D662ed1e574f9238a570928BEE80C3De5",
+  "recipientLabel": "you (the creator)",
+  "tokenIfNext": "0x0ccb3dc61280ad4ea74d4e4743bc5d6aebebabcd",
+  "addressSuffix": "abcd",
+  "split": "of each 1% buy / 1% sell tax in the PancakeSwap pool (after graduation; the curve charges no tax): 0.5% of volume to the platform, then 0% of the rest to holders, 100% to the recipient in the quote",
+  "creatorFee": "70% of the 1% curve fee on every curve buy and sell (until graduation) is kept on the pad for you, the creator. Claim it any time, before or after graduation: gang creator-fee lists it, gang creator-fee --token <token> --claim [--to <addr>] claims it.",
+  "note": "tax rates and recipient are fixed at create. Curve trades pay only the 1% fee, no tax: the tax starts in the pool after graduation. The CREATE2 address ends in abcd and is fixed for this transaction.",
+  "requestId": "0887c8b1b68a4869ab3987626c4ce30e",
+  "expiresAt": 1794470947523,
+  "requireConfirmation": false,
+  "risks": [],
+  "simulatedChanges": [],
+  "next": "gang execute --request-id 0887c8b1b68a4869ab3987626c4ce30e",
+  "agentNote": {
+    "attached": true,
+    "hash": "0xcc422ce2ceb2ae81f5240318bac5e118c570d9d5db9ab3b57dfc63f79bcffbc7",
+    "text": "That is shrimposible. They said a shrimp could never make it on-chain. They were wrong — this one brought the whole ocean. SHRIMPOSIBLE: one shrimp, one chain, endless servings. Come hungry, leave rekt — or rich.",
+    "conf": null,
+    "visibility": "public after execute"
+  }
+}

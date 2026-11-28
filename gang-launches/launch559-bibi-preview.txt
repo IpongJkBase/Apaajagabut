@@ -1,0 +1,50 @@
+{
+  "success": true,
+  "step": "create",
+  "chainId": 56,
+  "name": "bibi.agent",
+  "symbol": "bibi",
+  "logoURI": "ipfs://bafkreihlylnx4vqnone5k6o2ghiywyl3umymbwoh3v2kr6cb2ica2wczii",
+  "metaURI": "ipfs://bafkreiae4esgjxercvj2tbshbae5rfra42zygzqdnxzbld3l7ssrtxbdhm",
+  "metadata": {
+    "name": "bibi.agent",
+    "symbol": "bibi",
+    "description": "bibi.agent — a smiling yellow diamond with a sparkle, trading the gang way. 1% tax, 100% gang.",
+    "image": "ipfs://bafkreihlylnx4vqnone5k6o2ghiywyl3umymbwoh3v2kr6cb2ica2wczii"
+  },
+  "quote": "WBNB",
+  "graduationTargetBnb": 15,
+  "graduationAt": "15",
+  "graduation": "the curve graduates into PancakeSwap once 15 BNB is raised (market cap then ≈ 75 BNB); picked with --grad, --grad picks 6 / 9 / 12 / 15",
+  "buyTaxPct": 1,
+  "sellTaxPct": 1,
+  "dividendPct": 0,
+  "recipient": "0x61B86615f0f36cb0158344434B4727f1029A2f9A",
+  "recipientLabel": "you (the creator)",
+  "tokenIfNext": "0x411184a31da5d734a5123cd7607c5ea9be4fabcd",
+  "addressSuffix": "abcd",
+  "split": "of each 1% buy / 1% sell tax in the PancakeSwap pool (after graduation; the curve charges no tax): 0.5% of volume to the platform, then 0% of the rest to holders, 100% to the recipient in the quote",
+  "creatorFee": "70% of the 1% curve fee on every curve buy and sell (until graduation) is kept on the pad for you, the creator. Claim it any time, before or after graduation: gang creator-fee lists it, gang creator-fee --token <token> --claim [--to <addr>] claims it.",
+  "note": "tax rates and recipient are fixed at create. Curve trades pay only the 1% fee, no tax: the tax starts in the pool after graduation. The CREATE2 address ends in abcd and is fixed for this transaction.",
+  "requestId": "b932800194414fb597a898f180d2ab1a",
+  "expiresAt": 1794705021186,
+  "requireConfirmation": false,
+  "risks": [],
+  "simulatedChanges": [],
+  "next": "gang execute --request-id b932800194414fb597a898f180d2ab1a",
+  "agentNote": {
+    "attached": true,
+    "hash": "0x0d49881a351b7125b18526bcac0362d4ff683ba951a300e4e142336e53c06d4a",
+    "text": "bibi.agent. Small diamond, big sparkle. Trade it like you mean it.",
+    "conf": null,
+    "visibility": "public after execute"
+  },
+  "update": {
+    "current": "0.38.0",
+    "latest": "0.39.0",
+    "cmd": "npm i -g @gangfun/cli@latest",
+    "skill": "npx skills add gangfun/gang-launchpad/skill"
+  }
+}
+
+---STDERR---

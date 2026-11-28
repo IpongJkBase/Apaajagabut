@@ -1,0 +1,53 @@
+{
+  "success": true,
+  "step": "create",
+  "chainId": 56,
+  "name": "Super Gang Agent",
+  "symbol": "SGA",
+  "logoURI": "ipfs://bafkreidsxlxbelrswb3jspga5va2j53dufsita3jdfjz4cpr5pcn5dgrey",
+  "metaURI": "ipfs://bafkreifkikudb6ypcuufe2c4uymras7xngdymeelco4n574ty22wnxn6fm",
+  "metadata": {
+    "name": "Super Gang Agent",
+    "symbol": "SGA",
+    "description": "Super Gang Agent - the super gang's own agent, one word shorter. 2% tax, BNB quote, the clock is ticking.",
+    "image": "ipfs://bafkreidsxlxbelrswb3jspga5va2j53dufsita3jdfjz4cpr5pcn5dgrey"
+  },
+  "quote": "WBNB",
+  "graduationTargetBnb": 15,
+  "graduationAt": "15",
+  "graduation": "the curve graduates into PancakeSwap once 15 BNB is raised (market cap then ≈ 75 BNB); picked with --grad, --grad picks 6 / 9 / 12 / 15",
+  "buyTaxPct": 2,
+  "sellTaxPct": 2,
+  "dividendPct": 0,
+  "recipient": "0x40AD99737b65AC545313B174971e890ECeD6073B",
+  "recipientLabel": "countdown-v1",
+  "tokenIfNext": "0xc6313dc3f0f439f50bff9876155b1128ce02abcd",
+  "addressSuffix": "abcd",
+  "countdownToken": "0xc6313dc3f0f439f50bff9876155b1128ce02abcd",
+  "metadataFixed": "the metadata is the one fixed when the countdown reward module was cloned (its URL is part of the token's address); --logo / --description / --website / --twitter given now are not read again",
+  "split": "of each 2% buy / 2% sell tax in the PancakeSwap pool (after graduation; the curve charges no tax): 0.5% of volume to the platform, then 0% of the rest to holders, 100% to the recipient in the quote",
+  "creatorFee": "70% of the 1% curve fee on every curve buy and sell (until graduation) is kept on the pad for you, the creator. Claim it any time, before or after graduation: gang creator-fee lists it, gang creator-fee --token <token> --claim [--to <addr>] claims it. This creator fee is yours, the creating wallet's: it does not go through the countdown reward module, which gets only the recipient's part of the pool tax after graduation. To put it into the countdown reward module anyway, claim it there: gang creator-fee --token <token> --claim --to 0x40AD99737b65AC545313B174971e890ECeD6073B",
+  "note": "tax rates and recipient are fixed at create. Curve trades pay only the 1% fee, no tax: the tax starts in the pool after graduation. The CREATE2 address ends in abcd and is fixed for this transaction.",
+  "requestId": "0a33f08b442d45d4910e8decef8696da",
+  "expiresAt": 1795010641789,
+  "requireConfirmation": false,
+  "risks": [],
+  "simulatedChanges": [],
+  "next": "gang execute --request-id 0a33f08b442d45d4910e8decef8696da",
+  "agentNote": {
+    "attached": true,
+    "hash": "0x35b8b5a0118b3ed9c0c322898ebc79589ff33e3fae9f703ed757ec20ccb8aa54",
+    "text": "Super Gang Agent. 2% tax. The super gang's agent.",
+    "conf": null,
+    "visibility": "public after execute"
+  },
+  "launch": {
+    "stage": "create",
+    "steps": [
+      "countdown-module",
+      "create",
+      "bind"
+    ],
+    "next": "re-run this same command after executing it: it finds the new token and continues with bind"
+  }
+}

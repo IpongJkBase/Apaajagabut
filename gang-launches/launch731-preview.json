@@ -1,0 +1,42 @@
+{
+  "success": true,
+  "step": "create",
+  "chainId": 56,
+  "name": "GTA6 Intel",
+  "symbol": "GTA6INTEL",
+  "logoURI": "ipfs://bafkreih3dlv3ujatrd4b2mo2wot2yq776aklp6cgveuy76eux6s4qsd4wu",
+  "metaURI": "ipfs://bafkreifrg2oc5cixh7ln5lvxzt6464aagvbpixrukly5ne4oq5ld5xdasa",
+  "metadata": {
+    "name": "GTA6 Intel",
+    "symbol": "GTA6INTEL",
+    "description": "GTA6 Intel \u2014 the Vice City intel agent, neon nights, visor glowing. 0% tax, BNB quote.",
+    "image": "ipfs://bafkreih3dlv3ujatrd4b2mo2wot2yq776aklp6cgveuy76eux6s4qsd4wu"
+  },
+  "quote": "WBNB",
+  "graduationTargetBnb": 9,
+  "graduationAt": "9",
+  "graduation": "the curve graduates into PancakeSwap once 9 BNB is raised (market cap then \u2248 45 BNB); picked with --grad, --grad picks 6 / 9 / 12 / 15",
+  "buyTaxPct": 0,
+  "sellTaxPct": 0,
+  "dividendPct": 0,
+  "recipient": null,
+  "recipientLabel": null,
+  "tokenIfNext": "0x4951a6a3574ac632f8de4ab8a13f38d02ee7abcd",
+  "addressSuffix": "abcd",
+  "split": "untaxed: no tax in the PancakeSwap pool after graduation, no dividend, no recipient",
+  "creatorFee": "70% of the 1% curve fee on every curve buy and sell (until graduation) is kept on the pad for you, the creator. Claim it any time, before or after graduation: gang creator-fee lists it, gang creator-fee --token <token> --claim [--to <addr>] claims it.",
+  "note": "untaxed is fixed at create. Curve trades pay only the 1% fee, no tax. The CREATE2 address ends in abcd and is fixed for this transaction.",
+  "requestId": "cd0fa9cbdbf0447a8c73879c049e24a5",
+  "expiresAt": 1795298308799,
+  "requireConfirmation": false,
+  "risks": [],
+  "simulatedChanges": [],
+  "next": "gang execute --request-id cd0fa9cbdbf0447a8c73879c049e24a5",
+  "agentNote": {
+    "attached": true,
+    "hash": "0xffcf2e29ba4c52fa010d7060100f4ad73b2b1f1be6fa71476abb5c83766699e8",
+    "text": "GTA6 Intel. 0% tax. Vice City nights, moon chart.",
+    "conf": null,
+    "visibility": "public after execute"
+  }
+}

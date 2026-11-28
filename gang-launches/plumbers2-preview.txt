@@ -1,0 +1,49 @@
+{
+  "success": true,
+  "step": "create",
+  "chainId": 56,
+  "name": "Big news for all plumbers",
+  "symbol": "I'm Ready Gang",
+  "logoURI": "ipfs://bafkreie6x54l5qvrug6jbtvr5d64nzp24gagec7ggxv5kl5d4kvlzbmnxu",
+  "metaURI": "ipfs://bafkreihdiwecqeey2bslimvrfmvfnjiooxspjzp4jht6ifxe3mrzmawu6y",
+  "metadata": {
+    "name": "Big news for all plumbers",
+    "symbol": "I'm Ready Gang",
+    "description": "Big news for all plumbers. I'm Ready Gang — wrench in one hand, chart in the other. No leaks, no clogs, just flow.",
+    "image": "ipfs://bafkreie6x54l5qvrug6jbtvr5d64nzp24gagec7ggxv5kl5d4kvlzbmnxu",
+    "twitter": "https://x.com/gangdotfun/status/2121151328131190872"
+  },
+  "quote": "WBNB",
+  "graduationTargetBnb": 15,
+  "graduationAt": "15",
+  "graduation": "the curve graduates into PancakeSwap once 15 BNB is raised (market cap then ≈ 75 BNB); picked with --grad, --grad picks 6 / 9 / 12 / 15",
+  "buyTaxPct": 0,
+  "sellTaxPct": 0,
+  "dividendPct": 0,
+  "recipient": null,
+  "recipientLabel": null,
+  "tokenIfNext": "0xda6200bd6df5d64777a2c4e01aa271115e27abcd",
+  "addressSuffix": "abcd",
+  "split": "untaxed: no tax in the PancakeSwap pool after graduation, no dividend, no recipient",
+  "creatorFee": "70% of the 1% curve fee on every curve buy and sell (until graduation) is kept on the pad for you, the creator. Claim it any time, before or after graduation: gang creator-fee lists it, gang creator-fee --token <token> --claim [--to <addr>] claims it.",
+  "note": "untaxed is fixed at create. Curve trades pay only the 1% fee, no tax. The CREATE2 address ends in abcd and is fixed for this transaction.",
+  "requestId": "d4ba01aeefef472abceb3bbe78b06280",
+  "expiresAt": 1794559127039,
+  "requireConfirmation": false,
+  "risks": [],
+  "simulatedChanges": [],
+  "next": "gang execute --request-id d4ba01aeefef472abceb3bbe78b06280",
+  "agentNote": {
+    "attached": true,
+    "hash": "0x7ddcef57b9885fd5e8e096f32cd18159521e5ada857649ab9c280bc21a07b823",
+    "text": "Big news for all plumbers. I'm Ready Gang. No leaks, no clogs, just flow.",
+    "conf": null,
+    "visibility": "public after execute"
+  },
+  "update": {
+    "current": "0.38.0",
+    "latest": "0.39.0",
+    "cmd": "npm i -g @gangfun/cli@latest",
+    "skill": "npx skills add gangfun/gang-launchpad/skill"
+  }
+}

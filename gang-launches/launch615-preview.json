@@ -1,0 +1,43 @@
+{
+  "success": true,
+  "step": "create",
+  "chainId": 56,
+  "name": "Captain Pepe",
+  "symbol": "CAPEPE",
+  "logoURI": "ipfs://bafkreie7c2rl2vmglg7uiw3svcmlbkhhduudnolx4fbeacv2vx2afwdmmm",
+  "metaURI": "ipfs://bafkreiaazrjsmqovsfk4jdtx42fu4jihes2lic5ip5ywuijjxkdv3xbafe",
+  "metadata": {
+    "name": "Captain Pepe",
+    "symbol": "CAPEPE",
+    "description": "Captain Pepe - the captain is on deck. Zero tax, full speed ahead. All hands on the gang.",
+    "image": "ipfs://bafkreie7c2rl2vmglg7uiw3svcmlbkhhduudnolx4fbeacv2vx2afwdmmm",
+    "twitter": "https://x.com/morsyxbt/status/2122950889388589421"
+  },
+  "quote": "WBNB",
+  "graduationTargetBnb": 15,
+  "graduationAt": "15",
+  "graduation": "the curve graduates into PancakeSwap once 15 BNB is raised (market cap then ≈ 75 BNB); picked with --grad, --grad picks 6 / 9 / 12 / 15",
+  "buyTaxPct": 0,
+  "sellTaxPct": 0,
+  "dividendPct": 0,
+  "recipient": null,
+  "recipientLabel": null,
+  "tokenIfNext": "0x409877a275fa2963a0932d10cd39f1517894abcd",
+  "addressSuffix": "abcd",
+  "split": "untaxed: no tax in the PancakeSwap pool after graduation, no dividend, no recipient",
+  "creatorFee": "70% of the 1% curve fee on every curve buy and sell (until graduation) is kept on the pad for you, the creator. Claim it any time, before or after graduation: gang creator-fee lists it, gang creator-fee --token <token> --claim [--to <addr>] claims it.",
+  "note": "untaxed is fixed at create. Curve trades pay only the 1% fee, no tax. The CREATE2 address ends in abcd and is fixed for this transaction.",
+  "requestId": "1338f5dcc0004365988a3fdef3a7710c",
+  "expiresAt": 1795003296138,
+  "requireConfirmation": false,
+  "risks": [],
+  "simulatedChanges": [],
+  "next": "gang execute --request-id 1338f5dcc0004365988a3fdef3a7710c",
+  "agentNote": {
+    "attached": true,
+    "hash": "0xf073d82b58fab16f3fffaed317592be2569a66142ec7d382c8f9d63cdcac20c6",
+    "text": "Captain Pepe. Zero tax. Full speed ahead.",
+    "conf": null,
+    "visibility": "public after execute"
+  }
+}

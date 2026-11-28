@@ -1,0 +1,43 @@
+{
+  "success": true,
+  "step": "create",
+  "chainId": 56,
+  "name": "Respect",
+  "symbol": "RESPERCT",
+  "logoURI": "ipfs://bafkreiepv27trs4nxlxaboxoh5xmz44ta7e6mwwpn6yffslyvsuhmzzque",
+  "metaURI": "ipfs://bafkreievyyo5nj7xvw7x76em3hpojgldztiso6slgp7ftla4435i4oaiz4",
+  "metadata": {
+    "name": "Respect",
+    "symbol": "RESPERCT",
+    "description": "Respect — the cat salutes, and the chart stands at attention. Earned, never given. One paw up, zero doubt. Respect the cat, respect the curve.",
+    "image": "ipfs://bafkreiepv27trs4nxlxaboxoh5xmz44ta7e6mwwpn6yffslyvsuhmzzque",
+    "twitter": "https://x.com/wikifork"
+  },
+  "quote": "GANG",
+  "graduationTargetBnb": 9,
+  "graduationAt": "1379513.89578216958626645",
+  "graduation": "the curve graduates into PancakeSwap once 1379513.89578216958626645 GANG is raised: 9 BNB priced in the quote at create, fixed in the quote, so what it is worth in BNB moves with the quote's price (market cap at graduation ≈ 5× the target); picked with --grad, --grad picks 6 / 9 / 12 / 15",
+  "refPool": "0x0bd5dEd695d61C2db15C703c345D57e039FD0b6D",
+  "buyTaxPct": 2,
+  "sellTaxPct": 2,
+  "dividendPct": 0,
+  "recipient": "0x61B86615f0f36cb0158344434B4727f1029A2f9A",
+  "recipientLabel": "you (the creator)",
+  "tokenIfNext": "0xEf4818F0a6E8aF368BB2837C03328759ab92D6C3",
+  "split": "of each 2% buy / 2% sell tax in the PancakeSwap pool (after graduation; the curve charges no tax): 0.5% of volume to the platform, then 0% of the rest to holders, 100% to the recipient in the quote",
+  "creatorFee": "70% of the 1% curve fee on every curve buy and sell (until graduation) is kept on the pad for you, the creator. Claim it any time, before or after graduation: gang creator-fee lists it, gang creator-fee --token <token> --claim [--to <addr>] claims it.",
+  "note": "tax rates and recipient are fixed at create. Curve trades pay only the 1% fee, no tax: the tax starts in the pool after graduation. tokenIfNext changes if another create lands first: the real address is the Created event from `gang tx --hash …`.",
+  "requestId": "71c86f6a1a8a434fb5cc58dafe5b883a",
+  "expiresAt": 1794408193752,
+  "requireConfirmation": false,
+  "risks": [],
+  "simulatedChanges": [],
+  "next": "gang execute --request-id 71c86f6a1a8a434fb5cc58dafe5b883a",
+  "agentNote": {
+    "attached": true,
+    "hash": "0xe0d5349e7b41a8d6f3861967403e30f8284d318b237ec224e6caecf5d90c5b75",
+    "text": "The cat raised its paw, and the whole timeline stood up straight. Respect isn't asked for — it's saluted. Respect the meme, respect the grind, respect the cat.",
+    "conf": null,
+    "visibility": "public after execute"
+  }
+}

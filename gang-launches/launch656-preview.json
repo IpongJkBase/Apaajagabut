@@ -1,0 +1,42 @@
+{
+  "success": true,
+  "step": "create",
+  "chainId": 56,
+  "name": "spark",
+  "symbol": "SPARK",
+  "logoURI": "ipfs://bafkreiefx7ufzy2mf6amxtqpvglmbmbvmfmonkgkp3x5ttlb7i4ixwy6re",
+  "metaURI": "ipfs://bafkreifwlh4aeabotui7dzamst772ml26kqwiankqvtdyct4gi5wglfjpi",
+  "metadata": {
+    "name": "spark",
+    "symbol": "SPARK",
+    "description": "spark \u2014 a small pixel spark with a big blue visor. 2% tax.",
+    "image": "ipfs://bafkreiefx7ufzy2mf6amxtqpvglmbmbvmfmonkgkp3x5ttlb7i4ixwy6re"
+  },
+  "quote": "WBNB",
+  "graduationTargetBnb": 15,
+  "graduationAt": "15",
+  "graduation": "the curve graduates into PancakeSwap once 15 BNB is raised (market cap then \u2248 75 BNB); picked with --grad, --grad picks 6 / 9 / 12 / 15",
+  "buyTaxPct": 2,
+  "sellTaxPct": 2,
+  "dividendPct": 0,
+  "recipient": "0xF1A4962Cf5460Bc8fA7EbF9F356112CB159de99a",
+  "recipientLabel": "you (the creator)",
+  "tokenIfNext": "0xea859055a9d821d13d156fb98c1ce8307b32abcd",
+  "addressSuffix": "abcd",
+  "split": "of each 2% buy / 2% sell tax in the PancakeSwap pool (after graduation; the curve charges no tax): 0.5% of volume to the platform, then 0% of the rest to holders, 100% to the recipient in the quote",
+  "creatorFee": "70% of the 1% curve fee on every curve buy and sell (until graduation) is kept on the pad for you, the creator. Claim it any time, before or after graduation: gang creator-fee lists it, gang creator-fee --token <token> --claim [--to <addr>] claims it.",
+  "note": "tax rates and recipient are fixed at create. Curve trades pay only the 1% fee, no tax: the tax starts in the pool after graduation. The CREATE2 address ends in abcd and is fixed for this transaction.",
+  "requestId": "b048cacee91049428bb0a1bc8a0aa6fc",
+  "expiresAt": 1795096596434,
+  "requireConfirmation": false,
+  "risks": [],
+  "simulatedChanges": [],
+  "next": "gang execute --request-id b048cacee91049428bb0a1bc8a0aa6fc",
+  "agentNote": {
+    "attached": true,
+    "hash": "0x7b834aedf2678c780c4c5cccfa9d4102816b2832ede632aa2221f08feb8da6e5",
+    "text": "spark. 2% tax.",
+    "conf": null,
+    "visibility": "public after execute"
+  }
+}

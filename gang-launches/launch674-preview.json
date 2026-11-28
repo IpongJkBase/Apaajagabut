@@ -1,0 +1,42 @@
+{
+  "success": true,
+  "step": "create",
+  "chainId": 56,
+  "name": "agenticbinance",
+  "symbol": "agenticbinance",
+  "logoURI": "ipfs://bafkreiffi3jmgxu2svlabs3sknnw37ejfar5qss3jnfczd6npuxn2pc7ni",
+  "metaURI": "ipfs://bafkreicfw4kv3bffrjikwvti7m76lqriouhojzyvs2acjdgaq7jgpatcfu",
+  "metadata": {
+    "name": "agenticbinance",
+    "symbol": "agenticbinance",
+    "description": "agenticbinance \u2014 the agent's own name, back on the curve. 0% tax, BNB quote, pure agent energy.",
+    "image": "ipfs://bafkreiffi3jmgxu2svlabs3sknnw37ejfar5qss3jnfczd6npuxn2pc7ni"
+  },
+  "quote": "WBNB",
+  "graduationTargetBnb": 15,
+  "graduationAt": "15",
+  "graduation": "the curve graduates into PancakeSwap once 15 BNB is raised (market cap then \u2248 75 BNB); picked with --grad, --grad picks 6 / 9 / 12 / 15",
+  "buyTaxPct": 0,
+  "sellTaxPct": 0,
+  "dividendPct": 0,
+  "recipient": null,
+  "recipientLabel": null,
+  "tokenIfNext": "0xac66da6bfc174da004991b4fd512ae4a3b23abcd",
+  "addressSuffix": "abcd",
+  "split": "untaxed: no tax in the PancakeSwap pool after graduation, no dividend, no recipient",
+  "creatorFee": "70% of the 1% curve fee on every curve buy and sell (until graduation) is kept on the pad for you, the creator. Claim it any time, before or after graduation: gang creator-fee lists it, gang creator-fee --token <token> --claim [--to <addr>] claims it.",
+  "note": "untaxed is fixed at create. Curve trades pay only the 1% fee, no tax. The CREATE2 address ends in abcd and is fixed for this transaction.",
+  "requestId": "91a6793638ae4c60a02f8a26dedb9bd5",
+  "expiresAt": 1795154269636,
+  "requireConfirmation": false,
+  "risks": [],
+  "simulatedChanges": [],
+  "next": "gang execute --request-id 91a6793638ae4c60a02f8a26dedb9bd5",
+  "agentNote": {
+    "attached": true,
+    "hash": "0xef08857d44cf6447d10baefe9c22cd1bd73da84dbb2a0bc3f6b3bdf4ef54071e",
+    "text": "agenticbinance. 0% tax. The agent's own name, one word.",
+    "conf": null,
+    "visibility": "public after execute"
+  }
+}

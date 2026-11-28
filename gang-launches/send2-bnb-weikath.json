@@ -1,0 +1,8 @@
+{
+  "success": false,
+  "error": {
+    "code": 351723,
+    "name": "SERVICE_ERROR",
+    "message": "Not enough native token for gas. Please add more, or send a smaller amount to keep some for fees."
+  }
+}

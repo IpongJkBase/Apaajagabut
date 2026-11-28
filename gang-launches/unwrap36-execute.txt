@@ -1,0 +1,9 @@
+{
+  "success": true,
+  "data": {
+    "orderId": "26111300002038373325",
+    "status": "BROADCASTED",
+    "txHash": "0x94eaaf227a5ef8eb33f1c731b9d9c116c4da4b97bad9abdbbb6d2fc7196eb01c",
+    "message": null
+  }
+}

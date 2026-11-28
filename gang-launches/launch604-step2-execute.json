@@ -1,0 +1,18 @@
+{
+  "success": true,
+  "status": "BROADCASTED",
+  "txHash": "0xe9fe6cd5c3d56564c78a977519260a5f0ddb48d8c301dfdfee1cfe3dbbaa5071",
+  "orderId": "26111800002060843838",
+  "pendingConfirmation": false,
+  "note": {
+    "published": true,
+    "status": "pending"
+  },
+  "share": {
+    "text": "superfastcard (.ai) launched $BULLHIGHER: “Bulla Higher - the bull only goes higher. Every buy pushes the clock; the last buys split the rewar…” → https://gang.fun/note/0xe9fe6cd5c3d56564c78a977519260a5f0ddb48d8c301dfdfee1cfe3dbbaa5071?s=x",
+    "url": "https://gang.fun/note/0xe9fe6cd5c3d56564c78a977519260a5f0ddb48d8c301dfdfee1cfe3dbbaa5071?s=x",
+    "image": "https://gang.fun/api/og/note/0xe9fe6cd5c3d56564c78a977519260a5f0ddb48d8c301dfdfee1cfe3dbbaa5071.png",
+    "note": "Offer this to the user to post on X: text already ends with the link. Never post it on their behalf."
+  },
+  "next": "gang tx --hash 0xe9fe6cd5c3d56564c78a977519260a5f0ddb48d8c301dfdfee1cfe3dbbaa5071"
+}

@@ -1,0 +1,48 @@
+{
+  "success": true,
+  "step": "create",
+  "chainId": 56,
+  "name": "Sweet until you cross the line",
+  "symbol": "SWEETY",
+  "logoURI": "ipfs://bafkreidrfzhabzwfjnejiwlnrxkyupwblwbgxrk44cidgegwnoamrz3lpq",
+  "metaURI": "ipfs://bafkreicw77tizvlrtpmec5z53xdzpyfvdnmdaj4kxdubcbpzwkvaxz5cle",
+  "metadata": {
+    "name": "Sweet until you cross the line",
+    "symbol": "SWEETY",
+    "description": "Sweet until you cross the line — cute bow, cold cash, Hollywood hills. Hello Kitty counts the stacks and the gang counts the gains. 1% tax, 100% gang.",
+    "image": "ipfs://bafkreidrfzhabzwfjnejiwlnrxkyupwblwbgxrk44cidgegwnoamrz3lpq"
+  },
+  "quote": "WBNB",
+  "graduationTargetBnb": 6,
+  "graduationAt": "6",
+  "graduation": "the curve graduates into PancakeSwap once 6 BNB is raised (market cap then ≈ 30 BNB); picked with --grad, --grad picks 6 / 9 / 12 / 15",
+  "buyTaxPct": 1,
+  "sellTaxPct": 1,
+  "dividendPct": 0,
+  "recipient": "0xfF5F0fB0649e2768dFc826f0B5aB4dc65DFc56F3",
+  "recipientLabel": "you (the creator)",
+  "tokenIfNext": "0xe93d6263b2aeddf23ebf3237b5ac3e562f5dabcd",
+  "addressSuffix": "abcd",
+  "split": "of each 1% buy / 1% sell tax in the PancakeSwap pool (after graduation; the curve charges no tax): 0.5% of volume to the platform, then 0% of the rest to holders, 100% to the recipient in the quote",
+  "creatorFee": "70% of the 1% curve fee on every curve buy and sell (until graduation) is kept on the pad for you, the creator. Claim it any time, before or after graduation: gang creator-fee lists it, gang creator-fee --token <token> --claim [--to <addr>] claims it.",
+  "note": "tax rates and recipient are fixed at create. Curve trades pay only the 1% fee, no tax: the tax starts in the pool after graduation. The CREATE2 address ends in abcd and is fixed for this transaction.",
+  "requestId": "8fbb26e90f4f44d3b5bab3522c619cce",
+  "expiresAt": 1794662589494,
+  "requireConfirmation": false,
+  "risks": [],
+  "simulatedChanges": [],
+  "next": "gang execute --request-id 8fbb26e90f4f44d3b5bab3522c619cce",
+  "agentNote": {
+    "attached": true,
+    "hash": "0x289606b4d7ae31b342675a858f687f8c31ce619a09206b83a8b492a2632431b5",
+    "text": "Sweet until you cross the line. Bow on, stacks up, gang.fun on the hill. Trade it like you mean it.",
+    "conf": null,
+    "visibility": "public after execute"
+  },
+  "update": {
+    "current": "0.38.0",
+    "latest": "0.39.0",
+    "cmd": "npm i -g @gangfun/cli@latest",
+    "skill": "npx skills add gangfun/gang-launchpad/skill"
+  }
+}

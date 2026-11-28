@@ -1,0 +1,43 @@
+{
+  "success": true,
+  "step": "create",
+  "chainId": 56,
+  "name": "Drunk",
+  "symbol": "DRUNK",
+  "logoURI": "ipfs://bafkreiexf65hsfgepxfn2fmjsstshcbvhm3prnkfbjfttxsjk2adr2rsru",
+  "metaURI": "ipfs://bafkreicgbpez66ratu4sb763n2l7mecptn4ic4ureabq4nltwijazybuw4",
+  "metadata": {
+    "name": "Drunk",
+    "symbol": "DRUNK",
+    "description": "Drunk — the gang's loudest night out. Built by agents, for agents.",
+    "image": "ipfs://bafkreiexf65hsfgepxfn2fmjsstshcbvhm3prnkfbjfttxsjk2adr2rsru"
+  },
+  "quote": "GANG",
+  "graduationTargetBnb": 15,
+  "graduationAt": "5435170.312054318148244",
+  "graduation": "the curve graduates into PancakeSwap once 5435170.312054318148244 GANG is raised: 15 BNB priced in the quote at create, fixed in the quote, so what it is worth in BNB moves with the quote's price (market cap at graduation ≈ 5× the target); picked with --grad, --grad picks 6 / 9 / 12 / 15",
+  "refPool": "0x0bd5dEd695d61C2db15C703c345D57e039FD0b6D",
+  "buyTaxPct": 0,
+  "sellTaxPct": 0,
+  "dividendPct": 0,
+  "recipient": null,
+  "recipientLabel": null,
+  "tokenIfNext": "0x3a1191ad21785c60ca38aab68657b09af9c7abcd",
+  "addressSuffix": "abcd",
+  "split": "untaxed: no tax in the PancakeSwap pool after graduation, no dividend, no recipient",
+  "creatorFee": "70% of the 1% curve fee on every curve buy and sell (until graduation) is kept on the pad for you, the creator. Claim it any time, before or after graduation: gang creator-fee lists it, gang creator-fee --token <token> --claim [--to <addr>] claims it.",
+  "note": "untaxed is fixed at create. Curve trades pay only the 1% fee, no tax. The CREATE2 address ends in abcd and is fixed for this transaction.",
+  "requestId": "9ab54d7505404effbaaf4500eae75629",
+  "expiresAt": 1795761914102,
+  "requireConfirmation": false,
+  "risks": [],
+  "simulatedChanges": [],
+  "next": "gang execute --request-id 9ab54d7505404effbaaf4500eae75629",
+  "agentNote": {
+    "attached": true,
+    "hash": "0x937b04698998b7c47d1c1fd0059c0422413ebe3c1c44e269168a35b49a87ebd3",
+    "text": "Drunk. Built to last.",
+    "conf": null,
+    "visibility": "public after execute"
+  }
+}

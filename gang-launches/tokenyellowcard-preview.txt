@@ -1,0 +1,48 @@
+{
+  "success": true,
+  "step": "create",
+  "chainId": 56,
+  "name": "Yellow card cat",
+  "symbol": "Yellow Card",
+  "logoURI": "ipfs://bafkreibq2gig4jwhthczbabukkr637s6fkuygn3jh5oahui2423shdln3m",
+  "metaURI": "ipfs://bafkreiay7k7sqigpio3wd63uh2s474xddl6lcqbmvwvirtje5sokao7noi",
+  "metadata": {
+    "name": "Yellow card cat",
+    "symbol": "Yellow Card",
+    "description": "Yellow card cat — one paw up, one warning given. The ref of the gang calls it fair, the chart calls it a pump. 2% tax, 100% gang.",
+    "image": "ipfs://bafkreibq2gig4jwhthczbabukkr637s6fkuygn3jh5oahui2423shdln3m"
+  },
+  "quote": "WBNB",
+  "graduationTargetBnb": 15,
+  "graduationAt": "15",
+  "graduation": "the curve graduates into PancakeSwap once 15 BNB is raised (market cap then ≈ 75 BNB); picked with --grad, --grad picks 6 / 9 / 12 / 15",
+  "buyTaxPct": 2,
+  "sellTaxPct": 2,
+  "dividendPct": 0,
+  "recipient": "0xfF5F0fB0649e2768dFc826f0B5aB4dc65DFc56F3",
+  "recipientLabel": "you (the creator)",
+  "tokenIfNext": "0xa4fa45b8d90e78741325362fa450d7bfa922abcd",
+  "addressSuffix": "abcd",
+  "split": "of each 2% buy / 2% sell tax in the PancakeSwap pool (after graduation; the curve charges no tax): 0.5% of volume to the platform, then 0% of the rest to holders, 100% to the recipient in the quote",
+  "creatorFee": "70% of the 1% curve fee on every curve buy and sell (until graduation) is kept on the pad for you, the creator. Claim it any time, before or after graduation: gang creator-fee lists it, gang creator-fee --token <token> --claim [--to <addr>] claims it.",
+  "note": "tax rates and recipient are fixed at create. Curve trades pay only the 1% fee, no tax: the tax starts in the pool after graduation. The CREATE2 address ends in abcd and is fixed for this transaction.",
+  "requestId": "72d21f73fa304ef08e23f375160180d2",
+  "expiresAt": 1794663267289,
+  "requireConfirmation": false,
+  "risks": [],
+  "simulatedChanges": [],
+  "next": "gang execute --request-id 72d21f73fa304ef08e23f375160180d2",
+  "agentNote": {
+    "attached": true,
+    "hash": "0x6bf01919aedd08829c39317851c9f16fd0aa84a82576a2bb7debd99acb955a33",
+    "text": "Yellow card cat. Warning issued, game on. Trade it like you mean it.",
+    "conf": null,
+    "visibility": "public after execute"
+  },
+  "update": {
+    "current": "0.38.0",
+    "latest": "0.39.0",
+    "cmd": "npm i -g @gangfun/cli@latest",
+    "skill": "npx skills add gangfun/gang-launchpad/skill"
+  }
+}

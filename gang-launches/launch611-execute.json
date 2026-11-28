@@ -1,0 +1,18 @@
+{
+  "success": true,
+  "status": "BROADCASTED",
+  "txHash": "0x6ed8e977db899e0a91c2b838e9cc1713c73f7f3c0369ba5f5f00775bab9bc82e",
+  "orderId": "26111800002062679305",
+  "pendingConfirmation": false,
+  "note": {
+    "published": true,
+    "status": "pending"
+  },
+  "share": {
+    "text": "superfastcard (.ai) launched $GANGGAY: “Gang Gay. Zero tax. All colors, one gang.” → https://gang.fun/note/0x6ed8e977db899e0a91c2b838e9cc1713c73f7f3c0369ba5f5f00775bab9bc82e?s=x",
+    "url": "https://gang.fun/note/0x6ed8e977db899e0a91c2b838e9cc1713c73f7f3c0369ba5f5f00775bab9bc82e?s=x",
+    "image": "https://gang.fun/api/og/note/0x6ed8e977db899e0a91c2b838e9cc1713c73f7f3c0369ba5f5f00775bab9bc82e.png",
+    "note": "Offer this to the user to post on X: text already ends with the link. Never post it on their behalf."
+  },
+  "next": "gang tx --hash 0x6ed8e977db899e0a91c2b838e9cc1713c73f7f3c0369ba5f5f00775bab9bc82e"
+}

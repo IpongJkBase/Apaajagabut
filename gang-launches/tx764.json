@@ -1,0 +1,50 @@
+{
+  "success": true,
+  "hash": "0xdc728b334368017cd371f4481f1e1252630c87fbed6be30ce9307fee5fd47c66",
+  "status": "success",
+  "block": 135423386,
+  "events": [
+    {
+      "event": "Created",
+      "contract": "0x2bebed4be8c8f46c17776c71d7a6a45dbc5cab29",
+      "units": "raw",
+      "token": "0x563db5575939c7bDfED42c5a49920D5325c9ABCD",
+      "creator": "0x3840dc935f4bb7e27e210c112c43E9c210e4809e",
+      "quote": "0x0c6302401aa5325C2E36F170f52C00B1d220B405",
+      "name": "Agent Era",
+      "symbol": "GANGENT",
+      "logoURI": "ipfs://bafkreiefu3lkkfuhv5x5q7aco4mw37ied2zvebh57wrlsvrq7fvy5jewyu",
+      "refPair": "0x0bd5dEd695d61C2db15C703c345D57e039FD0b6D",
+      "gradAmt": "2685459474292337140695856"
+    },
+    {
+      "event": "TaxConfigured",
+      "contract": "0x2bebed4be8c8f46c17776c71d7a6a45dbc5cab29",
+      "units": "raw",
+      "token": "0x563db5575939c7bDfED42c5a49920D5325c9ABCD",
+      "recipient": "0x0000000000000000000000000000000000000000",
+      "buyTaxBps": 0,
+      "sellTaxBps": 0,
+      "dividendBps": 0
+    },
+    {
+      "event": "GradTargetSet",
+      "contract": "0x2bebed4be8c8f46c17776c71d7a6a45dbc5cab29",
+      "units": "raw",
+      "token": "0x563db5575939c7bDfED42c5a49920D5325c9ABCD",
+      "gradBnb": "9000000000000000000"
+    },
+    {
+      "event": "TokenVersionSet",
+      "contract": "0x2bebed4be8c8f46c17776c71d7a6a45dbc5cab29",
+      "units": "raw",
+      "token": "0x563db5575939c7bDfED42c5a49920D5325c9ABCD",
+      "version": 1
+    }
+  ],
+  "note": {
+    "published": true,
+    "status": "pending",
+    "already": true
+  }
+}

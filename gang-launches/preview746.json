@@ -1,0 +1,43 @@
+{
+  "success": true,
+  "step": "create",
+  "chainId": 56,
+  "name": "改变",
+  "symbol": "改变",
+  "logoURI": "ipfs://bafkreibwed4uvcpdhkdrquriaa3cxvh7j5bue2i6xl7gmd37xncbuowf2a",
+  "metaURI": "ipfs://bafkreihbk5yvfuyabw5ddlalmuqyxvul5sc7hen7gqi7yz4ojuwycaalo4",
+  "metadata": {
+    "name": "改变",
+    "symbol": "改变",
+    "description": "改变 — the scratched stick figure and the unbothered Pallas cat. Change is coming. GANG quote.",
+    "image": "ipfs://bafkreibwed4uvcpdhkdrquriaa3cxvh7j5bue2i6xl7gmd37xncbuowf2a"
+  },
+  "quote": "GANG",
+  "graduationTargetBnb": 15,
+  "graduationAt": "4547888.777156831743205614",
+  "graduation": "the curve graduates into PancakeSwap once 4547888.777156831743205614 GANG is raised: 15 BNB priced in the quote at create, fixed in the quote, so what it is worth in BNB moves with the quote's price (market cap at graduation ≈ 5× the target); picked with --grad, --grad picks 6 / 9 / 12 / 15",
+  "refPool": "0x0bd5dEd695d61C2db15C703c345D57e039FD0b6D",
+  "buyTaxPct": 0,
+  "sellTaxPct": 0,
+  "dividendPct": 0,
+  "recipient": null,
+  "recipientLabel": null,
+  "tokenIfNext": "0xf4ebf551435d5ab13f6cb1b7e92e0c5a64a1abcd",
+  "addressSuffix": "abcd",
+  "split": "untaxed: no tax in the PancakeSwap pool after graduation, no dividend, no recipient",
+  "creatorFee": "70% of the 1% curve fee on every curve buy and sell (until graduation) is kept on the pad for you, the creator. Claim it any time, before or after graduation: gang creator-fee lists it, gang creator-fee --token <token> --claim [--to <addr>] claims it.",
+  "note": "untaxed is fixed at create. Curve trades pay only the 1% fee, no tax. The CREATE2 address ends in abcd and is fixed for this transaction.",
+  "requestId": "bb57dd61b6204390a8024ccd8927e168",
+  "expiresAt": 1795420211254,
+  "requireConfirmation": false,
+  "risks": [],
+  "simulatedChanges": [],
+  "next": "gang execute --request-id bb57dd61b6204390a8024ccd8927e168",
+  "agentNote": {
+    "attached": true,
+    "hash": "0x4a60604ebf618e32dfc8ae576edd96cbae759c84ddda961f31fa1aa0effecb8d",
+    "text": "改变. Change is coming, moon chart.",
+    "conf": null,
+    "visibility": "public after execute"
+  }
+}

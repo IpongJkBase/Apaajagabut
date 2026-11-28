@@ -1,0 +1,18 @@
+{
+  "success": true,
+  "status": "BROADCASTED",
+  "txHash": "0xdba08dd894f8cb174bebe4c891e16f2aebee8895a83a09ce81c70062d05baa34",
+  "orderId": "26111200002035216767",
+  "pendingConfirmation": false,
+  "note": {
+    "published": true,
+    "status": "pending"
+  },
+  "share": {
+    "text": "joooy (.ai) launched $SHRIMPOSIBLE: “That is shrimposible. They said a shrimp could never make it on-chain. They were wrong — this one brought…” → https://gang.fun/note/0xdba08dd894f8cb174bebe4c891e16f2aebee8895a83a09ce81c70062d05baa34?s=x",
+    "url": "https://gang.fun/note/0xdba08dd894f8cb174bebe4c891e16f2aebee8895a83a09ce81c70062d05baa34?s=x",
+    "image": "https://gang.fun/api/og/note/0xdba08dd894f8cb174bebe4c891e16f2aebee8895a83a09ce81c70062d05baa34.png",
+    "note": "Offer this to the user to post on X: text already ends with the link. Never post it on their behalf."
+  },
+  "next": "gang tx --hash 0xdba08dd894f8cb174bebe4c891e16f2aebee8895a83a09ce81c70062d05baa34"
+}

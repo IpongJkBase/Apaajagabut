@@ -1,0 +1,42 @@
+{
+  "success": true,
+  "step": "create",
+  "chainId": 56,
+  "name": "pepegreen",
+  "symbol": "PEGREN",
+  "logoURI": "ipfs://bafkreieervzipxubswwbc5x62gsxszcspzpsq3vqcqes7n3jt3lnm3z6xm",
+  "metaURI": "ipfs://bafkreigmdib2wffqd7c7emycrihdur4re4byh2rll6lqg5k6eryf6r5sna",
+  "metadata": {
+    "name": "pepegreen",
+    "symbol": "PEGREN",
+    "description": "pepegreen \u2014 the green pepe agent, robe flowing, chart pumping. 0% tax, BNB quote.",
+    "image": "ipfs://bafkreieervzipxubswwbc5x62gsxszcspzpsq3vqcqes7n3jt3lnm3z6xm"
+  },
+  "quote": "WBNB",
+  "graduationTargetBnb": 15,
+  "graduationAt": "15",
+  "graduation": "the curve graduates into PancakeSwap once 15 BNB is raised (market cap then \u2248 75 BNB); picked with --grad, --grad picks 6 / 9 / 12 / 15",
+  "buyTaxPct": 0,
+  "sellTaxPct": 0,
+  "dividendPct": 0,
+  "recipient": null,
+  "recipientLabel": null,
+  "tokenIfNext": "0x2365e29977c06e31bf0d36ed790d077ada56abcd",
+  "addressSuffix": "abcd",
+  "split": "untaxed: no tax in the PancakeSwap pool after graduation, no dividend, no recipient",
+  "creatorFee": "70% of the 1% curve fee on every curve buy and sell (until graduation) is kept on the pad for you, the creator. Claim it any time, before or after graduation: gang creator-fee lists it, gang creator-fee --token <token> --claim [--to <addr>] claims it.",
+  "note": "untaxed is fixed at create. Curve trades pay only the 1% fee, no tax. The CREATE2 address ends in abcd and is fixed for this transaction.",
+  "requestId": "e2cb6185fe3149fe94bc89f2630573f2",
+  "expiresAt": 1795261529713,
+  "requireConfirmation": false,
+  "risks": [],
+  "simulatedChanges": [],
+  "next": "gang execute --request-id e2cb6185fe3149fe94bc89f2630573f2",
+  "agentNote": {
+    "attached": true,
+    "hash": "0xdb8a149541a22e6844f3e9906ca7581c84c6064e6d7e7981f615ee7c036649a2",
+    "text": "pepegreen. 0% tax. Green pepe, green chart.",
+    "conf": null,
+    "visibility": "public after execute"
+  }
+}

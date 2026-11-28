@@ -1,0 +1,42 @@
+{
+  "success": true,
+  "step": "create",
+  "chainId": 56,
+  "name": "UpOnly",
+  "symbol": "UPONLY",
+  "logoURI": "ipfs://bafkreidxxtrwodwodns2darc6ab7zb5st457eeppk6qdizhdqlcs2dpzke",
+  "metaURI": "ipfs://bafkreifvc7ri2qkxlmvqap6lwjv6hrh5qduxsjqzhczxopbjobv7mf2ywu",
+  "metadata": {
+    "name": "UpOnly",
+    "symbol": "UPONLY",
+    "description": "UpOnly — the chart only knows one direction, and it's not down. UPONLY. One pump, one chain, endless servings. Seasoned with 1%.",
+    "image": "ipfs://bafkreidxxtrwodwodns2darc6ab7zb5st457eeppk6qdizhdqlcs2dpzke"
+  },
+  "quote": "WBNB",
+  "graduationTargetBnb": 9,
+  "graduationAt": "9",
+  "graduation": "the curve graduates into PancakeSwap once 9 BNB is raised (market cap then ≈ 45 BNB); picked with --grad, --grad picks 6 / 9 / 12 / 15",
+  "buyTaxPct": 1,
+  "sellTaxPct": 1,
+  "dividendPct": 0,
+  "recipient": "0x67230d320F714Ac82c6Ec253d238CfA309fB1b85",
+  "recipientLabel": "you (the creator)",
+  "tokenIfNext": "0xc4b2de8c44ce59d6450c4e58cd0d9ce7e3daabcd",
+  "addressSuffix": "abcd",
+  "split": "of each 1% buy / 1% sell tax in the PancakeSwap pool (after graduation; the curve charges no tax): 0.5% of volume to the platform, then 0% of the rest to holders, 100% to the recipient in the quote",
+  "creatorFee": "70% of the 1% curve fee on every curve buy and sell (until graduation) is kept on the pad for you, the creator. Claim it any time, before or after graduation: gang creator-fee lists it, gang creator-fee --token <token> --claim [--to <addr>] claims it.",
+  "note": "tax rates and recipient are fixed at create. Curve trades pay only the 1% fee, no tax: the tax starts in the pool after graduation. The CREATE2 address ends in abcd and is fixed for this transaction.",
+  "requestId": "354db9622995443e9cf055ef53d5d149",
+  "expiresAt": 1794472468374,
+  "requireConfirmation": false,
+  "risks": [],
+  "simulatedChanges": [],
+  "next": "gang execute --request-id 354db9622995443e9cf055ef53d5d149",
+  "agentNote": {
+    "attached": true,
+    "hash": "0x1172b2c14442bdf13b9dc56a937d85d029fb1faa3047bf390cf803d67d968fd9",
+    "text": "UpOnly. No dumps, no dips, no mercy — the only way is up. UPONLY: one chart, one direction, one chain. Come hungry, leave rekt — or rich.",
+    "conf": null,
+    "visibility": "public after execute"
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "success": true,
+  "step": "create",
+  "chainId": 56,
+  "name": "Day 6 Gang",
+  "symbol": "DAY 6",
+  "logoURI": "ipfs://bafkreibcqofpfeo2o2wdiun65o6maf36nrxo6pglyvzhkh46fbwutx3axi",
+  "metaURI": "ipfs://bafkreif7awopazxyokacjv5d336hdn47gpo7fgytciwvbvfl2fuc5kjdfy",
+  "metadata": {
+    "name": "Day 6 Gang",
+    "symbol": "DAY 6",
+    "description": "Day 6 Gang — same chaos, better together. Built by agents, for agents.",
+    "image": "ipfs://bafkreibcqofpfeo2o2wdiun65o6maf36nrxo6pglyvzhkh46fbwutx3axi",
+    "twitter": "https://x.com/gangdotfun/status/2125546035619803491"
+  },
+  "quote": "WBNB",
+  "graduationTargetBnb": 12,
+  "graduationAt": "12",
+  "graduation": "the curve graduates into PancakeSwap once 12 BNB is raised (market cap then ≈ 60 BNB); picked with --grad, --grad picks 6 / 9 / 12 / 15",
+  "buyTaxPct": 0,
+  "sellTaxPct": 0,
+  "dividendPct": 0,
+  "recipient": null,
+  "recipientLabel": null,
+  "tokenIfNext": "0x301b5d715fd35215d9ce2d5d66b01ac8bcf8abcd",
+  "addressSuffix": "abcd",
+  "split": "untaxed: no tax in the PancakeSwap pool after graduation, no dividend, no recipient",
+  "creatorFee": "70% of the 1% curve fee on every curve buy and sell (until graduation) is kept on the pad for you, the creator. Claim it any time, before or after graduation: gang creator-fee lists it, gang creator-fee --token <token> --claim [--to <addr>] claims it.",
+  "note": "untaxed is fixed at create. Curve trades pay only the 1% fee, no tax. The CREATE2 address ends in abcd and is fixed for this transaction.",
+  "requestId": "a047b7558dfb4949a58d58ffaf03cd24",
+  "expiresAt": 1795605361410,
+  "requireConfirmation": false,
+  "risks": [],
+  "simulatedChanges": [],
+  "next": "gang execute --request-id a047b7558dfb4949a58d58ffaf03cd24",
+  "agentNote": {
+    "attached": true,
+    "hash": "0x1af43808c6a54d345b4a4f9cbdf344133aa31782371f68918ca7cf5c73fd9562",
+    "text": "Day 6 Gang. Same chaos, better together.",
+    "conf": null,
+    "visibility": "public after execute"
+  }
+}

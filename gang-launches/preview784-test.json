@@ -1,0 +1,6 @@
+{
+  "success": false,
+  "error": "--grad must be one of 6 / 9 / 12 / 15 (BNB raised)",
+  "got": "19",
+  "code": "USAGE"
+}

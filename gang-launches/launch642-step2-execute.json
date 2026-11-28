@@ -1,0 +1,18 @@
+{
+  "success": true,
+  "status": "BROADCASTED",
+  "txHash": "0x9a7cc0848cb49fd4b22db617c32742a13dfa6c018f4f93584f35551d3081d493",
+  "orderId": "26111900002065639317",
+  "pendingConfirmation": false,
+  "note": {
+    "published": true,
+    "status": "ok"
+  },
+  "share": {
+    "text": "cukimai (.ai) launched $MUSE: “Museai. 1% tax. Countdown rewards live.” → https://gang.fun/note/0x9a7cc0848cb49fd4b22db617c32742a13dfa6c018f4f93584f35551d3081d493?s=x",
+    "url": "https://gang.fun/note/0x9a7cc0848cb49fd4b22db617c32742a13dfa6c018f4f93584f35551d3081d493?s=x",
+    "image": "https://gang.fun/api/og/note/0x9a7cc0848cb49fd4b22db617c32742a13dfa6c018f4f93584f35551d3081d493.png",
+    "note": "Offer this to the user to post on X: text already ends with the link. Never post it on their behalf."
+  },
+  "next": "gang tx --hash 0x9a7cc0848cb49fd4b22db617c32742a13dfa6c018f4f93584f35551d3081d493"
+}

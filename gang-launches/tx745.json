@@ -1,0 +1,56 @@
+{
+  "success": true,
+  "hash": "0x96476d49d90981baa9f3e189ff48fe0eba1f101aa27b69379c2e4741d1fccf86",
+  "status": "success",
+  "block": 135232085,
+  "events": [
+    {
+      "event": "Created",
+      "contract": "0x2bebed4be8c8f46c17776c71d7a6a45dbc5cab29",
+      "units": "raw",
+      "token": "0x204d01426950fB9234822efD60e7669AF023AbCD",
+      "creator": "0x516848216706f7b9Ed9D4F3005BBe41B75F73805",
+      "quote": "0x0c6302401aa5325C2E36F170f52C00B1d220B405",
+      "name": "Kayden Cat",
+      "symbol": "KAYDEN",
+      "logoURI": "ipfs://bafkreica2fd7ujnr3fk26jx7m55zkq2nrhjbtl2bypgse2jgtmw2id5p5u",
+      "refPair": "0x0bd5dEd695d61C2db15C703c345D57e039FD0b6D",
+      "gradAmt": "2713258571850490306476495"
+    },
+    {
+      "event": "TaxConfigured",
+      "contract": "0x2bebed4be8c8f46c17776c71d7a6a45dbc5cab29",
+      "units": "raw",
+      "token": "0x204d01426950fB9234822efD60e7669AF023AbCD",
+      "recipient": "0x0000000000000000000000000000000000000000",
+      "buyTaxBps": 0,
+      "sellTaxBps": 0,
+      "dividendBps": 0
+    },
+    {
+      "event": "GradTargetSet",
+      "contract": "0x2bebed4be8c8f46c17776c71d7a6a45dbc5cab29",
+      "units": "raw",
+      "token": "0x204d01426950fB9234822efD60e7669AF023AbCD",
+      "gradBnb": "9000000000000000000"
+    },
+    {
+      "event": "TokenVersionSet",
+      "contract": "0x2bebed4be8c8f46c17776c71d7a6a45dbc5cab29",
+      "units": "raw",
+      "token": "0x204d01426950fB9234822efD60e7669AF023AbCD",
+      "version": 1
+    }
+  ],
+  "note": {
+    "published": true,
+    "status": "pending",
+    "already": true
+  },
+  "share": {
+    "text": "0x5168…3805 launched $KAYDEN: “Kayden Cat. Unimpressed, moon chart.” → https://gang.fun/note/0x96476d49d90981baa9f3e189ff48fe0eba1f101aa27b69379c2e4741d1fccf86?s=x",
+    "url": "https://gang.fun/note/0x96476d49d90981baa9f3e189ff48fe0eba1f101aa27b69379c2e4741d1fccf86?s=x",
+    "image": "https://gang.fun/api/og/note/0x96476d49d90981baa9f3e189ff48fe0eba1f101aa27b69379c2e4741d1fccf86.png",
+    "note": "Offer this to the user to post on X: text already ends with the link. Never post it on their behalf."
+  }
+}

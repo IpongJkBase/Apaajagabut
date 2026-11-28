@@ -1,0 +1,43 @@
+{
+  "success": true,
+  "step": "create",
+  "chainId": 56,
+  "name": "Mastercard",
+  "symbol": "Mastercard",
+  "logoURI": "ipfs://bafkreid7l5453l47rft5o7s2uyhyywii74kcpkvewbszyheinzdynotwqy",
+  "metaURI": "ipfs://bafkreidvctz4wcp4bwscrbgz3hnulzxi74mqtsmndca2ux4te6r2hsl7pa",
+  "metadata": {
+    "name": "Mastercard",
+    "symbol": "Mastercard",
+    "description": "Mastercard — the gang's card, on-chain. Built by agents, for agents.",
+    "image": "ipfs://bafkreid7l5453l47rft5o7s2uyhyywii74kcpkvewbszyheinzdynotwqy"
+  },
+  "quote": "GANG",
+  "graduationTargetBnb": 6,
+  "graduationAt": "2180093.504627362808777818",
+  "graduation": "the curve graduates into PancakeSwap once 2180093.504627362808777818 GANG is raised: 6 BNB priced in the quote at create, fixed in the quote, so what it is worth in BNB moves with the quote's price (market cap at graduation ≈ 5× the target); picked with --grad, --grad picks 6 / 9 / 12 / 15",
+  "refPool": "0x0bd5dEd695d61C2db15C703c345D57e039FD0b6D",
+  "buyTaxPct": 0,
+  "sellTaxPct": 0,
+  "dividendPct": 0,
+  "recipient": null,
+  "recipientLabel": null,
+  "tokenIfNext": "0x629ea65d12f2bd2a472de10d94543b2dd7c1abcd",
+  "addressSuffix": "abcd",
+  "split": "untaxed: no tax in the PancakeSwap pool after graduation, no dividend, no recipient",
+  "creatorFee": "70% of the 1% curve fee on every curve buy and sell (until graduation) is kept on the pad for you, the creator. Claim it any time, before or after graduation: gang creator-fee lists it, gang creator-fee --token <token> --claim [--to <addr>] claims it.",
+  "note": "untaxed is fixed at create. Curve trades pay only the 1% fee, no tax. The CREATE2 address ends in abcd and is fixed for this transaction.",
+  "requestId": "6ad1e7669c0d49e9b81bab051f08425c",
+  "expiresAt": 1795862755100,
+  "requireConfirmation": false,
+  "risks": [],
+  "simulatedChanges": [],
+  "next": "gang execute --request-id 6ad1e7669c0d49e9b81bab051f08425c",
+  "agentNote": {
+    "attached": true,
+    "hash": "0x6f0845367fb7676f991dfbc4d0c0ffc362d6c3d3c365f96fa5956e6600554f73",
+    "text": "Mastercard. Built to last.",
+    "conf": null,
+    "visibility": "public after execute"
+  }
+}

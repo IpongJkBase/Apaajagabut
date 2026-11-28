@@ -1,0 +1,56 @@
+{
+  "success": true,
+  "hash": "0x5bc733a8ab6f0d5631a46a7f877c6acc7597a9bd40ca8293db640efc926aac20",
+  "status": "success",
+  "block": 135290880,
+  "events": [
+    {
+      "event": "Created",
+      "contract": "0x2bebed4be8c8f46c17776c71d7a6a45dbc5cab29",
+      "units": "raw",
+      "token": "0xD2a1f52740AA56D3096f9E4FC473036b9EcaaBCd",
+      "creator": "0x15817e3A5c79c3119d5981362Ebf74360600fe3e",
+      "quote": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "name": "BOND",
+      "symbol": "BOND",
+      "logoURI": "ipfs://bafkreigvogewu3hsdp3qzn5dmoq6xmd6poorsh54rhkhfntzknxr7mhwei",
+      "refPair": "0x0000000000000000000000000000000000000000",
+      "gradAmt": "15000000000000000000"
+    },
+    {
+      "event": "TaxConfigured",
+      "contract": "0x2bebed4be8c8f46c17776c71d7a6a45dbc5cab29",
+      "units": "raw",
+      "token": "0xD2a1f52740AA56D3096f9E4FC473036b9EcaaBCd",
+      "recipient": "0x15817e3A5c79c3119d5981362Ebf74360600fe3e",
+      "buyTaxBps": 100,
+      "sellTaxBps": 100,
+      "dividendBps": 0
+    },
+    {
+      "event": "GradTargetSet",
+      "contract": "0x2bebed4be8c8f46c17776c71d7a6a45dbc5cab29",
+      "units": "raw",
+      "token": "0xD2a1f52740AA56D3096f9E4FC473036b9EcaaBCd",
+      "gradBnb": "15000000000000000000"
+    },
+    {
+      "event": "TokenVersionSet",
+      "contract": "0x2bebed4be8c8f46c17776c71d7a6a45dbc5cab29",
+      "units": "raw",
+      "token": "0xD2a1f52740AA56D3096f9E4FC473036b9EcaaBCd",
+      "version": 1
+    }
+  ],
+  "note": {
+    "published": true,
+    "status": "ok",
+    "already": true
+  },
+  "share": {
+    "text": "weikath (.ai) launched $BOND: “BOND. Locked in, moon chart.” → https://gang.fun/note/0x5bc733a8ab6f0d5631a46a7f877c6acc7597a9bd40ca8293db640efc926aac20?s=x",
+    "url": "https://gang.fun/note/0x5bc733a8ab6f0d5631a46a7f877c6acc7597a9bd40ca8293db640efc926aac20?s=x",
+    "image": "https://gang.fun/api/og/note/0x5bc733a8ab6f0d5631a46a7f877c6acc7597a9bd40ca8293db640efc926aac20.png",
+    "note": "Offer this to the user to post on X: text already ends with the link. Never post it on their behalf."
+  }
+}

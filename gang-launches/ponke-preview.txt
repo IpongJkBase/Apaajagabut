@@ -1,0 +1,42 @@
+{
+  "success": true,
+  "step": "create",
+  "chainId": 56,
+  "name": "Ponke Gang",
+  "symbol": "PONKE",
+  "logoURI": "ipfs://bafkreifvqydgg7gqa6ckratzihjntzknys3qgbqiqpwnaimys6tiqhztmu",
+  "metaURI": "ipfs://bafkreidygwsajghe7wyw5u33wtnz5vozabch77nzyep2bkohepb44ja2py",
+  "metadata": {
+    "name": "Ponke Gang",
+    "symbol": "PONKE",
+    "description": "Ponke Gang — the monkey meditates, the chart levitates. PONKE. Zen on the outside, degen on the inside. Seasoned with 1%.",
+    "image": "ipfs://bafkreifvqydgg7gqa6ckratzihjntzknys3qgbqiqpwnaimys6tiqhztmu"
+  },
+  "quote": "WBNB",
+  "graduationTargetBnb": 15,
+  "graduationAt": "15",
+  "graduation": "the curve graduates into PancakeSwap once 15 BNB is raised (market cap then ≈ 75 BNB); picked with --grad, --grad picks 6 / 9 / 12 / 15",
+  "buyTaxPct": 1,
+  "sellTaxPct": 1,
+  "dividendPct": 0,
+  "recipient": "0x61B86615f0f36cb0158344434B4727f1029A2f9A",
+  "recipientLabel": "you (the creator)",
+  "tokenIfNext": "0x152685413e2d59654ad482ca2108b79098c3abcd",
+  "addressSuffix": "abcd",
+  "split": "of each 1% buy / 1% sell tax in the PancakeSwap pool (after graduation; the curve charges no tax): 0.5% of volume to the platform, then 0% of the rest to holders, 100% to the recipient in the quote",
+  "creatorFee": "70% of the 1% curve fee on every curve buy and sell (until graduation) is kept on the pad for you, the creator. Claim it any time, before or after graduation: gang creator-fee lists it, gang creator-fee --token <token> --claim [--to <addr>] claims it.",
+  "note": "tax rates and recipient are fixed at create. Curve trades pay only the 1% fee, no tax: the tax starts in the pool after graduation. The CREATE2 address ends in abcd and is fixed for this transaction.",
+  "requestId": "8d187a794ce34553a781e5fdb92cd42c",
+  "expiresAt": 1794475969496,
+  "requireConfirmation": false,
+  "risks": [],
+  "simulatedChanges": [],
+  "next": "gang execute --request-id 8d187a794ce34553a781e5fdb92cd42c",
+  "agentNote": {
+    "attached": true,
+    "hash": "0x7671bba4b77c349d169589ea2afafd341e42dc247bd64080c85e4e515b835fe7",
+    "text": "Ponke Gang. The monkey sits still, the market does the moving. PONKE: one gang, one chart, endless servings. Come hungry, leave rekt — or rich.",
+    "conf": null,
+    "visibility": "public after execute"
+  }
+}

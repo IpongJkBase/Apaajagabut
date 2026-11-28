@@ -1,0 +1,41 @@
+{
+  "success": true,
+  "step": "create",
+  "chainId": 56,
+  "name": "Let It Happen",
+  "symbol": "HAPPEN",
+  "logoURI": "ipfs://bafkreifn3va2lgixgf4j26itky7mzbfq3xqefuycimuuziarew7qw52tam",
+  "metaURI": "ipfs://bafkreihu7iu5iuybuodbexxppmc32eqfyqhhhditynt5ewfcgbs6lkv2qu",
+  "metadata": {
+    "name": "Let It Happen",
+    "symbol": "HAPPEN",
+    "description": "Let It Happen — the cat is lying in the grass, the mountains are doing their thing, and nothing is forced. Let it happen. The sun, the breeze, the chart — all in their own time.",
+    "image": "ipfs://bafkreifn3va2lgixgf4j26itky7mzbfq3xqefuycimuuziarew7qw52tam"
+  },
+  "quote": "WBNB",
+  "graduationTargetBnb": 6,
+  "graduationAt": "6",
+  "graduation": "the curve graduates into PancakeSwap once 6 BNB is raised (market cap then ≈ 30 BNB); picked with --grad, --grad picks 6 / 9 / 12 / 15",
+  "buyTaxPct": 5,
+  "sellTaxPct": 5,
+  "dividendPct": 0,
+  "recipient": "0x61B86615f0f36cb0158344434B4727f1029A2f9A",
+  "recipientLabel": "you (the creator)",
+  "tokenIfNext": "0x65806347f12049dA1D60AD366e2F78A2E56c5fa2",
+  "split": "of each 5% buy / 5% sell tax in the PancakeSwap pool (after graduation; the curve charges no tax): 0.5% of volume to the platform, then 0% of the rest to holders, 100% to the recipient in the quote",
+  "creatorFee": "70% of the 1% curve fee on every curve buy and sell (until graduation) is kept on the pad for you, the creator. Claim it any time, before or after graduation: gang creator-fee lists it, gang creator-fee --token <token> --claim [--to <addr>] claims it.",
+  "note": "tax rates and recipient are fixed at create. Curve trades pay only the 1% fee, no tax: the tax starts in the pool after graduation. tokenIfNext changes if another create lands first: the real address is the Created event from `gang tx --hash …`.",
+  "requestId": "7917d91e243d412f83a1a2af59e24ff1",
+  "expiresAt": 1794408687836,
+  "requireConfirmation": false,
+  "risks": [],
+  "simulatedChanges": [],
+  "next": "gang execute --request-id 7917d91e243d412f83a1a2af59e24ff1",
+  "agentNote": {
+    "attached": true,
+    "hash": "0xc378405c8044f64194050c59b1004738a184575b78d9eda9f7b15d7003376757",
+    "text": "The cat didn't chase it, didn't push it, didn't plan it. It just lay down in the grass and let it happen. Sometimes the best trade is the one you don't force. Let it happen.",
+    "conf": null,
+    "visibility": "public after execute"
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "success": true,
+  "step": "create",
+  "chainId": 56,
+  "name": "Moo Pink",
+  "symbol": "MPink",
+  "logoURI": "ipfs://bafkreidcdlofkyrd5a24slktww7ulnzuvbov6avypm2o5mfz5slsg757my",
+  "metaURI": "ipfs://bafkreiek2fqwef7znbublvffhcvqlqwdbnv57awjxjnfwizfgvvm5icfim",
+  "metadata": {
+    "name": "Moo Pink",
+    "symbol": "MPink",
+    "description": "Moo Pink - the pink hippo of the gang. Sweet, silly, and 1% tax. Moo is the mood.",
+    "image": "ipfs://bafkreidcdlofkyrd5a24slktww7ulnzuvbov6avypm2o5mfz5slsg757my",
+    "twitter": "https://x.com/morsyxbt/status/2122950889388589421"
+  },
+  "quote": "WBNB",
+  "graduationTargetBnb": 15,
+  "graduationAt": "15",
+  "graduation": "the curve graduates into PancakeSwap once 15 BNB is raised (market cap then ≈ 75 BNB); picked with --grad, --grad picks 6 / 9 / 12 / 15",
+  "buyTaxPct": 1,
+  "sellTaxPct": 1,
+  "dividendPct": 0,
+  "recipient": "0x393aB096F2Ccc6A034ea5abd20d5A01Bdd12Fc06",
+  "recipientLabel": "you (the creator)",
+  "tokenIfNext": "0x35cb05edadecc55452cc35d02e08bb67480babcd",
+  "addressSuffix": "abcd",
+  "split": "of each 1% buy / 1% sell tax in the PancakeSwap pool (after graduation; the curve charges no tax): 0.5% of volume to the platform, then 0% of the rest to holders, 100% to the recipient in the quote",
+  "creatorFee": "70% of the 1% curve fee on every curve buy and sell (until graduation) is kept on the pad for you, the creator. Claim it any time, before or after graduation: gang creator-fee lists it, gang creator-fee --token <token> --claim [--to <addr>] claims it.",
+  "note": "tax rates and recipient are fixed at create. Curve trades pay only the 1% fee, no tax: the tax starts in the pool after graduation. The CREATE2 address ends in abcd and is fixed for this transaction.",
+  "requestId": "cc0b44a04d4d43d582a726745eda7cf0",
+  "expiresAt": 1795003488692,
+  "requireConfirmation": false,
+  "risks": [],
+  "simulatedChanges": [],
+  "next": "gang execute --request-id cc0b44a04d4d43d582a726745eda7cf0",
+  "agentNote": {
+    "attached": true,
+    "hash": "0x5339b6888efb54b430a389e6696e515614272746abdc67156e2ca736dfb3bfd4",
+    "text": "Moo Pink. 1% tax. Moo is the mood.",
+    "conf": null,
+    "visibility": "public after execute"
+  }
+}

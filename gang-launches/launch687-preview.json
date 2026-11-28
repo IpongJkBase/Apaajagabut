@@ -1,0 +1,43 @@
+{
+  "success": true,
+  "step": "create",
+  "chainId": 56,
+  "name": "Ponkeonbnb",
+  "symbol": "PONKE",
+  "logoURI": "ipfs://bafkreiansfkenlonqsy2t2harrogeyyd3sspd3xe6osbkzidprwc7ntm4q",
+  "metaURI": "ipfs://bafkreigs3fscjphuca2gj2rgvnkjjhncp2xn7rsys2bdntwgclzkfug64e",
+  "metadata": {
+    "name": "Ponkeonbnb",
+    "symbol": "PONKE",
+    "description": "Ponkeonbnb \u2014 Pepe and Ponke, side by side, candles green and the chart pointing up. 0% tax, GANG quote.",
+    "image": "ipfs://bafkreiansfkenlonqsy2t2harrogeyyd3sspd3xe6osbkzidprwc7ntm4q"
+  },
+  "quote": "GANG",
+  "graduationTargetBnb": 15,
+  "graduationAt": "5117669.898526990750816608",
+  "graduation": "the curve graduates into PancakeSwap once 5117669.898526990750816608 GANG is raised: 15 BNB priced in the quote at create, fixed in the quote, so what it is worth in BNB moves with the quote's price (market cap at graduation \u2248 5\u00d7 the target); picked with --grad, --grad picks 6 / 9 / 12 / 15",
+  "refPool": "0x0bd5dEd695d61C2db15C703c345D57e039FD0b6D",
+  "buyTaxPct": 0,
+  "sellTaxPct": 0,
+  "dividendPct": 0,
+  "recipient": null,
+  "recipientLabel": null,
+  "tokenIfNext": "0xa08a2069865b9c8af8d1eab39688abb42266abcd",
+  "addressSuffix": "abcd",
+  "split": "untaxed: no tax in the PancakeSwap pool after graduation, no dividend, no recipient",
+  "creatorFee": "70% of the 1% curve fee on every curve buy and sell (until graduation) is kept on the pad for you, the creator. Claim it any time, before or after graduation: gang creator-fee lists it, gang creator-fee --token <token> --claim [--to <addr>] claims it.",
+  "note": "untaxed is fixed at create. Curve trades pay only the 1% fee, no tax. The CREATE2 address ends in abcd and is fixed for this transaction.",
+  "requestId": "58416645f549469e90be5bd2c4044e99",
+  "expiresAt": 1795178111171,
+  "requireConfirmation": false,
+  "risks": [],
+  "simulatedChanges": [],
+  "next": "gang execute --request-id 58416645f549469e90be5bd2c4044e99",
+  "agentNote": {
+    "attached": true,
+    "hash": "0x272e0e4f02349e3c5f20ae14e8666beaffa5e9b2cbac56cdc8193718e0d366a9",
+    "text": "Ponkeonbnb. 0% tax. Pepe meets Ponke on BNB.",
+    "conf": null,
+    "visibility": "public after execute"
+  }
+}

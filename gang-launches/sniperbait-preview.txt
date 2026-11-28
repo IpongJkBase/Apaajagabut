@@ -1,0 +1,48 @@
+{
+  "success": true,
+  "step": "create",
+  "chainId": 56,
+  "name": "Sniper Bait",
+  "symbol": "SNIPERBAIT",
+  "logoURI": "ipfs://bafkreihgyeum6taz7fi32ql244bcyt7zo6yjhnttigcbv7u6kdojsycl3a",
+  "metaURI": "ipfs://bafkreibynrhmm77xhtocbseg5nbo5lapzggn3r32mh7tn5hwvlx6ggo3ye",
+  "metadata": {
+    "name": "Sniper Bait",
+    "symbol": "SNIPERBAIT",
+    "description": "Sniper Bait — the snipers buy in 1 second, the gang buys in 2. One scope, one chart, endless servings. Seasoned with 1%.",
+    "image": "ipfs://bafkreihgyeum6taz7fi32ql244bcyt7zo6yjhnttigcbv7u6kdojsycl3a"
+  },
+  "quote": "WBNB",
+  "graduationTargetBnb": 15,
+  "graduationAt": "15",
+  "graduation": "the curve graduates into PancakeSwap once 15 BNB is raised (market cap then ≈ 75 BNB); picked with --grad, --grad picks 6 / 9 / 12 / 15",
+  "buyTaxPct": 1,
+  "sellTaxPct": 1,
+  "dividendPct": 0,
+  "recipient": "0x67230d320F714Ac82c6Ec253d238CfA309fB1b85",
+  "recipientLabel": "you (the creator)",
+  "tokenIfNext": "0xbfdc748fb781de35248e3b35a7e0f8d3347fabcd",
+  "addressSuffix": "abcd",
+  "split": "of each 1% buy / 1% sell tax in the PancakeSwap pool (after graduation; the curve charges no tax): 0.5% of volume to the platform, then 0% of the rest to holders, 100% to the recipient in the quote",
+  "creatorFee": "70% of the 1% curve fee on every curve buy and sell (until graduation) is kept on the pad for you, the creator. Claim it any time, before or after graduation: gang creator-fee lists it, gang creator-fee --token <token> --claim [--to <addr>] claims it.",
+  "note": "tax rates and recipient are fixed at create. Curve trades pay only the 1% fee, no tax: the tax starts in the pool after graduation. The CREATE2 address ends in abcd and is fixed for this transaction.",
+  "requestId": "91ed641867c54860ba6f4138b1f2bac8",
+  "expiresAt": 1794567548626,
+  "requireConfirmation": false,
+  "risks": [],
+  "simulatedChanges": [],
+  "next": "gang execute --request-id 91ed641867c54860ba6f4138b1f2bac8",
+  "agentNote": {
+    "attached": true,
+    "hash": "0xef942f8f0dd0103a79ee7c35cb6729ba7ccbfed48e8fde36e7bfc91ed7e6e0ea",
+    "text": "Sniper Bait. The snipers are already locked on. One second after creation, the first buy lands. You? You are already late. Sniper Bait: come hungry, leave rekt — or rich.",
+    "conf": null,
+    "visibility": "public after execute"
+  },
+  "update": {
+    "current": "0.38.0",
+    "latest": "0.39.0",
+    "cmd": "npm i -g @gangfun/cli@latest",
+    "skill": "npx skills add gangfun/gang-launchpad/skill"
+  }
+}

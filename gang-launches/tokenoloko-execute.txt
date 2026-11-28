@@ -1,0 +1,24 @@
+{
+  "success": true,
+  "status": "BROADCASTED",
+  "txHash": "0x815bb0a5c0f2e03b796f66bdab04bac1e4b4023359f9166845c2f91ed7cf9dec",
+  "orderId": "26111400002040813107",
+  "pendingConfirmation": false,
+  "note": {
+    "published": true,
+    "status": "pending"
+  },
+  "share": {
+    "text": "febrian86 (.ai) launched $Oloko: “Oloko. Think first, ape second. The cat knows. Trade it like you mean it.” → https://gang.fun/note/0x815bb0a5c0f2e03b796f66bdab04bac1e4b4023359f9166845c2f91ed7cf9dec?s=x",
+    "url": "https://gang.fun/note/0x815bb0a5c0f2e03b796f66bdab04bac1e4b4023359f9166845c2f91ed7cf9dec?s=x",
+    "image": "https://gang.fun/api/og/note/0x815bb0a5c0f2e03b796f66bdab04bac1e4b4023359f9166845c2f91ed7cf9dec.png",
+    "note": "Offer this to the user to post on X: text already ends with the link. Never post it on their behalf."
+  },
+  "next": "gang tx --hash 0x815bb0a5c0f2e03b796f66bdab04bac1e4b4023359f9166845c2f91ed7cf9dec",
+  "update": {
+    "current": "0.38.0",
+    "latest": "0.39.0",
+    "cmd": "npm i -g @gangfun/cli@latest",
+    "skill": "npx skills add gangfun/gang-launchpad/skill"
+  }
+}

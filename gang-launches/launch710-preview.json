@@ -1,0 +1,42 @@
+{
+  "success": true,
+  "step": "create",
+  "chainId": 56,
+  "name": "Ant",
+  "symbol": "\u8682\u8681",
+  "logoURI": "ipfs://bafkreicsswcv6fgzrueftwcr24xje6ybjii774bv6bdso3jnuqismgphim",
+  "metaURI": "ipfs://bafkreibe4az3wzs4msu32767gfv5zeupmilzwptxe3km4nhlwizorqz36a",
+  "metadata": {
+    "name": "Ant",
+    "symbol": "\u8682\u8681",
+    "description": "Ant \u2014 the ant agent, tiny legs, giant colony. 1% tax, BNB quote.",
+    "image": "ipfs://bafkreicsswcv6fgzrueftwcr24xje6ybjii774bv6bdso3jnuqismgphim"
+  },
+  "quote": "WBNB",
+  "graduationTargetBnb": 15,
+  "graduationAt": "15",
+  "graduation": "the curve graduates into PancakeSwap once 15 BNB is raised (market cap then \u2248 75 BNB); picked with --grad, --grad picks 6 / 9 / 12 / 15",
+  "buyTaxPct": 1,
+  "sellTaxPct": 1,
+  "dividendPct": 0,
+  "recipient": "0x0Ab46ee0356ebb529dDF5478662202cCc4d421aD",
+  "recipientLabel": "you (the creator)",
+  "tokenIfNext": "0xf020808f53ccae3c00bc5c1364c0fb49075eabcd",
+  "addressSuffix": "abcd",
+  "split": "of each 1% buy / 1% sell tax in the PancakeSwap pool (after graduation; the curve charges no tax): 0.5% of volume to the platform, then 0% of the rest to holders, 100% to the recipient in the quote",
+  "creatorFee": "70% of the 1% curve fee on every curve buy and sell (until graduation) is kept on the pad for you, the creator. Claim it any time, before or after graduation: gang creator-fee lists it, gang creator-fee --token <token> --claim [--to <addr>] claims it.",
+  "note": "tax rates and recipient are fixed at create. Curve trades pay only the 1% fee, no tax: the tax starts in the pool after graduation. The CREATE2 address ends in abcd and is fixed for this transaction.",
+  "requestId": "c3b4fa5d94ad4b589127bfb6d925452f",
+  "expiresAt": 1795252200783,
+  "requireConfirmation": false,
+  "risks": [],
+  "simulatedChanges": [],
+  "next": "gang execute --request-id c3b4fa5d94ad4b589127bfb6d925452f",
+  "agentNote": {
+    "attached": true,
+    "hash": "0x998e370f55e4db353a24f254956ba8e8b4d8d3f1686fc563c8d127af26fef0cc",
+    "text": "Ant. 1% tax. Small ant, big colony.",
+    "conf": null,
+    "visibility": "public after execute"
+  }
+}

@@ -1,0 +1,240 @@
+# Total Creator Fee gang.fun yang Sudah Diklaim — Semua Binance Agentic Wallet
+**Tanggal hitung: 2026-11-20 WIB**
+
+## TOTAL: 0,311128436075980128 BNB (≈ 0,31113 BNB)
+
+## Subtotal per token + kurs yang dipakai
+| Token | Total diklaim | Kurs ke BNB | Subtotal BNB |
+|---|---|---|---|
+| WBNB | 0,276350790478616030 | 1:1 | 0,276350790478616030 |
+| GANG | 11.483,171516778629983715 | 1 GANG = 0,0000029704174549061215 BNB (live pool 2026-11-20) | 0,034109813111120046 |
+| ANTB | 0,004210001174078371 | 1 ANTB ≈ 0,15863 BNB (ANTB $91,35 / BNB $575,84, 2026-11-20) | 0,000667832486244052 |
+| **TOTAL** | | | **0,311128436075980128 BNB** |
+
+**Kurs GANG/BNB (live, dibaca 2026-11-20 via web3, RPC https://bsc-dataseed.binance.org/):**
+Pool GANG/WBNB `0x0bd5dEd695d61C2db15C703c345D57e039FD0b6D` — reserve GANG 51.183.739,3603312; reserve WBNB 152,03707280329326 → **336.653,0176922908 GANG = 1 BNB**. (GANG melemah vs awal Nov — swap 11–13 Nov tercatat ~121.000–153.000 GANG/BNB; kurs live yang dipakai sesuai instruksi.)
+
+**Jumlah klaim yang dihitung: 286 klaim token individual** (hanya yang dieksekusi + terverifikasi; klaim #38 jooz.ai TIDAK dieksekusi dan TIDAK dihitung; scan claimable yang belum di-claim, preview, klaim AGC/SA/program lain, buy/sell, swap, dan send TIDAK dihitung; satu klaim dihitung sekali saat di-claim, bukan saat di-unwrap/swap/send).
+
+## Catatan / caveat
+- superfastcard.ai: penomoran klaim di daily note tumpang tindih — ada dua set bernomor #16–#19 (3–4 Nov dan 10 Nov) dengan tanggal, jumlah, token, dan tx berbeda; keduanya dihitung karena eksekusinya jelas berbeda. Counter klaim superfastcard.ai berjalan #1–#184 tetapi jumlah klaim individual yang dihitung = 180.
+- ipongrx.ai #1–#19: total WBNB ~0,01512 dipakai sebagai angka pendekatan (rincian #6–#19 tidak terurai per token di note; #1–#5 eksak 0,005575548446214427 WBNB + 60,725155152286735334 GANG, terverifikasi).
+- cim.ai GR #252: dua klaim 0,0008358 + 0,0002786 WBNB (angka dibulatkan 7 desimal di note).
+- febrian86.ai #1–#6: total 0,02058768 WBNB (penjumlahan batch yang dibulatkan di note).
+- joooy.ai adalah wallet ADIK user (dana adik) — tetap dihitung karena instruksi "semua Binance Agentic Wallet user", tetapi dana tersebut bukan milik user.
+
+## Daftar per klaim (wallet, tanggal, jumlah, token, tx hash bila ada)
+
+### superfastcard.ai — 0x67230d320F714Ac82c6Ec253d238CfA309fB1b85 (180 klaim)
+| Klaim | Tanggal | Jumlah | Token | Tx hash / bukti |
+|---|---|---|---|---|
+| #1 | 2026-11-02 | 0,000565239756613134 | WBNB | batch |
+| #2 | 2026-11-02 | 0,001855447227903645 | WBNB | batch |
+| #3 | 2026-11-02 | 0,000409695626613133 | WBNB | batch |
+| #4 | 2026-11-02 | 0,001503318410145775 | WBNB | batch |
+| #5 | 2026-11-02 | 0,001597717819964597 | WBNB | batch |
+| #6 | 2026-11-02 | 0,00103654562661313 | WBNB | batch |
+| #7 | 2026-11-02 | 0,000560780456760496 | WBNB | batch |
+| #8 | 2026-11-02 | 0,000560780456760496 | WBNB | batch |
+| #9 | 2026-11-03 | 0,000293119621276317 | WBNB | batch |
+| #10 | 2026-11-03 | 0,000306938428969286 | WBNB | batch |
+| #11 | 2026-11-03 | 0,000200745626613134 | WBNB | batch |
+| #12 | 2026-11-03 | 0,000397476340694006 | WBNB | batch |
+| #13 | 2026-11-03 | 0,002078278536647147 | WBNB | batch |
+| #14 | 2026-11-03 | 0,00079696 | WBNB | batch |
+| #15 | 2026-11-03 | 0,000419293 | WBNB | batch |
+| #16 | 2026-11-03 | 0,0019271034853088 | WBNB | batch |
+| #17 | 2026-11-04 | 0,000433187156919513 | WBNB | batch |
+| #18 | 2026-11-04 | 0,00128085011705522 | WBNB | batch |
+| #19 | 2026-11-04 | 0,001206084839229967 | WBNB | 0x66ffc38e5eda13e4967d8a0c247f112a407a6651022b6a5f327d3114cde8f10a |
+| #16–#19 (set ke-2) | 2026-11-10 | 0,000637236879839402 | WBNB | 4 token; unwrap tx 0xa2d0bb6d4b7433cc8dc2aea21092e63b8d60ca11910996773d6d36ee752f52f0 |
+| #20–#22 | 2026-11-10 | 0,000596214511041009 | WBNB | GN #242 0x4eeeed2c50bd19ce8cd8f60aa65d2712cf10c31fc223a1a05cf6f842737271c9; AICoin #241 0x837a8854283b0bae9a6daf143bb76e9284e… |
+| #23–#25 | 2026-11-11 | 0,000999713220533408 | WBNB | batch |
+| #26–#31 | 2026-11-11 | 0,002396902781760822 | WBNB | batch |
+| #32–#39 | 2026-11-11 | 0,006656047557899294 | WBNB | batch (8 token) |
+| #40–#75 | 2026-11-11 | 0,018525146602923655 | WBNB | batch (36 token; jumlah preview aktual, bukan saldo pasca-klaim 0,01872388 yang mencakup sisa WBNB lama) |
+| #76–#105 | 2026-11-11 | 0,011783768282190975 | WBNB | batch (30 token) |
+| #106–#111 | 2026-11-11 | 0,011704956289256677 | WBNB | batch (6 token) |
+| #112–#114 | 2026-11-11 | 44,785184206032575 | GANG | 流动性 0xd8a238f74c9a9d8e0e58826cc8e6a0c8be480e2cbc306f804483524104a7a206; GANGFATHER 0x50ce27dcef639ebb7d22353b708a69753488e5d7b41b44b956d959b3f57a6fe1 |
+| #112–#114 | 2026-11-11 | 0,000196728240819544 | WBNB | CATLOVE 0x0fefdc41326d48ccdb9ad42209c85e434daf78fcdd831b32938397d53d54952d |
+| #115–#117 | 2026-11-11 | 0,00050148 | WBNB | COZY 0xaade8b8a9f1cda5246de113419f3a5834af8655d5582c06ac19d7c063be3fec1; WENP 0xbd055e491ab3d388bd9a9a21801371daf0aab7ef0360e0f1e58b0b76475da053; PETROL 0x0bd81f11131900e9273c7e34d8769c1a90f41ab77a6d6168cf63512142970a83 |
+| #118–#125 | 2026-11-12 | 0,00025074 | WBNB | batch (8 token) |
+| #126 | 2026-11-13 | 0,004476119238910391 | WBNB | batch |
+| #127 | 2026-11-13 | 0,003658915352565202 | WBNB | I'm Ready #522 0xc4202a6ef497a3132d80412b0d37719a4e048e00728379c4315e470cb… |
+| #128 | 2026-11-13 | 0,00027874 | WBNB | Game Life #529 0xcbff7ef0d7344fac861bb296f7f965e471ecd8694f0fa8645af5032ffb4fac32 |
+| #129 | 2026-11-13 | 0,000665811626415639 | WBNB | #529 0x0ffd59bfdbb0428ba01af5eababcb14fd71a6fac70a4bbe5a81b8240116a6b42 |
+| #134 | 2026-11-13 | 108,118021087515799775 | GANG | #530 0xb41c3c467ac48bcce997a7bc00e30ed2da15f29af57a49d9a4533a3cef9b83f3 |
+| #139–#145 | 2026-11-13 | 532,997904840774825743 | GANG | #538 (Game Life) |
+| #139–#145 | 2026-11-13 | 0,010553613407070714 | WBNB | batch (6 token WBNB) |
+| #146–#149 | 2026-11-13 | 219,109522469267261108 | GANG | #538 144,147 + #539 74,963 GANG |
+| #146–#149 | 2026-11-13 | 0,00072888107582038 | WBNB | #544 0,00039544 + #514 0,00033344 WBNB |
+| #150–#157 | 2026-11-17 | 17,885 | GANG | #538 17,325 + #530 0,56 GANG |
+| #150–#157 | 2026-11-17 | 0,000793065991032757 | WBNB | 6 token WBNB (GRN, MYT, 牛逼, 红果, 傻bi, 冰冰) |
+| #158–#165 | 2026-11-18 | 0,011039828962726346 | WBNB | 8 token countdown (CDBLITZ 0xd18f8057… dll) |
+| #166–#168 | 2026-11-18 | 0,002344717443071837 | WBNB | 3 token (CDPULSE 0x3dd3b0dfd7bb2dc774c40e93f28e87ab20ecce4fb502c5e65593ed2a8339745e dll) |
+| #169–#173 | 2026-11-18 | 473,70383819931278244 | GANG | 5 token (CDSUMMIT 31,412126605571579954 GANG 0x09bf64b1… dll) |
+| #169–#173 | 2026-11-18 | 0,000360379539286025 | WBNB | batch |
+| #174–#184 | 2026-11-18 | 213,3671736221199044 | GANG | 11 token |
+| #174–#184 | 2026-11-18 | 0,010110123429783432 | WBNB | batch |
+| **Subtotal superfastcard.ai** | | **0,116688692967035305 WBNB + 1.609,966644425023148466 GANG** | | |
+
+### jooz.ai — 0x61B86615f0f36cb0158344434B4727f1029A2f9A (39 klaim; #38 TIDAK dieksekusi)
+| Klaim | Tanggal | Jumlah | Token | Tx hash / bukti |
+|---|---|---|---|---|
+| #1–#15 | 2026-11-11 | 0,013782651868229268 | WBNB | 15 token (HMPH 0xd364108f38973f2a35a3168e8333fce9b8a2af651dc2dd33f99f6d3fb0d3300a; TIKUS 0x4e182e5e0b76411e7c2b5f0f791e2b018db615491eb682d47624ab0abdd9ce22; KOKOK 0x4541f6b5ee72078d826b8e77a5a1409fcdb4d2b9486e1b3365340e2cd66bfdc2 dll) |
+| #1–#15 | 2026-11-11 | 385,3444046771087 | GANG | 15 token |
+| #16–#22 | 2026-11-11 | 0,004798551297868265 | WBNB | 7 token (PRAYING 0x113592d3a52ee9d62394287357068a1a5cb7c75ac8b80f640dc55c3bbaf314b6; TIME 0x73b31c765b20443141dd644d5e36ca52c94819e6f647ae8caaccbd2652c01747 dll) |
+| #23–#32 | 2026-11-11 | 0,006020116954402055 | WBNB | 9 token WBNB |
+| #23–#32 | 2026-11-11 | 127,307805597357844163 | GANG | FORKS #413 0x7b19f2e189ff229c1914ef637590ad5e611d87100ffa1cf7b08aaf3e77a314d0 |
+| #33–#34 | 2026-11-12 | 0,012512689190266573 | WBNB | 2 token |
+| #35 | 2026-11-12 | 0,000700517661483516 | WBNB | ABCD #480 0x4ed151b6e76d4b6d1bd49b5b2c1677349bfacf605be1aefc6112f2e4eba900c8 |
+| #36 | 2026-11-15 | 0,0001393 | WBNB | bibi #500 0x77bde6230f8a7aaf3b3db669088860f533b0eb28cc0352604cf0010aef97a612 |
+| #37 | 2026-11-15 | 0,000531144178856649 | WBNB | ABCD 0x9d959ccb402d7cb33b33b70709aea15c60f12d34f80ee1d6f22f68fb2f074caf |
+| #39 | 2026-11-17 | 0,0002786 | WBNB | #560 0xD7b487c1c737d0CE2445e6F36b22aD21C648aBcD |
+| #40 | 2026-11-17 | 0,000665806328266895 | WBNB | GT #565 |
+| **Subtotal jooz.ai** | | **0,03942937747937322 WBNB + 512,652210274466544163 GANG** | | |
+| #38 | 2026-11-17 | — TIDAK DIHITUNG — | — | Preview kedaluwarsa tanpa Konfirm; fee #560 + #563 tetap unclaimed saat itu (kemudian diklaim sebagai #39–#40) |
+
+### febrian86.ai — 0xfF5F0fB0649e2768dFc826f0B5aB4dc65DFc56F3 (6 klaim)
+| Klaim | Tanggal | Jumlah | Token |
+|---|---|---|---|
+| #1–#2 | 2026-11 | 0,01600707 | WBNB |
+| #3 | 2026-11 | 0,00187184 | WBNB |
+| #4–#5 | 2026-11 | 0,00137716 | WBNB |
+| #6 | 2026-11 | 0,00133161265653379 | WBNB |
+| **Subtotal** | | **0,02058768 WBNB** | |
+
+### jooybinance.ai — 0x23A3dA24fe3648C7f319b742175E9e321ad8ed5C (2 klaim)
+| Klaim | Tanggal | Jumlah | Token | Tx hash |
+|---|---|---|---|---|
+| #1 | 2026-11 | 57,513646101420041736 | GANG | — |
+| #1 | 2026-11 | 0,009626361645524917 | WBNB | — |
+| #2 | 2026-11 | 0,00115750119957527 | WBNB | 0xb3d19f1be8f24103ff72661c761428533355faa7f508e23e2ace751013f3935a |
+
+### agenticbinance.ai — 0xA53a70740dBB6E7E985B0cDBe4FFB02128867585 (8 klaim)
+| Klaim | Tanggal | Jumlah | Token | Tx hash |
+|---|---|---|---|---|
+| #1 | 2026-11-18 | 4.604,771300022748713426 | GANG | AGENTICBNB #618 0xfd2e511dc56e072972a787363ea11da2edec6ce6904686e4078027322248c3b5 |
+| #1 | 2026-11-18 | 74,467564050567912496 | GANG | GBD 0x2fbef99c763af4b99158ff7a898685e75691b1d75c8c2af7e9a9c51d614976b4 |
+| #1 | 2026-11-18 | 0,002713798460009933 | WBNB | GANGDOLLAR 0,002435198460009933 + AGENTBINANCE 0,0002786 |
+| #2 | 2026-11-19 | 78,424537365090248538 | GANG | GBD |
+| #2 | 2026-11-19 | 302,744788142077624352 | GANG | AGENTICBNB |
+| #2 | 2026-11-19 | 0,001742206475409831 | WBNB | GTA VI 0,000020894999999999 + GANGDOLLAR 0,001721311475409832 |
+
+### clawagent.ai — 0x0c10510FA72719d959deBD10e660013914adf0F9 (2 klaim)
+| Klaim | Tanggal | Jumlah | Token | Tx hash |
+|---|---|---|---|---|
+| #1 | 2026-11 | 0,005557877543755914 | WBNB | CLAW 0x4c9c0ed29f76d4e47347ad97f60528936921db2462e6ed1d98a18710f0f6239c |
+| #2 | 2026-11 | 0,000331230283911671 | WBNB | ClawAI 0xe8b91bab410fcbb61991baa7102f0570194196c6b8dc0eafbbc49f733e49d685 |
+
+### 78farhan.ai — 0x47B4C2a813bFAAfC2166ac8af48E677B4D0B3261 (1 klaim)
+| #1 | 2026-11 | 0,005557877543755914 | WBNB | CLAW |
+
+### tannn10.ai — 0x3f07B2471eD7a55Eb67D26b7ed29E62D4Fd65F16 (1 klaim)
+| #1 | 2026-11 | 0,003450506607455916 | WBNB | AIXBT 0xf592cc3465efa5f288bd3f66f920c6e8ade71bc101bc4c5c1e2f518f1bad6c45 |
+
+### dani601.ai — 0x3B8E7724cC3a02Ab946c90A2078C2f0248aee9bB (1 klaim)
+| #1 | 2026-11 | 0,004842978799755917 | WBNB | 0x1fd91ecb39bd99649a52816e864edbfd0d12e0e6e9dc8ace7bb36c36349c628a |
+
+### jikoh.ai — 0x622ecBcf6EAA1Bc7e8D4BD370a99ed694b1AeeF7 (1 klaim)
+| #1 | 2026-11-20 | 0,003449495289455917 | WBNB | 0x820a527a4c5f74ba03125130def02c4b5e7a0256f35953a7daabe51032b2cbd6 |
+
+### kingarrfaz29 — 0x02dC56d0c26F4cF5802429Ab9eC09e311e224BDe (1 klaim)
+| #1 | 2026-11-20 | 0,003461402935419762 | WBNB | LAMBO 0x9e1fb4fb26d2d2760d3a12aaaf6004a2813cd78900836b4ba0e55… |
+
+### titiprabowo.ai — 0xDA9cEEDb22ADc849C2cfCbA95C8d285c19eb650D (1 klaim)
+| #1 | 2026-11-20 | 0,003124162271044247 | WBNB | SHIT 0x53f93991829e8b24670c5bbf555b762afca28709e24237316f000595b075b07c |
+
+### agetclaw.ai (1 klaim)
+| #1 | 2026-11 | 0,003128779651508094 | WBNB | ClawAI 0x1ffcac2c3cbee326cf16c48651f5861040513c0d1edb833675841385f05533b5 |
+
+### supergangagent.ai — 0x24491f76eB28D72c8C3Bf60642715541414C4052 (1 klaim)
+| #1 | 2026-11 | 0,011202104817247498 | WBNB | — |
+
+### pepe420.ai — 0xd8A0D2a454ab645Eb83D46089c223855Aa6E0794 (2 klaim)
+| Klaim | Tanggal | Jumlah | Token | Tx hash |
+|---|---|---|---|---|
+| #1 | 2026-11-20 | 182,030674375832301994 | GANG | PEPE420 #681 0x361a4b5ced5080c3b4ff533ef3c7e116b98bfb58b91ec874230b4481d6b979d3 (preview 91,47 GANG; yang mendarat 182,03 GANG — dipakai yang mendarat) |
+| #1 | 2026-11-20 | 0,005773051574286322 | WBNB | PEPE420 #679 0x283cdc7030b44ae6183e08bd6f0a23300de2cbdc68ee0952a05dffb7a319b829 |
+
+### hasim — 0x36ED873E9829bE142a2e752b9D6B61Dcf67c6bc5 (gang.fun handle rahmanhsim.ai; 2 klaim)
+| Klaim | Tanggal | Jumlah | Token | Tx hash |
+|---|---|---|---|---|
+| #1 | 2026-11-19 | 1.039,439845832684049317 | GANG | ANTHROPIC 0x324ad9171064574818129edb0865e45601e18f031f595ac5d6993ba746166710 |
+| #1 | 2026-11-19 | 77 | GANG | AGC 0x508cbff30c5e50408a1d01c7c2c8f91fc26b27bce83ebdab69b01f861e185c8c |
+
+### rahmanhsim.ai — 0xDF96 (gang.fun handle cukimai.ai; 1 klaim)
+| #1 | 2026-11-19 | 1.236,026256908653270047 | GANG | AGENTARCADE 0x03d834e73a3f6108b27b6795d717b588e7353963bc27162796c0a998852022dc |
+
+### nauza.ai — 0x3594B0e5E16727f67eD3d35E337E4784865CB671 (1 klaim)
+| #1 | 2026-11-19 | 962,688422837432982832 | GANG | MAKEFUNAI 0x766fd532ac44784ed7dd57d57c261a8a5e05187040e8f109043bbee76370d52f |
+
+### joooy.ai — 0x3E7b725D662ed1e574f9238a570928BEE80C3De5 (wallet ADIK; 6 klaim)
+| #1–#6 | 2026-11 | 587,33655990999214708 | GANG | — |
+| #1–#6 | 2026-11 | 0,002882560495477327 | WBNB | — |
+
+### cukimai.ai — 0xDF96987BbfAF8DD4551dF1CE4C04eAea28bD326C (1 klaim)
+| #2 | 2026-11-19 | 97,383911380354263934 | GANG | AGENTARCADE 0xd08a3a3f39d723bbcf56e191cd3f69b1d85071b8ab519a8cdca32a84b1374765 |
+
+### ipongrx.ai — 0xaAd43D2144912CF2457b23035cb054c864be0223 (19 klaim; total WBNB pendekatan)
+| Klaim | Tanggal | Jumlah | Token | Tx hash |
+|---|---|---|---|---|
+| #1–#5 | 2026-11-11 | 0,005575548446214427 | WBNB | PEBIK 0x296db7f4302ce37da6db0f80776709040e0c35f318069045354e80e5188d6ab2; PINKYBOY 0x5411692eb90578f1603ebb0544f1c122cbb1eb6b4391811b40c76e2ecefa219b; CATRIDE 0x6b7ba77311da460e2331eb3ac70fe781894d40c2d07a5889c3c8ab016d2e8a16; BONJOUR (VIIPER GANG 0x85b54bde8e20df1a2a727c1e7c33fccd0b70a8988bb7597515e2fc385d64166a) |
+| #1–#5 | 2026-11-11 | 60,725155152286735334 | GANG | VIIPER |
+| #6–#19 | 2026-11 | ~0,009544451553785573 | WBNB | (pendekatan — total #1–#19 ~0,01512 WBNB) |
+| **Subtotal** | | **~0,01512 WBNB + 60,725155152286735334 GANG** | | |
+
+### cim.ai — 0x807d91E505D1ccB5C32f3b7Ee66c6D9F3706E9eC (3 klaim)
+| Klaim | Tanggal | Jumlah | Token | Tx hash |
+|---|---|---|---|---|
+| #1 | 2026-11-10 | 0,000331230283911671 | WBNB | 熊猫 #201 0x51873f5e8fa462cd28faa38e700df4… |
+| #2–#3 | 2026-11-11 | 0,0008358 + 0,0002786 | WBNB | GR #252 (angka dibulatkan 7 desimal di note) |
+
+### hanterz — 0xA8819bFf457E6a847E0dC21f17fbECAb4219E4fa (3 klaim)
+| Klaim | Tanggal | Jumlah | Token | Tx hash |
+|---|---|---|---|---|
+| #1 | 2026-11-20 | 0,004941218202087758 | WBNB | BOBO 0xcaa4a168dc3fa5a82b88f3ee1be2d2457108be8aed1eb4816cf83ca8100dc589 |
+| #2 | 2026-11-20 | 0,000675545261532522 | WBNB | BOBO 0x6cea0e10b9cd8a7bbf8194c54f4b480735c5ad2b86aa287f2d175280d6ec2757 |
+| #3 | 2026-11-20 | 0,000668789808917196 | WBNB | BOBO 0x00c534b970ada91a577629cb33ded89f4ba0ee09ed54fc13763b36f4bb5e4477 |
+
+### risaman62.ai — 0x5884b226e0EC1465Ec7465D3D4aC67F504053067 (1 klaim)
+| #1 | 2026-11-20 | 0,001344335070449718 | WBNB | OSAGENT 0x62a183bfa327eed5e29818dbd70224f90aa32c7e8099c07558e3d45d9d628116 |
+
+### UNKNOWN — 0x6fCf6329eda5e7a8015297C53BDc2041F00dD586 (1 klaim)
+| #1 | 2026-11-20 | 0,00744762581171419 | WBNB | AGNT 0x91351582e583b660e641070a7892116dd2d283cbe25af03ce02f7c2d46a1658e |
+
+### shibagentic.ai — 0x101F93cC90fAe1938037A7e35579A16219Bf395a (1 klaim)
+| #1 | 2026-11-20 | 0,004210001174078371 | ANTB | 蚂蚁 0xb9e8d56fa6c9526745dee2f79742a249afb4dccbf4cf0f6ea052b770eb5bba4d (preview 0,003371025526628662; yang mendarat 0,004210001174078371 — dipakai yang mendarat) |
+
+## Rekap subtotal per wallet (BNB)
+| Wallet | WBNB | GANG | ANTB | Subtotal BNB |
+|---|---|---|---|---|
+| superfastcard.ai | 0,116688692967035305 | 1.609,966644425023148466 | 0 | 0,12147096598945203 |
+| jooz.ai | 0,03942937747937322 | 512,652210274466544163 | 0 | 0,040952168553068699 |
+| febrian86.ai | 0,02058768 | 0 | 0 | 0,02058768 |
+| jooybinance.ai | 0,010783862845100187 | 57,513646101420041736 | 0 | 0,010954702383375138 |
+| agenticbinance.ai | 0,004456004935419764 | 5.060,408189580484498812 | 0 | 0,019487529750699519 |
+| clawagent.ai | 0,005889107827667585 | 0 | 0 | 0,005889107827667585 |
+| 78farhan.ai | 0,005557877543755914 | 0 | 0 | 0,005557877543755914 |
+| tannn10.ai | 0,003450506607455916 | 0 | 0 | 0,003450506607455916 |
+| dani601.ai | 0,004842978799755917 | 0 | 0 | 0,004842978799755917 |
+| jikoh.ai | 0,003449495289455917 | 0 | 0 | 0,003449495289455917 |
+| kingarrfaz29 | 0,003461402935419762 | 0 | 0 | 0,003461402935419762 |
+| titiprabowo.ai | 0,003124162271044247 | 0 | 0 | 0,003124162271044247 |
+| agetclaw.ai | 0,003128779651508094 | 0 | 0 | 0,003128779651508094 |
+| supergangagent.ai | 0,011202104817247498 | 0 | 0 | 0,011202104817247498 |
+| pepe420.ai | 0,005773051574286322 | 182,030674375832301994 | 0 | 0,006313758666780627 |
+| hasim 0x36ED | 0 | 1.116,439845832684049317 | 0 | 0,003316292405414104 |
+| rahmanhsim.ai 0xDF96 | 0 | 1.236,026256908653270047 | 0 | 0,003671513968243741 |
+| nauza.ai | 0 | 962,688422837432982832 | 0 | 0,002859586494832355 |
+| joooy.ai (adik) | 0,002882560495477327 | 587,33655990999214708 | 0 | 0,004627195264938482 |
+| cukimai.ai | 0 | 97,383911380354263934 | 0 | 0,000289270870191235 |
+| ipongrx.ai | ~0,01512 | 60,725155152286735334 | 0 | ~0,015300379060816235 |
+| cim.ai | 0,001445630283911671 | 0 | 0 | 0,001445630283911671 |
+| hanterz | 0,006285553272537476 | 0 | 0 | 0,006285553272537476 |
+| risaman62.ai | 0,001344335070449718 | 0 | 0 | 0,001344335070449718 |
+| UNKNOWN 0x6fCf | 0,00744762581171419 | 0 | 0 | 0,00744762581171419 |
+| shibagentic.ai | 0 | 0 | 0,004210001174078371 | 0,000667832486244052 |
+| **TOTAL** | **0,276350790478616030** | **11.483,171516778629983715** | **0,004210001174078371** | **0,311128436075980128** |
+
+Sumber: ~/memory/2026-11-01.md … ~/memory/2026-11-20.md + ~/MEMORY.md. Kurs GANG dibaca live dari pool GANG/WBNB via web3 (bsc-dataseed). Angka klaim memakai jumlah yang benar-benar mendarat (post-claim balance), bukan preview/scan.

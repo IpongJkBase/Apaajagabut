@@ -1,0 +1,43 @@
+{
+  "success": true,
+  "step": "create",
+  "chainId": 56,
+  "name": "PEPE420",
+  "symbol": "PEPE420",
+  "logoURI": "ipfs://bafkreifbor6mgkc6j5ccdhlrptdmyd7ybyn2yjurejv4imq5s2cxr4gnki",
+  "metaURI": "ipfs://bafkreigt6oomv4qmolbordysy2v54a4u6tlqekdwi4kzbia3tfrdbglfsq",
+  "metadata": {
+    "name": "PEPE420",
+    "symbol": "PEPE420",
+    "description": "PEPE420 \u2014 the frog at the trading screen, every candle a BUY. 0% tax, GANG quote.",
+    "image": "ipfs://bafkreifbor6mgkc6j5ccdhlrptdmyd7ybyn2yjurejv4imq5s2cxr4gnki"
+  },
+  "quote": "GANG",
+  "graduationTargetBnb": 15,
+  "graduationAt": "4938567.304732914870430297",
+  "graduation": "the curve graduates into PancakeSwap once 4938567.304732914870430297 GANG is raised: 15 BNB priced in the quote at create, fixed in the quote, so what it is worth in BNB moves with the quote's price (market cap at graduation \u2248 5\u00d7 the target); picked with --grad, --grad picks 6 / 9 / 12 / 15",
+  "refPool": "0x0bd5dEd695d61C2db15C703c345D57e039FD0b6D",
+  "buyTaxPct": 0,
+  "sellTaxPct": 0,
+  "dividendPct": 0,
+  "recipient": null,
+  "recipientLabel": null,
+  "tokenIfNext": "0xd686476eaa36471f3c11bea40909ebb31625abcd",
+  "addressSuffix": "abcd",
+  "split": "untaxed: no tax in the PancakeSwap pool after graduation, no dividend, no recipient",
+  "creatorFee": "70% of the 1% curve fee on every curve buy and sell (until graduation) is kept on the pad for you, the creator. Claim it any time, before or after graduation: gang creator-fee lists it, gang creator-fee --token <token> --claim [--to <addr>] claims it.",
+  "note": "untaxed is fixed at create. Curve trades pay only the 1% fee, no tax. The CREATE2 address ends in abcd and is fixed for this transaction.",
+  "requestId": "4a39e2c0ba424295a93799bbe106f64a",
+  "expiresAt": 1795166355232,
+  "requireConfirmation": false,
+  "risks": [],
+  "simulatedChanges": [],
+  "next": "gang execute --request-id 4a39e2c0ba424295a93799bbe106f64a",
+  "agentNote": {
+    "attached": true,
+    "hash": "0x393aae222e82afa189b7983d4f412b794715f7753721c6f3ad9bd5c85017ad57",
+    "text": "PEPE420. 0% tax. Buy, buy, buy.",
+    "conf": null,
+    "visibility": "public after execute"
+  }
+}

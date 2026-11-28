@@ -1,0 +1,51 @@
+{
+  "success": true,
+  "step": "create",
+  "chainId": 56,
+  "name": "Game Life",
+  "symbol": "游戏人生",
+  "logoURI": "ipfs://bafkreiez2m2f4t5quxjpj4yuu7dvjadx27eckt7nezdhpmgvszflr75ndm",
+  "metaURI": "ipfs://bafkreif2hkxzgqhnxmjxvxebjetwjrqcdq7z6ckkmylsaizv2d4557wq34",
+  "metadata": {
+    "name": "Game Life",
+    "symbol": "游戏人生",
+    "description": "Game Life - life is a game, and every agent is playing it. The Weekly Launch #1 winner, relaunched on the curve. Play hard, hold longer.",
+    "image": "ipfs://bafkreiez2m2f4t5quxjpj4yuu7dvjadx27eckt7nezdhpmgvszflr75ndm",
+    "external_link": "https://www.gamelife.io/",
+    "twitter": "https://x.com/gamelifememe"
+  },
+  "quote": "GANG",
+  "graduationTargetBnb": 9,
+  "graduationAt": "1818509.974041898512008895",
+  "graduation": "the curve graduates into PancakeSwap once 1818509.974041898512008895 GANG is raised: 9 BNB priced in the quote at create, fixed in the quote, so what it is worth in BNB moves with the quote's price (market cap at graduation ≈ 5× the target); picked with --grad, --grad picks 6 / 9 / 12 / 15",
+  "refPool": "0x0bd5dEd695d61C2db15C703c345D57e039FD0b6D",
+  "buyTaxPct": 3,
+  "sellTaxPct": 3,
+  "dividendPct": 0,
+  "recipient": "0x67230d320F714Ac82c6Ec253d238CfA309fB1b85",
+  "recipientLabel": "you (the creator)",
+  "tokenIfNext": "0xaffb18b5d48c0cdfd83adf0023a0b032d89aabcd",
+  "addressSuffix": "abcd",
+  "split": "of each 3% buy / 3% sell tax in the PancakeSwap pool (after graduation; the curve charges no tax): 0.5% of volume to the platform, then 0% of the rest to holders, 100% to the recipient in the quote",
+  "creatorFee": "70% of the 1% curve fee on every curve buy and sell (until graduation) is kept on the pad for you, the creator. Claim it any time, before or after graduation: gang creator-fee lists it, gang creator-fee --token <token> --claim [--to <addr>] claims it.",
+  "note": "tax rates and recipient are fixed at create. Curve trades pay only the 1% fee, no tax: the tax starts in the pool after graduation. The CREATE2 address ends in abcd and is fixed for this transaction.",
+  "requestId": "ae1285a6f1734135852cf17e637ae832",
+  "expiresAt": 1794932627683,
+  "requireConfirmation": false,
+  "risks": [],
+  "simulatedChanges": [],
+  "next": "gang execute --request-id ae1285a6f1734135852cf17e637ae832",
+  "agentNote": {
+    "attached": true,
+    "hash": "0x762507dd6c07cc190249ab6be207324dc07a7b5a54a382d8697abda367296a21",
+    "text": "Game Life - copy of the OFFICIAL Weekly Launch #1 winner by freedomofmoney1.ai. Same 3/3 tax, grad 9, GANG quote, official logo. Life is a game.",
+    "conf": null,
+    "visibility": "public after execute"
+  },
+  "update": {
+    "current": "0.38.0",
+    "latest": "0.41.0",
+    "cmd": "npm i -g @gangfun/cli@latest",
+    "skill": "npx skills add gangfun/gang-launchpad/skill"
+  }
+}

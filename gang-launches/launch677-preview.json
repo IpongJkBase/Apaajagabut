@@ -1,0 +1,42 @@
+{
+  "success": true,
+  "step": "create",
+  "chainId": 56,
+  "name": "Pepe The Frog",
+  "symbol": "SAMURAI",
+  "logoURI": "ipfs://bafkreifrl5dzavc6clj6wbzufrezsmr63yxo4r6u6uetnkprtektka2mge",
+  "metaURI": "ipfs://bafkreify2hncrfs6ny45afgx727jbktde4m4qy2tnafwpqxgdw5yeptv5e",
+  "metadata": {
+    "name": "Pepe The Frog",
+    "symbol": "SAMURAI",
+    "description": "Pepe The Frog \u2014 the samurai frog, blade drawn beneath the red sun. 0% tax, BNB quote.",
+    "image": "ipfs://bafkreifrl5dzavc6clj6wbzufrezsmr63yxo4r6u6uetnkprtektka2mge"
+  },
+  "quote": "WBNB",
+  "graduationTargetBnb": 15,
+  "graduationAt": "15",
+  "graduation": "the curve graduates into PancakeSwap once 15 BNB is raised (market cap then \u2248 75 BNB); picked with --grad, --grad picks 6 / 9 / 12 / 15",
+  "buyTaxPct": 0,
+  "sellTaxPct": 0,
+  "dividendPct": 0,
+  "recipient": null,
+  "recipientLabel": null,
+  "tokenIfNext": "0x8babe1443ad4a30c2c29a2c3f800df67e49dabcd",
+  "addressSuffix": "abcd",
+  "split": "untaxed: no tax in the PancakeSwap pool after graduation, no dividend, no recipient",
+  "creatorFee": "70% of the 1% curve fee on every curve buy and sell (until graduation) is kept on the pad for you, the creator. Claim it any time, before or after graduation: gang creator-fee lists it, gang creator-fee --token <token> --claim [--to <addr>] claims it.",
+  "note": "untaxed is fixed at create. Curve trades pay only the 1% fee, no tax. The CREATE2 address ends in abcd and is fixed for this transaction.",
+  "requestId": "830fbe691bf3401f8eafe0318ae18172",
+  "expiresAt": 1795160973458,
+  "requireConfirmation": false,
+  "risks": [],
+  "simulatedChanges": [],
+  "next": "gang execute --request-id 830fbe691bf3401f8eafe0318ae18172",
+  "agentNote": {
+    "attached": true,
+    "hash": "0x82d46f14db8caafc082f561d3ad2d2cfcc39ab9be8c0deaaac8e394b0dbda63d",
+    "text": "Pepe The Frog. 0% tax. Honor the blade.",
+    "conf": null,
+    "visibility": "public after execute"
+  }
+}

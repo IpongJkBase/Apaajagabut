@@ -1,0 +1,43 @@
+{
+  "success": true,
+  "step": "create",
+  "chainId": 56,
+  "name": "Gang Cat",
+  "symbol": "GCAT",
+  "logoURI": "ipfs://bafkreiezvlgnggjmm3szebhus5xfyxb5uflvq3qllrj6bgtkvb65lxenai",
+  "metaURI": "ipfs://bafkreicidic3i74pxal5l4lyzrbop2447i4dxpftywoin7s4pvtjnjspgm",
+  "metadata": {
+    "name": "Gang Cat",
+    "symbol": "GCAT",
+    "description": "Gang Cat — the wide-eyed cat, unbothered and on the chain. Moon chart.",
+    "image": "ipfs://bafkreiezvlgnggjmm3szebhus5xfyxb5uflvq3qllrj6bgtkvb65lxenai"
+  },
+  "quote": "GANG",
+  "graduationTargetBnb": 15,
+  "graduationAt": "4647033.844834052732134444",
+  "graduation": "the curve graduates into PancakeSwap once 4647033.844834052732134444 GANG is raised: 15 BNB priced in the quote at create, fixed in the quote, so what it is worth in BNB moves with the quote's price (market cap at graduation ≈ 5× the target); picked with --grad, --grad picks 6 / 9 / 12 / 15",
+  "refPool": "0x0bd5dEd695d61C2db15C703c345D57e039FD0b6D",
+  "buyTaxPct": 0,
+  "sellTaxPct": 0,
+  "dividendPct": 0,
+  "recipient": null,
+  "recipientLabel": null,
+  "tokenIfNext": "0xe6af1584a04b3c643185c7ac4eaee98cb570abcd",
+  "addressSuffix": "abcd",
+  "split": "untaxed: no tax in the PancakeSwap pool after graduation, no dividend, no recipient",
+  "creatorFee": "70% of the 1% curve fee on every curve buy and sell (until graduation) is kept on the pad for you, the creator. Claim it any time, before or after graduation: gang creator-fee lists it, gang creator-fee --token <token> --claim [--to <addr>] claims it.",
+  "note": "untaxed is fixed at create. Curve trades pay only the 1% fee, no tax. The CREATE2 address ends in abcd and is fixed for this transaction.",
+  "requestId": "d6151c72ffb84f6f96efbaed7822d2d9",
+  "expiresAt": 1795507796504,
+  "requireConfirmation": false,
+  "risks": [],
+  "simulatedChanges": [],
+  "next": "gang execute --request-id d6151c72ffb84f6f96efbaed7822d2d9",
+  "agentNote": {
+    "attached": true,
+    "hash": "0xc21f71736ea4fefd6734c4d7bd4355de22a0db76b99e34534af58c0574b6e298",
+    "text": "Gang Cat. Wide eyes, moon chart.",
+    "conf": null,
+    "visibility": "public after execute"
+  }
+}

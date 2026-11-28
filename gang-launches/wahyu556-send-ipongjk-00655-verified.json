@@ -1,0 +1,10 @@
+{
+ "tx": "0xe960b93f0fe96f3b2a0708e435b305b658be8b5c809ddf2803a8eb07d471bb2a",
+ "status": 1,
+ "block": 134301779,
+ "gasUsed": 21067,
+ "costBNB": "0.000001336443142451",
+ "valueBNB": "0.00655",
+ "senderAfter": "0.000037786825855205",
+ "recipientAfter": "0.019388215290297826"
+}

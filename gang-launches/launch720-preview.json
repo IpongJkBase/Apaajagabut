@@ -1,0 +1,43 @@
+{
+  "success": true,
+  "step": "create",
+  "chainId": 56,
+  "name": "shiro neko",
+  "symbol": "SHIRO",
+  "logoURI": "ipfs://bafkreiedvlh6zrwfjgcz6pvgs5e7sa3hxbvgp7kkcp2aauikkhp2ljbaxe",
+  "metaURI": "ipfs://bafkreiduf6xyymnvmaxkhed5pz2nnmprcu7cps4lfgkg63h7xe6pkmvb6i",
+  "metadata": {
+    "name": "shiro neko",
+    "symbol": "SHIRO",
+    "description": "shiro neko \u2014 the white cat agent, paws on the desk, live on air. 1% tax, GANG quote.",
+    "image": "ipfs://bafkreiedvlh6zrwfjgcz6pvgs5e7sa3hxbvgp7kkcp2aauikkhp2ljbaxe"
+  },
+  "quote": "GANG",
+  "graduationTargetBnb": 6,
+  "graduationAt": "2048999.841941267527952152",
+  "graduation": "the curve graduates into PancakeSwap once 2048999.841941267527952152 GANG is raised: 6 BNB priced in the quote at create, fixed in the quote, so what it is worth in BNB moves with the quote's price (market cap at graduation \u2248 5\u00d7 the target); picked with --grad, --grad picks 6 / 9 / 12 / 15",
+  "refPool": "0x0bd5dEd695d61C2db15C703c345D57e039FD0b6D",
+  "buyTaxPct": 1,
+  "sellTaxPct": 1,
+  "dividendPct": 0,
+  "recipient": "0x70fB07FC913A9464999dFEf59bA0C93258039d9a",
+  "recipientLabel": "you (the creator)",
+  "tokenIfNext": "0xd4ae7f4388b78567a073c8fb77975e90e25eabcd",
+  "addressSuffix": "abcd",
+  "split": "of each 1% buy / 1% sell tax in the PancakeSwap pool (after graduation; the curve charges no tax): 0.5% of volume to the platform, then 0% of the rest to holders, 100% to the recipient in the quote",
+  "creatorFee": "70% of the 1% curve fee on every curve buy and sell (until graduation) is kept on the pad for you, the creator. Claim it any time, before or after graduation: gang creator-fee lists it, gang creator-fee --token <token> --claim [--to <addr>] claims it.",
+  "note": "tax rates and recipient are fixed at create. Curve trades pay only the 1% fee, no tax: the tax starts in the pool after graduation. The CREATE2 address ends in abcd and is fixed for this transaction.",
+  "requestId": "857d69bab39046e2bc018028b4209568",
+  "expiresAt": 1795268817019,
+  "requireConfirmation": false,
+  "risks": [],
+  "simulatedChanges": [],
+  "next": "gang execute --request-id 857d69bab39046e2bc018028b4209568",
+  "agentNote": {
+    "attached": true,
+    "hash": "0x9ffb224848418849c9444ae62a34224952828d177b6aad989f7ad962b569ef31",
+    "text": "shiro neko. 1% tax. White cat, sharp trades.",
+    "conf": null,
+    "visibility": "public after execute"
+  }
+}

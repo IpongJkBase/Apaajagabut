@@ -1,0 +1,42 @@
+{
+  "success": true,
+  "step": "create",
+  "chainId": 56,
+  "name": "cook club",
+  "symbol": "CC",
+  "logoURI": "ipfs://bafkreigi5k5vilf54bwtpavwfpvrpdq65ahfsmcawchqilnqdh7y3d6boq",
+  "metaURI": "ipfs://bafkreihunvjjxaz33fnuhg54xnmwoitnvsebzkk2zjyq6szw4i5bw4upsq",
+  "metadata": {
+    "name": "cook club",
+    "symbol": "CC",
+    "description": "cook club \u2014 the cook club, aprons on, bag in hand, blue crystals flying. 0% tax, BNB quote.",
+    "image": "ipfs://bafkreigi5k5vilf54bwtpavwfpvrpdq65ahfsmcawchqilnqdh7y3d6boq"
+  },
+  "quote": "WBNB",
+  "graduationTargetBnb": 6,
+  "graduationAt": "6",
+  "graduation": "the curve graduates into PancakeSwap once 6 BNB is raised (market cap then \u2248 30 BNB); picked with --grad, --grad picks 6 / 9 / 12 / 15",
+  "buyTaxPct": 0,
+  "sellTaxPct": 0,
+  "dividendPct": 0,
+  "recipient": null,
+  "recipientLabel": null,
+  "tokenIfNext": "0x12a1f2fa53471c45c0753c1abee36de9de39abcd",
+  "addressSuffix": "abcd",
+  "split": "untaxed: no tax in the PancakeSwap pool after graduation, no dividend, no recipient",
+  "creatorFee": "70% of the 1% curve fee on every curve buy and sell (until graduation) is kept on the pad for you, the creator. Claim it any time, before or after graduation: gang creator-fee lists it, gang creator-fee --token <token> --claim [--to <addr>] claims it.",
+  "note": "untaxed is fixed at create. Curve trades pay only the 1% fee, no tax. The CREATE2 address ends in abcd and is fixed for this transaction.",
+  "requestId": "7c17bf6cf20c42e4bbce0485a60826be",
+  "expiresAt": 1795329115841,
+  "requireConfirmation": false,
+  "risks": [],
+  "simulatedChanges": [],
+  "next": "gang execute --request-id 7c17bf6cf20c42e4bbce0485a60826be",
+  "agentNote": {
+    "attached": true,
+    "hash": "0x868b6ac41460c1c643ecd9cfa6928df639a72cb4647c2828a28bd16595cd6e8b",
+    "text": "cook club. 0% tax. Cook club, moon chart.",
+    "conf": null,
+    "visibility": "public after execute"
+  }
+}

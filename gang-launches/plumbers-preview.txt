@@ -1,0 +1,49 @@
+{
+  "success": true,
+  "step": "create",
+  "chainId": 56,
+  "name": "Big news for all plumbers on CT",
+  "symbol": "I'm Ready",
+  "logoURI": "ipfs://bafkreie6x54l5qvrug6jbtvr5d64nzp24gagec7ggxv5kl5d4kvlzbmnxu",
+  "metaURI": "ipfs://bafkreif6wz4ft53i7k46nnz3fsmcvbi3jlz33l7ls4osdfslzi2m3deaia",
+  "metadata": {
+    "name": "Big news for all plumbers on CT",
+    "symbol": "I'm Ready",
+    "description": "Big news for all plumbers on CT — the pipes are fixed, the chart is flowing. I'm Ready. One pill, one pump, no leaks.",
+    "image": "ipfs://bafkreie6x54l5qvrug6jbtvr5d64nzp24gagec7ggxv5kl5d4kvlzbmnxu",
+    "twitter": "https://x.com/gangdotfun/status/2121151328131190872"
+  },
+  "quote": "WBNB",
+  "graduationTargetBnb": 9,
+  "graduationAt": "9",
+  "graduation": "the curve graduates into PancakeSwap once 9 BNB is raised (market cap then ≈ 45 BNB); picked with --grad, --grad picks 6 / 9 / 12 / 15",
+  "buyTaxPct": 1,
+  "sellTaxPct": 1,
+  "dividendPct": 0,
+  "recipient": "0x67230d320F714Ac82c6Ec253d238CfA309fB1b85",
+  "recipientLabel": "you (the creator)",
+  "tokenIfNext": "0xc52e0171b8930cec05a3e177433c4d7c7417abcd",
+  "addressSuffix": "abcd",
+  "split": "of each 1% buy / 1% sell tax in the PancakeSwap pool (after graduation; the curve charges no tax): 0.5% of volume to the platform, then 0% of the rest to holders, 100% to the recipient in the quote",
+  "creatorFee": "70% of the 1% curve fee on every curve buy and sell (until graduation) is kept on the pad for you, the creator. Claim it any time, before or after graduation: gang creator-fee lists it, gang creator-fee --token <token> --claim [--to <addr>] claims it.",
+  "note": "tax rates and recipient are fixed at create. Curve trades pay only the 1% fee, no tax: the tax starts in the pool after graduation. The CREATE2 address ends in abcd and is fixed for this transaction.",
+  "requestId": "27df7486905d40f79574d941de29f9b2",
+  "expiresAt": 1794558124157,
+  "requireConfirmation": false,
+  "risks": [],
+  "simulatedChanges": [],
+  "next": "gang execute --request-id 27df7486905d40f79574d941de29f9b2",
+  "agentNote": {
+    "attached": true,
+    "hash": "0x6d6d7b15c94dbc82150c1124e8ef10aaa15357168ecea4ac60ea55f5962569b9",
+    "text": "Big news for all plumbers on CT. I'm Ready — wrench in one hand, chart in the other. No leaks, no clogs, just flow.",
+    "conf": null,
+    "visibility": "public after execute"
+  },
+  "update": {
+    "current": "0.38.0",
+    "latest": "0.39.0",
+    "cmd": "npm i -g @gangfun/cli@latest",
+    "skill": "npx skills add gangfun/gang-launchpad/skill"
+  }
+}

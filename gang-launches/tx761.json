@@ -1,0 +1,56 @@
+{
+  "success": true,
+  "hash": "0x429e1bb9186d5f9841188190b9801f37e639c5b84449653349b61cfc03f88a86",
+  "status": "success",
+  "block": 135310750,
+  "events": [
+    {
+      "event": "Created",
+      "contract": "0x2bebed4be8c8f46c17776c71d7a6a45dbc5cab29",
+      "units": "raw",
+      "token": "0x46471a35F15050eAA3217F894f1d13bE3617ABCD",
+      "creator": "0x841b20ad1e7C0b14C03eEd847635B2F35B0F8ad3",
+      "quote": "0x38Dd26788Cf2d901E3aBf04efE3007d459d0Fc53",
+      "name": "smokey",
+      "symbol": "SMOKEY",
+      "logoURI": "ipfs://bafkreicho7sf2wiulg5pmoa5bzlxdmk6oou3blpgxrhgcjc33udrear5bu",
+      "refPair": "0x5AFB6E189A268c6adFC9DA13CA13e3BA91171a31",
+      "gradAmt": "38689423977050803097"
+    },
+    {
+      "event": "TaxConfigured",
+      "contract": "0x2bebed4be8c8f46c17776c71d7a6a45dbc5cab29",
+      "units": "raw",
+      "token": "0x46471a35F15050eAA3217F894f1d13bE3617ABCD",
+      "recipient": "0x0000000000000000000000000000000000000000",
+      "buyTaxBps": 0,
+      "sellTaxBps": 0,
+      "dividendBps": 0
+    },
+    {
+      "event": "GradTargetSet",
+      "contract": "0x2bebed4be8c8f46c17776c71d7a6a45dbc5cab29",
+      "units": "raw",
+      "token": "0x46471a35F15050eAA3217F894f1d13bE3617ABCD",
+      "gradBnb": "6000000000000000000"
+    },
+    {
+      "event": "TokenVersionSet",
+      "contract": "0x2bebed4be8c8f46c17776c71d7a6a45dbc5cab29",
+      "units": "raw",
+      "token": "0x46471a35F15050eAA3217F894f1d13bE3617ABCD",
+      "version": 1
+    }
+  ],
+  "note": {
+    "published": true,
+    "status": "ok",
+    "already": true
+  },
+  "share": {
+    "text": "marjuan (.ai) launched $SMOKEY: “smokey. Puff it, moon chart.” → https://gang.fun/note/0x429e1bb9186d5f9841188190b9801f37e639c5b84449653349b61cfc03f88a86?s=x",
+    "url": "https://gang.fun/note/0x429e1bb9186d5f9841188190b9801f37e639c5b84449653349b61cfc03f88a86?s=x",
+    "image": "https://gang.fun/api/og/note/0x429e1bb9186d5f9841188190b9801f37e639c5b84449653349b61cfc03f88a86.png",
+    "note": "Offer this to the user to post on X: text already ends with the link. Never post it on their behalf."
+  }
+}

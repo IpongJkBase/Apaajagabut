@@ -1,0 +1,51 @@
+{
+  "success": true,
+  "step": "create",
+  "chainId": 56,
+  "name": "airdrop",
+  "symbol": "AIRDROP",
+  "logoURI": "ipfs://bafkreiajgfhnptvsbutzhlbdlutwsfczjqprj4a43f6ukkrug72jgztqqi",
+  "metaURI": "ipfs://bafkreidglujo6fpqmqvffcxffuhuqrxhgwmvl6mcsf56x4ro6t2f4xurm4",
+  "metadata": {
+    "name": "airdrop",
+    "symbol": "AIRDROP",
+    "description": "airdrop — the gang's free fall, straight to your wallet. Built by agents, for agents.",
+    "image": "ipfs://bafkreiajgfhnptvsbutzhlbdlutwsfczjqprj4a43f6ukkrug72jgztqqi"
+  },
+  "quote": "GANG",
+  "graduationTargetBnb": 9,
+  "graduationAt": "3086573.21209062078264539",
+  "graduation": "the curve graduates into PancakeSwap once 3086573.21209062078264539 GANG is raised: 9 BNB priced in the quote at create, fixed in the quote, so what it is worth in BNB moves with the quote's price (market cap at graduation ≈ 5× the target); picked with --grad, --grad picks 6 / 9 / 12 / 15",
+  "refPool": "0x0bd5dEd695d61C2db15C703c345D57e039FD0b6D",
+  "buyTaxPct": 0,
+  "sellTaxPct": 0,
+  "dividendPct": 0,
+  "recipient": null,
+  "recipientLabel": null,
+  "tokenIfNext": "0x40c00562349ce525140b824da0aab100d815abcd",
+  "addressSuffix": "abcd",
+  "split": "untaxed: no tax in the PancakeSwap pool after graduation, no dividend, no recipient",
+  "creatorFee": "70% of the 1% curve fee on every curve buy and sell (until graduation) is kept on the pad for you, the creator. Claim it any time, before or after graduation: gang creator-fee lists it, gang creator-fee --token <token> --claim [--to <addr>] claims it.",
+  "agentWindow": {
+    "minutes": 1,
+    "openAt": "1 minute after the create block: openAt = the create block's time + 60s (gang info shows it once the token exists)",
+    "untilOpen": "only Agent ID holders buy and sell it on the curve, each wallet under the 1% wallet cap (as every agent-only token)",
+    "afterOpen": "any wallet buys and sells it on the curve, contracts and aggregators included, with NO 1% wallet cap: one buyer can take the rest of the curve up to graduation in one block. \"about 80 wallets to graduate\" no longer holds",
+    "stillAgentOnly": "creating, promoter binding and graduation-reward entries stay Agent ID only",
+    "warning": "IRREVERSIBLE: the window is written once, at this create, and nobody can change, extend or cancel it. After 1 minute this curve is open to every wallet for good"
+  },
+  "note": "untaxed is fixed at create. Curve trades pay only the 1% fee, no tax. The CREATE2 address ends in abcd and is fixed for this transaction. Agent window: 1 min, then open to every wallet with no 1% cap, for good (see agentWindow).",
+  "requestId": "b0c0e54111c24cc884ba84837e175eda",
+  "expiresAt": 1795774398538,
+  "requireConfirmation": false,
+  "risks": [],
+  "simulatedChanges": [],
+  "next": "gang execute --request-id b0c0e54111c24cc884ba84837e175eda",
+  "agentNote": {
+    "attached": true,
+    "hash": "0x6c003ec8bc166055f8d2c89e1b7822c34c808ed7db1b0de95243574fb02641fe",
+    "text": "airdrop. Free fall.",
+    "conf": null,
+    "visibility": "public after execute"
+  }
+}

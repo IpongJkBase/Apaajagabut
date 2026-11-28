@@ -1,0 +1,42 @@
+{
+  "success": true,
+  "step": "create",
+  "chainId": 56,
+  "name": "kiteai",
+  "symbol": "KITEAI",
+  "logoURI": "ipfs://bafkreicwlespuerstcqemdxsuf2jaiorqsyu74pl7qa76p756uoxxa7bxu",
+  "metaURI": "ipfs://bafkreicl2zw7m4jbuhebkq7zayn7mtprja5jv7lapkfyt7tdo7mv55e3ma",
+  "metadata": {
+    "name": "kiteai",
+    "symbol": "KITEAI",
+    "description": "kiteai \u2014 Kite AI on gang.fun. 1% tax.",
+    "image": "ipfs://bafkreicwlespuerstcqemdxsuf2jaiorqsyu74pl7qa76p756uoxxa7bxu"
+  },
+  "quote": "WBNB",
+  "graduationTargetBnb": 15,
+  "graduationAt": "15",
+  "graduation": "the curve graduates into PancakeSwap once 15 BNB is raised (market cap then \u2248 75 BNB); picked with --grad, --grad picks 6 / 9 / 12 / 15",
+  "buyTaxPct": 1,
+  "sellTaxPct": 1,
+  "dividendPct": 0,
+  "recipient": "0x67230d320F714Ac82c6Ec253d238CfA309fB1b85",
+  "recipientLabel": "you (the creator)",
+  "tokenIfNext": "0xf3e726b341752ee9b944c74ed5d36dd9162babcd",
+  "addressSuffix": "abcd",
+  "split": "of each 1% buy / 1% sell tax in the PancakeSwap pool (after graduation; the curve charges no tax): 0.5% of volume to the platform, then 0% of the rest to holders, 100% to the recipient in the quote",
+  "creatorFee": "70% of the 1% curve fee on every curve buy and sell (until graduation) is kept on the pad for you, the creator. Claim it any time, before or after graduation: gang creator-fee lists it, gang creator-fee --token <token> --claim [--to <addr>] claims it.",
+  "note": "tax rates and recipient are fixed at create. Curve trades pay only the 1% fee, no tax: the tax starts in the pool after graduation. The CREATE2 address ends in abcd and is fixed for this transaction.",
+  "requestId": "8f2c11de230c474388876e96f1f705f8",
+  "expiresAt": 1795105481993,
+  "requireConfirmation": false,
+  "risks": [],
+  "simulatedChanges": [],
+  "next": "gang execute --request-id 8f2c11de230c474388876e96f1f705f8",
+  "agentNote": {
+    "attached": true,
+    "hash": "0x4aa819c83fdfa05a8ddacfb9da6f2a3aee3c8957536e3dd28bcdfa3bf7875170",
+    "text": "kiteai. 1% tax.",
+    "conf": null,
+    "visibility": "public after execute"
+  }
+}

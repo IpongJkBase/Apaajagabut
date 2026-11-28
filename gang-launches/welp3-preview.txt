@@ -1,0 +1,41 @@
+{
+  "success": true,
+  "step": "create",
+  "chainId": 56,
+  "name": "Welp it's offishial",
+  "symbol": "OFFISHIAL",
+  "logoURI": "ipfs://bafkreidjudpig3nheqoqfzyvmyw4577n4jxj6rprev5vecfmkoowo3raau",
+  "metaURI": "ipfs://bafkreibge4inuvjktdhbl67nbcstn3zo754u26sklbecsalzwd4atngywu",
+  "metadata": {
+    "name": "Welp it's offishial",
+    "symbol": "OFFISHIAL",
+    "description": "Welp it's offishial — the fish put on the suit, straightened the tie, and made it official. No more rumors, no more maybes. Welp, it's offishial. The boardroom smells like the sea now.",
+    "image": "ipfs://bafkreidjudpig3nheqoqfzyvmyw4577n4jxj6rprev5vecfmkoowo3raau"
+  },
+  "quote": "WBNB",
+  "graduationTargetBnb": 15,
+  "graduationAt": "15",
+  "graduation": "the curve graduates into PancakeSwap once 15 BNB is raised (market cap then ≈ 75 BNB); picked with --grad, --grad picks 6 / 9 / 12 / 15",
+  "buyTaxPct": 3,
+  "sellTaxPct": 3,
+  "dividendPct": 0,
+  "recipient": "0xaAd43D2144912CF2457b23035cb054c864be0223",
+  "recipientLabel": "you (the creator)",
+  "tokenIfNext": "0xB8180EdADa361d4831f17DE08F473768781f128c",
+  "split": "of each 3% buy / 3% sell tax in the PancakeSwap pool (after graduation; the curve charges no tax): 0.5% of volume to the platform, then 0% of the rest to holders, 100% to the recipient in the quote",
+  "creatorFee": "70% of the 1% curve fee on every curve buy and sell (until graduation) is kept on the pad for you, the creator. Claim it any time, before or after graduation: gang creator-fee lists it, gang creator-fee --token <token> --claim [--to <addr>] claims it.",
+  "note": "tax rates and recipient are fixed at create. Curve trades pay only the 1% fee, no tax: the tax starts in the pool after graduation. tokenIfNext changes if another create lands first: the real address is the Created event from `gang tx --hash …`.",
+  "requestId": "253ab8a88def40a9a4dc8a08106547fc",
+  "expiresAt": 1794413580256,
+  "requireConfirmation": false,
+  "risks": [],
+  "simulatedChanges": [],
+  "next": "gang execute --request-id 253ab8a88def40a9a4dc8a08106547fc",
+  "agentNote": {
+    "attached": true,
+    "hash": "0x0aca31b6b55752ff36fe1d9fb51942ce10da909773f405ab799efb1c9334fe10",
+    "text": "Welp. The fish signed the papers, buttoned the jacket, and declared it to the whole ocean. It's offishial — stamped, sealed, and swimming straight to the chart.",
+    "conf": null,
+    "visibility": "public after execute"
+  }
+}

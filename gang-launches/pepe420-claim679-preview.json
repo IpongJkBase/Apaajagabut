@@ -1,0 +1,23 @@
+{
+  "success": true,
+  "step": "claim-creator-fee",
+  "chainId": 56,
+  "token": "0x7389c0A19c2145437D780414d1F557C475aDABCD",
+  "symbol": "PEPE420",
+  "padGen": "3.0",
+  "amount": "0.001155896889582419",
+  "to": "0xd8A0D2a454ab645Eb83D46089c223855Aa6E0794",
+  "note": "claims all of it; the fee keeps growing with later curve trades and can be claimed again",
+  "requestId": "5925076ccee94c26b3cead6510ad7048",
+  "expiresAt": 1795175473369,
+  "requireConfirmation": false,
+  "risks": [],
+  "simulatedChanges": [
+    {
+      "token": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "type": "Erc20",
+      "change": 1155896889582419
+    }
+  ],
+  "next": "gang execute --request-id 5925076ccee94c26b3cead6510ad7048"
+}

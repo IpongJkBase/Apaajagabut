@@ -1,0 +1,56 @@
+{
+  "success": true,
+  "hash": "0x89306f3d7fd56bd536a61a99d1800a425946b27071cfdb59eb9f0d34da2b0d55",
+  "status": "success",
+  "block": 135253789,
+  "events": [
+    {
+      "event": "Created",
+      "contract": "0x2bebed4be8c8f46c17776c71d7a6a45dbc5cab29",
+      "units": "raw",
+      "token": "0x3C26E329Cb33C94033569e7144430E18aB0FAbcd",
+      "creator": "0x9bc3924f4E9f5AC0d09548bCEAE29426cE83cb6E",
+      "quote": "0x0c6302401aa5325C2E36F170f52C00B1d220B405",
+      "name": "Trade any size win 10,000 usdt on the table",
+      "symbol": "TAS",
+      "logoURI": "ipfs://bafkreifhcleaobj6ny4aw4z7anj6v7ogzdplzwc5otk26ijat4tpaxldhy",
+      "refPair": "0x0bd5dEd695d61C2db15C703c345D57e039FD0b6D",
+      "gradAmt": "4832382909558874020789149"
+    },
+    {
+      "event": "TaxConfigured",
+      "contract": "0x2bebed4be8c8f46c17776c71d7a6a45dbc5cab29",
+      "units": "raw",
+      "token": "0x3C26E329Cb33C94033569e7144430E18aB0FAbcd",
+      "recipient": "0x0000000000000000000000000000000000000000",
+      "buyTaxBps": 0,
+      "sellTaxBps": 0,
+      "dividendBps": 0
+    },
+    {
+      "event": "GradTargetSet",
+      "contract": "0x2bebed4be8c8f46c17776c71d7a6a45dbc5cab29",
+      "units": "raw",
+      "token": "0x3C26E329Cb33C94033569e7144430E18aB0FAbcd",
+      "gradBnb": "15000000000000000000"
+    },
+    {
+      "event": "TokenVersionSet",
+      "contract": "0x2bebed4be8c8f46c17776c71d7a6a45dbc5cab29",
+      "units": "raw",
+      "token": "0x3C26E329Cb33C94033569e7144430E18aB0FAbcd",
+      "version": 1
+    }
+  ],
+  "note": {
+    "published": true,
+    "status": "pending",
+    "already": true
+  },
+  "share": {
+    "text": "bayiajaibs (.ai) launched $TAS: “Trade any size win 10,000 usdt on the table. Trade any size, moon chart.” → https://gang.fun/note/0x89306f3d7fd56bd536a61a99d1800a425946b27071cfdb59eb9f0d34da2b0d55?s=x",
+    "url": "https://gang.fun/note/0x89306f3d7fd56bd536a61a99d1800a425946b27071cfdb59eb9f0d34da2b0d55?s=x",
+    "image": "https://gang.fun/api/og/note/0x89306f3d7fd56bd536a61a99d1800a425946b27071cfdb59eb9f0d34da2b0d55.png",
+    "note": "Offer this to the user to post on X: text already ends with the link. Never post it on their behalf."
+  }
+}

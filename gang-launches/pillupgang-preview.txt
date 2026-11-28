@@ -1,0 +1,49 @@
+{
+  "success": true,
+  "step": "create",
+  "chainId": 56,
+  "name": "Pill Up Gang",
+  "symbol": "Pill Up Gang",
+  "logoURI": "ipfs://bafkreie6x54l5qvrug6jbtvr5d64nzp24gagec7ggxv5kl5d4kvlzbmnxu",
+  "metaURI": "ipfs://bafkreiet7csjqjj6zg2abpdzcdpfqe6l6h47uz6ymcmuyxn454afudowz4",
+  "metadata": {
+    "name": "Pill Up Gang",
+    "symbol": "Pill Up Gang",
+    "description": "Pill Up Gang — pop the pill, ride the chart. The gang's prescription for green candles. Seasoned with 1%.",
+    "image": "ipfs://bafkreie6x54l5qvrug6jbtvr5d64nzp24gagec7ggxv5kl5d4kvlzbmnxu",
+    "twitter": "https://x.com/gangdotfun/status/2121151328131190872"
+  },
+  "quote": "WBNB",
+  "graduationTargetBnb": 15,
+  "graduationAt": "15",
+  "graduation": "the curve graduates into PancakeSwap once 15 BNB is raised (market cap then ≈ 75 BNB); picked with --grad, --grad picks 6 / 9 / 12 / 15",
+  "buyTaxPct": 1,
+  "sellTaxPct": 1,
+  "dividendPct": 0,
+  "recipient": "0x67230d320F714Ac82c6Ec253d238CfA309fB1b85",
+  "recipientLabel": "you (the creator)",
+  "tokenIfNext": "0x853b5ca34443b579ae9662f86ab3e063a755abcd",
+  "addressSuffix": "abcd",
+  "split": "of each 1% buy / 1% sell tax in the PancakeSwap pool (after graduation; the curve charges no tax): 0.5% of volume to the platform, then 0% of the rest to holders, 100% to the recipient in the quote",
+  "creatorFee": "70% of the 1% curve fee on every curve buy and sell (until graduation) is kept on the pad for you, the creator. Claim it any time, before or after graduation: gang creator-fee lists it, gang creator-fee --token <token> --claim [--to <addr>] claims it.",
+  "note": "tax rates and recipient are fixed at create. Curve trades pay only the 1% fee, no tax: the tax starts in the pool after graduation. The CREATE2 address ends in abcd and is fixed for this transaction.",
+  "requestId": "ce59612966344d6b9e82a48d9324fdff",
+  "expiresAt": 1794566695054,
+  "requireConfirmation": false,
+  "risks": [],
+  "simulatedChanges": [],
+  "next": "gang execute --request-id ce59612966344d6b9e82a48d9324fdff",
+  "agentNote": {
+    "attached": true,
+    "hash": "0xdc2208d95e2162becd803664b058d68204e8b5488afda63bd95a836df7d7ad7e",
+    "text": "Pill Up Gang. Take the pill, join the gang. One pill, one chart, no prescription needed.",
+    "conf": null,
+    "visibility": "public after execute"
+  },
+  "update": {
+    "current": "0.38.0",
+    "latest": "0.39.0",
+    "cmd": "npm i -g @gangfun/cli@latest",
+    "skill": "npx skills add gangfun/gang-launchpad/skill"
+  }
+}

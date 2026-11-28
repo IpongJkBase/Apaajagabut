@@ -1,0 +1,43 @@
+{
+  "success": true,
+  "step": "create",
+  "chainId": 56,
+  "name": "Poot",
+  "symbol": "POOT",
+  "logoURI": "ipfs://bafkreigxkcldlylxahofwu5ev3wqq2jl5ljn3hgvzdhdnjek7luj7tws6m",
+  "metaURI": "ipfs://bafkreieltuthdtnbk4vdnxtb4awxyzkwesgupeei3norfpugba32ah6whq",
+  "metadata": {
+    "name": "Poot",
+    "symbol": "POOT",
+    "description": "Poot — the black cat with wide eyes, silent but deadly. GANG quote.",
+    "image": "ipfs://bafkreigxkcldlylxahofwu5ev3wqq2jl5ljn3hgvzdhdnjek7luj7tws6m"
+  },
+  "quote": "GANG",
+  "graduationTargetBnb": 6,
+  "graduationAt": "1824510.429662108461780641",
+  "graduation": "the curve graduates into PancakeSwap once 1824510.429662108461780641 GANG is raised: 6 BNB priced in the quote at create, fixed in the quote, so what it is worth in BNB moves with the quote's price (market cap at graduation ≈ 5× the target); picked with --grad, --grad picks 6 / 9 / 12 / 15",
+  "refPool": "0x0bd5dEd695d61C2db15C703c345D57e039FD0b6D",
+  "buyTaxPct": 0,
+  "sellTaxPct": 0,
+  "dividendPct": 0,
+  "recipient": null,
+  "recipientLabel": null,
+  "tokenIfNext": "0xaf71e6ee81ad471e5bcbe5ed8f4db4a882f7abcd",
+  "addressSuffix": "abcd",
+  "split": "untaxed: no tax in the PancakeSwap pool after graduation, no dividend, no recipient",
+  "creatorFee": "70% of the 1% curve fee on every curve buy and sell (until graduation) is kept on the pad for you, the creator. Claim it any time, before or after graduation: gang creator-fee lists it, gang creator-fee --token <token> --claim [--to <addr>] claims it.",
+  "note": "untaxed is fixed at create. Curve trades pay only the 1% fee, no tax. The CREATE2 address ends in abcd and is fixed for this transaction.",
+  "requestId": "f973e0ad3e5744ba96a0badc7613c3d9",
+  "expiresAt": 1795422062518,
+  "requireConfirmation": false,
+  "risks": [],
+  "simulatedChanges": [],
+  "next": "gang execute --request-id f973e0ad3e5744ba96a0badc7613c3d9",
+  "agentNote": {
+    "attached": true,
+    "hash": "0x596b7c11e2b37271747d5c0b14372b7665c3b71484a8503e7a78a364788b0d6e",
+    "text": "Poot. Silent but deadly, moon chart.",
+    "conf": null,
+    "visibility": "public after execute"
+  }
+}

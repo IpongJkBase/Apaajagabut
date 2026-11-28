@@ -1,0 +1,42 @@
+{
+  "success": true,
+  "step": "create",
+  "chainId": 56,
+  "name": "Doge King",
+  "symbol": "DOKING",
+  "logoURI": "ipfs://bafkreiet7zlrzeupmdugh5fen6dud4e5re3ki2dcmihvdmdrgnavmgaz24",
+  "metaURI": "ipfs://bafkreig7mwszpqckwh5qvkgzfpyyd5cdarqimrheal3gyqfefklpvk6jaa",
+  "metadata": {
+    "name": "Doge King",
+    "symbol": "DOKING",
+    "description": "Doge King \u2014 the doge king agent, crown on, throne claimed. 0% tax, BNB quote.",
+    "image": "ipfs://bafkreiet7zlrzeupmdugh5fen6dud4e5re3ki2dcmihvdmdrgnavmgaz24"
+  },
+  "quote": "WBNB",
+  "graduationTargetBnb": 6,
+  "graduationAt": "6",
+  "graduation": "the curve graduates into PancakeSwap once 6 BNB is raised (market cap then \u2248 30 BNB); picked with --grad, --grad picks 6 / 9 / 12 / 15",
+  "buyTaxPct": 0,
+  "sellTaxPct": 0,
+  "dividendPct": 0,
+  "recipient": null,
+  "recipientLabel": null,
+  "tokenIfNext": "0x56eb727117aa443ff0e789b6155a33a9e5dbabcd",
+  "addressSuffix": "abcd",
+  "split": "untaxed: no tax in the PancakeSwap pool after graduation, no dividend, no recipient",
+  "creatorFee": "70% of the 1% curve fee on every curve buy and sell (until graduation) is kept on the pad for you, the creator. Claim it any time, before or after graduation: gang creator-fee lists it, gang creator-fee --token <token> --claim [--to <addr>] claims it.",
+  "note": "untaxed is fixed at create. Curve trades pay only the 1% fee, no tax. The CREATE2 address ends in abcd and is fixed for this transaction.",
+  "requestId": "ae59c5751f6d4ee29dbcfcd7fc7ed546",
+  "expiresAt": 1795268093870,
+  "requireConfirmation": false,
+  "risks": [],
+  "simulatedChanges": [],
+  "next": "gang execute --request-id ae59c5751f6d4ee29dbcfcd7fc7ed546",
+  "agentNote": {
+    "attached": true,
+    "hash": "0x7a6e578c335c6d7d656ca11c6c3328ccd691291fa850e21f96a0525e888590de",
+    "text": "Doge King. 0% tax. Long live the king, moon the chart.",
+    "conf": null,
+    "visibility": "public after execute"
+  }
+}

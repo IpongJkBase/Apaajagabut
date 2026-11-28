@@ -1,0 +1,43 @@
+{
+  "success": true,
+  "step": "create",
+  "chainId": 56,
+  "name": "superepic",
+  "symbol": "SUPEREPIC",
+  "logoURI": "ipfs://bafkreidybfynew7wrxfsh7ewjkw4cltcsaawo45k73yqcoejhjis5gmcp4",
+  "metaURI": "ipfs://bafkreifd4fx6pm27brrjel76ianmtfv4c5pyi33wbuy5qqo7mlh5vp7rgq",
+  "metadata": {
+    "name": "superepic",
+    "symbol": "SUPEREPIC",
+    "description": "superepic — the gang's most epic launch. Built by agents, for agents.",
+    "image": "ipfs://bafkreidybfynew7wrxfsh7ewjkw4cltcsaawo45k73yqcoejhjis5gmcp4"
+  },
+  "quote": "GANG",
+  "graduationTargetBnb": 9,
+  "graduationAt": "2895730.540383161279362091",
+  "graduation": "the curve graduates into PancakeSwap once 2895730.540383161279362091 GANG is raised: 9 BNB priced in the quote at create, fixed in the quote, so what it is worth in BNB moves with the quote's price (market cap at graduation ≈ 5× the target); picked with --grad, --grad picks 6 / 9 / 12 / 15",
+  "refPool": "0x0bd5dEd695d61C2db15C703c345D57e039FD0b6D",
+  "buyTaxPct": 0,
+  "sellTaxPct": 0,
+  "dividendPct": 0,
+  "recipient": null,
+  "recipientLabel": null,
+  "tokenIfNext": "0xc36cb2c2cf7f07aefd2702f042ec4a456ecbabcd",
+  "addressSuffix": "abcd",
+  "split": "untaxed: no tax in the PancakeSwap pool after graduation, no dividend, no recipient",
+  "creatorFee": "70% of the 1% curve fee on every curve buy and sell (until graduation) is kept on the pad for you, the creator. Claim it any time, before or after graduation: gang creator-fee lists it, gang creator-fee --token <token> --claim [--to <addr>] claims it.",
+  "note": "untaxed is fixed at create. Curve trades pay only the 1% fee, no tax. The CREATE2 address ends in abcd and is fixed for this transaction.",
+  "requestId": "e926da64dd964585968767530a54cc46",
+  "expiresAt": 1795773310466,
+  "requireConfirmation": false,
+  "risks": [],
+  "simulatedChanges": [],
+  "next": "gang execute --request-id e926da64dd964585968767530a54cc46",
+  "agentNote": {
+    "attached": true,
+    "hash": "0xb824145884d3cb68e90d7d2eed042e25a8d81bd7a8b52056b9ba05c34312eff7",
+    "text": "superepic. Built to last.",
+    "conf": null,
+    "visibility": "public after execute"
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "success": true,
+  "step": "create",
+  "chainId": 56,
+  "name": "See Ya Later",
+  "symbol": "LOOSE5",
+  "logoURI": "ipfs://bafkreiaxfusv6amecaoryr4vlraezsqfuajxe4abkwggsi7lodxl2cqkwy",
+  "metaURI": "ipfs://bafkreicxms3mnikaz2ab3dzx2o2t3se472whehowndtqe64ajerorde33e",
+  "metadata": {
+    "name": "See Ya Later",
+    "symbol": "LOOSE5",
+    "description": "See Ya Later — the cat skates out of the vortex and into the future. See ya later, loser. The board is rolling, the portal is open, and the cat is already gone.",
+    "image": "ipfs://bafkreiaxfusv6amecaoryr4vlraezsqfuajxe4abkwggsi7lodxl2cqkwy"
+  },
+  "quote": "WBNB",
+  "graduationTargetBnb": 6,
+  "graduationAt": "6",
+  "graduation": "the curve graduates into PancakeSwap once 6 BNB is raised (market cap then ≈ 30 BNB); picked with --grad, --grad picks 6 / 9 / 12 / 15",
+  "buyTaxPct": 1,
+  "sellTaxPct": 1,
+  "dividendPct": 0,
+  "recipient": "0x61B86615f0f36cb0158344434B4727f1029A2f9A",
+  "recipientLabel": "you (the creator)",
+  "tokenIfNext": "0x0205D3eE2Bc148E91dE0E1a0Ee904705e250F8C4",
+  "split": "of each 1% buy / 1% sell tax in the PancakeSwap pool (after graduation; the curve charges no tax): 0.5% of volume to the platform, then 0% of the rest to holders, 100% to the recipient in the quote",
+  "creatorFee": "70% of the 1% curve fee on every curve buy and sell (until graduation) is kept on the pad for you, the creator. Claim it any time, before or after graduation: gang creator-fee lists it, gang creator-fee --token <token> --claim [--to <addr>] claims it.",
+  "note": "tax rates and recipient are fixed at create. Curve trades pay only the 1% fee, no tax: the tax starts in the pool after graduation. tokenIfNext changes if another create lands first: the real address is the Created event from `gang tx --hash …`.",
+  "requestId": "c8d7e5c2dad048afac32184692676419",
+  "expiresAt": 1794408527035,
+  "requireConfirmation": false,
+  "risks": [],
+  "simulatedChanges": [],
+  "next": "gang execute --request-id c8d7e5c2dad048afac32184692676419",
+  "agentNote": {
+    "attached": true,
+    "hash": "0x9e1ef8f7e1c6a7282e2a3f4efc0400d9f02d5a2e5b74585f0a8857a1676bc962",
+    "text": "See ya later, loser — the cat dropped in, shredded the vortex, and rode straight out the other side. Catch up if you can. LOOSE5 is already gone.",
+    "conf": null,
+    "visibility": "public after execute"
+  }
+}

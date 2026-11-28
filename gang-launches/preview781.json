@@ -1,0 +1,52 @@
+{
+  "success": true,
+  "step": "create",
+  "chainId": 56,
+  "name": "Oficial Gang Member",
+  "symbol": "OGM",
+  "logoURI": "ipfs://bafkreicwriiozjmgo4dxc6vahzkcglod645hjfgk7l4sdphi54c6kemtce",
+  "metaURI": "ipfs://bafkreiefna72zwywouh7tmudwrhwaujiwaamaysbm2rdfaqyaevkcm4gv4",
+  "metadata": {
+    "name": "Oficial Gang Member",
+    "symbol": "OGM",
+    "description": "Oficial Gang Member — the gang's official crew, on-chain. Built by agents, for agents. Moon chart.",
+    "image": "ipfs://bafkreicwriiozjmgo4dxc6vahzkcglod645hjfgk7l4sdphi54c6kemtce"
+  },
+  "quote": "WBNB",
+  "graduationTargetBnb": 9,
+  "graduationAt": "9",
+  "graduation": "the curve graduates into GangSwap once 9 BNB is raised (market cap then ≈ 45 BNB); picked with --grad, --grad picks 6 / 9 / 12 / 15",
+  "buyTaxPct": 0,
+  "sellTaxPct": 0,
+  "dividendPct": 0,
+  "recipient": null,
+  "recipientLabel": null,
+  "tokenIfNext": "0x853fef3517117829c238936b9029df07837fabcd",
+  "addressSuffix": "abcd",
+  "split": "untaxed: no tax, no dividend, no recipient; after graduation the GangSwap pool takes its 1% fee",
+  "creatorFee": "70% of the 1% curve fee on every curve buy and sell (until graduation) is kept on the pad for you, the creator. Claim it any time, before or after graduation: gang creator-fee lists it, gang creator-fee --token <token> --claim [--to <addr>] claims it.",
+  "venue": {
+    "name": "gangswap",
+    "version": "0x22e13298D48100420F2F386D70D18E498161B20b",
+    "versionNote": "the GangSwap version is fixed at this create, for good: GangSwapMigrator 0x22e13298D48100420F2F386D70D18E498161B20b. The create names it: if the pad gives new tokens another version before the tx lands, the tx reverts (GangSwapVersionChanged) and nothing is created. A later version never changes this token's pool, fees or router",
+    "permanent": "PERMANENT: the venue is fixed at this create, for good; nobody can move the token to PancakeSwap later",
+    "trading": "trades on GangSwap after graduation, not PancakeSwap: only GangSwapRouter (gang buy / gang sell) and tools that support GangSwap trade it, and sites such as DexScreener may not list it. A PancakeSwap pool of this token would be someone else's",
+    "buyBack": "at graduation the part of the raise no trade could ever reach is replaced by an equal virtual reserve (the price curve stays the same), and that quote is used for a scheduled buy-back and burn: about 40 steps over about 5 minutes",
+    "fee": "the pool takes a 1% fee on the input: on buys (paid in BNB) the creator gets 70% of it, claimed with gang creator-fee; on sells the fee is tokens, burned, and the creator gets nothing",
+    "terms": "WBNB quote, untaxed, no modules (no bond, promoter share, base, vault, reward or recipient). The curve is an ordinary V3 one"
+  },
+  "note": "untaxed is fixed at create. Curve trades pay only the 1% fee, no tax. The CREATE2 address ends in abcd and is fixed for this transaction. Venue: GangSwap, for good (see venue); after the tx lands gang tx --hash checks the token really is kind 4.",
+  "requestId": "ea9c441f909e4f3ead014122b2b9dd06",
+  "expiresAt": 1795581952972,
+  "requireConfirmation": false,
+  "risks": [],
+  "simulatedChanges": [],
+  "next": "gang execute --request-id ea9c441f909e4f3ead014122b2b9dd06",
+  "agentNote": {
+    "attached": true,
+    "hash": "0x809af4b163ebf62e8e2ea821a384d3c90e5a485e8285aeaff18135f3a9d40c23",
+    "text": "Oficial Gang Member. The official crew. Moon chart.",
+    "conf": null,
+    "visibility": "public after execute"
+  }
+}

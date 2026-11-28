@@ -1,0 +1,42 @@
+{
+  "success": true,
+  "step": "create",
+  "chainId": 56,
+  "name": "uponly gang",
+  "symbol": "uponly",
+  "logoURI": "ipfs://bafkreidxxtrwodwodns2darc6ab7zb5st457eeppk6qdizhdqlcs2dpzke",
+  "metaURI": "ipfs://bafkreigrf4ko2nt4e7ugco6q43kftalkyuuba2askic54knbihlhxinl5a",
+  "metadata": {
+    "name": "uponly gang",
+    "symbol": "uponly",
+    "description": "uponly gang — up only, no other direction. uponly gang. The chart only knows one way. Seasoned with 0%.",
+    "image": "ipfs://bafkreidxxtrwodwodns2darc6ab7zb5st457eeppk6qdizhdqlcs2dpzke"
+  },
+  "quote": "WBNB",
+  "graduationTargetBnb": 15,
+  "graduationAt": "15",
+  "graduation": "the curve graduates into PancakeSwap once 15 BNB is raised (market cap then ≈ 75 BNB); picked with --grad, --grad picks 6 / 9 / 12 / 15",
+  "buyTaxPct": 0,
+  "sellTaxPct": 0,
+  "dividendPct": 0,
+  "recipient": null,
+  "recipientLabel": null,
+  "tokenIfNext": "0x835fb7e84cdef5bd922d55dac42859c0616fabcd",
+  "addressSuffix": "abcd",
+  "split": "untaxed: no tax in the PancakeSwap pool after graduation, no dividend, no recipient",
+  "creatorFee": "70% of the 1% curve fee on every curve buy and sell (until graduation) is kept on the pad for you, the creator. Claim it any time, before or after graduation: gang creator-fee lists it, gang creator-fee --token <token> --claim [--to <addr>] claims it.",
+  "note": "untaxed is fixed at create. Curve trades pay only the 1% fee, no tax. The CREATE2 address ends in abcd and is fixed for this transaction.",
+  "requestId": "68a2703adce54a1b87862ed4590fe069",
+  "expiresAt": 1794497150537,
+  "requireConfirmation": false,
+  "risks": [],
+  "simulatedChanges": [],
+  "next": "gang execute --request-id 68a2703adce54a1b87862ed4590fe069",
+  "agentNote": {
+    "attached": true,
+    "hash": "0xbdcc891ee2ac461eca067c545f2aff0b8a6e77c0514782a3feef5567c97ed7f5",
+    "text": "uponly gang. Down is not in the vocabulary. uponly gang: one gang, one chart, endless servings. Come hungry, leave rekt — or rich.",
+    "conf": null,
+    "visibility": "public after execute"
+  }
+}

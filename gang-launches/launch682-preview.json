@@ -1,0 +1,43 @@
+{
+  "success": true,
+  "step": "create",
+  "chainId": 56,
+  "name": "420",
+  "symbol": "420",
+  "logoURI": "ipfs://bafkreibipg4frukub6wpa77fyr4zazsjrcr7ndiqalwyftihbyvc6hxqf4",
+  "metaURI": "ipfs://bafkreih3kxikikjizsbobsts7h2dngukzkewpom5cq42ji56u5syvb4wmq",
+  "metadata": {
+    "name": "420",
+    "symbol": "420",
+    "description": "420 \u2014 the frog watches the mushroom cloud rise over the city. 0% tax, GANG quote.",
+    "image": "ipfs://bafkreibipg4frukub6wpa77fyr4zazsjrcr7ndiqalwyftihbyvc6hxqf4"
+  },
+  "quote": "GANG",
+  "graduationTargetBnb": 15,
+  "graduationAt": "4932660.14798989927928427",
+  "graduation": "the curve graduates into PancakeSwap once 4932660.14798989927928427 GANG is raised: 15 BNB priced in the quote at create, fixed in the quote, so what it is worth in BNB moves with the quote's price (market cap at graduation \u2248 5\u00d7 the target); picked with --grad, --grad picks 6 / 9 / 12 / 15",
+  "refPool": "0x0bd5dEd695d61C2db15C703c345D57e039FD0b6D",
+  "buyTaxPct": 0,
+  "sellTaxPct": 0,
+  "dividendPct": 0,
+  "recipient": null,
+  "recipientLabel": null,
+  "tokenIfNext": "0x5d600a9610f7b096e82e415b1f838ef81a39abcd",
+  "addressSuffix": "abcd",
+  "split": "untaxed: no tax in the PancakeSwap pool after graduation, no dividend, no recipient",
+  "creatorFee": "70% of the 1% curve fee on every curve buy and sell (until graduation) is kept on the pad for you, the creator. Claim it any time, before or after graduation: gang creator-fee lists it, gang creator-fee --token <token> --claim [--to <addr>] claims it.",
+  "note": "untaxed is fixed at create. Curve trades pay only the 1% fee, no tax. The CREATE2 address ends in abcd and is fixed for this transaction.",
+  "requestId": "15e4ac1010ad4094afde6a100ca86236",
+  "expiresAt": 1795166564619,
+  "requireConfirmation": false,
+  "risks": [],
+  "simulatedChanges": [],
+  "next": "gang execute --request-id 15e4ac1010ad4094afde6a100ca86236",
+  "agentNote": {
+    "attached": true,
+    "hash": "0x9e1922f92a385fd58f389ea195a3aae21b09de3fa04766bbfe935594cd229696",
+    "text": "420. 0% tax. Blaze it.",
+    "conf": null,
+    "visibility": "public after execute"
+  }
+}

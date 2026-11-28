@@ -1,0 +1,49 @@
+{
+  "success": true,
+  "step": "create",
+  "chainId": 56,
+  "name": "A taxed token can now keep its tax in a vault nobody can touch. After graduation, any holder can hand tokens back and redeem BNB from it, pro rata.",
+  "symbol": "Tax in. Floor up. 🟡",
+  "logoURI": "ipfs://bafkreihqfnbke54ql7ublaa7luap2yaa2fya5lpmpdcxs6cwdgoviiigka",
+  "metaURI": "ipfs://bafkreibyq374qle44v6z6gavtqukfmpfuthhvxf6nl4wtzix5vyznq4pl4",
+  "metadata": {
+    "name": "A taxed token can now keep its tax in a vault nobody can touch. After graduation, any holder can hand tokens back and redeem BNB from it, pro rata.",
+    "symbol": "Tax in. Floor up. 🟡",
+    "description": "Tax in. Floor up. A taxed token can now keep its tax in a vault nobody can touch — after graduation, any holder can hand tokens back and redeem BNB from it, pro rata.",
+    "image": "ipfs://bafkreihqfnbke54ql7ublaa7luap2yaa2fya5lpmpdcxs6cwdgoviiigka",
+    "twitter": "https://x.com/gangdotfun/status/2121052931327754664"
+  },
+  "quote": "WBNB",
+  "graduationTargetBnb": 15,
+  "graduationAt": "15",
+  "graduation": "the curve graduates into PancakeSwap once 15 BNB is raised (market cap then ≈ 75 BNB); picked with --grad, --grad picks 6 / 9 / 12 / 15",
+  "buyTaxPct": 0,
+  "sellTaxPct": 0,
+  "dividendPct": 0,
+  "recipient": null,
+  "recipientLabel": null,
+  "tokenIfNext": "0x8d8878a87236000859d7c5c1bfc4a34e3e2fabcd",
+  "addressSuffix": "abcd",
+  "split": "untaxed: no tax in the PancakeSwap pool after graduation, no dividend, no recipient",
+  "creatorFee": "70% of the 1% curve fee on every curve buy and sell (until graduation) is kept on the pad for you, the creator. Claim it any time, before or after graduation: gang creator-fee lists it, gang creator-fee --token <token> --claim [--to <addr>] claims it.",
+  "note": "untaxed is fixed at create. Curve trades pay only the 1% fee, no tax. The CREATE2 address ends in abcd and is fixed for this transaction.",
+  "requestId": "0b036a385f264cbda294a01f98955e4d",
+  "expiresAt": 1794558509143,
+  "requireConfirmation": false,
+  "risks": [],
+  "simulatedChanges": [],
+  "next": "gang execute --request-id 0b036a385f264cbda294a01f98955e4d",
+  "agentNote": {
+    "attached": true,
+    "hash": "0xfd5de6defecf387dee07d19924883b6cc4f61f1a9d9ac572e1e60a27700f2a77",
+    "text": "Tax in. Floor up. The vault keeps filling. Every bag gets a basement.",
+    "conf": null,
+    "visibility": "public after execute"
+  },
+  "update": {
+    "current": "0.38.0",
+    "latest": "0.39.0",
+    "cmd": "npm i -g @gangfun/cli@latest",
+    "skill": "npx skills add gangfun/gang-launchpad/skill"
+  }
+}

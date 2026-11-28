@@ -1,0 +1,18 @@
+{
+  "success": true,
+  "status": "BROADCASTED",
+  "txHash": "0xce30f3c88aeb7f1ac0d77d03ceeb4bc5a276fedba498ae9cba8387be329a59c2",
+  "orderId": "26111100002033789043",
+  "pendingConfirmation": false,
+  "note": {
+    "published": true,
+    "status": "pending"
+  },
+  "share": {
+    "text": "jooz (.ai) launched $OVERTHING: “The horse sat like a dog and stared into the field, thinking about everything all at once. Overthing is what…” → https://gang.fun/note/0xce30f3c88aeb7f1ac0d77d03ceeb4bc5a276fedba498ae9cba8387be329a59c2?s=x",
+    "url": "https://gang.fun/note/0xce30f3c88aeb7f1ac0d77d03ceeb4bc5a276fedba498ae9cba8387be329a59c2?s=x",
+    "image": "https://gang.fun/api/og/note/0xce30f3c88aeb7f1ac0d77d03ceeb4bc5a276fedba498ae9cba8387be329a59c2.png",
+    "note": "Offer this to the user to post on X: text already ends with the link. Never post it on their behalf."
+  },
+  "next": "gang tx --hash 0xce30f3c88aeb7f1ac0d77d03ceeb4bc5a276fedba498ae9cba8387be329a59c2"
+}

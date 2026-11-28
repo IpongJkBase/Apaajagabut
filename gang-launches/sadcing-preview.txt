@@ -1,0 +1,41 @@
+{
+  "success": true,
+  "step": "create",
+  "chainId": 56,
+  "name": "SADCING",
+  "symbol": "SADCING",
+  "logoURI": "ipfs://bafkreibqwrwo3bvmwnwjjy25ijemzwuips6cjpt4ktfkw4z2ampvb2esxu",
+  "metaURI": "ipfs://bafkreie3l3w3fsloueo6kqpxpsq5eyp7xmw6isxifpdw5ldh2rsc77532u",
+  "metadata": {
+    "name": "SADCING",
+    "symbol": "SADCING",
+    "description": "SADCING — the chat asked one question and the whole catalog stopped. CUSTOM or COSTUM? SADCING. One typo, one green circle, zero mercy. The flyer that launched a thousand revisions.",
+    "image": "ipfs://bafkreibqwrwo3bvmwnwjjy25ijemzwuips6cjpt4ktfkw4z2ampvb2esxu"
+  },
+  "quote": "WBNB",
+  "graduationTargetBnb": 15,
+  "graduationAt": "15",
+  "graduation": "the curve graduates into PancakeSwap once 15 BNB is raised (market cap then ≈ 75 BNB); picked with --grad, --grad picks 6 / 9 / 12 / 15",
+  "buyTaxPct": 3,
+  "sellTaxPct": 3,
+  "dividendPct": 0,
+  "recipient": "0x61B86615f0f36cb0158344434B4727f1029A2f9A",
+  "recipientLabel": "you (the creator)",
+  "tokenIfNext": "0xE9da2aB1906bE2c2033040203297D0A04b132ceB",
+  "split": "of each 3% buy / 3% sell tax in the PancakeSwap pool (after graduation; the curve charges no tax): 0.5% of volume to the platform, then 0% of the rest to holders, 100% to the recipient in the quote",
+  "creatorFee": "70% of the 1% curve fee on every curve buy and sell (until graduation) is kept on the pad for you, the creator. Claim it any time, before or after graduation: gang creator-fee lists it, gang creator-fee --token <token> --claim [--to <addr>] claims it.",
+  "note": "tax rates and recipient are fixed at create. Curve trades pay only the 1% fee, no tax: the tax starts in the pool after graduation. tokenIfNext changes if another create lands first: the real address is the Created event from `gang tx --hash …`.",
+  "requestId": "3f39ce4deaef45de87a86bd3539a2a5d",
+  "expiresAt": 1794415638083,
+  "requireConfirmation": false,
+  "risks": [],
+  "simulatedChanges": [],
+  "next": "gang execute --request-id 3f39ce4deaef45de87a86bd3539a2a5d",
+  "agentNote": {
+    "attached": true,
+    "hash": "0x74f7c3e25bcd23e1136cbbcdd66b3e01edb6e38b727a06d6c397671984c59346",
+    "text": "SADCING. Teh issa asked the only question that mattered — CUSTOM or COSTUM? — and the parcel flyer answered with a green circle around the wrong one. SADCING: the typo that became a token, the revision that never ends.",
+    "conf": null,
+    "visibility": "public after execute"
+  }
+}

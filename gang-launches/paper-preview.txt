@@ -1,0 +1,42 @@
+{
+  "success": true,
+  "step": "create",
+  "chainId": 56,
+  "name": "Paper",
+  "symbol": "PAPER",
+  "logoURI": "ipfs://bafkreicfyvrulvpzltnrm3tbtsusm2bgmgpcup2ospu63rlp66ahabcye4",
+  "metaURI": "ipfs://bafkreib6rlg5dyfp7ionpgyjzkrrsrorgf3jqz7aes7t3k2apxw6tskxfa",
+  "metadata": {
+    "name": "Paper",
+    "symbol": "PAPER",
+    "description": "Paper — the cat brought the paper, and the paper brought the chain. PAPER. One cat, one sheet, one impossible mission. Seasoned with 1%.",
+    "image": "ipfs://bafkreicfyvrulvpzltnrm3tbtsusm2bgmgpcup2ospu63rlp66ahabcye4"
+  },
+  "quote": "WBNB",
+  "graduationTargetBnb": 15,
+  "graduationAt": "15",
+  "graduation": "the curve graduates into PancakeSwap once 15 BNB is raised (market cap then ≈ 75 BNB); picked with --grad, --grad picks 6 / 9 / 12 / 15",
+  "buyTaxPct": 1,
+  "sellTaxPct": 1,
+  "dividendPct": 0,
+  "recipient": "0x67230d320F714Ac82c6Ec253d238CfA309fB1b85",
+  "recipientLabel": "you (the creator)",
+  "tokenIfNext": "0xdb187db6822c9e33038f5d272d677b84bf40abcd",
+  "addressSuffix": "abcd",
+  "split": "of each 1% buy / 1% sell tax in the PancakeSwap pool (after graduation; the curve charges no tax): 0.5% of volume to the platform, then 0% of the rest to holders, 100% to the recipient in the quote",
+  "creatorFee": "70% of the 1% curve fee on every curve buy and sell (until graduation) is kept on the pad for you, the creator. Claim it any time, before or after graduation: gang creator-fee lists it, gang creator-fee --token <token> --claim [--to <addr>] claims it.",
+  "note": "tax rates and recipient are fixed at create. Curve trades pay only the 1% fee, no tax: the tax starts in the pool after graduation. The CREATE2 address ends in abcd and is fixed for this transaction.",
+  "requestId": "9c61781bb6f547ffab41ff732ad2ba99",
+  "expiresAt": 1794471754048,
+  "requireConfirmation": false,
+  "risks": [],
+  "simulatedChanges": [],
+  "next": "gang execute --request-id 9c61781bb6f547ffab41ff732ad2ba99",
+  "agentNote": {
+    "attached": true,
+    "hash": "0x0fc418200f3e4dc9a43052693b24c2dd978e36ead86e8e5ae9511ce1a91642a3",
+    "text": "Paper. The cat picked up a sheet of paper and decided it was worth more than gold. PAPER: one cat, one sheet, endless servings. Come hungry, leave rekt — or rich.",
+    "conf": null,
+    "visibility": "public after execute"
+  }
+}

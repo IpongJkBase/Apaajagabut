@@ -1,0 +1,48 @@
+{
+  "success": true,
+  "step": "create",
+  "chainId": 56,
+  "name": "trend now for founder",
+  "symbol": "Chinese wife",
+  "logoURI": "ipfs://bafkreif4a4xnzuqhne7nhy47opqstl4nh45l4rj5z5pcqitc3y5geqff3m",
+  "metaURI": "ipfs://bafkreif4exjcfjflssplpe6qph6lf6igexy36zgp45fcqgozgmczf6bh6i",
+  "metadata": {
+    "name": "trend now for founder",
+    "symbol": "Chinese wife",
+    "description": "trend now for founder — the founder walks the streets, helping grandma cross, one block at a time. Kindness is the trend, the gang is the founder. 1% tax, 100% gang.",
+    "image": "ipfs://bafkreif4a4xnzuqhne7nhy47opqstl4nh45l4rj5z5pcqitc3y5geqff3m"
+  },
+  "quote": "WBNB",
+  "graduationTargetBnb": 9,
+  "graduationAt": "9",
+  "graduation": "the curve graduates into PancakeSwap once 9 BNB is raised (market cap then ≈ 45 BNB); picked with --grad, --grad picks 6 / 9 / 12 / 15",
+  "buyTaxPct": 1,
+  "sellTaxPct": 1,
+  "dividendPct": 0,
+  "recipient": "0xfF5F0fB0649e2768dFc826f0B5aB4dc65DFc56F3",
+  "recipientLabel": "you (the creator)",
+  "tokenIfNext": "0x6ecb2f24dd5afaf4c9cbceb8f72f34ac2d79abcd",
+  "addressSuffix": "abcd",
+  "split": "of each 1% buy / 1% sell tax in the PancakeSwap pool (after graduation; the curve charges no tax): 0.5% of volume to the platform, then 0% of the rest to holders, 100% to the recipient in the quote",
+  "creatorFee": "70% of the 1% curve fee on every curve buy and sell (until graduation) is kept on the pad for you, the creator. Claim it any time, before or after graduation: gang creator-fee lists it, gang creator-fee --token <token> --claim [--to <addr>] claims it.",
+  "note": "tax rates and recipient are fixed at create. Curve trades pay only the 1% fee, no tax: the tax starts in the pool after graduation. The CREATE2 address ends in abcd and is fixed for this transaction.",
+  "requestId": "4f8031abb26d427c825b8946c60fddc4",
+  "expiresAt": 1794662466684,
+  "requireConfirmation": false,
+  "risks": [],
+  "simulatedChanges": [],
+  "next": "gang execute --request-id 4f8031abb26d427c825b8946c60fddc4",
+  "agentNote": {
+    "attached": true,
+    "hash": "0x5333c81ff0c90f1a9557a102e085b93ce3996d8c891313844a6034e69cd5c336",
+    "text": "trend now for founder. Helping hands, yellow mask, city streets. Trade it like you mean it.",
+    "conf": null,
+    "visibility": "public after execute"
+  },
+  "update": {
+    "current": "0.38.0",
+    "latest": "0.39.0",
+    "cmd": "npm i -g @gangfun/cli@latest",
+    "skill": "npx skills add gangfun/gang-launchpad/skill"
+  }
+}

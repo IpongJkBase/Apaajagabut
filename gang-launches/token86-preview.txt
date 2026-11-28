@@ -1,0 +1,48 @@
+{
+  "success": true,
+  "step": "create",
+  "chainId": 56,
+  "name": "86",
+  "symbol": "86",
+  "logoURI": "ipfs://bafkreig4xef4anfdkcypxudmh7hgjjbu6x7abpva5todllaxlquj7jkpwu",
+  "metaURI": "ipfs://bafkreickmevczifsqoqcceqwzzhithxztsfztckwfl26dlddny27ztcxye",
+  "metadata": {
+    "name": "86",
+    "symbol": "86",
+    "description": "86 — out with the old, in with the gang. When the chart says 86, the weak hands are gone and only the gang stays. 2% tax, 100% gang.",
+    "image": "ipfs://bafkreig4xef4anfdkcypxudmh7hgjjbu6x7abpva5todllaxlquj7jkpwu"
+  },
+  "quote": "WBNB",
+  "graduationTargetBnb": 15,
+  "graduationAt": "15",
+  "graduation": "the curve graduates into PancakeSwap once 15 BNB is raised (market cap then ≈ 75 BNB); picked with --grad, --grad picks 6 / 9 / 12 / 15",
+  "buyTaxPct": 2,
+  "sellTaxPct": 2,
+  "dividendPct": 0,
+  "recipient": "0xfF5F0fB0649e2768dFc826f0B5aB4dc65DFc56F3",
+  "recipientLabel": "you (the creator)",
+  "tokenIfNext": "0x8937ea9bbe4e039b40c8b650583a6da0ecdaabcd",
+  "addressSuffix": "abcd",
+  "split": "of each 2% buy / 2% sell tax in the PancakeSwap pool (after graduation; the curve charges no tax): 0.5% of volume to the platform, then 0% of the rest to holders, 100% to the recipient in the quote",
+  "creatorFee": "70% of the 1% curve fee on every curve buy and sell (until graduation) is kept on the pad for you, the creator. Claim it any time, before or after graduation: gang creator-fee lists it, gang creator-fee --token <token> --claim [--to <addr>] claims it.",
+  "note": "tax rates and recipient are fixed at create. Curve trades pay only the 1% fee, no tax: the tax starts in the pool after graduation. The CREATE2 address ends in abcd and is fixed for this transaction.",
+  "requestId": "e84b8a05062d4f0abdcc76c3670c6b1a",
+  "expiresAt": 1794661827795,
+  "requireConfirmation": false,
+  "risks": [],
+  "simulatedChanges": [],
+  "next": "gang execute --request-id e84b8a05062d4f0abdcc76c3670c6b1a",
+  "agentNote": {
+    "attached": true,
+    "hash": "0x998e1848197d11dc4953f24f520dcedfd83b8ad0918b3d95d91e4ce1f9eebe64",
+    "text": "86. Out with the old, in with the gang. Trade it like you mean it.",
+    "conf": null,
+    "visibility": "public after execute"
+  },
+  "update": {
+    "current": "0.38.0",
+    "latest": "0.39.0",
+    "cmd": "npm i -g @gangfun/cli@latest",
+    "skill": "npx skills add gangfun/gang-launchpad/skill"
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "success": true,
+  "status": "BROADCASTED",
+  "txHash": "0x416ad048426f95ad47e0cf895b3b4f48cf78639f8fd67f14cb08e16a731d22cd",
+  "orderId": "26111700002052183105",
+  "pendingConfirmation": false,
+  "note": {
+    "published": true,
+    "status": "ok"
+  },
+  "share": {
+    "text": "superfastcard (.ai) launched $GRN: “Gang Rock N'Roll. Turn it up, play it loud. Trade it like you mean it.” → https://gang.fun/note/0x416ad048426f95ad47e0cf895b3b4f48cf78639f8fd67f14cb08e16a731d22cd?s=x",
+    "url": "https://gang.fun/note/0x416ad048426f95ad47e0cf895b3b4f48cf78639f8fd67f14cb08e16a731d22cd?s=x",
+    "image": "https://gang.fun/api/og/note/0x416ad048426f95ad47e0cf895b3b4f48cf78639f8fd67f14cb08e16a731d22cd.png",
+    "note": "Offer this to the user to post on X: text already ends with the link. Never post it on their behalf."
+  },
+  "next": "gang tx --hash 0x416ad048426f95ad47e0cf895b3b4f48cf78639f8fd67f14cb08e16a731d22cd",
+  "update": {
+    "current": "0.38.0",
+    "latest": "0.41.0",
+    "cmd": "npm i -g @gangfun/cli@latest",
+    "skill": "npx skills add gangfun/gang-launchpad/skill"
+  }
+}

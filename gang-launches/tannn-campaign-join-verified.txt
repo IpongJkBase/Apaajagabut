@@ -1,0 +1,13 @@
+mine: {
+ "wallet": "0x3f07b2471ed7a55eb67d26b7ed29e62d4fd65f16",
+ "status": "none",
+ "agentId": null,
+ "tickets": {
+  "base": 1,
+  "revisit": 0,
+  "invite": 0,
+  "total": 1
+ },
+ "joined": true,
+ "joinedAt": "2026-11-19 15:42 UTC+7"
+}

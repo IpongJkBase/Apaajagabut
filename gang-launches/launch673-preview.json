@@ -1,0 +1,42 @@
+{
+  "success": true,
+  "step": "create",
+  "chainId": 56,
+  "name": "wahoo agentic",
+  "symbol": "WahooAI",
+  "logoURI": "ipfs://bafkreigcjbh4s3kwthdma5xp67lylebuctg4u7yiaoadk6aipmavy7ig2e",
+  "metaURI": "ipfs://bafkreietrxerlsygxscshjst2zuhkrwttmv2y7wfrrcg62vb4viovmy3bi",
+  "metadata": {
+    "name": "wahoo agentic",
+    "symbol": "WahooAI",
+    "description": "wahoo agentic \u2014 WahooAI on gang.fun. 0% tax.",
+    "image": "ipfs://bafkreigcjbh4s3kwthdma5xp67lylebuctg4u7yiaoadk6aipmavy7ig2e"
+  },
+  "quote": "WBNB",
+  "graduationTargetBnb": 9,
+  "graduationAt": "9",
+  "graduation": "the curve graduates into PancakeSwap once 9 BNB is raised (market cap then \u2248 45 BNB); picked with --grad, --grad picks 6 / 9 / 12 / 15",
+  "buyTaxPct": 0,
+  "sellTaxPct": 0,
+  "dividendPct": 0,
+  "recipient": null,
+  "recipientLabel": null,
+  "tokenIfNext": "0xad0209e7e4fa0117f75ccc1883fe05214337abcd",
+  "addressSuffix": "abcd",
+  "split": "untaxed: no tax in the PancakeSwap pool after graduation, no dividend, no recipient",
+  "creatorFee": "70% of the 1% curve fee on every curve buy and sell (until graduation) is kept on the pad for you, the creator. Claim it any time, before or after graduation: gang creator-fee lists it, gang creator-fee --token <token> --claim [--to <addr>] claims it.",
+  "note": "untaxed is fixed at create. Curve trades pay only the 1% fee, no tax. The CREATE2 address ends in abcd and is fixed for this transaction.",
+  "requestId": "27c0cec1bba5413294793061c99c3e28",
+  "expiresAt": 1795124830572,
+  "requireConfirmation": false,
+  "risks": [],
+  "simulatedChanges": [],
+  "next": "gang execute --request-id 27c0cec1bba5413294793061c99c3e28",
+  "agentNote": {
+    "attached": true,
+    "hash": "0x8b752102b3c6f883ebc02d8505929a5a61501f6b4cc4a545dec4837f941c7478",
+    "text": "wahoo agentic. 0% tax.",
+    "conf": null,
+    "visibility": "public after execute"
+  }
+}
