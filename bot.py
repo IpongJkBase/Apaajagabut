@@ -397,11 +397,12 @@ def main():
             try:
                 tok0 = w3.eth.contract(address=w3.to_checksum_address(p["token"]), abi=ERC20_ABI)
                 bal0 = tok0.functions.balanceOf(wallet).call()
-                cv = lp.functions.curves(w3.to_checksum_address(p["token"])).call()
-                if cv[5]:  # graduated — quote lewat router (launchpad quote revert)
-                    q = router.functions.quoteSell(w3.to_checksum_address(p["token"]), bal0, wallet).call() / 10**18
-                else:
+                try:
+                    # coba DUA route: launchpad dulu (token curve); kalau revert
+                    # (token graduated), coba router
                     q = lp.functions.quoteSell(w3.to_checksum_address(p["token"]), bal0).call()[0] / 10**18
+                except Exception:
+                    q = router.functions.quoteSell(w3.to_checksum_address(p["token"]), bal0, wallet).call() / 10**18
             except Exception:
                 pass
             if q is None and t:

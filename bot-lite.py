@@ -255,13 +255,6 @@ def quote_sell(virt_eth, virt_tok, real_eth, amount_tok, fee_bps):
     gross = min(gross, real_eth)
     return gross * (1 - fee_bps / 10000)
 
-def is_graduated(cv_bytes):
-    """curves() mengembalikan (creator, virtualEth, virtualToken, realEth,
-    realToken, graduated, feeBps) — graduated adalah nilai ke-6 (offset 160)."""
-    if len(cv_bytes) < 224:
-        return False
-    return u256(cv_bytes, 5) != 0
-
 def decode_token_created(lg):
     """Decode log TokenCreated -> dict token."""
     topics = lg["topics"]
@@ -323,14 +316,14 @@ def main():
         return eth_call(LAUNCHPAD, data)
 
     def chain_quote_sell(token, amount_wei):
-        # quote lewat launchpad kalau curve, lewat router kalau graduated
-        # (launchpad quote revert QuoteInPool untuk token graduated)
-        cv = eth_call(LAUNCHPAD, SEL_CURVES + enc_addr(token))
-        if is_graduated(cv):
+        # coba DUA route: launchpad dulu (token curve); kalau revert
+        # (token graduated), coba router. eth_call gratis jadi fallback aman.
+        try:
+            data = SEL_QUOTE_SELL + enc_addr(token) + enc_u256(amount_wei)
+            return eth_call(LAUNCHPAD, data)
+        except Exception:
             data = SEL_ROUTER_QUOTE_SELL + enc_addr(token) + enc_u256(amount_wei) + enc_addr(WALLET)
             return eth_call(ROUTER, data)
-        data = SEL_QUOTE_SELL + enc_addr(token) + enc_u256(amount_wei)
-        return eth_call(LAUNCHPAD, data)
 
     def do_buy(t):
         nonlocal spent
