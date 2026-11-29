@@ -1,6 +1,10 @@
 #!/usr/bin/env python3
 """Auto-buy AURA+ (graduated) dari dev wallet — 500x @ 0,004 ETH tiap 20 detik.
 
+SAMA seperti bot-lite.py: hanya butuh Python standar + `ecdsa`
+(TANPA web3 — Termux di HP tidak punya web3/eth_abi).
+    pip install ecdsa
+
 Cara pakai (di HP, Termux, dari folder repo):
   1. Pastikan GAMA_SNIPER_KEY sudah di-set (export GAMA_SNIPER_KEY='0x...').
      Key TIDAK PERNAH ditulis di file ini / di chat.
@@ -23,14 +27,14 @@ masuk ke wallet personal (creator AURA+), 1% platform. Dari total 2 ETH,
 ~0,2 ETH kembali ke wallet personal sebagai creator fee.
 Total 500 buy = 2 ETH, durasi ~2 jam 47 menit (500 x 20 detik).
 """
+import hashlib
 import json
 import os
 import sys
 import time
+import urllib.error
+import urllib.request
 from datetime import datetime
-
-from eth_abi import encode
-from web3 import Web3
 
 RPC = "https://sepolia-rpc.giwa.io"
 CHAIN_ID = 91342
@@ -48,8 +52,165 @@ SIM_FROM = os.environ.get("SIM_FROM", "").strip()
 STATE_FILE = os.path.join(os.path.dirname(os.path.abspath(__file__)), "autobuy-aura-state.json")
 LOG_FILE = os.path.join(os.path.dirname(os.path.abspath(__file__)), "autobuy-aura.log")
 BUY_SEL = bytes.fromhex("cce7ec13")
+WALLET = ""
+
+# ---------------------------------------------------------------- keccak-256 (pure python, disalin dari bot-lite.py)
+_MASK64 = (1 << 64) - 1
+_RC = [0x0000000000000001, 0x0000000000008082, 0x800000000000808A,
+       0x8000000080008000, 0x000000000000808B, 0x0000000080000001,
+       0x8000000080008081, 0x8000000000008009, 0x000000000000008A,
+       0x0000000000000088, 0x0000000080008009, 0x000000008000000A,
+       0x000000008000808B, 0x800000000000008B, 0x8000000000008089,
+       0x8000000000008003, 0x8000000000008002, 0x8000000000000080,
+       0x000000000000800A, 0x800000008000000A, 0x8000000080008081,
+       0x8000000000008080, 0x0000000080000001, 0x8000000080008008]
+_R = [[0, 36, 3, 41, 18], [1, 44, 10, 45, 2], [62, 6, 43, 15, 61],
+      [28, 55, 25, 21, 56], [27, 20, 39, 8, 14]]
 
 
+def _rol(x, n):
+    return ((x << n) | (x >> (64 - n))) & _MASK64
+
+
+def _keccak_f(state):
+    for rnd in range(24):
+        C = [state[x] ^ state[x + 5] ^ state[x + 10] ^ state[x + 15] ^ state[x + 20] for x in range(5)]
+        D = [C[(x + 4) % 5] ^ _rol(C[(x + 1) % 5], 1) for x in range(5)]
+        state = [state[x + 5 * y] ^ D[x] for y in range(5) for x in range(5)]
+        B = [0] * 25
+        for x in range(5):
+            for y in range(5):
+                B[y + 5 * ((2 * x + 3 * y) % 5)] = _rol(state[x + 5 * y], _R[x][y])
+        for x in range(5):
+            for y in range(5):
+                state[x + 5 * y] = B[x + 5 * y] ^ ((~B[(x + 1) % 5 + 5 * y]) & B[(x + 2) % 5 + 5 * y])
+        state[0] ^= _RC[rnd]
+    return state
+
+
+def keccak_256(data=b''):
+    rate = 136
+    state = [0] * 25
+    padded = bytearray(data)
+    padded.append(0x01)
+    while len(padded) % rate != rate - 1:
+        padded.append(0x00)
+    padded.append(0x80)
+    for off in range(0, len(padded), rate):
+        block = padded[off:off + rate]
+        for i in range(rate // 8):
+            state[i] ^= int.from_bytes(block[i * 8:(i + 1) * 8], 'little')
+        state = _keccak_f(state)
+    out = b''
+    while len(out) < 32:
+        for i in range(rate // 8):
+            out += state[i].to_bytes(8, 'little')
+        if len(out) >= 32:
+            break
+        state = _keccak_f(state)
+    return out[:32]
+
+
+# ---------------------------------------------------------------- RLP (disalin dari bot-lite.py)
+def _rlp_len(l, offset):
+    if l < 56:
+        return bytes([offset + l])
+    bl = l.to_bytes((l.bit_length() + 7) // 8, 'big')
+    return bytes([offset + 55 + len(bl)]) + bl
+
+
+def rlp_encode(item):
+    if isinstance(item, bytes):
+        if len(item) == 1 and item[0] < 0x80:
+            return item
+        return _rlp_len(len(item), 0x80) + item
+    if isinstance(item, int):
+        return rlp_encode(b'' if item == 0 else item.to_bytes((item.bit_length() + 7) // 8, 'big'))
+    if isinstance(item, list):
+        payload = b''.join(rlp_encode(x) for x in item)
+        return _rlp_len(len(payload), 0xc0) + payload
+    raise TypeError(type(item))
+
+
+# ---------------------------------------------------------------- RPC (urllib saja, disalin dari bot-lite.py)
+def rpc(method, params=None):
+    body = json.dumps({"jsonrpc": "2.0", "id": 1, "method": method,
+                       "params": params or []}).encode()
+    req = urllib.request.Request(RPC, data=body, headers={"Content-Type": "application/json",
+                                                         "User-Agent": "Mozilla/5.0"})
+    with urllib.request.urlopen(req, timeout=15) as r:
+        d = json.load(r)
+    if "error" in d:
+        raise RuntimeError(d["error"])
+    return d["result"]
+
+
+def rpc_int(result_hex):
+    return int(result_hex, 16)
+
+
+def get_nonce():
+    """Nonce berikutnya, hitung tx yang masih pending juga — supaya tx
+    berurutan tidak bentrok nonce."""
+    try:
+        return rpc_int(rpc("eth_getTransactionCount", [WALLET, "pending"]))
+    except Exception:
+        return rpc_int(rpc("eth_getTransactionCount", [WALLET, "latest"]))
+
+
+def enc_addr(a):
+    return bytes.fromhex(a[2:].rjust(64, '0'))
+
+
+def enc_u256(n):
+    return int(n).to_bytes(32, 'big')
+
+
+# ---------------------------------------------------------------- signing (ecdsa, EIP-155, disalin dari bot-lite.py)
+def sign_tx(privkey_hex, nonce, gas_price, gas, to, value_wei, data):
+    from ecdsa import SigningKey, SECP256k1
+    from ecdsa.ellipticcurve import Point
+    sk = SigningKey.from_string(bytes.fromhex(privkey_hex[2:] if privkey_hex.startswith("0x") else privkey_hex),
+                                curve=SECP256k1)
+    curve = SECP256k1
+    n, p = curve.order, curve.curve.p()
+    G = curve.generator
+    unsigned = [nonce, gas_price, gas, bytes.fromhex(to[2:]), value_wei, data, CHAIN_ID, 0, 0]
+    digest = keccak_256(rlp_encode(unsigned))
+    digest_int = int.from_bytes(digest, 'big')
+    sig = sk.sign_digest_deterministic(digest, hashfunc=hashlib.sha256,
+                                       sigencode=lambda r, s, o: (r, s))
+    r, s = sig
+    if s > n // 2:
+        s = n - s  # low-s (canonical); recovery id dicari ulang dari s final
+    pub = sk.verifying_key.pubkey.point
+    r_inv = pow(r, -1, n)
+    found = None
+    for recid in (0, 1):
+        y2 = (pow(r, 3, p) + 7) % p
+        y = pow(y2, (p + 1) // 4, p)
+        if (y & 1) != recid:
+            y = p - y
+        R = Point(curve.curve, r, y)
+        Q = (-digest_int * r_inv % n) * G + (s * r_inv % n) * R
+        if Q == pub:
+            found = recid
+            break
+    assert found is not None, "recovery id tidak ketemu"
+    v = CHAIN_ID * 2 + 35 + found
+    signed = [nonce, gas_price, gas, bytes.fromhex(to[2:]), value_wei, data, v, r, s]
+    return "0x" + rlp_encode(signed).hex()
+
+
+def address_from_key(privkey_hex):
+    from ecdsa import SigningKey, SECP256k1
+    sk = SigningKey.from_string(bytes.fromhex(privkey_hex[2:] if privkey_hex.startswith("0x") else privkey_hex),
+                                curve=SECP256k1)
+    pub = sk.verifying_key.to_string()
+    return "0x" + keccak_256(pub)[-20:].hex()
+
+
+# ---------------------------------------------------------------- helpers autobuy
 def log(msg):
     line = f"[{datetime.now().strftime('%H:%M:%S')}] {msg}"
     print(line, flush=True)
@@ -79,17 +240,35 @@ def save_state(state):
     os.replace(tmp, STATE_FILE)
 
 
+def buy_sim(from_addr, value_wei):
+    """Quote via simulasi buy() (minOut=0) — kembalikan tokensOut (int)."""
+    data = BUY_SEL + enc_addr(TOKEN) + enc_u256(0)
+    res = rpc("eth_call", [{"from": from_addr, "to": LAUNCHPAD,
+                            "value": hex(value_wei), "data": "0x" + data.hex()}, "latest"])
+    return int(res, 16)
+
+
+def wait_receipt(tx_hash, timeout=60):
+    t0 = time.time()
+    while time.time() - t0 < timeout:
+        try:
+            rc = rpc("eth_getTransactionReceipt", [tx_hash])
+        except Exception:
+            rc = None
+        if rc:
+            return rc
+        time.sleep(2)
+    raise RuntimeError(f"receipt tidak muncul setelah {timeout} dtk: {tx_hash}")
+
+
 def main():
+    global WALLET
     key = os.environ.get("GAMA_SNIPER_KEY", "").strip()
     if not key:
         print("GAMA_SNIPER_KEY belum di-set. export GAMA_SNIPER_KEY='0x...' dulu.")
         sys.exit(1)
-    w3 = Web3(Web3.HTTPProvider(RPC, request_kwargs={"headers": {"User-Agent": "Mozilla/5.0"}}))
-    acct = w3.eth.account.from_key(key)
-    wallet = acct.address
-    sim_from = Web3.to_checksum_address(SIM_FROM) if SIM_FROM else wallet
-    lp = Web3.to_checksum_address(LAUNCHPAD)
-    token = Web3.to_checksum_address(TOKEN)
+    WALLET = address_from_key(key)
+    sim_from = SIM_FROM if SIM_FROM else WALLET
     buy_wei = int(BUY_ETH * 1e18)
     state = load_state()
     done = int(state.get("buys_done", 0))
@@ -97,12 +276,12 @@ def main():
     tokens = int(state.get("tokens_bought", 0))
 
     log(f"mode: {'DRY_RUN (simulasi saja, tidak kirim tx)' if DRY_RUN else 'LIVE'}")
-    log(f"wallet: {wallet}")
+    log(f"wallet: {WALLET}")
     log(f"token: {TOKEN} | per buy: {BUY_ETH} ETH | total: {TOTAL_ETH} ETH / {NUM_BUYS} buy / tiap {INTERVAL_SEC:g} dtk")
     log(f"lanjut dari buy ke-{done + 1} (sudah {done} buy, {spent / 1e18:.4f} ETH, {tokens / 1e18:,.0f} token)")
 
     if not DRY_RUN:
-        bal = w3.eth.get_balance(wallet) / 1e18
+        bal = rpc_int(rpc("eth_getBalance", [WALLET, "latest"])) / 1e18
         need = (NUM_BUYS - done) * BUY_ETH
         log(f"saldo ETH wallet: {bal:.4f} (butuh {need:.4f} + gas)")
         if bal < need + 0.01:
@@ -113,39 +292,26 @@ def main():
     for i in range(done + 1, NUM_BUYS + 1):
         t0 = time.time()
         try:
-            # 1. quote via simulasi buy() (minOut=0) — quoteBuy revert utk graduated
-            sim_data = BUY_SEL + encode(["address", "uint256"], [token, 0])
-            sim = w3.eth.call({"from": sim_from, "to": lp, "value": buy_wei, "data": sim_data})
-            tokens_out = int.from_bytes(sim, "big")
+            tokens_out = buy_sim(sim_from, buy_wei)
             if tokens_out <= 0:
                 raise RuntimeError("simulasi buy mengembalikan 0 token")
             min_out = tokens_out // 2
             if DRY_RUN:
                 log(f"buy #{i}/{NUM_BUYS}: simulasi {BUY_ETH} ETH -> {tokens_out / 1e18:,.0f} token (minOut {min_out / 1e18:,.0f}) [DRY]")
             else:
-                data = BUY_SEL + encode(["address", "uint256"], [token, min_out])
-                nonce = w3.eth.get_transaction_count(wallet, "pending")
-                try:
-                    gas = w3.eth.estimate_gas({"from": wallet, "to": lp, "value": buy_wei, "data": data})
-                    gas = int(gas * 1.2) + 10000
-                except Exception:
-                    gas = 500000
-                tx = {
-                    "from": wallet, "to": lp, "value": buy_wei, "data": data,
-                    "nonce": nonce, "gas": gas, "gasPrice": w3.eth.gas_price,
-                    "chainId": CHAIN_ID,
-                }
-                signed = acct.sign_transaction(tx)
-                h = w3.eth.send_raw_transaction(signed.raw_transaction)
-                rc = w3.eth.wait_for_transaction_receipt(h, timeout=60)
-                if rc.get("status") != 1:
-                    raise RuntimeError(f"tx gagal (status {rc.get('status')}) hash {h.hex()}")
+                data = BUY_SEL + enc_addr(TOKEN) + enc_u256(min_out)
+                gas_price = rpc_int(rpc("eth_gasPrice"))
+                raw = sign_tx(key, get_nonce(), gas_price, 500_000, LAUNCHPAD, buy_wei, data)
+                h = rpc("eth_sendRawTransaction", [raw])
+                rc = wait_receipt(h)
+                if rc.get("status") != "0x1":
+                    raise RuntimeError(f"tx gagal (status {rc.get('status')}) hash {h}")
                 spent += buy_wei
                 tokens += tokens_out
                 state.update({"buys_done": i, "spent_wei": spent, "tokens_bought": tokens,
                               "last_buy_at": datetime.now().isoformat()})
                 save_state(state)
-                log(f"buy #{i}/{NUM_BUYS} OK: {BUY_ETH} ETH -> ~{tokens_out / 1e18:,.0f} token | tx {h.hex()[:18]}... | total {spent / 1e18:.4f} ETH, {tokens / 1e18:,.0f} token")
+                log(f"buy #{i}/{NUM_BUYS} OK: {BUY_ETH} ETH -> ~{tokens_out / 1e18:,.0f} token | tx {h[:18]}... | total {spent / 1e18:.4f} ETH, {tokens / 1e18:,.0f} token")
             fails = 0
         except KeyboardInterrupt:
             log("Diberhentikan user (Ctrl+C) — progress tersimpan, jalan ulang untuk lanjut.")
