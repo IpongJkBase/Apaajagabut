@@ -76,13 +76,6 @@ function parseEther(str) {
   const [w, f = ''] = str.split('.');
   return BigInt(w) * 10n ** 18n + BigInt((f + '000000000000000000').slice(0, 18));
 }
-async function rpc(method, params) {
-  const r = await fetch(L2_RPC, { method: 'POST', headers: { 'Content-Type': 'application/json' },
-    body: JSON.stringify({ jsonrpc: '2.0', id: 1, method, params }) });
-  const j = await r.json();
-  if (j.error) throw new Error(j.error.message);
-  return j.result;
-}
 let account = null;
 
 async function refresh() {
@@ -92,11 +85,15 @@ async function refresh() {
   try {
     const chainId = await window.ethereum.request({ method: 'eth_chainId' });
     $('net').textContent = chainId === L2_CHAIN_ID_HEX ? 'Robinhood Chain Testnet ✓' : ('Chain ' + parseInt(chainId, 16) + ' — akan dipindah otomatis');
-    const balHex = await rpc('eth_getBalance', [account, 'latest']);
+  } catch (e) { log('Gagal baca chain: ' + e.message, 'err'); }
+  try {
+    // saldo dibaca lewat wallet (Rabby), bukan fetch RPC langsung —
+    // fetch dari halaman GitHub Pages ke RPC Robinhood diblokir (Failed to fetch / CORS)
+    const balHex = await window.ethereum.request({ method: 'eth_getBalance', params: [account, 'latest'] });
     const bal = Number(BigInt(balHex)) / 1e18;
     $('bal').textContent = bal.toFixed(4) + ' ETH';
-    $('withdrawBtn').disabled = false;
-  } catch (e) { log('Gagal baca saldo: ' + e.message, 'err'); }
+  } catch (e) { $('bal').textContent = '—'; log('Gagal baca saldo: ' + e.message, 'err'); }
+  $('withdrawBtn').disabled = false;
 }
 
 $('connectBtn').onclick = async () => {
@@ -132,9 +129,11 @@ async function ensureChain() {
 
 $('maxBtn').onclick = async () => {
   if (!account) return;
-  const balHex = await rpc('eth_getBalance', [account, 'latest']);
-  const bal = Number(BigInt(balHex)) / 1e18;
-  $('amount').value = Math.max(0, bal - 0.01).toFixed(4);
+  try {
+    const balHex = await window.ethereum.request({ method: 'eth_getBalance', params: [account, 'latest'] });
+    const bal = Number(BigInt(balHex)) / 1e18;
+    $('amount').value = Math.max(0, bal - 0.01).toFixed(4);
+  } catch (e) { log('Gagal baca saldo: ' + e.message, 'err'); }
 };
 
 $('withdrawBtn').onclick = async () => {
