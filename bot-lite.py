@@ -9,6 +9,7 @@ Aturan (sama seperti bot.py):
   - 0.25 ETH per beli, tanpa batas anggaran — beli terus sampai saldo
     habis (berhenti beli kalau saldo < 0.26 ETH, sisakan 0.01 ETH buat gas jual)
   - Hanya beli token dengan creator fee <= 5% (buy tax max 5%)
+  - Skip token kalau creator sudah pegang > 2% supply saat beli (dev buy)
   - TP 75% MATI (user jual manual); CL $90 HIDUP: jual SEMUA saat rugi
     posisi > $90 dari nilai masuk; token buatan sendiri di-skip
 
@@ -55,6 +56,7 @@ BLACKLIST_CREATORS = {
 }
 BUY_ETH = 0.25           # ETH per beli
 MAX_CREATOR_FEE_BPS = 500  # beli hanya token dengan creator fee <= 5% (buy tax max 5%)
+DEV_MAX_HOLD_PCT = 2.0  # jangan beli kalau creator sudah pegang > 2% supply (20 jt token) saat beli — dev buy, risiko dump (DODOTFUN 25%, KOPI 35%); 0 = filter mati
 BUY_AT_ELAPSED = 2       # beli saat token berumur N detik (pajak snipe 3%)
 SELL_TARGET_ETH = 0.5    # jual 75% saat nilai posisi >= ini (2x dari beli 0.25 ETH); sisakan 25%
 STOP_LOSS_USD = 90.0  # auto cut-loss: jual SEMUA saat rugi posisi > ini (USD) dari nilai masuk; None = mati
@@ -403,6 +405,16 @@ def main():
             if _creator_onchain in BLACKLIST_CREATORS:
                 log(f"SKIP {t.get('name')} ({t.get('symbol')}) {t['address'][:12]}... (creator di-blacklist, on-chain)")
                 return
+            # dev-buy filter: saldo creator on-chain saat mau beli — normalnya
+            # creator pegang 0–1,4% supply; dev buy langsung kelihatan besar
+            try:
+                _dev_bal_b = eth_call(t["address"], SEL_BALANCE_OF + enc_addr(_creator_onchain))
+                _dev_bal = u256(_dev_bal_b, 0) / 10**18
+                if DEV_MAX_HOLD_PCT > 0 and _dev_bal > DEV_MAX_HOLD_PCT / 100 * 1_000_000_000:
+                    log(f"SKIP {t.get('name')} ({t.get('symbol')}) {t['address'][:12]}... (dev buy: creator pegang {_dev_bal:,.0f} token = {_dev_bal / 10**7:.1f}% supply)")
+                    return
+            except Exception:
+                pass  # balance tidak terbaca — jangan blokir beli
         except Exception:
             pass
         elapsed = max(0, int(time.time()) - int(t["created_at"]))
