@@ -171,6 +171,14 @@ def main():
     dry = os.environ.get("DRY_RUN", "1") != "0"
     key = os.environ.get("GAMA_SNIPER_KEY", "")
     w3 = Web3(Web3.HTTPProvider(RPC))
+
+    def get_nonce():
+        """Nonce berikutnya, hitung tx yang masih pending juga — supaya tx
+        berurutan (mis. banyak CL sekaligus) tidak bentrok nonce."""
+        try:
+            return w3.eth.get_transaction_count(wallet, "pending")
+        except Exception:
+            return w3.eth.get_transaction_count(wallet)
     assert w3.is_connected(), "RPC tidak terjangkau"
     wallet = w3.to_checksum_address(WALLET)
     lp = w3.eth.contract(address=w3.to_checksum_address(LAUNCHPAD), abi=LAUNCHPAD_ABI)
@@ -286,7 +294,7 @@ def main():
             bought.add(addr)
             return
         try:
-            nonce = w3.eth.get_transaction_count(wallet)
+            nonce = get_nonce()
             tx = lp.functions.buy(w3.to_checksum_address(t["address"]), min_out).build_transaction({
                 "from": wallet, "value": w3.to_wei(BUY_ETH, "ether"),
                 "gas": 500_000, "gasPrice": w3.eth.gas_price,
@@ -457,7 +465,7 @@ def main():
                     bal = tok.functions.balanceOf(wallet).call()
                     sell_amt = bal * 75 // 100
                     min_eth = int(q * 0.75 * 0.95 * 10**18)
-                    nonce = w3.eth.get_transaction_count(wallet)
+                    nonce = get_nonce()
                     tx = lp.functions.sell(w3.to_checksum_address(p["token"]), sell_amt, min_eth).build_transaction({
                         "from": wallet, "gas": 500_000, "gasPrice": w3.eth.gas_price,
                         "nonce": nonce, "chainId": CHAIN_ID,
@@ -481,31 +489,49 @@ def main():
                 entry = float(p.get("entry_eth") or BUY_ETH)
                 loss_usd = (entry - q) * px
                 if loss_usd > STOP_LOSS_USD:
-                    log(f"CL {p['name']}: rugi ~${loss_usd:.0f} > ${STOP_LOSS_USD:.0f} (nilai ~{q:.3f} ETH, masuk ~{entry:.3f} ETH)")
-                    if dry:
-                        log("  [DRY] akan CL (jual semua)")
+                    # posisi sudah tidak bernilai (~$0): tidak ada yang bisa
+                    # diselamatkan — hapus dari daftar tanpa coba jual
+                    # (token tetap di wallet), supaya tidak spam error
+                    if q < 0.001:
+                        positions.remove(p)
+                        state["positions"] = positions
+                        save_state(state)
+                        log(f"CL {p['name']}: nilai ~${q * px:.2f} (~0) — posisi dihapus dari daftar, token tetap di wallet")
+                    # CL gagal sebelumnya: tunggu 10 menit sebelum coba lagi
+                    elif p.get("cl_fail_at") and time.time() - p["cl_fail_at"] < 600:
+                        pass
                     else:
-                        try:
-                            tok = w3.eth.contract(address=w3.to_checksum_address(p["token"]), abi=ERC20_ABI)
-                            bal = tok.functions.balanceOf(wallet).call()
-                            min_eth = int(q * 0.95 * 10**18)
-                            nonce = w3.eth.get_transaction_count(wallet)
-                            tx = lp.functions.sell(w3.to_checksum_address(p["token"]), bal, min_eth).build_transaction({
-                                "from": wallet, "gas": 500_000, "gasPrice": w3.eth.gas_price,
-                                "nonce": nonce, "chainId": CHAIN_ID,
-                            })
-                            signed = acct.sign_transaction(tx)
-                            h = w3.eth.send_raw_transaction(signed.raw_transaction)
-                            rc = w3.eth.wait_for_transaction_receipt(h, timeout=30)
-                            if rc["status"] == 1:
-                                positions.remove(p)
+                        log(f"CL {p['name']}: rugi ~${loss_usd:.0f} > ${STOP_LOSS_USD:.0f} (nilai ~{q:.3f} ETH, masuk ~{entry:.3f} ETH)")
+                        if dry:
+                            log("  [DRY] akan CL (jual semua)")
+                        else:
+                            try:
+                                tok = w3.eth.contract(address=w3.to_checksum_address(p["token"]), abi=ERC20_ABI)
+                                bal = tok.functions.balanceOf(wallet).call()
+                                min_eth = int(q * 0.95 * 10**18)
+                                nonce = get_nonce()
+                                tx = lp.functions.sell(w3.to_checksum_address(p["token"]), bal, min_eth).build_transaction({
+                                    "from": wallet, "gas": 500_000, "gasPrice": w3.eth.gas_price,
+                                    "nonce": nonce, "chainId": CHAIN_ID,
+                                })
+                                signed = acct.sign_transaction(tx)
+                                h = w3.eth.send_raw_transaction(signed.raw_transaction)
+                                rc = w3.eth.wait_for_transaction_receipt(h, timeout=30)
+                                if rc["status"] == 1:
+                                    positions.remove(p)
+                                    state["positions"] = positions
+                                    save_state(state)
+                                    log(f"  CL OK tx {h.hex()[:18]}... — posisi {p['name']} ditutup")
+                                else:
+                                    log("  CL GAGAL (revert) — coba lagi 10 menit lagi")
+                                    p["cl_fail_at"] = time.time()
+                                    state["positions"] = positions
+                                    save_state(state)
+                            except Exception as e:
+                                log(f"  CL error: {e} — coba lagi 10 menit lagi")
+                                p["cl_fail_at"] = time.time()
                                 state["positions"] = positions
                                 save_state(state)
-                                log(f"  CL OK tx {h.hex()[:18]}... — posisi {p['name']} ditutup")
-                            else:
-                                log("  CL GAGAL (revert)")
-                        except Exception as e:
-                            log(f"  CL error: {e}")
         time.sleep(POLL_S)
 
 if __name__ == "__main__":

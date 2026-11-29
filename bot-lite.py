@@ -166,6 +166,14 @@ def rpc(method, params=None):
 def rpc_int(result_hex):
     return int(result_hex, 16)
 
+def get_nonce():
+    """Nonce berikutnya, hitung tx yang masih pending juga — supaya tx
+    berurutan (mis. banyak CL sekaligus) tidak bentrok nonce."""
+    try:
+        return rpc_int(rpc("eth_getTransactionCount", [WALLET, "pending"]))
+    except Exception:
+        return rpc_int(rpc("eth_getTransactionCount", [WALLET, "latest"]))
+
 def eth_call(to, data):
     res = rpc("eth_call", [{"to": to, "data": "0x" + data.hex()}, "latest"])
     return bytes.fromhex(res[2:])
@@ -418,7 +426,7 @@ def main():
             return
         try:
             data = SEL_BUY + enc_addr(t["address"]) + enc_u256(min_out)
-            nonce = rpc_int(rpc("eth_getTransactionCount", [WALLET, "latest"]))
+            nonce = get_nonce()
             gas_price = rpc_int(rpc("eth_gasPrice", []))
             raw = sign_tx(key, nonce, gas_price, 500_000, LAUNCHPAD, int(BUY_ETH * 10**18), data)
             h = rpc("eth_sendRawTransaction", [raw])
@@ -580,6 +588,18 @@ def main():
                     entry = float(p.get("entry_eth") or BUY_ETH)
                     loss_usd = (entry - q) * px
                     if loss_usd > STOP_LOSS_USD:
+                        # posisi sudah tidak bernilai (~$0): tidak ada yang bisa
+                        # diselamatkan — hapus dari daftar tanpa coba jual
+                        # (token tetap di wallet), supaya tidak spam error
+                        if q < 0.001:
+                            positions.remove(p)
+                            state["positions"] = positions
+                            save_state(state)
+                            log(f"CL {p['name']}: nilai ~${q * px:.2f} (~0) — posisi dihapus dari daftar, token tetap di wallet")
+                            continue
+                        # CL gagal sebelumnya: tunggu 10 menit sebelum coba lagi
+                        if p.get("cl_fail_at") and time.time() - p["cl_fail_at"] < 600:
+                            continue
                         log(f"CL {p['name']}: rugi ~${loss_usd:.0f} > ${STOP_LOSS_USD:.0f} (nilai ~{q:.3f} ETH, masuk ~{entry:.3f} ETH)")
                         if dry:
                             log("  [DRY] akan CL (jual semua)")
@@ -589,7 +609,7 @@ def main():
                             bal = u256(bal_b, 0)
                             min_eth = int(q * 0.95 * 10**18)
                             data = SEL_SELL + enc_addr(p["token"]) + enc_u256(bal) + enc_u256(min_eth)
-                            nonce = rpc_int(rpc("eth_getTransactionCount", [WALLET, "latest"]))
+                            nonce = get_nonce()
                             gas_price = rpc_int(rpc("eth_gasPrice", []))
                             raw = sign_tx(key, nonce, gas_price, 500_000, LAUNCHPAD, 0, data)
                             h = rpc("eth_sendRawTransaction", [raw])
@@ -605,9 +625,15 @@ def main():
                                 save_state(state)
                                 log(f"  CL OK tx {h[:18]}... — posisi {p['name']} ditutup")
                             else:
-                                log("  CL GAGAL (revert)")
+                                log("  CL GAGAL (revert) — coba lagi 10 menit lagi")
+                                p["cl_fail_at"] = time.time()
+                                state["positions"] = positions
+                                save_state(state)
                         except Exception as e:
-                            log(f"  CL error: {e}")
+                            log(f"  CL error: {e} — coba lagi 10 menit lagi")
+                            p["cl_fail_at"] = time.time()
+                            state["positions"] = positions
+                            save_state(state)
                 continue
             log(f"JUAL 75% {p['name']}: nilai ~{q:.3f} ETH >= {SELL_TARGET_ETH} (2x) (punya {p['amount']:,.0f})")
             if dry:
@@ -624,7 +650,7 @@ def main():
                     q75 = q * 0.75
                 min_eth = int(q75 * 0.95 * 10**18)
                 data = SEL_SELL + enc_addr(p["token"]) + enc_u256(sell_amt) + enc_u256(min_eth)
-                nonce = rpc_int(rpc("eth_getTransactionCount", [WALLET, "latest"]))
+                nonce = get_nonce()
                 gas_price = rpc_int(rpc("eth_gasPrice", []))
                 raw = sign_tx(key, nonce, gas_price, 500_000, LAUNCHPAD, 0, data)
                 h = rpc("eth_sendRawTransaction", [raw])
