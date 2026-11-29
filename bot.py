@@ -47,6 +47,7 @@ BLACKLIST_CREATORS = {
     "0xbeef54577f15f5ad20d055872f52440cb859529e",  # blacklist user (29 Nov 2026)
     "0xd8a9d2b0abdbab6beea6c6f9b1b7403fa6096ee2",  # blacklist user (29 Nov 2026)
     "0xb911378e90b150d559ddeb657c67eac94328801d",  # blacklist user (29 Nov 2026)
+    "0xd69dc0365987ec4a8095d1676e021a6d3d19358a",  # blacklist user (29 Nov 2026)
 }
 BUY_ETH = 0.25           # ETH per beli
 MAX_CREATOR_FEE_BPS = 500  # beli hanya token dengan creator fee <= 5% (buy tax max 5%)
