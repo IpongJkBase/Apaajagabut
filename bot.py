@@ -11,8 +11,8 @@ Aturan (sesuai permintaan user, 28 Nov 2026):
   - 0.25 ETH per beli, tanpa batas anggaran — beli terus sampai saldo
     habis (berhenti beli kalau saldo < 0.26 ETH, sisakan 0.01 ETH buat gas jual)
   - Hanya beli token dengan creator fee <= 5% (buy tax max 5%)
-  - JUAL MANUAL (29 Nov): bot hanya BELI, tidak ada auto-sell — TP 75% dan
-    CL $90 dimatikan; user jual sendiri (mis. sell-all.py)
+  - TP 75% MATI (user jual manual); CL $90 HIDUP: jual SEMUA saat rugi
+    posisi > $90 dari nilai masuk; token buatan sendiri di-skip
 
 Fakta snipe tax (terverifikasi dari source code kontrak launchpad):
   elapsed 0 detik: 99%  | 1 detik: 25%  | 2 detik: 3%  | 3 detik: 0.4%
@@ -55,7 +55,8 @@ MAX_CREATOR_FEE_BPS = 500  # beli hanya token dengan creator fee <= 5% (buy tax 
 BUY_AT_ELAPSED = 2       # beli saat token berumur N detik (pajak snipe 3%)
 SELL_TARGET_ETH = 0.5    # jual 75% saat nilai posisi >= ini (2x dari beli 0.25 ETH); sisakan 25%
 STOP_LOSS_USD = 90.0  # auto cut-loss: jual SEMUA saat rugi posisi > ini (USD) dari nilai masuk; None = mati
-AUTO_SELL = False  # user 29 Nov: bot hanya BELI token baru, jual MANUAL (TP 75% + CL $90 mati); True = nyalakan lagi auto-sell
+AUTO_TP = False    # jual 75% saat nilai posisi >= 0.5 ETH (2x); False = user jual manual (29 Nov)
+AUTO_CL = True     # cut-loss rugi > $90 jual semua (29 Nov: dihidupkan lagi); False = mati
 TOTAL_BUDGET_ETH = None  # None = tanpa batas — beli terus sampai saldo habis (cadangan gas 0.01 ETH)
 GAS_RESERVE_ETH = 0.01    # sisa saldo minimum agar jual tetap bisa bayar gas
 POLL_S = 0.7             # interval pantau token baru
@@ -206,11 +207,19 @@ def main():
         state["positions"] = positions
         save_state(state)
     _budget = "tanpa batas" if TOTAL_BUDGET_ETH is None else f"{TOTAL_BUDGET_ETH} ETH"
-    log(f"DRY_RUN={dry}  wallet={WALLET}  beli di detik {BUY_AT_ELAPSED}  maxFee<={MAX_CREATOR_FEE_BPS / 100:.0f}%  spent={spent:.3f}/{_budget}  posisi terbuka={len(positions)}" + (f"  CL=-${STOP_LOSS_USD:.0f}" if (STOP_LOSS_USD is not None and AUTO_SELL) else ""))
-    if not AUTO_SELL:
+    log(f"DRY_RUN={dry}  wallet={WALLET}  beli di detik {BUY_AT_ELAPSED}  maxFee<={MAX_CREATOR_FEE_BPS / 100:.0f}%  spent={spent:.3f}/{_budget}  posisi terbuka={len(positions)}" + (f"  CL=-${STOP_LOSS_USD:.0f}" if (STOP_LOSS_USD is not None and AUTO_CL) else ""))
+    _tp_on = AUTO_TP
+    _cl_on = AUTO_CL and STOP_LOSS_USD is not None
+    if _tp_on and _cl_on:
+        log("  mode: beli + auto-sell (TP 75% / CL -$%.0f)" % STOP_LOSS_USD)
+    elif _cl_on:
+        log("  mode: beli + CL -$%.0f saja (TP manual)" % STOP_LOSS_USD)
+    elif _tp_on:
+        log("  mode: beli + TP 75% saja (tanpa CL)")
+    else:
         log("  mode: BELI SAJA — tidak ada auto-sell, jual manual (mis. sell-all.py)")
-    _px0 = eth_usd_price() if AUTO_SELL else None
-    if _px0 and STOP_LOSS_USD is not None and AUTO_SELL:
+    _px0 = eth_usd_price() if AUTO_CL else None
+    if _px0 and STOP_LOSS_USD is not None and AUTO_CL:
         log(f"  harga ETH ${_px0:,.0f} (CoinGecko) — CL -${STOP_LOSS_USD:.0f} = {STOP_LOSS_USD / _px0:.4f} ETH dari nilai masuk")
     if not dry:
         assert key, "GAMA_SNIPER_KEY belum di-set"
@@ -429,10 +438,10 @@ def main():
             # pakai data kurva terbaru kalau ada di hasil poll ini
             fresh = by_addr.get(t["address"].lower())
             do_buy(fresh if fresh else t)
-        px = eth_usd_price() if AUTO_SELL else None  # harga ETH buat hitung rugi USD (cut-loss); cache 300 dtk
+        px = eth_usd_price() if AUTO_CL else None  # harga ETH buat hitung rugi USD (cut-loss); cache 300 dtk
         # --- cek posisi: jual 75% saat nilai >= 2x (0.5 ETH), sisakan 25% ---
-        # (AUTO_SELL=False: loop di bawah tidak jalan — bot hanya beli, jual manual)
-        for p in (list(positions) if AUTO_SELL else []):
+        # (AUTO_TP=False: TP di-skip, hanya CL yang jalan; keduanya False = loop tidak jalan)
+        for p in (list(positions) if (AUTO_TP or AUTO_CL) else []):
             if p.get("trimmed"):
                 continue
             t = by_addr.get(p["token"].lower())
@@ -467,7 +476,7 @@ def main():
                     continue
             if q is None:
                 continue
-            if q >= SELL_TARGET_ETH:
+            if AUTO_TP and q >= SELL_TARGET_ETH:
                 log(f"JUAL 75% {p['name']}: nilai ~{q:.3f} ETH >= {SELL_TARGET_ETH} (2x) (punya {p['amount']:,.0f})")
                 if dry:
                     log("  [DRY] akan jual 75%, sisakan 25%")
@@ -496,7 +505,7 @@ def main():
                         log("  jual GAGAL (revert)")
                 except Exception as e:
                     log(f"  sell error: {e}")
-            elif STOP_LOSS_USD is not None and px is not None:
+            elif AUTO_CL and STOP_LOSS_USD is not None and px is not None:
                 # --- CL: rugi > $90 dari nilai masuk -> jual SEMUA ---
                 entry = float(p.get("entry_eth") or BUY_ETH)
                 loss_usd = (entry - q) * px
