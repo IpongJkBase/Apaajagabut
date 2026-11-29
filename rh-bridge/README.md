@@ -62,3 +62,16 @@ alamat tujuan yang ditetapkan saat withdraw.
 - `status.js` — cek status message L2->L1.
 - `claim.js` — langkah 2: execute claim di Sepolia.
 - `package.json` — dependensi: `@arbitrum/sdk@4.1.0`, `ethers@6`.
+
+## Perbaikan 2026-11-30 (saat withdraw 205 ETH pertama)
+- `status.js` dan `claim.js` TIDAK memanggil `getNetwork()` — SDK tidak
+  mengenal chain 46630 ("Unrecognized network 46630"). Sudah diperbaiki.
+- SDK 4.1.0 + ethers v6: `provider.getNetwork()` mengembalikan chainId
+  BigInt, SDK membandingkan dengan `===` (number) — selalu gagal.
+  Patch di `node_modules/@arbitrum/sdk/dist/lib/dataEntities/networks.js`
+  (`Number(chainId)` di `getArbitrumNetworkByChainId`). **Hilang kalau
+  `npm install` diulang — pasang ulang patch ini.**
+- SDK 4.1.0 menolak provider/signer ethers v6 ("invalid signer or
+  provider"). `status.js`/`claim.js` sekarang memakai provider/wallet
+  ethers v5 milik SDK (`l1Provider5`, `l2Provider5`, `l1Wallet5` di
+  `config.js`). `withdraw.js` tetap pakai ethers v6 (tidak lewat SDK).

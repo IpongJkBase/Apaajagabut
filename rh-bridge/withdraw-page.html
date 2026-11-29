@@ -28,9 +28,9 @@
 <div class="card">
   <h1>Tarik ETH: Robinhood Testnet → Sepolia</h1>
   <p>Tanpa website bridge, tanpa terminal. Halaman ini memanggil kontrak bridge
-  Arbitrum langsung dari wallet kamu (MetaMask). Dana kembali ke alamatmu sendiri di Sepolia.</p>
+  Arbitrum langsung dari wallet kamu (Rabby Wallet). Dana kembali ke alamatmu sendiri di Sepolia.</p>
 
-  <div class="step" id="s1">1. Buka halaman ini di <b>browser MetaMask</b> (aplikasi MetaMask → Browser), bukan Chrome biasa.</div>
+  <div class="step" id="s1">1. Buka halaman ini di <b>Mises Browser</b> dengan ekstensi <b>Rabby Wallet</b> aktif.</div>
   <div class="step" id="s2">2. Connect wallet, lalu tekan Tarik.</div>
   <div class="step" id="s3">3. Setelah withdraw terkirim, klaim di Sepolia setelah masa tunggu testnet (~menit, bukan 7 hari).</div>
 
@@ -76,13 +76,6 @@ function parseEther(str) {
   const [w, f = ''] = str.split('.');
   return BigInt(w) * 10n ** 18n + BigInt((f + '000000000000000000').slice(0, 18));
 }
-async function rpc(method, params) {
-  const r = await fetch(L2_RPC, { method: 'POST', headers: { 'Content-Type': 'application/json' },
-    body: JSON.stringify({ jsonrpc: '2.0', id: 1, method, params }) });
-  const j = await r.json();
-  if (j.error) throw new Error(j.error.message);
-  return j.result;
-}
 let account = null;
 
 async function refresh() {
@@ -92,16 +85,20 @@ async function refresh() {
   try {
     const chainId = await window.ethereum.request({ method: 'eth_chainId' });
     $('net').textContent = chainId === L2_CHAIN_ID_HEX ? 'Robinhood Chain Testnet ✓' : ('Chain ' + parseInt(chainId, 16) + ' — akan dipindah otomatis');
-    const balHex = await rpc('eth_getBalance', [account, 'latest']);
+  } catch (e) { log('Gagal baca chain: ' + e.message, 'err'); }
+  try {
+    // saldo dibaca lewat wallet (Rabby), bukan fetch RPC langsung —
+    // fetch dari halaman GitHub Pages ke RPC Robinhood diblokir (Failed to fetch / CORS)
+    const balHex = await window.ethereum.request({ method: 'eth_getBalance', params: [account, 'latest'] });
     const bal = Number(BigInt(balHex)) / 1e18;
     $('bal').textContent = bal.toFixed(4) + ' ETH';
-    $('withdrawBtn').disabled = false;
-  } catch (e) { log('Gagal baca saldo: ' + e.message, 'err'); }
+  } catch (e) { $('bal').textContent = '—'; log('Gagal baca saldo: ' + e.message, 'err'); }
+  $('withdrawBtn').disabled = false;
 }
 
 $('connectBtn').onclick = async () => {
   if (!window.ethereum) {
-    log('MetaMask tidak terdeteksi. Buka halaman ini dari browser di dalam aplikasi MetaMask (menu ☰ → Browser), lalu tempel link halaman ini.', 'warn');
+    log('Rabby tidak terdeteksi. Buka halaman ini di Mises Browser dengan ekstensi Rabby Wallet aktif, lalu refresh halaman ini.', 'warn');
     return;
   }
   try {
@@ -132,9 +129,11 @@ async function ensureChain() {
 
 $('maxBtn').onclick = async () => {
   if (!account) return;
-  const balHex = await rpc('eth_getBalance', [account, 'latest']);
-  const bal = Number(BigInt(balHex)) / 1e18;
-  $('amount').value = Math.max(0, bal - 0.01).toFixed(4);
+  try {
+    const balHex = await window.ethereum.request({ method: 'eth_getBalance', params: [account, 'latest'] });
+    const bal = Number(BigInt(balHex)) / 1e18;
+    $('amount').value = Math.max(0, bal - 0.01).toFixed(4);
+  } catch (e) { log('Gagal baca saldo: ' + e.message, 'err'); }
 };
 
 $('withdrawBtn').onclick = async () => {
@@ -148,7 +147,7 @@ $('withdrawBtn').onclick = async () => {
     // withdrawEth(address) — selector 0x25e16063, sama seperti yang dipakai bridge Arbitrum
     const data = '0x25e16063' + account.slice(2).toLowerCase().padStart(64, '0');
     const value = '0x' + amountWei.toString(16);
-    log('Mengirim permintaan ke MetaMask — periksa jumlah (' + $('amount').value + ' ETH) lalu konfirmasi di wallet…');
+    log('Mengirim permintaan ke Rabby — periksa jumlah (' + $('amount').value + ' ETH) lalu konfirmasi di wallet…');
     const txHash = await window.ethereum.request({ method: 'eth_sendTransaction',
       params: [{ from: account, to: ARBSYS, value, data }] });
     log('Terkirim! Tx hash:<br><a href="' + EXPLORER + '/tx/' + txHash + '" target="_blank">' + txHash + '</a><br><br>Langkah berikutnya: tunggu tx terkonfirmasi, lalu klaim di Sepolia lewat portal.arbitrum.io (menu klaim) setelah masa tunggu testnet — sekitar 20 blok L1, hitungan menit.', 'ok');
