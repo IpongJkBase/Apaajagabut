@@ -32,7 +32,7 @@
   <code>withdraw()</code> di kontrak WETH dari wallet kamu (Rabby Wallet).</p>
 
   <div class="step" id="s1">1. Buka halaman ini di <b>Mises Browser</b> dengan ekstensi <b>Rabby Wallet</b> aktif.</div>
-  <div class="step" id="s2">2. Connect wallet — halaman otomatis pindah ke jaringan <b>Sepolia</b>.</div>
+  <div class="step" id="s2">2. Connect wallet — halaman otomatis pindah ke jaringan <b>Sepolia</b> dan memperbaiki RPC-nya (RPC bawaan Rabby untuk Sepolia, Blast API, sudah mati).</div>
   <div class="step" id="s3">3. Tekan Unwrap, konfirmasi di Rabby. ETH langsung masuk ke wallet yang sama.</div>
 
   <div class="stat"><span>Wallet</span><b id="addr">—</b></div>
@@ -42,6 +42,7 @@
 
   <div class="row">
     <button id="connectBtn" class="secondary">Connect Wallet</button>
+    <button id="fixRpcBtn" class="secondary">Perbaiki RPC Sepolia</button>
   </div>
 
   <label style="font-size:14px;color:#8b949e">Jumlah WETH yang di-unwrap</label>
@@ -80,11 +81,52 @@ function parseEther(str) {
 let account = null;
 let wethBalWei = 0n;
 
+// Baca lewat fetch langsung ke RPC publicnode — JANGAN lewat wallet, karena
+// RPC bawaan Sepolia di Rabby (Blast API) sudah mati dan semua eth_call gagal.
+async function rpcCall(method, params) {
+  const res = await fetch(SEP_RPC, { method: 'POST',
+    headers: { 'Content-Type': 'application/json' },
+    body: JSON.stringify({ jsonrpc: '2.0', id: 1, method, params }) });
+  const j = await res.json();
+  if (j.error) throw new Error(j.error.message || 'RPC error');
+  return j.result;
+}
+
 async function readWethBalance() {
-  // balanceOf(address) — selector 0x70a08231, dibaca lewat wallet (Rabby)
+  // balanceOf(address) — selector 0x70a08231
   const data = '0x70a08231' + account.slice(2).toLowerCase().padStart(64, '0');
-  const res = await window.ethereum.request({ method: 'eth_call', params: [{ to: WETH, data }, 'latest'] });
-  return BigInt(res);
+  try {
+    return BigInt(await rpcCall('eth_call', [{ to: WETH, data }, 'latest']));
+  } catch (e) {
+    // fallback: lewat wallet (kalau RPC wallet-nya sudah diperbaiki)
+    const res = await window.ethereum.request({ method: 'eth_call', params: [{ to: WETH, data }, 'latest'] });
+    return BigInt(res);
+  }
+}
+
+async function readEthBalance() {
+  try {
+    return BigInt(await rpcCall('eth_getBalance', [account, 'latest']));
+  } catch (e) {
+    const balHex = await window.ethereum.request({ method: 'eth_getBalance', params: [account, 'latest'] });
+    return BigInt(balHex);
+  }
+}
+
+// Daftarkan Sepolia dengan RPC yang masih hidup ke Rabby. Kalau chain sudah
+// ada, pemanggilan ini meminta Rabby memperbarui RPC-nya (yang lama = Blast,
+// sudah mati) — supaya kirim transaksi juga tidak lewat Blast lagi.
+async function fixRpc() {
+  try {
+    await window.ethereum.request({ method: 'wallet_addEthereumChain', params: [{
+      chainId: SEP_CHAIN_ID_HEX, chainName: 'Sepolia',
+      nativeCurrency: { name: 'ETH', symbol: 'ETH', decimals: 18 },
+      rpcUrls: [SEP_RPC], blockExplorerUrls: [EXPLORER]
+    }]});
+    return true;
+  } catch (e) {
+    return false;
+  }
 }
 
 async function refresh() {
@@ -99,8 +141,7 @@ async function refresh() {
     $('bal').textContent = (Number(wethBalWei) / 1e18).toFixed(4) + ' WETH';
   } catch (e) { $('bal').textContent = '—'; log('Gagal baca saldo WETH: ' + e.message, 'err'); }
   try {
-    const balHex = await window.ethereum.request({ method: 'eth_getBalance', params: [account, 'latest'] });
-    $('ethbal').textContent = (Number(BigInt(balHex)) / 1e18).toFixed(4) + ' ETH';
+    $('ethbal').textContent = (Number(await readEthBalance()) / 1e18).toFixed(4) + ' ETH';
   } catch (e) { $('ethbal').textContent = '—'; }
   $('unwrapBtn').disabled = false;
 }
@@ -115,8 +156,10 @@ $('connectBtn').onclick = async () => {
     account = accs[0];
     $('s1').classList.add('done');
     log('Wallet terhubung: ' + account);
+    const fixed = await fixRpc();
     await ensureChain();
     await refresh();
+    if (!fixed) log('Wallet terhubung: ' + account + '<br><br>Perhatian: RPC Sepolia di Rabby masih yang lama (Blast, sudah mati). Tekan tombol "Perbaiki RPC Sepolia" di bawah — kalau Rabby menolak, ubah manual di Rabby: Networks → Sepolia → RPC URL → isi https://ethereum-sepolia-rpc.publicnode.com', 'warn');
   } catch (e) { log('Gagal connect: ' + e.message, 'err'); }
 };
 
@@ -135,6 +178,18 @@ async function ensureChain() {
     } else throw e;
   }
 }
+
+$('fixRpcBtn').onclick = async () => {
+  if (!window.ethereum) { log('Rabby tidak terdeteksi.', 'warn'); return; }
+  const ok = await fixRpc();
+  if (ok) {
+    log('Permintaan perbaikan RPC dikirim ke Rabby — konfirmasi di wallet, lalu tekan Connect Wallet lagi (atau refresh halaman).', 'ok');
+    await ensureChain();
+    await refresh();
+  } else {
+    log('Rabby menolak memperbarui RPC. Ubah manual: di Rabby buka Networks → Sepolia → RPC URL, isi https://ethereum-sepolia-rpc.publicnode.com lalu simpan, kemudian refresh halaman ini.', 'warn');
+  }
+};
 
 $('maxBtn').onclick = async () => {
   if (!account) return;
