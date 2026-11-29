@@ -10,7 +10,7 @@ Aturan (sesuai permintaan user, 28 Nov 2026):
   - Beli di DETIK KE-2 setelah launch (pajak snipe 3%, bukan 25% di detik 1)
   - 0.25 ETH per beli, tanpa batas anggaran — beli terus sampai saldo
     habis (berhenti beli kalau saldo < 0.26 ETH, sisakan 0.01 ETH buat gas jual)
-  - Hanya beli token dengan creator fee <= 2% (buy tax max 2%)
+  - Hanya beli token dengan creator fee <= 5% (buy tax max 5%)
   - Jual 70% saat nilai posisi >= 0.5 ETH (2x dari beli 0.25 ETH), sisakan 30%
     (moonbag — tidak dijual lagi otomatis)
   - Tidak ada stop-loss (posisi yang tidak pernah mencapai 0.5 ETH tetap terbuka)
@@ -49,7 +49,7 @@ BLACKLIST_CREATORS = {
     "0xb911378e90b150d559ddeb657c67eac94328801d",  # blacklist user (29 Nov 2026)
 }
 BUY_ETH = 0.25           # ETH per beli
-MAX_CREATOR_FEE_BPS = 200  # beli hanya token dengan creator fee <= 2% (buy tax max 2%)
+MAX_CREATOR_FEE_BPS = 500  # beli hanya token dengan creator fee <= 5% (buy tax max 5%)
 BUY_AT_ELAPSED = 2       # beli saat token berumur N detik (pajak snipe 3%)
 SELL_TARGET_ETH = 0.5    # jual 70% saat nilai posisi >= ini (2x dari beli 0.25 ETH); sisakan 30%
 TOTAL_BUDGET_ETH = None  # None = tanpa batas — beli terus sampai saldo habis (cadangan gas 0.01 ETH)
@@ -234,7 +234,7 @@ def main():
             except Exception:
                 t["creator_fee_bps"] = 0
         if int(t.get("creator_fee_bps") or 0) > MAX_CREATOR_FEE_BPS:
-            log(f"SKIP {t.get('name')} ({t.get('symbol')}) {t['address'][:12]}... (creator fee {int(t['creator_fee_bps']) / 100:.1f}% > 2%)")
+            log(f"SKIP {t.get('name')} ({t.get('symbol')}) {t['address'][:12]}... (creator fee {int(t['creator_fee_bps']) / 100:.1f}% > {MAX_CREATOR_FEE_BPS / 100:.0f}%)")
             return
         try:
             snipe = int(lp.functions.snipeTaxBps(w3.to_checksum_address(t["address"]), wallet).call())
