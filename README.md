@@ -8,6 +8,7 @@ mencapai target. Dijalankan di mesin pemilik wallet.
 - **0,25 ETH** per beli, tanpa batas anggaran — beli terus sampai saldo habis (berhenti beli kalau saldo < 0,26 ETH, sisakan 0,01 ETH buat gas jual)
 - Hanya beli token dengan creator fee **<= 5%** (buy tax max 5%)
 - Jual **75%** saat nilai posisi **>= 0,5 ETH** (2x dari beli 0,25 ETH), sisakan 25% (moonbag, tidak dijual lagi otomatis)
+- Posisi yang saldonya sudah 0 (terjual di tempat lain) otomatis dihapus dari daftar — quote amount 0 selalu revert di kedua route
 - Cut-loss otomatis: jual **SEMUA** saat rugi posisi > **$90** dari nilai masuk (harga ETH dari CoinGecko, dicek tiap 5 menit); moonbag 25% tidak kena CL. Posisi bernilai ~$0 langsung dihapus dari daftar tanpa coba jual (token tetap di wallet); CL yang gagal dicoba lagi setelah 10 menit; nonce memakai "pending" supaya tx berurutan tidak bentrok
 - Tidak ada stop-loss — posisi yang tidak mencapai target tetap terbuka
 - Token buatan wallet sendiri / wallet utama user di-skip

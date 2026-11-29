@@ -435,17 +435,27 @@ def main():
                 continue
             t = by_addr.get(p["token"].lower())
             q = None
+            bal0 = None
             try:
                 tok0 = w3.eth.contract(address=w3.to_checksum_address(p["token"]), abi=ERC20_ABI)
                 bal0 = tok0.functions.balanceOf(wallet).call()
+            except Exception:
+                pass
+            if bal0 == 0:
+                # saldo sudah 0 (token terjual di tempat lain / posisi basi):
+                # hapus dari daftar — quote jual amount 0 selalu revert di kedua route
+                positions.remove(p)
+                state["positions"] = positions
+                save_state(state)
+                log(f"  {p['name']}: saldo 0 — posisi basi dihapus dari daftar")
+                continue
+            if bal0 is not None:
                 try:
                     # coba DUA route: launchpad dulu (token curve); kalau revert
                     # (token graduated), coba router
                     q = lp.functions.quoteSell(w3.to_checksum_address(p["token"]), bal0).call()[0] / 10**18
                 except Exception:
                     q = router.functions.quoteSell(w3.to_checksum_address(p["token"]), bal0, wallet).call() / 10**18
-            except Exception:
-                pass
             if q is None and t:
                 try:
                     fee_bps = 100 + int(t.get("creator_fee_bps") or 0)

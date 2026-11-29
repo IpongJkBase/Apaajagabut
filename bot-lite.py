@@ -561,13 +561,26 @@ def main():
                 continue
             t = by_addr.get(p["token"].lower())
             q = None
+            bal = None
             try:
                 bal_b = eth_call(p["token"], SEL_BALANCE_OF + enc_addr(WALLET))
                 bal = u256(bal_b, 0)
-                qs = chain_quote_sell(p["token"], bal)
-                q = u256(qs, 0) / 10**18
             except Exception:
                 pass
+            if bal == 0:
+                # saldo sudah 0 (token terjual di tempat lain / posisi basi):
+                # hapus dari daftar — quote jual amount 0 selalu revert di kedua route
+                positions.remove(p)
+                state["positions"] = positions
+                save_state(state)
+                log(f"  {p['name']}: saldo 0 — posisi basi dihapus dari daftar")
+                continue
+            if bal is not None:
+                try:
+                    qs = chain_quote_sell(p["token"], bal)
+                    q = u256(qs, 0) / 10**18
+                except Exception:
+                    pass
             if q is None and t:
                 try:
                     fee_bps = 100 + int(t.get("creator_fee_bps") or 0)
@@ -578,7 +591,7 @@ def main():
             if q is None:
                 _now = time.time()
                 _last = quote_fail_logged.get(p["token"].lower(), 0)
-                if _now - _last > 60:
+                if _now - _last > 300:
                     quote_fail_logged[p["token"].lower()] = _now
                     log(f"  quote gagal {p['name']} — harga jual tidak bisa dicek (coba lagi nanti)")
                 continue
