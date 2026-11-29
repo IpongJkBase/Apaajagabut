@@ -11,7 +11,8 @@ Aturan (sama seperti bot.py):
   - Hanya beli token dengan creator fee <= 5% (buy tax max 5%)
   - Jual 75% saat nilai posisi >= 0.5 ETH (2x dari beli 0.25 ETH), sisakan 25%
     (moonbag — tidak dijual lagi otomatis)
-  - Tidak ada stop-loss; token buatan sendiri di-skip
+  - Cut-loss otomatis: jual SEMUA saat rugi posisi > $90 dari nilai masuk
+    (moonbag 25% tidak kena CL); token buatan sendiri di-skip
 
 Deteksi launch LANGSUNG dari chain (event TokenCreated, ~1 detik).
 API gamatiles.com hanya cadangan + pantau harga jual.
@@ -58,6 +59,7 @@ BUY_ETH = 0.25           # ETH per beli
 MAX_CREATOR_FEE_BPS = 500  # beli hanya token dengan creator fee <= 5% (buy tax max 5%)
 BUY_AT_ELAPSED = 2       # beli saat token berumur N detik (pajak snipe 3%)
 SELL_TARGET_ETH = 0.5    # jual 75% saat nilai posisi >= ini (2x dari beli 0.25 ETH); sisakan 25%
+STOP_LOSS_USD = 90.0  # auto cut-loss: jual SEMUA saat rugi posisi > ini (USD) dari nilai masuk; None = mati
 TOTAL_BUDGET_ETH = None  # None = tanpa batas — beli terus sampai saldo habis (cadangan gas 0.01 ETH)
 GAS_RESERVE_ETH = 0.01    # sisa saldo minimum agar jual tetap bisa bayar gas
 POLL_S = 0.7             # interval pantau token baru
@@ -255,6 +257,23 @@ def quote_sell(virt_eth, virt_tok, real_eth, amount_tok, fee_bps):
     gross = min(gross, real_eth)
     return gross * (1 - fee_bps / 10000)
 
+_ETH_USD = {"price": None, "at": 0.0}
+
+def eth_usd_price():
+    """Harga ETH/USD dari CoinGecko, cache 300 detik. None kalau belum pernah sukses."""
+    now = time.time()
+    if _ETH_USD["price"] is not None and now - _ETH_USD["at"] < 300:
+        return _ETH_USD["price"]
+    try:
+        req = urllib.request.Request("https://api.coingecko.com/api/v3/simple/price?ids=ethereum&vs_currencies=usd", headers={"User-Agent": "Mozilla/5.0"})
+        with urllib.request.urlopen(req, timeout=5) as r:
+            px = float(json.load(r)["ethereum"]["usd"])
+        _ETH_USD["price"] = px
+        _ETH_USD["at"] = now
+        return px
+    except Exception:
+        return _ETH_USD["price"]
+
 def decode_token_created(lg):
     """Decode log TokenCreated -> dict token."""
     topics = lg["topics"]
@@ -299,7 +318,10 @@ def main():
         state["positions"] = positions
         save_state(state)
     _budget = "tanpa batas" if TOTAL_BUDGET_ETH is None else f"{TOTAL_BUDGET_ETH} ETH"
-    log(f"DRY_RUN={dry}  wallet={WALLET}  beli di detik {BUY_AT_ELAPSED}  maxFee<={MAX_CREATOR_FEE_BPS / 100:.0f}%  spent={spent:.3f}/{_budget}  posisi terbuka={len(positions)}")
+    log(f"DRY_RUN={dry}  wallet={WALLET}  beli di detik {BUY_AT_ELAPSED}  maxFee<={MAX_CREATOR_FEE_BPS / 100:.0f}%  spent={spent:.3f}/{_budget}  posisi terbuka={len(positions)}" + (f"  CL=-${STOP_LOSS_USD:.0f}" if STOP_LOSS_USD is not None else ""))
+    _px0 = eth_usd_price()
+    if _px0 and STOP_LOSS_USD is not None:
+        log(f"  harga ETH ${_px0:,.0f} (CoinGecko) — CL -${STOP_LOSS_USD:.0f} = {STOP_LOSS_USD / _px0:.4f} ETH dari nilai masuk")
     if not dry:
         assert key, "GAMA_SNIPER_KEY belum di-set"
         assert address_from_key(key).lower() == wallet, "key bukan wallet bot!"
@@ -426,7 +448,17 @@ def main():
                 amt = exp
             spent += BUY_ETH
             bought.add(addr)
-            positions.append({"token": t["address"], "name": t.get("name"), "amount": amt, "bought_at": int(time.time())})
+            # nilai masuk posisi (dipakai cut-loss): nilai token saat beli,
+            # bukan 0.25 ETH — supaya fee beli (snipe+platform+creator) tidak
+            # dihitung sebagai rugi
+            entry_eth = None
+            try:
+                entry_eth = quote_sell(float(t["virtual_eth"]), float(t["virtual_token"]),
+                                       float(t["real_eth"]), amt,
+                                       trade_fee_bps + int(t.get("creator_fee_bps") or 0))
+            except Exception:
+                entry_eth = None
+            positions.append({"token": t["address"], "name": t.get("name"), "amount": amt, "bought_at": int(time.time()), "entry_eth": entry_eth})
             state.update({"spent_eth": spent, "bought": sorted(bought), "positions": positions})
             save_state(state)
             log(f"  BELI OK: {amt:,.0f} {t.get('symbol')} (spent {spent:.2f}/{TOTAL_BUDGET_ETH} ETH)")
@@ -514,6 +546,7 @@ def main():
         for _, t in ready:
             fresh = by_addr.get(t["address"].lower())
             do_buy(fresh if fresh else t)
+        px = eth_usd_price()  # harga ETH buat hitung rugi USD (cut-loss); cache 300 dtk
         # --- cek posisi: jual 75% saat nilai >= 2x (0.5 ETH), sisakan 25% ---
         for p in list(positions):
             if p.get("trimmed"):
@@ -542,6 +575,39 @@ def main():
                     log(f"  quote gagal {p['name']} — harga jual tidak bisa dicek (coba lagi nanti)")
                 continue
             if q < SELL_TARGET_ETH:
+                # --- CL: rugi > $90 dari nilai masuk -> jual SEMUA ---
+                if STOP_LOSS_USD is not None and px is not None:
+                    entry = float(p.get("entry_eth") or BUY_ETH)
+                    loss_usd = (entry - q) * px
+                    if loss_usd > STOP_LOSS_USD:
+                        log(f"CL {p['name']}: rugi ~${loss_usd:.0f} > ${STOP_LOSS_USD:.0f} (nilai ~{q:.3f} ETH, masuk ~{entry:.3f} ETH)")
+                        if dry:
+                            log("  [DRY] akan CL (jual semua)")
+                            continue
+                        try:
+                            bal_b = eth_call(p["token"], SEL_BALANCE_OF + enc_addr(WALLET))
+                            bal = u256(bal_b, 0)
+                            min_eth = int(q * 0.95 * 10**18)
+                            data = SEL_SELL + enc_addr(p["token"]) + enc_u256(bal) + enc_u256(min_eth)
+                            nonce = rpc_int(rpc("eth_getTransactionCount", [WALLET, "latest"]))
+                            gas_price = rpc_int(rpc("eth_gasPrice", []))
+                            raw = sign_tx(key, nonce, gas_price, 500_000, LAUNCHPAD, 0, data)
+                            h = rpc("eth_sendRawTransaction", [raw])
+                            rc = None
+                            for _ in range(30):
+                                rc = rpc("eth_getTransactionReceipt", [h])
+                                if rc:
+                                    break
+                                time.sleep(1)
+                            if rc and int(rc["status"], 16) == 1:
+                                positions.remove(p)
+                                state["positions"] = positions
+                                save_state(state)
+                                log(f"  CL OK tx {h[:18]}... — posisi {p['name']} ditutup")
+                            else:
+                                log("  CL GAGAL (revert)")
+                        except Exception as e:
+                            log(f"  CL error: {e}")
                 continue
             log(f"JUAL 75% {p['name']}: nilai ~{q:.3f} ETH >= {SELL_TARGET_ETH} (2x) (punya {p['amount']:,.0f})")
             if dry:
