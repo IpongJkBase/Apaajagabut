@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Unwrap WETH — Sepolia</title>
+<style>
+  * { box-sizing: border-box; }
+  body { font-family: -apple-system, system-ui, sans-serif; background: #0d1117; color: #e6edf3; margin: 0; padding: 20px; }
+  .card { max-width: 560px; margin: 0 auto; background: #161b22; border: 1px solid #30363d; border-radius: 12px; padding: 20px; }
+  h1 { font-size: 20px; margin: 0 0 4px; }
+  p { color: #8b949e; font-size: 14px; line-height: 1.5; }
+  .row { display: flex; gap: 8px; margin: 12px 0; }
+  button { flex: 1; background: #238636; color: #fff; border: 0; border-radius: 8px; padding: 14px; font-size: 16px; font-weight: 600; cursor: pointer; }
+  button:disabled { background: #30363d; color: #8b949e; cursor: wait; }
+  button.secondary { background: #21262d; border: 1px solid #30363d; }
+  input { width: 100%; background: #0d1117; color: #e6edf3; border: 1px solid #30363d; border-radius: 8px; padding: 12px; font-size: 18px; }
+  .stat { display: flex; justify-content: space-between; padding: 10px 0; border-bottom: 1px solid #21262d; font-size: 14px; }
+  .stat b { font-variant-numeric: tabular-nums; }
+  .ok { color: #3fb950; } .warn { color: #d29922; } .err { color: #f85149; }
+  #log { white-space: pre-wrap; word-break: break-all; font-size: 13px; background: #0d1117; border: 1px solid #30363d; border-radius: 8px; padding: 12px; margin-top: 12px; min-height: 44px; }
+  a { color: #58a6ff; }
+  .step { font-size: 13px; color: #8b949e; margin: 4px 0; }
+  .step.done { color: #3fb950; }
+</style>
+</head>
+<body>
+<div class="card">
+  <h1>Unwrap WETH → ETH (Sepolia)</h1>
+  <p>Unwrap langsung ke kontrak WETH resmi Sepolia — tanpa lewat UI Nemesis.
+  1 WETH = 1 ETH, tanpa slippage, tanpa perlu likuiditas. Halaman ini memanggil
+  <code>withdraw()</code> di kontrak WETH dari wallet kamu (Rabby Wallet).</p>
+
+  <div class="step" id="s1">1. Buka halaman ini di <b>Mises Browser</b> dengan ekstensi <b>Rabby Wallet</b> aktif.</div>
+  <div class="step" id="s2">2. Connect wallet — halaman otomatis pindah ke jaringan <b>Sepolia</b>.</div>
+  <div class="step" id="s3">3. Tekan Unwrap, konfirmasi di Rabby. ETH langsung masuk ke wallet yang sama.</div>
+
+  <div class="stat"><span>Wallet</span><b id="addr">—</b></div>
+  <div class="stat"><span>Jaringan</span><b id="net">—</b></div>
+  <div class="stat"><span>Saldo WETH (Sepolia)</span><b id="bal">—</b></div>
+  <div class="stat"><span>Saldo ETH (Sepolia)</span><b id="ethbal">—</b></div>
+
+  <div class="row">
+    <button id="connectBtn" class="secondary">Connect Wallet</button>
+  </div>
+
+  <label style="font-size:14px;color:#8b949e">Jumlah WETH yang di-unwrap</label>
+  <div class="row">
+    <input id="amount" type="text" inputmode="decimal" value="">
+    <button id="maxBtn" class="secondary" style="flex:0 0 90px">MAX</button>
+  </div>
+
+  <div class="row">
+    <button id="unwrapBtn" disabled>Unwrap ke ETH</button>
+  </div>
+
+  <div id="log">Belum connect.</div>
+
+  <p style="margin-top:16px">Kontrak WETH Sepolia:<br>
+  <a href="https://sepolia.etherscan.io/address/0x7b79995e5f793A07Bc00c21412e50Ecae098E7f9" target="_blank">0x7b79995e5f793A07Bc00c21412e50Ecae098E7f9</a></p>
+</div>
+
+<script>
+const SEP_CHAIN_ID_HEX = '0xaa36a7'; // 11155111
+const SEP_RPC = 'https://ethereum-sepolia-rpc.publicnode.com';
+const WETH = '0x7b79995e5f793A07Bc00c21412e50Ecae098E7f9';
+const EXPLORER = 'https://sepolia.etherscan.io';
+const $ = id => document.getElementById(id);
+const logEl = $('log');
+function log(msg, cls) { logEl.innerHTML = msg; logEl.className = cls || ''; }
+function short(a) { return a ? a.slice(0, 6) + '…' + a.slice(-4) : '—'; }
+
+// parse "1" / "1.5" -> wei BigInt, tanpa float
+function parseEther(str) {
+  str = String(str).trim();
+  if (!/^\d+(\.\d+)?$/.test(str)) throw new Error('Jumlah tidak valid.');
+  const [w, f = ''] = str.split('.');
+  return BigInt(w) * 10n ** 18n + BigInt((f + '000000000000000000').slice(0, 18));
+}
+let account = null;
+let wethBalWei = 0n;
+
+async function readWethBalance() {
+  // balanceOf(address) — selector 0x70a08231, dibaca lewat wallet (Rabby)
+  const data = '0x70a08231' + account.slice(2).toLowerCase().padStart(64, '0');
+  const res = await window.ethereum.request({ method: 'eth_call', params: [{ to: WETH, data }, 'latest'] });
+  return BigInt(res);
+}
+
+async function refresh() {
+  if (!account) return;
+  $('addr').textContent = short(account);
+  try {
+    const chainId = await window.ethereum.request({ method: 'eth_chainId' });
+    $('net').textContent = chainId === SEP_CHAIN_ID_HEX ? 'Sepolia ✓' : ('Chain ' + parseInt(chainId, 16) + ' — akan dipindah otomatis');
+  } catch (e) { log('Gagal baca chain: ' + e.message, 'err'); }
+  try {
+    wethBalWei = await readWethBalance();
+    $('bal').textContent = (Number(wethBalWei) / 1e18).toFixed(4) + ' WETH';
+  } catch (e) { $('bal').textContent = '—'; log('Gagal baca saldo WETH: ' + e.message, 'err'); }
+  try {
+    const balHex = await window.ethereum.request({ method: 'eth_getBalance', params: [account, 'latest'] });
+    $('ethbal').textContent = (Number(BigInt(balHex)) / 1e18).toFixed(4) + ' ETH';
+  } catch (e) { $('ethbal').textContent = '—'; }
+  $('unwrapBtn').disabled = false;
+}
+
+$('connectBtn').onclick = async () => {
+  if (!window.ethereum) {
+    log('Rabby tidak terdeteksi. Buka halaman ini di Mises Browser dengan ekstensi Rabby Wallet aktif, lalu refresh halaman ini.', 'warn');
+    return;
+  }
+  try {
+    const accs = await window.ethereum.request({ method: 'eth_requestAccounts' });
+    account = accs[0];
+    $('s1').classList.add('done');
+    log('Wallet terhubung: ' + account);
+    await ensureChain();
+    await refresh();
+  } catch (e) { log('Gagal connect: ' + e.message, 'err'); }
+};
+
+async function ensureChain() {
+  const chainId = await window.ethereum.request({ method: 'eth_chainId' });
+  if (chainId === SEP_CHAIN_ID_HEX) return;
+  try {
+    await window.ethereum.request({ method: 'wallet_switchEthereumChain', params: [{ chainId: SEP_CHAIN_ID_HEX }] });
+  } catch (e) {
+    if (e.code === 4902) {
+      await window.ethereum.request({ method: 'wallet_addEthereumChain', params: [{
+        chainId: SEP_CHAIN_ID_HEX, chainName: 'Sepolia',
+        nativeCurrency: { name: 'ETH', symbol: 'ETH', decimals: 18 },
+        rpcUrls: [SEP_RPC], blockExplorerUrls: [EXPLORER]
+      }]});
+    } else throw e;
+  }
+}
+
+$('maxBtn').onclick = async () => {
+  if (!account) return;
+  try {
+    wethBalWei = await readWethBalance();
+    $('amount').value = (Number(wethBalWei) / 1e18).toFixed(4);
+  } catch (e) { log('Gagal baca saldo: ' + e.message, 'err'); }
+};
+
+$('unwrapBtn').onclick = async () => {
+  if (!account) { log('Connect wallet dulu.', 'warn'); return; }
+  let amountWei;
+  try { amountWei = parseEther($('amount').value); } catch (e) { log(e.message, 'err'); return; }
+  if (amountWei <= 0n) { log('Jumlah harus lebih dari 0.', 'err'); return; }
+  if (amountWei > wethBalWei) { log('Jumlah melebihi saldo WETH kamu (' + (Number(wethBalWei) / 1e18).toFixed(4) + ' WETH).', 'err'); return; }
+  $('unwrapBtn').disabled = true;
+  try {
+    await ensureChain();
+    // withdraw(uint256 wad) — selector 0x2e1a7d4d
+    const data = '0x2e1a7d4d' + amountWei.toString(16).padStart(64, '0');
+    log('Mengirim permintaan ke Rabby — periksa jumlah (' + $('amount').value + ' WETH) lalu konfirmasi di wallet…');
+    const txHash = await window.ethereum.request({ method: 'eth_sendTransaction',
+      params: [{ from: account, to: WETH, value: '0x0', data }] });
+    log('Terkirim! Tx hash:<br><a href="' + EXPLORER + '/tx/' + txHash + '" target="_blank">' + txHash + '</a><br><br>Setelah terkonfirmasi, ' + $('amount').value + ' ETH masuk ke wallet yang sama di Sepolia.', 'ok');
+    $('s2').classList.add('done');
+    $('s3').classList.add('done');
+    await refresh();
+  } catch (e) {
+    log('Gagal: ' + (e.message || e), 'err');
+  } finally {
+    $('unwrapBtn').disabled = false;
+  }
+};
+
+if (window.ethereum) {
+  window.ethereum.on('accountsChanged', a => { account = a[0] || null; refresh(); });
+  window.ethereum.on('chainChanged', () => refresh());
+}
+</script>
+</body>
+</html>
