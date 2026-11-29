@@ -111,3 +111,17 @@ DRY_RUN=0 python3 bot-lite-momentum.py   # LIVE
 Jangan jalankan sniper dan momentum dari folder yang sama secara
 bersamaan tanpa memperhatikan saldo: keduanya memakai wallet yang sama,
 anggaran terpisah (15 ETH sniper + 5 ETH momentum = 20 ETH total).
+
+
+## autobuy-aura.py — auto-buy AURA+ (graduated)
+
+Beli AURA+ otomatis dari dev wallet: 500x @ 0,004 ETH (total 2 ETH), tiap
+20 detik (~2 jam 47 menit). Per buy di-quote lewat simulasi buy() (quoteBuy
+launchpad revert QuoteInPool untuk token graduated), minTokensOut 50%.
+
+    DRY_RUN=1 NUM_BUYS=2 INTERVAL_SEC=2 python3 autobuy-aura.py  # test
+    DRY_RUN=0 python3 autobuy-aura.py                              # live
+
+Key dari env GAMA_SNIPER_KEY (jangan tulis di file/chat). Ctrl+C berhenti,
+progress tersimpan di autobuy-aura-state.json — jalan ulang lanjut otomatis.
+Fee ~11%/buy (10% creator fee masuk wallet personal, 1% platform).
