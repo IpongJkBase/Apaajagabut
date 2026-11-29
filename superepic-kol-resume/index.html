@@ -42,7 +42,7 @@
     <div class="row"><span>Total dikirim</span><b>4.086.834 SUPER EPIC</b></div>
     <div class="row"><span>Token</span><span class="muted">SUPER EPIC · 0x457b…3333</span></div>
     <div class="row"><span>Jaringan</span><span class="muted">GIWA Sepolia (testnet)</span></div>
-    <div class="row"><span>Biaya</span><span class="muted">1 approve + 9 transaksi batch · gas hampir 0</span></div>
+    <div class="row"><span>Biaya</span><span class="muted">1 approve + 24 transaksi batch · gas hampir 0</span></div>
   </div>
 
   <div class="warn"><b>Cara pakai paling aman:</b> buka halaman ini dari <b>browser di dalam aplikasi wallet</b> kamu (Rabby / Mises Browser / MetaMask / Trust Wallet → menu Browser), lalu tekan "Hubungkan Wallet". Wallet yang tanda tangan, key tidak pernah keluar dari HP kamu.<br><br>Kalau tidak ada wallet di HP, bisa tempel private key di bawah — key hanya dipakai di HP ini, tidak pernah dikirim ke mana pun. Jangan pernah kirim private key ke chat atau ke orang lain. Tekan KIRIM 1x saja dan tunggu sampai SELESAI — jangan tekan 2x atau tutup halaman di tengah jalan.</div>
@@ -52,7 +52,7 @@
     <div class="step" id="stepChain">2. Pindah ke GIWA Sepolia</div>
     <div class="step" id="stepBalance">3. Cek saldo SUPER EPIC</div>
     <div class="step" id="stepApprove">4. Approve (1x)</div>
-    <div class="step" id="stepSend">5. Kirim ke 3.502 penerima (9 batch)</div>
+    <div class="step" id="stepSend">5. Kirim ke 3.502 penerima (24 batch)</div>
     <div class="step" id="stepVerify">6. Verifikasi</div>
     <div class="progress"><div id="bar"></div></div>
     <div class="small" id="status">Belum terhubung.</div>
@@ -87,7 +87,7 @@ const EXPECTED_SENDER = "0xB4F86d2fF7F093081b5aa2E300990C464a5a8815";
 const CHAIN_ID = 91342;
 const RPC_URL = "https://sepolia-rpc.giwa.io";
 const EXPLORER = "https://explorer.gamatiles.com";
-const CHUNK = 400; // max aman: RPC menolak payload di atas ~450 call; gas per batch ~2,9 jt dari limit blok 60 jt
+const CHUNK = 150; // max aman: RPC menolak payload di atas ~450 call; gas per batch ~2,9 jt dari limit blok 60 jt
 const TOTAL_RAW = 4086834n * 10n**18n;
 
 const ERC20_ABI = [
