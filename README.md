@@ -7,7 +7,7 @@ mencapai target. Dijalankan di mesin pemilik wallet.
 - Beli di **detik ke-2** setelah launch (pajak snipe 3%, bukan 25% di detik 1)
 - **0,25 ETH** per beli, tanpa batas anggaran — beli terus sampai saldo habis (berhenti beli kalau saldo < 0,26 ETH, sisakan 0,01 ETH buat gas jual)
 - Hanya beli token dengan creator fee **<= 5%** (buy tax max 5%)
-- Jual **70%** saat nilai posisi **>= 0,5 ETH** (2x dari beli 0,25 ETH), sisakan 30% (moonbag, tidak dijual lagi otomatis)
+- Jual **75%** saat nilai posisi **>= 0,5 ETH** (2x dari beli 0,25 ETH), sisakan 25% (moonbag, tidak dijual lagi otomatis)
 - Tidak ada stop-loss — posisi yang tidak mencapai target tetap terbuka
 - Token buatan wallet sendiri / wallet utama user di-skip
 - Token dari creator yang di-blacklist di-skip (BLACKLIST_CREATORS di tiap file bot, saat ini: 0xbf4856913226944af3ef81ab0a48a81f535e2bf2, 0xc25570c73f68464c55d05892876c971e64510701, 0x400ab21cbbfe4ca7525fb7ee6ad176c0975683de, 0x1c43025775d520db633f3be8698802fadca5bf25, 0xbeef54577f15f5ad20d055872f52440cb859529e, 0xd8a9d2b0abdbab6beea6c6f9b1b7403fa6096ee2, 0xb911378e90b150d559ddeb657c67eac94328801d, 0xd69dc0365987ec4a8095d1676e021a6d3d19358a, 0xc9e05ad468d2f3faecd9976934662a0f38a8b331)

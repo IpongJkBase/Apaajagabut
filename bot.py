@@ -11,7 +11,7 @@ Aturan (sesuai permintaan user, 28 Nov 2026):
   - 0.25 ETH per beli, tanpa batas anggaran — beli terus sampai saldo
     habis (berhenti beli kalau saldo < 0.26 ETH, sisakan 0.01 ETH buat gas jual)
   - Hanya beli token dengan creator fee <= 5% (buy tax max 5%)
-  - Jual 70% saat nilai posisi >= 0.5 ETH (2x dari beli 0.25 ETH), sisakan 30%
+  - Jual 75% saat nilai posisi >= 0.5 ETH (2x dari beli 0.25 ETH), sisakan 25%
     (moonbag — tidak dijual lagi otomatis)
   - Tidak ada stop-loss (posisi yang tidak pernah mencapai 0.5 ETH tetap terbuka)
 
@@ -33,6 +33,7 @@ from web3 import Web3
 # ---------------------------------------------------------------- config
 RPC = "https://sepolia-rpc.giwa.io"
 LAUNCHPAD = "0x5A1AEbbF39753a346FA99536fd123ABBBcDb859a"
+ROUTER = "0xdce8a69ccacf37017acab812e4f75e5e03b38502"   # router pool (quote token graduated)
 API = "https://gamatiles.com/api/tokens?limit=100&sort=createdAt&order=desc"
 WALLET = "0xB4F86d2fF7F093081b5aa2E300990C464a5a8815"   # wallet bot (user)
 SKIP_CREATORS = {
@@ -53,7 +54,7 @@ BLACKLIST_CREATORS = {
 BUY_ETH = 0.25           # ETH per beli
 MAX_CREATOR_FEE_BPS = 500  # beli hanya token dengan creator fee <= 5% (buy tax max 5%)
 BUY_AT_ELAPSED = 2       # beli saat token berumur N detik (pajak snipe 3%)
-SELL_TARGET_ETH = 0.5    # jual 70% saat nilai posisi >= ini (2x dari beli 0.25 ETH); sisakan 30%
+SELL_TARGET_ETH = 0.5    # jual 75% saat nilai posisi >= ini (2x dari beli 0.25 ETH); sisakan 25%
 TOTAL_BUDGET_ETH = None  # None = tanpa batas — beli terus sampai saldo habis (cadangan gas 0.01 ETH)
 GAS_RESERVE_ETH = 0.01    # sisa saldo minimum agar jual tetap bisa bayar gas
 POLL_S = 0.7             # interval pantau token baru
@@ -104,6 +105,11 @@ LAUNCHPAD_ABI = [
                 {"name": "virtualToken", "type": "uint256", "indexed": False},
                 {"name": "curveSupply", "type": "uint256", "indexed": False}]},
 ]
+ROUTER_ABI = [
+    {"name": "quoteSell", "type": "function", "stateMutability": "view",
+     "inputs": [{"name": "token", "type": "address"}, {"name": "tokenAmount", "type": "uint256"},
+                {"name": "trader", "type": "address"}], "outputs": [{"name": "", "type": "uint256"}]},
+]
 ERC20_ABI = [
     {"name": "balanceOf", "type": "function", "stateMutability": "view",
      "inputs": [{"name": "a", "type": "address"}], "outputs": [{"name": "", "type": "uint256"}]},
@@ -149,6 +155,7 @@ def main():
     assert w3.is_connected(), "RPC tidak terjangkau"
     wallet = w3.to_checksum_address(WALLET)
     lp = w3.eth.contract(address=w3.to_checksum_address(LAUNCHPAD), abi=LAUNCHPAD_ABI)
+    router = w3.eth.contract(address=w3.to_checksum_address(ROUTER), abi=ROUTER_ABI)
     state = load_state()
     spent = state["spent_eth"]
     bought = set(a.lower() for a in state["bought"])
@@ -381,29 +388,41 @@ def main():
             # pakai data kurva terbaru kalau ada di hasil poll ini
             fresh = by_addr.get(t["address"].lower())
             do_buy(fresh if fresh else t)
-        # --- cek posisi: jual 70% saat nilai >= 2x (0.5 ETH), sisakan 30% ---
+        # --- cek posisi: jual 75% saat nilai >= 2x (0.5 ETH), sisakan 25% ---
         for p in list(positions):
             if p.get("trimmed"):
                 continue
             t = by_addr.get(p["token"].lower())
-            if not t:
-                continue
+            q = None
             try:
-                fee_bps = 100 + int(t.get("creator_fee_bps") or 0)
-                q = quote_sell(float(t["virtual_eth"]), float(t["virtual_token"]),
-                               float(t["real_eth"]), p["amount"], fee_bps)
+                tok0 = w3.eth.contract(address=w3.to_checksum_address(p["token"]), abi=ERC20_ABI)
+                bal0 = tok0.functions.balanceOf(wallet).call()
+                cv = lp.functions.curves(w3.to_checksum_address(p["token"])).call()
+                if cv[5]:  # graduated — quote lewat router (launchpad quote revert)
+                    q = router.functions.quoteSell(w3.to_checksum_address(p["token"]), bal0, wallet).call() / 10**18
+                else:
+                    q = lp.functions.quoteSell(w3.to_checksum_address(p["token"]), bal0).call()[0] / 10**18
             except Exception:
+                pass
+            if q is None and t:
+                try:
+                    fee_bps = 100 + int(t.get("creator_fee_bps") or 0)
+                    q = quote_sell(float(t["virtual_eth"]), float(t["virtual_token"]),
+                                   float(t["real_eth"]), p["amount"], fee_bps)
+                except Exception:
+                    continue
+            if q is None:
                 continue
             if q >= SELL_TARGET_ETH:
-                log(f"JUAL 70% {p['name']}: nilai ~{q:.3f} ETH >= {SELL_TARGET_ETH} (2x) (punya {p['amount']:,.0f})")
+                log(f"JUAL 75% {p['name']}: nilai ~{q:.3f} ETH >= {SELL_TARGET_ETH} (2x) (punya {p['amount']:,.0f})")
                 if dry:
-                    log("  [DRY] akan jual 70%, sisakan 30%")
+                    log("  [DRY] akan jual 75%, sisakan 25%")
                     continue
                 try:
                     tok = w3.eth.contract(address=w3.to_checksum_address(p["token"]), abi=ERC20_ABI)
                     bal = tok.functions.balanceOf(wallet).call()
-                    sell_amt = bal * 70 // 100
-                    min_eth = int(q * 0.7 * 0.95 * 10**18)
+                    sell_amt = bal * 75 // 100
+                    min_eth = int(q * 0.75 * 0.95 * 10**18)
                     nonce = w3.eth.get_transaction_count(wallet)
                     tx = lp.functions.sell(w3.to_checksum_address(p["token"]), sell_amt, min_eth).build_transaction({
                         "from": wallet, "gas": 500_000, "gasPrice": w3.eth.gas_price,
@@ -414,11 +433,11 @@ def main():
                     rc = w3.eth.wait_for_transaction_receipt(h, timeout=30)
                     if rc["status"] == 1:
                         rem = tok.functions.balanceOf(wallet).call() / 10**18
-                        p["amount"] = rem if rem > 0 else float(p.get("amount") or 0) * 0.3
+                        p["amount"] = rem if rem > 0 else float(p.get("amount") or 0) * 0.25
                         p["trimmed"] = True
                         state["positions"] = positions
                         save_state(state)
-                        log(f"  JUAL 70% OK tx {h.hex()[:18]}... — sisa {p['amount']:,.0f} (30%) disimpan")
+                        log(f"  JUAL 75% OK tx {h.hex()[:18]}... — sisa {p['amount']:,.0f} (25%) disimpan")
                     else:
                         log("  jual GAGAL (revert)")
                 except Exception as e:

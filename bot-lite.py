@@ -9,7 +9,7 @@ Aturan (sama seperti bot.py):
   - 0.25 ETH per beli, tanpa batas anggaran — beli terus sampai saldo
     habis (berhenti beli kalau saldo < 0.26 ETH, sisakan 0.01 ETH buat gas jual)
   - Hanya beli token dengan creator fee <= 5% (buy tax max 5%)
-  - Jual 70% saat nilai posisi >= 0.5 ETH (2x dari beli 0.25 ETH), sisakan 30%
+  - Jual 75% saat nilai posisi >= 0.5 ETH (2x dari beli 0.25 ETH), sisakan 25%
     (moonbag — tidak dijual lagi otomatis)
   - Tidak ada stop-loss; token buatan sendiri di-skip
 
@@ -36,6 +36,7 @@ import hashlib, json, os, sys, time, urllib.request, urllib.error
 # ---------------------------------------------------------------- config
 RPC = "https://sepolia-rpc.giwa.io"
 LAUNCHPAD = "0x5A1AEbbF39753a346FA99536fd123ABBBcDb859a"
+ROUTER = "0xdce8a69ccacf37017acab812e4f75e5e03b38502"   # router pool (quote token graduated)
 API = "https://gamatiles.com/api/tokens?limit=100&sort=createdAt&order=desc"
 WALLET = "0xB4F86d2fF7F093081b5aa2E300990C464a5a8815"   # wallet bot (user)
 SKIP_CREATORS = {
@@ -56,7 +57,7 @@ BLACKLIST_CREATORS = {
 BUY_ETH = 0.25           # ETH per beli
 MAX_CREATOR_FEE_BPS = 500  # beli hanya token dengan creator fee <= 5% (buy tax max 5%)
 BUY_AT_ELAPSED = 2       # beli saat token berumur N detik (pajak snipe 3%)
-SELL_TARGET_ETH = 0.5    # jual 70% saat nilai posisi >= ini (2x dari beli 0.25 ETH); sisakan 30%
+SELL_TARGET_ETH = 0.5    # jual 75% saat nilai posisi >= ini (2x dari beli 0.25 ETH); sisakan 25%
 TOTAL_BUDGET_ETH = None  # None = tanpa batas — beli terus sampai saldo habis (cadangan gas 0.01 ETH)
 GAS_RESERVE_ETH = 0.01    # sisa saldo minimum agar jual tetap bisa bayar gas
 POLL_S = 0.7             # interval pantau token baru
@@ -68,6 +69,7 @@ SEL_BUY = bytes.fromhex("cce7ec13")
 SEL_SELL = bytes.fromhex("6a272462")
 SEL_QUOTE_BUY_FOR = bytes.fromhex("1eef969c")
 SEL_QUOTE_SELL = bytes.fromhex("d98b2f5c")
+SEL_ROUTER_QUOTE_SELL = bytes.fromhex("cc6c7ee2")
 SEL_CREATOR_FEES = bytes.fromhex("9016af09")
 SEL_SNIPE_TAX = bytes.fromhex("e6829fb0")
 SEL_TRADE_FEE = bytes.fromhex("5faad8c5")
@@ -253,6 +255,13 @@ def quote_sell(virt_eth, virt_tok, real_eth, amount_tok, fee_bps):
     gross = min(gross, real_eth)
     return gross * (1 - fee_bps / 10000)
 
+def is_graduated(cv_bytes):
+    """curves() mengembalikan (creator, virtualEth, virtualToken, realEth,
+    realToken, graduated, feeBps) — graduated adalah nilai ke-6 (offset 160)."""
+    if len(cv_bytes) < 224:
+        return False
+    return u256(cv_bytes, 5) != 0
+
 def decode_token_created(lg):
     """Decode log TokenCreated -> dict token."""
     topics = lg["topics"]
@@ -277,6 +286,7 @@ def main():
     spent = state["spent_eth"]
     bought = set(a.lower() for a in state["bought"])
     positions = state["positions"]
+    quote_fail_logged = {}  # token -> waktu terakhir log "quote gagal" (throttle 60 dtk)
     # --- rekonsiliasi posisi dengan saldo on-chain (perbaiki catatan jumlah
     # yang pernah terbaca 0 karena RPC tertinggal satu blok) ---
     _changed = False
@@ -313,6 +323,12 @@ def main():
         return eth_call(LAUNCHPAD, data)
 
     def chain_quote_sell(token, amount_wei):
+        # quote lewat launchpad kalau curve, lewat router kalau graduated
+        # (launchpad quote revert QuoteInPool untuk token graduated)
+        cv = eth_call(LAUNCHPAD, SEL_CURVES + enc_addr(token))
+        if is_graduated(cv):
+            data = SEL_ROUTER_QUOTE_SELL + enc_addr(token) + enc_u256(amount_wei) + enc_addr(WALLET)
+            return eth_call(ROUTER, data)
         data = SEL_QUOTE_SELL + enc_addr(token) + enc_u256(amount_wei)
         return eth_call(LAUNCHPAD, data)
 
@@ -505,7 +521,7 @@ def main():
         for _, t in ready:
             fresh = by_addr.get(t["address"].lower())
             do_buy(fresh if fresh else t)
-        # --- cek posisi: jual 70% saat nilai >= 2x (0.5 ETH), sisakan 30% ---
+        # --- cek posisi: jual 75% saat nilai >= 2x (0.5 ETH), sisakan 25% ---
         for p in list(positions):
             if p.get("trimmed"):
                 continue
@@ -525,22 +541,29 @@ def main():
                                    float(t["real_eth"]), p["amount"], fee_bps)
                 except Exception:
                     continue
-            if q is None or q < SELL_TARGET_ETH:
+            if q is None:
+                _now = time.time()
+                _last = quote_fail_logged.get(p["token"].lower(), 0)
+                if _now - _last > 60:
+                    quote_fail_logged[p["token"].lower()] = _now
+                    log(f"  quote gagal {p['name']} — harga jual tidak bisa dicek (coba lagi nanti)")
                 continue
-            log(f"JUAL 70% {p['name']}: nilai ~{q:.3f} ETH >= {SELL_TARGET_ETH} (2x) (punya {p['amount']:,.0f})")
+            if q < SELL_TARGET_ETH:
+                continue
+            log(f"JUAL 75% {p['name']}: nilai ~{q:.3f} ETH >= {SELL_TARGET_ETH} (2x) (punya {p['amount']:,.0f})")
             if dry:
-                log("  [DRY] akan jual 70%, sisakan 30%")
+                log("  [DRY] akan jual 75%, sisakan 25%")
                 continue
             try:
                 bal_b = eth_call(p["token"], SEL_BALANCE_OF + enc_addr(WALLET))
                 bal = u256(bal_b, 0)
-                sell_amt = bal * 70 // 100
+                sell_amt = bal * 75 // 100
                 try:
-                    qs70 = chain_quote_sell(p["token"], sell_amt)
-                    q70 = u256(qs70, 0) / 10**18
+                    qs75 = chain_quote_sell(p["token"], sell_amt)
+                    q75 = u256(qs75, 0) / 10**18
                 except Exception:
-                    q70 = q * 0.7
-                min_eth = int(q70 * 0.95 * 10**18)
+                    q75 = q * 0.75
+                min_eth = int(q75 * 0.95 * 10**18)
                 data = SEL_SELL + enc_addr(p["token"]) + enc_u256(sell_amt) + enc_u256(min_eth)
                 nonce = rpc_int(rpc("eth_getTransactionCount", [WALLET, "latest"]))
                 gas_price = rpc_int(rpc("eth_gasPrice", []))
@@ -563,11 +586,11 @@ def main():
                         if rem > 0:
                             break
                         time.sleep(1)
-                    p["amount"] = rem if rem > 0 else float(p.get("amount") or 0) * 0.3
+                    p["amount"] = rem if rem > 0 else float(p.get("amount") or 0) * 0.25
                     p["trimmed"] = True
                     state["positions"] = positions
                     save_state(state)
-                    log(f"  JUAL 70% OK tx {h[:18]}... — sisa {p['amount']:,.0f} (30%) disimpan")
+                    log(f"  JUAL 75% OK tx {h[:18]}... — sisa {p['amount']:,.0f} (25%) disimpan")
                 else:
                     log("  jual GAGAL (revert)")
             except Exception as e:
