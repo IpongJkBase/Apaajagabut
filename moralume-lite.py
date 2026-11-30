@@ -394,9 +394,17 @@ def main():
         sys.exit(1)
     log(f"factory moralume: {MFACTORY}")
     log(f"skip creator sendiri: personal + dev wallet")
-    last_block = rpc_int(rpc_retry("eth_blockNumber", [], tries=5))
+    log("menghubungi RPC GIWA...")
+    last_block = None
+    while last_block is None:
+        try:
+            last_block = rpc_int(rpc_retry("eth_blockNumber", [], tries=5))
+        except Exception as e:
+            log(f"RPC belum bisa dihubungi ({e}) — coba lagi 5 detik...")
+            time.sleep(5)
     log(f"mulai pantau dari blok {last_block} (launch baru saja)...")
     seen = 0
+    last_beat = time.time()
     while True:
         try:
             cur = rpc_int(rpc_retry("eth_blockNumber", []))
@@ -450,6 +458,9 @@ def main():
                     log("Selesai — bot berhenti (hanya 1 launch).")
                     return
             last_block = cur
+        if time.time() - last_beat >= 60:
+            log(f"masih memantau... blok {cur}, launch baru belum ada")
+            last_beat = time.time()
         time.sleep(POLL_S)
 
 
