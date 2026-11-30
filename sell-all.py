@@ -1,10 +1,9 @@
 #!/usr/bin/env python3
-"""Jual SEMUA token di wallet sniper KECUALI token yang user deploy sendiri.
-
-Token yang TIDAK dijual (deploy user):
+"""Jual SEMUA token di wallet sniper KECUALI 2 token ini:
   - Aura+ (AURA+) 0x3918011a9a13691f1d9353f2fa8a75d0d54f3333
-  - Kayden Cat (KAYDEN) 0x2dce21fa420472fa6ee63db9c51075815e513333
   - Gangdotfun (GANGDOTFUN) 0x457bf821dd9d6261542e64c2cc6799526ae53333
+
+Token lain — termasuk Kayden Cat (KAYDEN) — ikut dijual.
 
 Cara pakai (di Termux, dari folder Apaajagabut):
   1. Matikan dulu bot sniper (Ctrl+C) supaya tidak rebutan nonce.
@@ -30,10 +29,9 @@ LAUNCHPAD = "0x5A1AEbbF39753a346FA99536fd123ABBBcDb859a"
 ROUTER = "0xdce8a69ccacf37017acab812e4f75e5e03b38502"
 CHAIN_ID = 91342
 
-# --- token yang user deploy sendiri — JANGAN DIJUAL ---
+# --- token yang TIDAK dijual (hanya 2 ini) ---
 EXCLUDE = {
     "0x3918011a9a13691f1d9353f2fa8a75d0d54f3333",  # Aura+ (AURA+)
-    "0x2dce21fa420472fa6ee63db9c51075815e513333",  # Kayden Cat (KAYDEN)
     "0x457bf821dd9d6261542e64c2cc6799526ae53333",  # Gangdotfun (GANGDOTFUN)
 }
 
@@ -237,7 +235,7 @@ def main():
         log("GAMA_SNIPER_KEY belum di-export — jalankan dulu: export GAMA_SNIPER_KEY='0x...'")
         sys.exit(1)
 
-    log("JUAL SEMUA token di %s, KECUALI token deploy sendiri (AURA+, KAYDEN, GANGDOTFUN)" % WALLET)
+    log("JUAL SEMUA token di %s, KECUALI AURA+ dan GANGDOTFUN" % WALLET)
     items = fetch_balances()
     log("Token di wallet: %d" % len(items))
 
@@ -271,7 +269,7 @@ def main():
     total = sum(s["quote"] for s in sellable)
     px = eth_usd_price()
 
-    log("Tidak dijual (deploy sendiri): %s" % (", ".join(n for n, _ in excluded) if excluded else "-"))
+    log("Tidak dijual (AURA+ / GANGDOTFUN): %s" % (", ".join(n for n, _ in excluded) if excluded else "-"))
     log("Akan dijual: %d token, perkiraan total ~%.4f ETH%s" % (
         len(sellable), total, (" (~$%.0f)" % (total * px)) if px else ""))
     log("Skip nilai ~$0: %d token | skip quote gagal: %d token" % (len(dust), len(noquote)))
