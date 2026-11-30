@@ -1,127 +1,56 @@
-# Gama Sniper Bot — GIWA Sepolia (testnet)
+# Moralume Sniper (GIWA Sepolia testnet)
 
-Bot beli token baru di launch.gamatiles.com sedini mungkin, jual saat nilainya
-mencapai target. Dijalankan di mesin pemilik wallet.
+Sniper token baru di launchpad **moralume.fun** — pola yang sama dengan
+`bot-lite.py` Gama (stdlib + `ecdsa` saja, jalan di HP via Termux).
 
-## Aturan
-- Beli di **detik ke-2** setelah launch (pajak snipe 3%, bukan 25% di detik 1)
-- **0,25 ETH** per beli, tanpa batas anggaran — beli terus sampai saldo habis (berhenti beli kalau saldo < 0,26 ETH, sisakan 0,01 ETH buat gas jual)
-- Hanya beli token dengan creator fee **<= 5%** (buy tax max 5%)
-- TP 75% MATI (29 Nov): user jual manual (mis. `sell-all.py`); CL $90 HIDUP: jual **SEMUA** saat rugi posisi > **$90** dari nilai masuk (harga ETH dari CoinGecko, dicek tiap 5 menit). Posisi bernilai ~$0 langsung dihapus dari daftar tanpa coba jual (token tetap di wallet); CL yang gagal dicoba lagi setelah 10 menit; nonce memakai "pending" supaya tx berurutan tidak bentrok. Atur di `AUTO_TP` / `AUTO_CL` di bot.py/bot-lite.py. (Posisi yang saldonya sudah 0 otomatis dihapus dari daftar saat auto-sell nyala — quote amount 0 selalu revert di kedua route.)
-- Dev-buy filter (29 Nov): skip kalau creator sudah pegang > **2%** supply (20 jt token) saat bot mau beli — risiko dump (DODOTFUN 25%, KOPI 35%). Normalnya creator pegang 0–1,4%. Atur di `DEV_MAX_HOLD_PCT`. Batasnya: dev buy yang masuk SETELAH detik ke-2 tidak ketangkap (bot beli di detik 2).
-- Token buatan wallet sendiri / wallet utama user di-skip
-- Token dari creator yang di-blacklist di-skip (BLACKLIST_CREATORS di tiap file bot, saat ini: 0xbf4856913226944af3ef81ab0a48a81f535e2bf2, 0xc25570c73f68464c55d05892876c971e64510701, 0x400ab21cbbfe4ca7525fb7ee6ad176c0975683de, 0x1c43025775d520db633f3be8698802fadca5bf25, 0xbeef54577f15f5ad20d055872f52440cb859529e, 0xd8a9d2b0abdbab6beea6c6f9b1b7403fa6096ee2, 0xb911378e90b150d559ddeb657c67eac94328801d, 0xd69dc0365987ec4a8095d1676e021a6d3d19358a, 0xc9e05ad468d2f3faecd9976934662a0f38a8b331)
+## Aturan (perintah user 30 Nov 2026)
 
-## Snipe tax (sudah terverifikasi dari source code kontrak)
-| Waktu beli | Pajak |
-|---|---|
-| detik 0 (sama detik dengan launch) | 99% |
-| detik 1 | 25% |
-| detik 2 | 3% |
-| detik 3 | 0,4% |
-| detik 4 | 0,05% |
-| detik 5+ | 0% |
+- **HANYA launch PERTAMA** yang lolos filter, **0.005 ETH**, lalu BERHENTI.
+- Skip token buatan wallet sendiri (personal `0x0bf6...` + dev/sniper `0xB4F8...`).
+- Skip curve yang status-nya bukan 1 (aktif) atau quote gagal/nol.
 
-Ditambah 1% platform + creator fee 0–10%. Bot mendeteksi token lewat API
-setelah token dibuat, jadi beli paling cepat mendarat di detik 1–2
-(pajak 25% / 3%). Pajak 99% praktis tidak terjangkau lewat deteksi API.
+## Mekanik (terverifikasi on-chain 30 Nov 2026)
 
-## Cara jalan
-```bash
-# 1. Isi wallet bot dengan 15 ETH testnet dulu (faucet GIWA Sepolia atau
-#    transfer dari wallet utama). Wallet bot saat ini hampir kosong (0,002 ETH).
-#    Alamat bot: 0xB4F86d2fF7F093081b5aa2E300990C464a5a8815
+- Factory moralume: `0x35353a2Dab7426EcCAe6f5FB267702a542ab68fA`
+  (ALCSegmentedFactoryV4, deployment sendiri — BUKAN factory shared
+  `0x1a305071...`). Event `LaunchCreated(token, curve, creator, configId)`.
+- Launch ~33/jam, sangat aktif. configId 114 paling umum (DUCK juga 114).
+- Beli **LANGSUNG ke curve** (ALCSegmentedPoolV4), TANPA router:
+  router shared (`0xB1914b...`) menolak curve moralume (`InvalidTarget`),
+  router moralume (`0x176d8c...`) tidak pernah dipakai siapa pun (0 tx).
+  Jalur benar: approve WETH -> curve, lalu
+  `swapExactInput(amountIn, minOut, baseForQuote=false, allowPartialFill=true,
+  recipient, deadline)`. Terverifikasi via simulasi `eth_call`: tanpa
+  approve -> revert `TokenTransferCallFailed` (encoding benar, tinggal
+  approve yang kurang).
+- Quote: `quoteExactInput(0.005 ETH, false)` -> ~233 jt token (6 desimal)
+  pada token fresh. Fee curve 1% (100 bps). Status curve: 1 = aktif,
+  3 = sudah migrasi/graduated (quote revert, jangan beli).
+- Quote token = WETH `0x4200000000000000000000000000000000000006`.
+  Wallet sniper sudah pegang 18,5 WETH — tidak perlu wrap (wrap otomatis
+  kalau WETH < 0.005).
+- RPC GIWA sering putus koneksi (`Remote end closed connection`) — bot
+  retry 3x dan TIDAK memajukan blok pantau kalau `getLogs` gagal, supaya
+  launch tidak kelewat.
 
-# 2. Di mesin yang menjalankan bot, set private key HANYA lewat environment
-#    (jangan pernah kirim key lewat chat, jangan simpan di file):
-export GAMA_SNIPER_KEY='0x...'
+## Jalankan di Termux (HP)
 
-# 3. Tes dulu (dry-run: tidak ada transaksi, hanya log):
-python3 bot.py
-
-# 4. Kalau sudah yakin, jalankan LIVE:
-DRY_RUN=0 python3 bot.py
+```sh
+cd ~/Apaajagabut
+git pull
+export GAMA_SNIPER_KEY='0x...'   # key wallet bot yang sama (JANGAN di-chat)
+python3 moralume-lite.py          # dry-run default ON (tidak ada tx)
+DRY_RUN=0 python3 moralume-lite.py  # LIVE — beli 0.005 ETH di launch pertama
 ```
 
-Butuh Python + web3 (`pip install web3`). State tersimpan di `state.json`
-(posisi terbuka, total spent, daftar yang sudah dibeli) — bot bisa di-stop
-(Ctrl+C) dan dijalankan lagi, posisinya lanjut.
+Supaya bot tidak mati saat HP tidur: `termux-wake-lock` (dan matikan
+optimasi baterai untuk Termux di Pengaturan Android).
 
-## Jalan di HP saja (Termux, Android)
-`bot.py` butuh web3 yang berat dipasang di HP. Pakai **`bot-lite.py`** —
-fungsinya sama persis, tapi tanpa web3 (hanya butuh `ecdsa`, pure Python).
+## Test yang sudah lulus (30 Nov 2026)
 
-```bash
-# 1. Install Termux dari F-Droid (BUKAN Play Store — versi Play Store sudah rusak)
-#    https://f-droid.org/packages/com.termux/
-# 2. Di Termux:
-pkg update && pkg install python git
-pip install ecdsa
-git clone https://github.com/IpongJkBase/Apaajagabut.git
-cd Apaajagabut/gama-sniper-bot
-
-# 3. Set key (ketik langsung di HP, jangan kirim ke siapa pun):
-export GAMA_SNIPER_KEY='0x...'
-
-# 4. Tes dry-run, lalu live:
-python3 bot-lite.py
-DRY_RUN=0 python3 bot-lite.py
-```
-
-Supaya bot tidak mati saat HP tidur:
-```bash
-termux-wake-lock
-```
-Dan di Pengaturan Android → matikan optimasi baterai untuk Termux, dan
-biarkan HP tetap online (WiFi/data nyala). Kalau HP mati / sinyal hilang,
-bot berhenti — itu risiko jalan di HP. VPS selalu-nyala tetap lebih andal
-daripada HP untuk bot 24 jam.
-
-## Keamanan
-- Key hanya dibaca dari environment variable, tidak pernah di-print/log.
-- Bot hanya memakai wallet 0xB4F86d2fF7F093081b5aa2E300990C464a5a8815.
-- Anggaran keras 15 ETH — setelah itu bot berhenti beli (tetap memantau jual).
-- `minTokensOut` = 50% dari perkiraan saat deteksi — kalau harga sudah lari
-  jauh sebelum transaksi masuk, transaksi revert (tidak beli di harga jelek).
-- Ini testnet: ETH-nya tidak ada nilai uang. Jangan pakai bot ini di mainnet
-  tanpa audit ulang.
-
-## Bot momentum (`bot-momentum.py` / `bot-lite-momentum.py`)
-Bot kedua, jalan terpisah dari sniper (state sendiri: `state-momentum.json`).
-- Setiap 5 menit: ambil daftar token dari API, hitung volume 5 menit dari
-  selisih volume kumulatif, filter mcap > **$5 juta** (API mcap dalam ETH,
-  dikonversi dengan harga ETH saat setting: $1.648 -> ~3.034 ETH), ambil
-  5 teratas.
-- Beli **0,5 ETH** per token (sekali per token), anggaran total **5 ETH**.
-- Jual SEMUA saat nilai posisi >= **1,25x** harga beli (0,625 ETH).
-- Token graduated dibeli/dijual lewat launchpad yang sama (launchpad
-  meneruskan sendiri ke pool); quote-nya lewat router karena launchpad
-  quote revert `QuoteInPool()` untuk token graduated.
-- Peringatan: pool top-volume umumnya tipis dan creator fee sering 10% —
-  beli 0,5 ETH ke pool tipis bisa rugi ~59% bolak-balik (diukur di CAT,
-  28 Nov 2026). Harga harus naik ~58% hanya untuk balik modal di token
-  ber-fee 10%, sebelum slippage.
-
-Jalankan (di folder yang sama, setelah `git pull`):
-```bash
-export GAMA_SNIPER_KEY='0x...'   # key yang sama dengan sniper
-python3 bot-lite-momentum.py       # dry-run default ON
-DRY_RUN=0 python3 bot-lite-momentum.py   # LIVE
-```
-Jangan jalankan sniper dan momentum dari folder yang sama secara
-bersamaan tanpa memperhatikan saldo: keduanya memakai wallet yang sama,
-anggaran terpisah (15 ETH sniper + 5 ETH momentum = 20 ETH total).
-
-
-## autobuy-aura.py — auto-buy AURA+ (graduated)
-
-Beli AURA+ otomatis dari dev wallet: 500x @ 0,004 ETH (total 2 ETH), tiap
-20 detik (~2 jam 47 menit). Per buy di-quote lewat simulasi buy() (quoteBuy
-launchpad revert QuoteInPool untuk token graduated), minTokensOut 50%.
-
-    DRY_RUN=1 NUM_BUYS=2 INTERVAL_SEC=2 python3 autobuy-aura.py  # test
-    DRY_RUN=0 python3 autobuy-aura.py                              # live
-
-Key dari env GAMA_SNIPER_KEY (jangan tulis di file/chat). Ctrl+C berhenti,
-progress tersimpan di autobuy-aura-state.json — jalan ulang lanjut otomatis.
-Fee ~11%/buy (10% creator fee masuk wallet personal, 1% platform).
+- Helper kripto: keccak('') + address privkey 1 + signed dummy tx
+  byte-identik dengan web3.
+- Dry run live 03:23–03:25 WIB: tangkap launch #1
+  `0x4add401e97381ec5ef7978a103a168b07185bdef` (configId 114, blok 42638836),
+  quote 0.005 ETH -> 232.726.600 token, simulasi approve+swap, berhenti.
+  (1x RPC drop selama jalan, teratasi retry.)
