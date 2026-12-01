@@ -6,12 +6,12 @@ SAMA dengan bot.py, tapi TANPA web3: hanya butuh Python standar + `ecdsa`
 
 Aturan (sama seperti bot.py):
   - Beli di DETIK KE-2 setelah launch (pajak snipe 3%)
-  - 0.25 ETH per beli, tanpa batas anggaran — beli terus sampai saldo
-    habis (berhenti beli kalau saldo < 0.26 ETH, sisakan 0.01 ETH buat gas jual)
+  - 0.15 ETH per beli, tanpa batas anggaran — beli terus sampai saldo
+    habis (berhenti beli kalau saldo < 0.16 ETH, sisakan 0.01 ETH buat gas jual)
   - Hanya beli token dengan creator fee <= 5% (buy tax max 5%)
   - Skip token kalau creator sudah pegang > 2% supply saat beli (dev buy)
-  - TP 75% MATI (user jual manual); CL $90 HIDUP: jual SEMUA saat rugi
-    posisi > $90 dari nilai masuk; token buatan sendiri di-skip
+  - TP/SL MATI (1 Des: user minta gaada TP/SL) — beli saja, jual manual
+    (mis. sell-all.py); token buatan sendiri di-skip
 
 Deteksi launch LANGSUNG dari chain (event TokenCreated, ~1 detik).
 API gamatiles.com hanya cadangan + pantau harga jual.
@@ -54,14 +54,15 @@ BLACKLIST_CREATORS = {
     "0xd69dc0365987ec4a8095d1676e021a6d3d19358a",  # blacklist user (29 Nov 2026)
     "0xc9e05ad468d2f3faecd9976934662a0f38a8b331",  # blacklist user (29 Nov 2026)
 }
-BUY_ETH = 0.25           # ETH per beli
+BUY_ETH = 0.15           # ETH per beli (1 Des: user minta 0.15)
 MAX_CREATOR_FEE_BPS = 500  # beli hanya token dengan creator fee <= 5% (buy tax max 5%)
 DEV_MAX_HOLD_PCT = 2.0  # jangan beli kalau creator sudah pegang > 2% supply (20 jt token) saat beli — dev buy, risiko dump (DODOTFUN 25%, KOPI 35%); 0 = filter mati
 BUY_AT_ELAPSED = 2       # beli saat token berumur N detik (pajak snipe 3%)
-SELL_TARGET_ETH = 0.5    # jual 75% saat nilai posisi >= ini (2x dari beli 0.25 ETH); sisakan 25%
+SELL_TARGET_ETH = 0.5    # tidak dipakai — TP mati (1 Des)
+TP_SELL_PCT = 70           # % posisi yang dijual saat TP kena (30 Nov: user minta 70%)
 STOP_LOSS_USD = 90.0  # auto cut-loss: jual SEMUA saat rugi posisi > ini (USD) dari nilai masuk; None = mati
-AUTO_TP = False    # jual 75% saat nilai posisi >= 0.5 ETH (2x); False = user jual manual (29 Nov)
-AUTO_CL = True     # cut-loss rugi > $90 jual semua (29 Nov: dihidupkan lagi); False = mati
+AUTO_TP = False    # TP mati (1 Des: user minta gaada TP/SL)
+AUTO_CL = False    # CL mati (1 Des: user minta gaada TP/SL)
 TOTAL_BUDGET_ETH = None  # None = tanpa batas — beli terus sampai saldo habis (cadangan gas 0.01 ETH)
 GAS_RESERVE_ETH = 0.01    # sisa saldo minimum agar jual tetap bisa bayar gas
 POLL_S = 0.7             # interval pantau token baru
@@ -332,11 +333,11 @@ def main():
     _tp_on = AUTO_TP
     _cl_on = AUTO_CL and STOP_LOSS_USD is not None
     if _tp_on and _cl_on:
-        log("  mode: beli + auto-sell (TP 75% / CL -$%.0f)" % STOP_LOSS_USD)
+        log("  mode: beli + auto-sell (TP %d%% / CL -$%.0f)" % (TP_SELL_PCT, STOP_LOSS_USD))
     elif _cl_on:
         log("  mode: beli + CL -$%.0f saja (TP manual)" % STOP_LOSS_USD)
     elif _tp_on:
-        log("  mode: beli + TP 75% saja (tanpa CL)")
+        log("  mode: beli + TP %d%% saja (tanpa CL)" % TP_SELL_PCT)
     else:
         log("  mode: BELI SAJA — tidak ada auto-sell, jual manual (mis. sell-all.py)")
     _px0 = eth_usd_price() if AUTO_CL else None
@@ -347,7 +348,7 @@ def main():
         assert address_from_key(key).lower() == wallet, "key bukan wallet bot!"
         bal = rpc_int(rpc("eth_getBalance", [WALLET, "latest"])) / 10**18
         log(f"Saldo wallet: {bal:.4f} ETH")
-        assert bal >= BUY_ETH + 0.01, "saldo kurang dari 0.25 ETH — isi dulu walletnya"
+        assert bal >= BUY_ETH + 0.01, "saldo kurang dari 0.15 ETH — isi dulu walletnya"
     try:
         trade_fee_bps = u256(eth_call(LAUNCHPAD, SEL_TRADE_FEE), 0)
     except Exception:
@@ -479,7 +480,7 @@ def main():
             spent += BUY_ETH
             bought.add(addr)
             # nilai masuk posisi (dipakai cut-loss): nilai token saat beli,
-            # bukan 0.25 ETH — supaya fee beli (snipe+platform+creator) tidak
+            # bukan 0.15 ETH — supaya fee beli (snipe+platform+creator) tidak
             # dihitung sebagai rugi
             entry_eth = None
             try:
@@ -577,7 +578,7 @@ def main():
             fresh = by_addr.get(t["address"].lower())
             do_buy(fresh if fresh else t)
         px = eth_usd_price() if AUTO_CL else None  # harga ETH buat hitung rugi USD (cut-loss); cache 300 dtk
-        # --- cek posisi: jual 75% saat nilai >= 2x (0.5 ETH), sisakan 25% ---
+        # --- cek posisi: jual TP_SELL_PCT saat nilai >= 2x (0.5 ETH), sisakan sisanya ---
         # (AUTO_TP=False: TP di-skip, hanya CL yang jalan; keduanya False = loop tidak jalan)
         for p in (list(positions) if (AUTO_TP or AUTO_CL) else []):
             if p.get("trimmed"):
@@ -673,20 +674,20 @@ def main():
                 continue
             if not AUTO_TP:
                 continue  # TP mati — user jual manual; hanya CL yang jalan
-            log(f"JUAL 75% {p['name']}: nilai ~{q:.3f} ETH >= {SELL_TARGET_ETH} (2x) (punya {p['amount']:,.0f})")
+            log(f"JUAL {TP_SELL_PCT}% {p['name']}: nilai ~{q:.3f} ETH >= {SELL_TARGET_ETH} (2x) (punya {p['amount']:,.0f})")
             if dry:
-                log("  [DRY] akan jual 75%, sisakan 25%")
+                log(f"  [DRY] akan jual {TP_SELL_PCT}%, sisakan {100 - TP_SELL_PCT}%")
                 continue
             try:
                 bal_b = eth_call(p["token"], SEL_BALANCE_OF + enc_addr(WALLET))
                 bal = u256(bal_b, 0)
-                sell_amt = bal * 75 // 100
+                sell_amt = bal * TP_SELL_PCT // 100
                 try:
-                    qs75 = chain_quote_sell(p["token"], sell_amt)
-                    q75 = u256(qs75, 0) / 10**18
+                    qs_tp = chain_quote_sell(p["token"], sell_amt)
+                    q_tp = u256(qs_tp, 0) / 10**18
                 except Exception:
-                    q75 = q * 0.75
-                min_eth = int(q75 * 0.95 * 10**18)
+                    q_tp = q * TP_SELL_PCT / 100
+                min_eth = int(q_tp * 0.95 * 10**18)
                 data = SEL_SELL + enc_addr(p["token"]) + enc_u256(sell_amt) + enc_u256(min_eth)
                 nonce = get_nonce()
                 gas_price = rpc_int(rpc("eth_gasPrice", []))
@@ -709,11 +710,11 @@ def main():
                         if rem > 0:
                             break
                         time.sleep(1)
-                    p["amount"] = rem if rem > 0 else float(p.get("amount") or 0) * 0.25
+                    p["amount"] = rem if rem > 0 else float(p.get("amount") or 0) * (100 - TP_SELL_PCT) / 100
                     p["trimmed"] = True
                     state["positions"] = positions
                     save_state(state)
-                    log(f"  JUAL 75% OK tx {h[:18]}... — sisa {p['amount']:,.0f} (25%) disimpan")
+                    log(f"  JUAL {TP_SELL_PCT}% OK tx {h[:18]}... — sisa {p['amount']:,.0f} ({100 - TP_SELL_PCT}%) disimpan")
                 else:
                     log("  jual GAGAL (revert)")
             except Exception as e:

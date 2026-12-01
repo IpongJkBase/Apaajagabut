@@ -8,17 +8,17 @@ dikirim ke siapa pun, hanya dibaca dari environment variable di mesin ini.
 
 Aturan (sesuai permintaan user, 28 Nov 2026):
   - Beli di DETIK KE-2 setelah launch (pajak snipe 3%, bukan 25% di detik 1)
-  - 0.25 ETH per beli, tanpa batas anggaran — beli terus sampai saldo
-    habis (berhenti beli kalau saldo < 0.26 ETH, sisakan 0.01 ETH buat gas jual)
+  - 0.15 ETH per beli, tanpa batas anggaran — beli terus sampai saldo
+    habis (berhenti beli kalau saldo < 0.16 ETH, sisakan 0.01 ETH buat gas jual)
   - Hanya beli token dengan creator fee <= 5% (buy tax max 5%)
   - Skip token kalau creator sudah pegang > 2% supply saat beli (dev buy)
-  - TP 75% MATI (user jual manual); CL $90 HIDUP: jual SEMUA saat rugi
-    posisi > $90 dari nilai masuk; token buatan sendiri di-skip
+  - TP/SL MATI (1 Des: user minta gaada TP/SL) — beli saja, jual manual;
+    token buatan sendiri di-skip
 
 Fakta snipe tax (terverifikasi dari source code kontrak launchpad):
   elapsed 0 detik: 99%  | 1 detik: 25%  | 2 detik: 3%  | 3 detik: 0.4%
   4 detik: 0.05%  | >= 5 detik: 0%   (+ 1% platform + creator fee 0-10%)
-  Di detik 2, beli 0.25 ETH dapat token senilai ~0.229 ETH (creator fee 0%).
+  Di detik 2, beli 0.15 ETH (creator fee 0%).
 
 Deteksi launch LANGSUNG dari chain (event TokenCreated, ~1 detik) — API
 gamatiles.com telat ~10 detik, jadi tidak dipakai untuk deteksi beli.
@@ -51,14 +51,14 @@ BLACKLIST_CREATORS = {
     "0xd69dc0365987ec4a8095d1676e021a6d3d19358a",  # blacklist user (29 Nov 2026)
     "0xc9e05ad468d2f3faecd9976934662a0f38a8b331",  # blacklist user (29 Nov 2026)
 }
-BUY_ETH = 0.25           # ETH per beli
+BUY_ETH = 0.15           # ETH per beli (1 Des: user minta 0.15)
 MAX_CREATOR_FEE_BPS = 500  # beli hanya token dengan creator fee <= 5% (buy tax max 5%)
 DEV_MAX_HOLD_PCT = 2.0  # jangan beli kalau creator sudah pegang > 2% supply (20 jt token) saat beli — dev buy, risiko dump (DODOTFUN 25%, KOPI 35%); 0 = filter mati
 BUY_AT_ELAPSED = 2       # beli saat token berumur N detik (pajak snipe 3%)
-SELL_TARGET_ETH = 0.5    # jual 75% saat nilai posisi >= ini (2x dari beli 0.25 ETH); sisakan 25%
+SELL_TARGET_ETH = 0.5    # tidak dipakai — TP mati (1 Des)
 STOP_LOSS_USD = 90.0  # auto cut-loss: jual SEMUA saat rugi posisi > ini (USD) dari nilai masuk; None = mati
 AUTO_TP = False    # jual 75% saat nilai posisi >= 0.5 ETH (2x); False = user jual manual (29 Nov)
-AUTO_CL = True     # cut-loss rugi > $90 jual semua (29 Nov: dihidupkan lagi); False = mati
+AUTO_CL = False    # CL mati (1 Des: user minta gaada TP/SL)
 TOTAL_BUDGET_ETH = None  # None = tanpa batas — beli terus sampai saldo habis (cadangan gas 0.01 ETH)
 GAS_RESERVE_ETH = 0.01    # sisa saldo minimum agar jual tetap bisa bayar gas
 POLL_S = 0.7             # interval pantau token baru
@@ -229,7 +229,7 @@ def main():
         assert acct.address.lower() == WALLET.lower(), "key bukan wallet bot!"
         bal = w3.from_wei(w3.eth.get_balance(wallet), "ether")
         log(f"Saldo wallet: {bal:.4f} ETH")
-        assert bal >= BUY_ETH + 0.01, "saldo kurang dari 0.25 ETH — isi dulu walletnya"
+        assert bal >= BUY_ETH + 0.01, "saldo kurang dari 0.15 ETH — isi dulu walletnya"
     else:
         acct = None
     try:
@@ -238,7 +238,7 @@ def main():
         trade_fee_bps = 100
 
     def do_buy(t):
-        """Beli token t (0.25 ETH). Dipanggil saat token sudah masuk detik target."""
+        """Beli token t (0.15 ETH). Dipanggil saat token sudah masuk detik target."""
         nonlocal spent
         addr = t["address"].lower()
         if addr in bought:
@@ -347,7 +347,7 @@ def main():
             spent += BUY_ETH
             bought.add(addr)
             # nilai masuk posisi (dipakai cut-loss): nilai token saat beli,
-            # bukan 0.25 ETH — supaya fee beli (snipe+platform+creator) tidak
+            # bukan 0.15 ETH — supaya fee beli (snipe+platform+creator) tidak
             # dihitung sebagai rugi
             entry_eth = None
             try:
