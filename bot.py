@@ -12,8 +12,8 @@ Aturan (sesuai permintaan user, 28 Nov 2026):
     habis (berhenti beli kalau saldo < 0.16 ETH, sisakan 0.01 ETH buat gas jual)
   - Hanya beli token dengan creator fee <= 5% (buy tax max 5%)
   - Skip token kalau creator sudah pegang > 2% supply saat beli (dev buy)
-  - TP/SL MATI (1 Des: user minta gaada TP/SL) — beli saja, jual manual;
-    token buatan sendiri di-skip
+  - TP 70% HIDUP: jual 70% saat nilai posisi >= 0.8 ETH, sisakan 30%;
+    CL MATI (1 Des); token buatan sendiri di-skip
 
 Fakta snipe tax (terverifikasi dari source code kontrak launchpad):
   elapsed 0 detik: 99%  | 1 detik: 25%  | 2 detik: 3%  | 3 detik: 0.4%
@@ -55,9 +55,9 @@ BUY_ETH = 0.15           # ETH per beli (1 Des: user minta 0.15)
 MAX_CREATOR_FEE_BPS = 500  # beli hanya token dengan creator fee <= 5% (buy tax max 5%)
 DEV_MAX_HOLD_PCT = 2.0  # jangan beli kalau creator sudah pegang > 2% supply (20 jt token) saat beli — dev buy, risiko dump (DODOTFUN 25%, KOPI 35%); 0 = filter mati
 BUY_AT_ELAPSED = 2       # beli saat token berumur N detik (pajak snipe 3%)
-SELL_TARGET_ETH = 0.5    # tidak dipakai — TP mati (1 Des)
+SELL_TARGET_ETH = 0.8    # jual 70% saat nilai posisi >= ini (1 Des: user minta 0.8 ETH)
 STOP_LOSS_USD = 90.0  # auto cut-loss: jual SEMUA saat rugi posisi > ini (USD) dari nilai masuk; None = mati
-AUTO_TP = False    # jual 75% saat nilai posisi >= 0.5 ETH (2x); False = user jual manual (29 Nov)
+AUTO_TP = True     # jual 70% saat nilai posisi >= 0.8 ETH; True = auto (1 Des)
 AUTO_CL = False    # CL mati (1 Des: user minta gaada TP/SL)
 TOTAL_BUDGET_ETH = None  # None = tanpa batas — beli terus sampai saldo habis (cadangan gas 0.01 ETH)
 GAS_RESERVE_ETH = 0.01    # sisa saldo minimum agar jual tetap bisa bayar gas
@@ -213,11 +213,11 @@ def main():
     _tp_on = AUTO_TP
     _cl_on = AUTO_CL and STOP_LOSS_USD is not None
     if _tp_on and _cl_on:
-        log("  mode: beli + auto-sell (TP 75% / CL -$%.0f)" % STOP_LOSS_USD)
+        log("  mode: beli + auto-sell (TP 70% / CL -$%.0f)" % STOP_LOSS_USD)
     elif _cl_on:
         log("  mode: beli + CL -$%.0f saja (TP manual)" % STOP_LOSS_USD)
     elif _tp_on:
-        log("  mode: beli + TP 75% saja (tanpa CL)")
+        log("  mode: beli + TP 70% saja (tanpa CL)")
     else:
         log("  mode: BELI SAJA — tidak ada auto-sell, jual manual (mis. sell-all.py)")
     _px0 = eth_usd_price() if AUTO_CL else None
@@ -451,7 +451,7 @@ def main():
             fresh = by_addr.get(t["address"].lower())
             do_buy(fresh if fresh else t)
         px = eth_usd_price() if AUTO_CL else None  # harga ETH buat hitung rugi USD (cut-loss); cache 300 dtk
-        # --- cek posisi: jual 75% saat nilai >= 2x (0.5 ETH), sisakan 25% ---
+        # --- cek posisi: jual 70% saat nilai >= 0.8 ETH, sisakan 30% ---
         # (AUTO_TP=False: TP di-skip, hanya CL yang jalan; keduanya False = loop tidak jalan)
         for p in (list(positions) if (AUTO_TP or AUTO_CL) else []):
             if p.get("trimmed"):
@@ -489,15 +489,15 @@ def main():
             if q is None:
                 continue
             if AUTO_TP and q >= SELL_TARGET_ETH:
-                log(f"JUAL 75% {p['name']}: nilai ~{q:.3f} ETH >= {SELL_TARGET_ETH} (2x) (punya {p['amount']:,.0f})")
+                log(f"JUAL 70% {p['name']}: nilai ~{q:.3f} ETH >= {SELL_TARGET_ETH} (punya {p['amount']:,.0f})")
                 if dry:
-                    log("  [DRY] akan jual 75%, sisakan 25%")
+                    log("  [DRY] akan jual 70%, sisakan 30%")
                     continue
                 try:
                     tok = w3.eth.contract(address=w3.to_checksum_address(p["token"]), abi=ERC20_ABI)
                     bal = tok.functions.balanceOf(wallet).call()
-                    sell_amt = bal * 75 // 100
-                    min_eth = int(q * 0.75 * 0.95 * 10**18)
+                    sell_amt = bal * 70 // 100
+                    min_eth = int(q * 0.70 * 0.95 * 10**18)
                     nonce = get_nonce()
                     tx = lp.functions.sell(w3.to_checksum_address(p["token"]), sell_amt, min_eth).build_transaction({
                         "from": wallet, "gas": 500_000, "gasPrice": w3.eth.gas_price,
@@ -508,11 +508,11 @@ def main():
                     rc = w3.eth.wait_for_transaction_receipt(h, timeout=30)
                     if rc["status"] == 1:
                         rem = tok.functions.balanceOf(wallet).call() / 10**18
-                        p["amount"] = rem if rem > 0 else float(p.get("amount") or 0) * 0.25
+                        p["amount"] = rem if rem > 0 else float(p.get("amount") or 0) * 0.30
                         p["trimmed"] = True
                         state["positions"] = positions
                         save_state(state)
-                        log(f"  JUAL 75% OK tx {h.hex()[:18]}... — sisa {p['amount']:,.0f} (25%) disimpan")
+                        log(f"  JUAL 70% OK tx {h.hex()[:18]}... — sisa {p['amount']:,.0f} (30%) disimpan")
                     else:
                         log("  jual GAGAL (revert)")
                 except Exception as e:

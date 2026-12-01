@@ -10,8 +10,8 @@ Aturan (sama seperti bot.py):
     habis (berhenti beli kalau saldo < 0.16 ETH, sisakan 0.01 ETH buat gas jual)
   - Hanya beli token dengan creator fee <= 5% (buy tax max 5%)
   - Skip token kalau creator sudah pegang > 2% supply saat beli (dev buy)
-  - TP/SL MATI (1 Des: user minta gaada TP/SL) — beli saja, jual manual
-    (mis. sell-all.py); token buatan sendiri di-skip
+  - TP 70% HIDUP: jual 70% saat nilai posisi >= 0.8 ETH, sisakan 30%;
+    CL MATI (1 Des); token buatan sendiri di-skip
 
 Deteksi launch LANGSUNG dari chain (event TokenCreated, ~1 detik).
 API gamatiles.com hanya cadangan + pantau harga jual.
@@ -58,10 +58,10 @@ BUY_ETH = 0.15           # ETH per beli (1 Des: user minta 0.15)
 MAX_CREATOR_FEE_BPS = 500  # beli hanya token dengan creator fee <= 5% (buy tax max 5%)
 DEV_MAX_HOLD_PCT = 2.0  # jangan beli kalau creator sudah pegang > 2% supply (20 jt token) saat beli — dev buy, risiko dump (DODOTFUN 25%, KOPI 35%); 0 = filter mati
 BUY_AT_ELAPSED = 2       # beli saat token berumur N detik (pajak snipe 3%)
-SELL_TARGET_ETH = 0.5    # tidak dipakai — TP mati (1 Des)
+SELL_TARGET_ETH = 0.8    # jual TP_SELL_PCT saat nilai posisi >= ini (1 Des: user minta 0.8 ETH)
 TP_SELL_PCT = 70           # % posisi yang dijual saat TP kena (30 Nov: user minta 70%)
 STOP_LOSS_USD = 90.0  # auto cut-loss: jual SEMUA saat rugi posisi > ini (USD) dari nilai masuk; None = mati
-AUTO_TP = False    # TP mati (1 Des: user minta gaada TP/SL)
+AUTO_TP = True     # TP 70% @ 0.8 ETH hidup (1 Des: user minta)
 AUTO_CL = False    # CL mati (1 Des: user minta gaada TP/SL)
 TOTAL_BUDGET_ETH = None  # None = tanpa batas — beli terus sampai saldo habis (cadangan gas 0.01 ETH)
 GAS_RESERVE_ETH = 0.01    # sisa saldo minimum agar jual tetap bisa bayar gas
@@ -578,7 +578,7 @@ def main():
             fresh = by_addr.get(t["address"].lower())
             do_buy(fresh if fresh else t)
         px = eth_usd_price() if AUTO_CL else None  # harga ETH buat hitung rugi USD (cut-loss); cache 300 dtk
-        # --- cek posisi: jual TP_SELL_PCT saat nilai >= 2x (0.5 ETH), sisakan sisanya ---
+        # --- cek posisi: jual TP_SELL_PCT saat nilai >= 0.8 ETH, sisakan sisanya ---
         # (AUTO_TP=False: TP di-skip, hanya CL yang jalan; keduanya False = loop tidak jalan)
         for p in (list(positions) if (AUTO_TP or AUTO_CL) else []):
             if p.get("trimmed"):
@@ -674,7 +674,7 @@ def main():
                 continue
             if not AUTO_TP:
                 continue  # TP mati — user jual manual; hanya CL yang jalan
-            log(f"JUAL {TP_SELL_PCT}% {p['name']}: nilai ~{q:.3f} ETH >= {SELL_TARGET_ETH} (2x) (punya {p['amount']:,.0f})")
+            log(f"JUAL {TP_SELL_PCT}% {p['name']}: nilai ~{q:.3f} ETH >= {SELL_TARGET_ETH} (punya {p['amount']:,.0f})")
             if dry:
                 log(f"  [DRY] akan jual {TP_SELL_PCT}%, sisakan {100 - TP_SELL_PCT}%")
                 continue
