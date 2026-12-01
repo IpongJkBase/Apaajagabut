@@ -1,0 +1,102 @@
+[01:50:27] JUAL SEMUA token di 0xB4F86d2fF7F093081b5aa2E300990C464a5a8815, KECUALI GANGDOTFUN, CRIMINAL, MORIN
+[01:50:28] Token di wallet: 105
+[01:52:34] Tidak dijual (GANGDOTFUN / CRIMINAL / MORIN): Criminal, Gangdotfun, Morin
+[01:52:34] Akan dijual: 96 token, perkiraan total ~20.9326 ETH (~$35422)
+[01:52:34] Skip nilai ~$0: 0 token | skip quote gagal: 6 token
+[01:52:34]   1. Silent — saldo 377,086,035, ~0.7967 ETH
+[01:52:34]   2. I Love You — saldo 228,026,144, ~0.3990 ETH
+[01:52:34]   3. Shadow — saldo 228,026,144, ~0.3990 ETH
+[01:52:34]   4. Kiln Note 9 — saldo 135,569,410, ~0.2604 ETH
+[01:52:34]   5. wanted — saldo 138,137,482, ~0.2482 ETH
+[01:52:34]   6. MATRIX — saldo 138,289,036, ~0.2477 ETH
+[01:52:34]   7. Ruru Kiln — saldo 139,818,418, ~0.2474 ETH
+[01:52:34]   8. Gali — saldo 139,818,418, ~0.2459 ETH
+[01:52:34]   9. FOREVER — saldo 138,289,036, ~0.2455 ETH
+[01:52:34]   10. HUMAN API — saldo 139,818,418, ~0.2451 ETH
+[01:52:34]   11. Sumbing — saldo 139,818,418, ~0.2450 ETH
+[01:52:34]   12. BABY DINO — saldo 139,818,418, ~0.2450 ETH
+[01:52:34]   13. lil wowo — saldo 139,356,946, ~0.2450 ETH
+[01:52:34]   14. Wallet Test — saldo 139,664,339, ~0.2447 ETH
+[01:52:34]   15. ff — saldo 138,289,036, ~0.2443 ETH
+[01:52:34]   16. yattaa — saldo 132,633,576, ~0.2437 ETH
+[01:52:34]   17. doom token — saldo 137,080,447, ~0.2434 ETH
+[01:52:34]   18. Kiln Note 10 — saldo 138,283,473, ~0.2431 ETH
+[01:52:34]   19. ainime — saldo 136,784,650, ~0.2429 ETH
+[01:52:34]   20. Loveduck — saldo 138,289,036, ~0.2421 ETH
+[01:52:34]   21. OK — saldo 136,784,650, ~0.2420 ETH
+[01:52:34]   22. trh — saldo 138,273,870, ~0.2420 ETH
+[01:52:34]   23. kuyf — saldo 138,273,870, ~0.2420 ETH
+[01:52:34]   24. SIGMA — saldo 138,289,036, ~0.2420 ETH
+[01:52:34]   25. Gibran — saldo 138,137,482, ~0.2420 ETH
+[01:52:34]   26. Digidaw — saldo 138,137,482, ~0.2420 ETH
+[01:52:34]   27. Wlee — saldo 137,986,177, ~0.2420 ETH
+[01:52:34]   28. dty — saldo 138,273,870, ~0.2420 ETH
+[01:52:34]   29. dtyr — saldo 138,273,870, ~0.2420 ETH
+[01:52:34]   30. ASD — saldo 138,289,036, ~0.2420 ETH
+[01:52:34]   31. Tele — saldo 138,289,036, ~0.2420 ETH
+[01:52:34]   32. Tobruttt — saldo 136,935,431, ~0.2414 ETH
+[01:52:34]   33. Buahlol — saldo 137,084,246, ~0.2404 ETH
+[01:52:34]   34. YO — saldo 138,434,588, ~0.2404 ETH
+[01:52:34]   35. Giwa Frog — saldo 138,585,859, ~0.2403 ETH
+[01:52:34]   36. clean the cup — saldo 138,585,859, ~0.2401 ETH
+[01:52:34]   37. Bahlil Tile — saldo 138,585,859, ~0.2401 ETH
+[01:52:34]   38. LayerZero — saldo 137,084,246, ~0.2401 ETH
+[01:52:34]   39. Toothless Dragon — saldo 137,350,094, ~0.2397 ETH
+[01:52:34]   40. Gama — saldo 137,076,648, ~0.2397 ETH
+[01:52:34]   41. July Fourth — saldo 135,592,292, ~0.2386 ETH
+[01:52:34]   42. Kiln Note 8 — saldo 135,606,047, ~0.2384 ETH
+[01:52:34]   43. Moons — saldo 135,599,468, ~0.2381 ETH
+[01:52:34]   44. TOY GIWA — saldo 135,599,468, ~0.2374 ETH
+[01:52:34]   45. KIM YOO JUNG — saldo 135,452,694, ~0.2373 ETH
+[01:52:34]   46. rombongan — saldo 137,083,790, ~0.2372 ETH
+[01:52:34]   47. Gate — saldo 137,084,246, ~0.2371 ETH
+[01:52:34]   48. Goodcat — saldo 137,084,246, ~0.2371 ETH
+[01:52:34]   49. BTCrn — saldo 137,350,094, ~0.2352 ETH
+[01:52:34]   50. tututut — saldo 135,849,523, ~0.2335 ETH
+[01:52:34]   51. Qr coin — saldo 135,729,953, ~0.2335 ETH
+[01:52:34]   52. rungger — saldo 134,417,928, ~0.2333 ETH
+[01:52:34]   53. VENOM — saldo 134,410,809, ~0.2327 ETH
+[01:52:34]   54. LAUNCH — saldo 135,876,049, ~0.2326 ETH
+[01:52:34]   55. UNCLE BOB — saldo 134,425,641, ~0.2323 ETH
+[01:52:34]   56. sempot — saldo 134,419,708, ~0.2296 ETH
+[01:52:34]   57. LARA CROFT — saldo 122,062,580, ~0.2285 ETH
+[01:52:34]   58. semop — saldo 132,282,102, ~0.2282 ETH
+[01:52:34]   59. TOKO — saldo 131,006,419, ~0.2275 ETH
+[01:52:34]   60. PERSEBAYA — saldo 132,212,504, ~0.2237 ETH
+[01:52:34]   61. AVENGED — saldo 132,194,137, ~0.2224 ETH
+[01:52:34]   62. ORACLE MEME — saldo 130,787,675, ~0.2219 ETH
+[01:52:34]   63. BADAN GIZI NASIONAL — saldo 132,212,504, ~0.2216 ETH
+[01:52:34]   64. Meta planet — saldo 130,823,828, ~0.2216 ETH
+[01:52:34]   65. THE LORD — saldo 129,510,354, ~0.2210 ETH
+[01:52:34]   66. Pink — saldo 132,198,508, ~0.2192 ETH
+[01:52:34]   67. YouTube — saldo 132,198,508, ~0.2190 ETH
+[01:52:34]   68. outrik — saldo 130,851,314, ~0.2179 ETH
+[01:52:34]   69. AAA — saldo 124,285,052, ~0.2143 ETH
+[01:52:34]   70. Teemo Kiln — saldo 88,433,142, ~0.1570 ETH
+[01:52:34]   71. hold — saldo 88,433,142, ~0.1482 ETH
+[01:52:34]   72. asdasd — saldo 87,343,406, ~0.1471 ETH
+[01:52:34]   73. CHAIR — saldo 87,343,406, ~0.1470 ETH
+[01:52:34]   74. cat hihu — saldo 87,171,009, ~0.1455 ETH
+[01:52:34]   75. cara mema — saldo 83,806,376, ~0.1441 ETH
+[01:52:34]   76. Liong bulan — saldo 85,677,364, ~0.1441 ETH
+[01:52:34]   77. Vice City — saldo 86,638,915, ~0.1441 ETH
+[01:52:34]   78. Kapal Api — saldo 82,313,174, ~0.1441 ETH
+[01:52:34]   79. Mookie — saldo 80,082,583, ~0.1412 ETH
+[01:52:34]   80. nye — saldo 85,839,205, ~0.1412 ETH
+[01:52:34]   81. Selamat — saldo 85,834,689, ~0.1411 ETH
+[01:52:34]   82. ontime — saldo 84,896,033, ~0.1411 ETH
+[01:52:34]   83. Mulle Protocol — saldo 82,905,599, ~0.1411 ETH
+[01:52:34]   84. Ber — saldo 80,311,651, ~0.1411 ETH
+[01:52:34]   85. InterLink — saldo 83,248,085, ~0.1389 ETH
+[01:52:34]   86. MGT — saldo 82,480,878, ~0.1331 ETH
+[01:52:34]   87. TP — saldo 80,708,191, ~0.1331 ETH
+[01:52:34]   88. LUCIA — saldo 82,950,832, ~0.1328 ETH
+[01:52:34]   89. Loss — saldo 82,521,971, ~0.1326 ETH
+[01:52:34]   90. Hajimi — saldo 75,152,833, ~0.1326 ETH
+[01:52:34]   91. Musang — saldo 83,762,113, ~0.1325 ETH
+[01:52:34]   92. Buruk — saldo 83,412,947, ~0.1325 ETH
+[01:52:34]   93. Ramen — saldo 81,656,236, ~0.1325 ETH
+[01:52:34]   94. PT — saldo 74,159,914, ~0.1193 ETH
+[01:52:34]   95. Rexo Tile — saldo 67,221,240, ~0.1161 ETH
+[01:52:34]   96. WAIFU — saldo 51,924,880, ~0.0800 ETH
+[01:52:34] DRY_RUN — tidak ada yang dijual. Cek daftar di atas, lalu jalankan dengan DRY_RUN=0 untuk eksekusi.
