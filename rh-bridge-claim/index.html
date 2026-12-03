@@ -136,7 +136,15 @@ async function refresh() {
   try {
     const balHex = await window.ethereum.request({ method: 'eth_getBalance', params: [account, 'latest'] });
     $('bal').textContent = (Number(BigInt(balHex)) / 1e18).toFixed(4) + ' ETH';
-  } catch (e) { $('bal').textContent = '—'; }
+  } catch (e) {
+    // fallback: baca lewat RPC Sepolia langsung (CORS diizinkan publicnode)
+    try {
+      const res = await fetch(SEPOLIA_RPC, { method: 'POST', headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ jsonrpc: '2.0', id: 1, method: 'eth_getBalance', params: [account, 'latest'] }) });
+      const j = await res.json();
+      $('bal').textContent = (Number(BigInt(j.result)) / 1e18).toFixed(4) + ' ETH';
+    } catch (e2) { $('bal').textContent = '—'; }
+  }
   $('checkBtn').disabled = false;
 }
 
