@@ -202,8 +202,13 @@ $('checkBtn').onclick = async () => {
       applyParams(await res.json());
     }
     log('Proof dimuat. Simulasi klaim di Sepolia…');
-    // eth_call: kalau sukses (tidak revert) berarti assertion sudah terkonfirmasi dan klaim bisa jalan.
-    await window.ethereum.request({ method: 'eth_call', params: [{ from: account, to: OUTBOX, data: calldata }, 'latest'] });
+    // eth_call via RPC publik langsung (bukan via wallet): RPC bawaan Rabby
+    // (BlastAPI) menolak eth_call ini dengan "Missing or invalid parameters",
+    // padahal proof-nya valid — sudah dibuktikan 3 Des 22:40 WIB.
+    const sim = await fetch(SEPOLIA_RPC, { method: 'POST', headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ jsonrpc: '2.0', id: 1, method: 'eth_call', params: [{ from: account, to: OUTBOX, data: calldata }, 'latest'] }) });
+    const simJ = await sim.json();
+    if (simJ.error) throw new Error(simJ.error.message || 'simulasi gagal');
     $('status').textContent = 'SIAP DIKLAIM';
     $('status').className = 'ok';
     log('SIAP DIKLAIM. Simulasi sukses — assertion sudah terkonfirmasi. Tekan Klaim dan konfirmasi di wallet.', 'ok');
