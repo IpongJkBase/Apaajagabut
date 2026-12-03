@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Klaim ETH — Robinhood Testnet ke Sepolia</title>
+<style>
+  * { box-sizing: border-box; }
+  body { font-family: -apple-system, system-ui, sans-serif; background: #0d1117; color: #e6edf3; margin: 0; padding: 20px; }
+  .card { max-width: 560px; margin: 0 auto; background: #161b22; border: 1px solid #30363d; border-radius: 12px; padding: 20px; }
+  h1 { font-size: 20px; margin: 0 0 4px; }
+  p { color: #8b949e; font-size: 14px; line-height: 1.5; }
+  .row { display: flex; gap: 8px; margin: 12px 0; }
+  button { flex: 1; background: #238636; color: #fff; border: 0; border-radius: 8px; padding: 14px; font-size: 16px; font-weight: 600; cursor: pointer; }
+  button:disabled { background: #30363d; color: #8b949e; cursor: wait; }
+  button.secondary { background: #21262d; border: 1px solid #30363d; }
+  input, textarea { width: 100%; background: #0d1117; color: #e6edf3; border: 1px solid #30363d; border-radius: 8px; padding: 12px; font-size: 14px; }
+  input { font-size: 14px; }
+  textarea { font-family: monospace; min-height: 90px; resize: vertical; }
+  .stat { display: flex; justify-content: space-between; padding: 10px 0; border-bottom: 1px solid #21262d; font-size: 14px; }
+  .stat b { font-variant-numeric: tabular-nums; }
+  .ok { color: #3fb950; } .warn { color: #d29922; } .err { color: #f85149; }
+  #log { white-space: pre-wrap; word-break: break-all; font-size: 13px; background: #0d1117; border: 1px solid #30363d; border-radius: 8px; padding: 12px; margin-top: 12px; min-height: 44px; }
+  a { color: #58a6ff; }
+  .step { font-size: 13px; color: #8b949e; margin: 4px 0; }
+  .step.done { color: #3fb950; }
+  details { margin-top: 12px; font-size: 13px; color: #8b949e; }
+  summary { cursor: pointer; }
+</style>
+</head>
+<body>
+<div class="card">
+  <h1>Klaim ETH: Robinhood Testnet → Sepolia</h1>
+  <p>Klaim withdraw yang sudah terkonfirmasi (CONFIRMED). Dana masuk ke alamat tujuanmu di Sepolia.
+  Gas klaim dibayar pakai sedikit Sepolia ETH. Siapa pun boleh mengirim klaimnya — dana tetap masuk ke alamat tujuan, bukan ke pengirim.</p>
+
+  <div class="step" id="s1">1. Buka halaman ini di <b>Mises Browser</b> dengan ekstensi <b>Rabby Wallet</b> aktif, di jaringan <b>Sepolia</b>.</div>
+  <div class="step" id="s2">2. Connect wallet, lalu tekan Cek status klaim.</div>
+  <div class="step" id="s3">3. Kalau status SIAP DIKLAIM, tekan Klaim dan konfirmasi di wallet.</div>
+
+  <div class="stat"><span>Wallet</span><b id="addr">—</b></div>
+  <div class="stat"><span>Jaringan</span><b id="net">—</b></div>
+  <div class="stat"><span>Saldo Sepolia (untuk gas)</span><b id="bal">—</b></div>
+  <div class="stat"><span>Jumlah yang diklaim</span><b id="amount">—</b></div>
+  <div class="stat"><span>Tujuan (Sepolia)</span><b id="dest">—</b></div>
+  <div class="stat"><span>Status klaim</span><b id="status">—</b></div>
+
+  <div class="row">
+    <button id="connectBtn" class="secondary">Connect Wallet</button>
+  </div>
+
+  <label style="font-size:14px;color:#8b949e">Tx hash withdraw di Robinhood Testnet (L2)</label>
+  <div class="row">
+    <input id="l2tx" type="text" value="0x04c6255d319acb4847cf4d6831e5b79e0e8575033402becee788420b9de8bb49">
+  </div>
+
+  <div class="row">
+    <button id="checkBtn" class="secondary" disabled>Cek status klaim</button>
+  </div>
+  <div class="row">
+    <button id="claimBtn" disabled>Klaim 30 ETH</button>
+  </div>
+
+  <div id="log">Belum connect.</div>
+
+  <details>
+    <summary>Tempel proof JSON manual (kalau file proof belum termuat otomatis)</summary>
+    <p>Proof dihitung dari VM setelah status CONFIRMED. Kalau tombol Cek bilang proof belum tersedia, tempel isi file claim-params.json di sini.</p>
+    <textarea id="proofPaste" placeholder='{"outbox":"0x...","proof":[...],"index":"...","l2Sender":"0x...","to":"0x...","l2Block":"...","l1Block":"...","l2Timestamp":"...","value":"...","data":"0x"}'></textarea>
+    <div class="row"><button id="usePasteBtn" class="secondary">Pakai JSON ini</button></div>
+  </details>
+
+  <p style="margin-top:16px">Cek manual:<br>
+  <a id="l2Link" href="https://explorer.testnet.chain.robinhood.com/tx/0x04c6255d319acb4847cf4d6831e5b79e0e8575033402becee788420b9de8bb49" target="_blank">Tx withdraw di explorer RH testnet</a><br>
+  <a href="https://sepolia.etherscan.io/address/0x8D180Caf588f3Da027BEf1F42a106Da93F90b166" target="_blank">Kontrak Outbox di Sepolia Etherscan</a></p>
+</div>
+
+<script>
+const SEPOLIA_CHAIN_ID_HEX = '0xaa36a7'; // 11155111
+const SEPOLIA_RPC = 'https://ethereum-sepolia-rpc.publicnode.com';
+const OUTBOX = '0x8D180Caf588f3Da027BEf1F42a106Da93F90b166';
+const PROOF_URL = './claim-params.json';
+const $ = id => document.getElementById(id);
+const logEl = $('log');
+function log(msg, cls) { logEl.innerHTML = msg; logEl.className = cls || ''; }
+function short(a) { return a ? a.slice(0, 6) + '…' + a.slice(-4) : '—'; }
+function fmtEth(weiStr) {
+  try { const v = BigInt(weiStr); return (Number(v) / 1e18).toFixed(4) + ' ETH'; }
+  catch (e) { return '—'; }
+}
+
+let account = null;
+let params = null;
+let calldata = null;
+
+// ---- encoder executeTransaction (sudah dites: byte-identik dengan ethers v6) ----
+function hexPad32(v) {
+  let h;
+  if (typeof v === 'bigint') h = v.toString(16);
+  else if (typeof v === 'string' && v.startsWith('0x')) h = v.slice(2).toLowerCase();
+  else h = BigInt(v).toString(16);
+  if (h.length > 64) throw new Error('nilai melebihi 32 byte: ' + v);
+  return h.padStart(64, '0');
+}
+function encodeExecuteTransaction(p) {
+  const sel = '08635a95'; // executeTransaction(bytes32[],uint256,address,address,uint256,uint256,uint256,uint256,bytes)
+  const headLen = 9 * 32;
+  const proofBytes = p.proof.length * 32;
+  const proofOffset = headLen;
+  const dataOffset = headLen + 32 + proofBytes;
+  let out = sel;
+  out += hexPad32(BigInt(proofOffset));
+  out += hexPad32(BigInt(p.index));
+  out += hexPad32(p.l2Sender);
+  out += hexPad32(p.to);
+  out += hexPad32(BigInt(p.l2Block));
+  out += hexPad32(BigInt(p.l1Block));
+  out += hexPad32(BigInt(p.l2Timestamp));
+  out += hexPad32(BigInt(p.value));
+  out += hexPad32(BigInt(dataOffset));
+  out += hexPad32(BigInt(p.proof.length));
+  for (const el of p.proof) out += hexPad32(el);
+  const dataHex = (p.data || '0x').slice(2).toLowerCase();
+  out += hexPad32(BigInt(dataHex.length / 2));
+  out += dataHex.padEnd(Math.ceil(dataHex.length / 64) * 64, '0');
+  return '0x' + out;
+}
+
+async function refresh() {
+  if (!account) return;
+  $('addr').textContent = short(account);
+  try {
+    const chainId = await window.ethereum.request({ method: 'eth_chainId' });
+    $('net').textContent = chainId === SEPOLIA_CHAIN_ID_HEX ? 'Sepolia ✓' : ('Chain ' + parseInt(chainId, 16) + ' — akan dipindah otomatis');
+  } catch (e) { log('Gagal baca chain: ' + e.message, 'err'); }
+  try {
+    const balHex = await window.ethereum.request({ method: 'eth_getBalance', params: [account, 'latest'] });
+    $('bal').textContent = (Number(BigInt(balHex)) / 1e18).toFixed(4) + ' ETH';
+  } catch (e) { $('bal').textContent = '—'; }
+  $('checkBtn').disabled = false;
+}
+
+$('connectBtn').onclick = async () => {
+  if (!window.ethereum) {
+    log('Rabby tidak terdeteksi. Buka halaman ini di Mises Browser dengan ekstensi Rabby Wallet aktif, lalu refresh halaman ini.', 'warn');
+    return;
+  }
+  try {
+    const accs = await window.ethereum.request({ method: 'eth_requestAccounts' });
+    account = accs[0];
+    $('s1').classList.add('done');
+    log('Wallet terhubung: ' + account);
+    await ensureChain();
+    await refresh();
+  } catch (e) { log('Gagal connect: ' + e.message, 'err'); }
+};
+
+async function ensureChain() {
+  const chainId = await window.ethereum.request({ method: 'eth_chainId' });
+  if (chainId === SEPOLIA_CHAIN_ID_HEX) return;
+  try {
+    await window.ethereum.request({ method: 'wallet_switchEthereumChain', params: [{ chainId: SEPOLIA_CHAIN_ID_HEX }] });
+  } catch (e) {
+    if (e.code === 4902) {
+      await window.ethereum.request({ method: 'wallet_addEthereumChain', params: [{
+        chainId: SEPOLIA_CHAIN_ID_HEX, chainName: 'Sepolia',
+        nativeCurrency: { name: 'ETH', symbol: 'ETH', decimals: 18 },
+        rpcUrls: [SEPOLIA_RPC], blockExplorerUrls: ['https://sepolia.etherscan.io']
+      }]});
+    } else throw e;
+  }
+}
+
+function applyParams(p) {
+  if (!p || !Array.isArray(p.proof) || !p.to || p.value === undefined) throw new Error('Format proof JSON tidak lengkap.');
+  params = p;
+  calldata = encodeExecuteTransaction(p);
+  $('amount').textContent = fmtEth(p.value);
+  $('dest').textContent = short(p.to);
+  $('claimBtn').textContent = 'Klaim ' + (Number(BigInt(p.value)) / 1e18).toFixed(0) + ' ETH';
+}
+
+$('checkBtn').onclick = async () => {
+  if (!account) { log('Connect wallet dulu.', 'warn'); return; }
+  $('checkBtn').disabled = true;
+  $('claimBtn').disabled = true;
+  $('status').textContent = 'mengecek…';
+  try {
+    await ensureChain();
+    if (!params) {
+      log('Mengambil proof dari server…');
+      const res = await fetch(PROOF_URL);
+      if (!res.ok) throw new Error('PROOF_BELUM_ADA');
+      applyParams(await res.json());
+    }
+    log('Proof dimuat. Simulasi klaim di Sepolia…');
+    // eth_call: kalau sukses (tidak revert) berarti assertion sudah terkonfirmasi dan klaim bisa jalan.
+    await window.ethereum.request({ method: 'eth_call', params: [{ from: account, to: OUTBOX, data: calldata }, 'latest'] });
+    $('status').textContent = 'SIAP DIKLAIM';
+    $('status').className = 'ok';
+    log('SIAP DIKLAIM. Simulasi sukses — assertion sudah terkonfirmasi. Tekan Klaim dan konfirmasi di wallet.', 'ok');
+    $('s2').classList.add('done');
+    $('claimBtn').disabled = false;
+  } catch (e) {
+    const msg = (e && e.message) || String(e);
+    $('status').textContent = 'belum bisa diklaim';
+    $('status').className = 'err';
+    if (msg === 'PROOF_BELUM_ADA' || /404/.test(msg)) {
+      log('Proof belum tersedia — withdraw ini belum CONFIRMED (assertion belum terkonfirmasi di Sepolia). Cek lagi nanti. Kalau kamu punya file claim-params.json, tempel di kotak bawah.', 'warn');
+    } else {
+      log('Belum bisa diklaim. Simulasi gagal (kemungkinan assertion belum terkonfirmasi, atau sudah diklaim). Detail: ' + msg, 'err');
+    }
+  } finally {
+    $('checkBtn').disabled = false;
+  }
+};
+
+$('usePasteBtn').onclick = () => {
+  try {
+    applyParams(JSON.parse($('proofPaste').value));
+    log('Proof dari tempelan dimuat: ' + fmtEth(params.value) + ' ke ' + params.to + '. Tekan Cek status klaim untuk simulasi.', 'ok');
+  } catch (e) { log('JSON tidak valid: ' + e.message, 'err'); }
+};
+
+$('claimBtn').onclick = async () => {
+  if (!account || !calldata) { log('Cek status klaim dulu.', 'warn'); return; }
+  $('claimBtn').disabled = true;
+  try {
+    await ensureChain();
+    log('Mengirim permintaan ke Rabby — periksa tujuan (' + OUTBOX + ') dan konfirmasi di wallet…');
+    const txHash = await window.ethereum.request({ method: 'eth_sendTransaction',
+      params: [{ from: account, to: OUTBOX, value: '0x0', data: calldata }] });
+    log('Klaim terkirim! Tx hash:<br><a href="https://sepolia.etherscan.io/tx/' + txHash + '" target="_blank">' + txHash + '</a><br><br>Tunggu konfirmasi di Sepolia, lalu cek saldo ETH alamat tujuan.', 'ok');
+    $('s3').classList.add('done');
+    $('status').textContent = 'klaim terkirim';
+    await refresh();
+  } catch (e) {
+    log('Gagal: ' + (e.message || e), 'err');
+  } finally {
+    $('claimBtn').disabled = false;
+  }
+};
+
+if (window.ethereum) {
+  window.ethereum.on('accountsChanged', a => { account = a[0] || null; refresh(); });
+  window.ethereum.on('chainChanged', () => refresh());
+}
+</script>
+</body>
+</html>
