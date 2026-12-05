@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sapu ETH GIWA</title>
+<script src="https://cdn.jsdelivr.net/npm/ethers@6.13.4/dist/ethers.umd.min.js"></script>
+<style>
+  * { box-sizing: border-box; }
+  body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; background: #0f1115; color: #e8e8e8; margin: 0; padding: 20px; }
+  .wrap { max-width: 560px; margin: 0 auto; }
+  h1 { font-size: 22px; margin: 0 0 6px; }
+  p { color: #9aa0a6; font-size: 14px; line-height: 1.5; }
+  .card { background: #1a1d24; border: 1px solid #2a2e38; border-radius: 12px; padding: 16px; margin: 14px 0; }
+  .label { font-size: 12px; color: #9aa0a6; text-transform: uppercase; letter-spacing: .5px; }
+  .addr { font-family: monospace; font-size: 13px; word-break: break-all; color: #7dd3fc; }
+  .big { font-size: 26px; font-weight: 700; margin: 4px 0; }
+  button { width: 100%; padding: 14px; font-size: 16px; font-weight: 600; border: none; border-radius: 10px; cursor: pointer; margin-top: 10px; }
+  button:disabled { opacity: .45; cursor: not-allowed; }
+  #connectBtn { background: #2563eb; color: #fff; }
+  #sendBtn { background: #16a34a; color: #fff; }
+  #refreshBtn { background: #2a2e38; color: #e8e8e8; }
+  table { width: 100%; border-collapse: collapse; font-size: 14px; }
+  td { padding: 8px 4px; border-bottom: 1px solid #2a2e38; }
+  td:last-child { text-align: right; font-family: monospace; }
+  .ok { color: #4ade80; } .warn { color: #fbbf24; } .err { color: #f87171; }
+  #status { font-size: 14px; line-height: 1.6; word-break: break-all; }
+  .small { font-size: 12px; color: #9aa0a6; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>Sapu ETH GIWA</h1>
+  <p>Kirim <b>semua ETH</b> dari wallet yang terhubung ke alamat tujuan di bawah. Ulangi untuk tiap wallet (ganti akun di Rabby). Hanya ETH — token tidak ikut terkirim.</p>
+
+  <div class="card">
+    <div class="label">Alamat tujuan (tetap)</div>
+    <div class="addr" id="destAddr">0xb044F589112DdE9F97142a2fA11ABE31444169dd</div>
+  </div>
+
+  <div class="card">
+    <div class="label">Saldo ETH saat ini (GIWA Sepolia)</div>
+    <table id="knownTable">
+      <tr><td>Personal</td><td data-addr="0x0bf6AF64903f8627d557ffB6d8d4d93019E9BBdB">…</td></tr>
+      <tr><td>Dev / Sniper</td><td data-addr="0xB4F86d2fF7F093081b5aa2E300990C464a5a8815">…</td></tr>
+      <tr><td>Airdrop-dev</td><td data-addr="0x62B11c9B710d4E8c5F97435870AAac8c7C650fb0">…</td></tr>
+      <tr><td><b>Total</b></td><td id="knownTotal">…</td></tr>
+    </table>
+    <button id="refreshBtn">Refresh saldo</button>
+  </div>
+
+  <div class="card">
+    <div class="label">Wallet terhubung</div>
+    <div id="connInfo" class="small">Belum terhubung.</div>
+    <div class="big" id="myBal">—</div>
+    <button id="connectBtn">Connect Wallet (Rabby)</button>
+    <button id="sendBtn" disabled>Kirim Semua ETH ke 0xb044…</button>
+    <div id="status"></div>
+  </div>
+
+  <p class="small">Jaringan: GIWA Sepolia (chain 91342). Halaman akan meminta pindah/tambah jaringan otomatis. Jumlah yang dikirim = saldo − biaya gas (21.000 gas). Setelah terkirim, cek di explorer lewat link hash transaksi.</p>
+</div>
+
+<script>
+const DEST = "0xb044F589112DdE9F97142a2fA11ABE31444169dd";
+const CHAIN_ID = 91342;
+const CHAIN_HEX = "0x164CE";
+const RPC_URL = "https://sepolia-rpc.giwa.io";
+const EXPLORER = "https://sepolia-explorer.giwa.io";
+const readProvider = new ethers.JsonRpcProvider(RPC_URL);
+let provider = null, signer = null, myAddr = null;
+
+const $ = (id) => document.getElementById(id);
+const fmt = (v) => Number(ethers.formatEther(v)).toFixed(6);
+
+async function refreshKnown() {
+  let total = 0n;
+  for (const td of document.querySelectorAll("#knownTable td[data-addr]")) {
+    try {
+      const b = await readProvider.getBalance(td.dataset.addr);
+      total += b;
+      td.textContent = fmt(b) + " ETH";
+    } catch (e) { td.textContent = "gagal baca"; }
+  }
+  $("knownTotal").textContent = fmt(total) + " ETH";
+}
+
+async function ensureChain() {
+  const net = await provider.getNetwork();
+  if (Number(net.chainId) === CHAIN_ID) return true;
+  try {
+    await window.ethereum.request({ method: "wallet_switchEthereumChain", params: [{ chainId: CHAIN_HEX }] });
+    return true;
+  } catch (e) {
+    try {
+      await window.ethereum.request({ method: "wallet_addEthereumChain", params: [{ chainId: CHAIN_HEX, chainName: "GIWA Sepolia", nativeCurrency: { name: "ETH", symbol: "ETH", decimals: 18 }, rpcUrls: [RPC_URL], blockExplorerUrls: [EXPLORER] }] });
+      return true;
+    } catch (e2) { return false; }
+  }
+}
+
+$("refreshBtn").onclick = refreshKnown;
+
+$("connectBtn").onclick = async () => {
+  try {
+    if (!window.ethereum) { $("status").innerHTML = '<span class="err">Tidak ada wallet terdeteksi. Buka halaman ini di browser dengan Rabby.</span>'; return; }
+    provider = new ethers.BrowserProvider(window.ethereum);
+    await provider.send("eth_requestAccounts", []);
+    const ok = await ensureChain();
+    if (!ok) { $("status").innerHTML = '<span class="err">Gagal pindah ke jaringan GIWA Sepolia (91342).</span>'; return; }
+    signer = await provider.getSigner();
+    myAddr = await signer.getAddress();
+    const bal = await provider.getBalance(myAddr);
+    $("connInfo").innerHTML = 'Alamat: <span class="addr">' + myAddr + '</span><br>Jaringan: GIWA Sepolia (91342)';
+    $("myBal").textContent = fmt(bal) + " ETH";
+    $("sendBtn").disabled = false;
+    $("status").innerHTML = '<span class="ok">Terhubung.</span>';
+  } catch (e) {
+    $("status").innerHTML = '<span class="err">Gagal connect: ' + (e.message || e).toString().slice(0, 200) + '</span>';
+  }
+};
+
+$("sendBtn").onclick = async () => {
+  try {
+    $("sendBtn").disabled = true;
+    $("status").innerHTML = "Menghitung gas…";
+    const bal = await provider.getBalance(myAddr);
+    const fee = await provider.getFeeData();
+    const gasPrice = fee.gasPrice || 1000000000n;
+    const gasLimit = 21000n;
+    const cost = gasLimit * gasPrice * 2n; // buffer 2x
+    if (bal <= cost) { $("status").innerHTML = '<span class="err">Saldo (' + fmt(bal) + ' ETH) terlalu kecil untuk biaya gas.</span>'; $("sendBtn").disabled = false; return; }
+    const value = bal - cost;
+    if (!confirm("Kirim " + fmt(value) + " ETH dari " + myAddr.slice(0, 10) + "… ke " + DEST + " ?")) { $("sendBtn").disabled = false; return; }
+    $("status").innerHTML = "Mengirim… konfirmasi di Rabby.";
+    const tx = await signer.sendTransaction({ to: DEST, value, gasLimit, gasPrice });
+    $("status").innerHTML = 'Terkirim! Hash: <a href="' + EXPLORER + '/tx/' + tx.hash + '" target="_blank" style="color:#7dd3fc">' + tx.hash + '</a><br>Menunggu konfirmasi…';
+    const rc = await tx.wait();
+    $("status").innerHTML = 'Terkirim! Hash: <a href="' + EXPLORER + '/tx/' + tx.hash + '" target="_blank" style="color:#7dd3fc">' + tx.hash + '</a><br>Status: <span class="ok">' + (rc.status === 1 ? 'BERHASIL' : 'GAGAL') + '</span> (blok ' + rc.blockNumber + '). Sisa gas yang tidak terpakai tetap di wallet ini.';
+    const bal2 = await provider.getBalance(myAddr);
+    $("myBal").textContent = fmt(bal2) + " ETH";
+    refreshKnown();
+  } catch (e) {
+    $("status").innerHTML = '<span class="err">Gagal: ' + (e.message || e).toString().slice(0, 300) + '</span>';
+  } finally {
+    $("sendBtn").disabled = false;
+  }
+};
+
+refreshKnown();
+</script>
+</body>
+</html>
